@@ -1,7 +1,1019 @@
 {
-  "generated_at": "2026-12-18T15:48:08.311431+00:00",
-  "total": 1961,
+  "generated_at": "2026-12-18T15:50:57.330220+00:00",
+  "total": 2005,
   "jobs": [
+    {
+      "id": "4042211d988949f4",
+      "title": "Summer intern - Business Consulting PI - TMT - CNS - BC - FINANCE - Mumbai",
+      "company": "EY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Mumbai-Summer-intern-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Mumbai-MH-400028/1466961133/",
+      "posted": "2026-12-18T15:50:55.822777+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bd71362ae8a0bfa0",
+      "title": "Executive Administrative Assistant",
+      "company": "American road technology & Solutions Pvt ltd",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cb4b2c33a292d508",
+      "posted": "2026-12-18T15:50:53.653512+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5350c1ab63a13f90",
+      "title": "Accounts Executive",
+      "company": "Shilton Hospitality",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=07e34dc32f435f4f",
+      "posted": "2026-12-18T15:50:53.653486+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b45c8adc3f6babec",
+      "title": "Sales Associate",
+      "company": "Red Rhino Brewing CO",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2ca05364a23640cc",
+      "posted": "2026-12-18T15:50:53.653462+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b74f453c6494f765",
+      "title": "Logistics Executive",
+      "company": "ASTERION ADVANCED MATERIALS PRIVATE LTD",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5f80024ce613204b",
+      "posted": "2026-12-18T15:50:53.653439+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "18cba6837cb74e0e",
+      "title": "Sales Executive",
+      "company": "Bullmen Realty Pvt Ltd",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d72e455dcf78f2be",
+      "posted": "2026-12-18T15:50:53.653414+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8e75064b1721b4c5",
+      "title": "Business Development Associate",
+      "company": "Aadhyaai Management and Solutions Pvt. Ltd.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=81f2fb661bc9ce0a",
+      "posted": "2026-12-18T15:50:53.653391+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7849aeafafd98343",
+      "title": "Marketing and Sales Executive",
+      "company": "Material Trend",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d25e37675e850e4b",
+      "posted": "2026-12-18T15:50:53.653367+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "19973ed68747848f",
+      "title": "Assistant Manager - Dispatch & Manufacturing",
+      "company": "Furlenco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a56e0c69344bad13",
+      "posted": "2026-12-18T15:50:53.653342+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b9726b06ac43181",
+      "title": "Business Development Executive/Account Manager (MBA)",
+      "company": "Miror Therapeutics Pvt Ltd",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=12f944734d2f80eb",
+      "posted": "2026-12-18T15:50:53.653315+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3c638ecb8ac51bb1",
+      "title": "Sales Executive (Real Estate)",
+      "company": "The Fortune group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1cb050b775969031",
+      "posted": "2026-12-18T15:50:53.653289+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0eee72bcbe004e78",
+      "title": "Sales Manager",
+      "company": "Compex Solution",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5c585d756ae79410",
+      "posted": "2026-12-18T15:50:53.653264+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "727a1ea5bca471dd",
+      "title": "Business Development Manager",
+      "company": "new travel zone",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=86656757151a4fdf",
+      "posted": "2026-12-18T15:50:53.653239+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b93e410646283443",
+      "title": "Sales Manager (Sales & Marketing)",
+      "company": "CLUB CABANA RECREATIONS  PVT LTD",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5a43965188bab6bc",
+      "posted": "2026-12-18T15:50:53.653214+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "37c92ae105c12047",
+      "title": "Field Sales Executive",
+      "company": "Skill Mantra Tech Ventures LLP",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=26040868069d25bb",
+      "posted": "2026-12-18T15:50:53.653189+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3079c3258c78e1bf",
+      "title": "Senior Account Executive / Manager",
+      "company": "Machfox Hydraulics & Lubrication Pvt Ltd",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2e90e67d8753e66e",
+      "posted": "2026-12-18T15:50:53.653164+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88f8b1fa87498198",
+      "title": "Area Sales Manager",
+      "company": "Ecommex Logistic (OPC) Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f2dda309ecc051ae",
+      "posted": "2026-12-18T15:50:53.653138+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "adb065689d1f65c8",
+      "title": "Inventory Executive",
+      "company": "MSI SERVICES PVT LTD",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8542fde1ba053f69",
+      "posted": "2026-12-18T15:50:53.653113+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fcce5af64006cfcd",
+      "title": "CRM Executive",
+      "company": "Vaibhav Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=172d04c08aa2f4ca",
+      "posted": "2026-12-18T15:50:53.653087+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f61c506bc4d11693",
+      "title": "Inside Sales & Support Executive",
+      "company": "CustomElements Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5ce538d3926ef1f2",
+      "posted": "2026-12-18T15:50:53.653061+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8fdefce1de1db7b0",
+      "title": "Cloud Sales Executive",
+      "company": "CloudFirst Technology Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ac571f1ec872a00d",
+      "posted": "2026-12-18T15:50:53.653015+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ec1723f9d5d119d",
+      "title": "Marketing Coordinator",
+      "company": "Cult fit",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=78578243070fd53c",
+      "posted": "2026-12-18T15:50:53.652987+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1c8b633c66a4c09",
+      "title": "Hiring: Area Sales Manager (ASM)",
+      "company": "Team HR",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4119f22292d1f8f2",
+      "posted": "2026-12-18T15:50:53.652956+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a9ccfdf545113c31",
+      "title": "Inside Sales Executive",
+      "company": "Ayu Devices Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8ec8076dcffd59fb",
+      "posted": "2026-12-18T15:50:53.652923+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "537cbfc20468d6dc",
+      "title": "Senior Sales Executive",
+      "company": "Dreamkraft Interiors",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=687f05e26817bf1b",
+      "posted": "2026-12-18T15:50:53.652878+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "71d394b8f86307a7",
+      "title": "Layout Design, Staff Engineer",
+      "company": "Synopsys",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.synopsys.com/job/hyderabad/layout-design-staff-engineer/44408/104641514256",
+      "posted": "2026-12-18T15:50:51.380256+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8250cbe2826f3c2c",
+      "title": "Salesforce Agentic Developer (PL4594)",
+      "company": "Paralucent",
+      "location": "TS, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.paralucent.com/l/en/o/salesforce-agentic-developer-pl4594-1?source=Indeed",
+      "posted": "2026-12-18T15:50:51.380209+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1395b31754f18059",
+      "title": "Lead Full Stack Consultant",
+      "company": "Ensono",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/2ll3z5ga5us",
+      "posted": "2026-12-18T15:50:51.380180+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f699916aade99248",
+      "title": "Senior Engineer - IAM Engineering - AWS",
+      "company": "LPL Financial",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Senior-Engineer---IAM-Engineering---AWS_R-053242",
+      "posted": "2026-12-18T15:50:51.380151+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6beda32480cc5cb7",
+      "title": "Databricks Infrastructure Solution Architect 4D",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Databricks-Infrastructure-Solution-Architect-4D_JR10026446",
+      "posted": "2026-12-18T15:50:51.380100+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7d9cb8c84be04b69",
+      "title": "Principal Application Software Engineer",
+      "company": "Oracle",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354122",
+      "posted": "2026-12-18T15:50:51.380051+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0548e0ca4bb75f6a",
+      "title": "AWS, Terraform, Ansible, Kubernetes, Docker",
+      "company": "Infosys",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257801&sourceId=4010",
+      "posted": "2026-12-18T15:50:51.379997+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "42aafaec1bd9f66a",
+      "title": "Lead ML Platform Engineer",
+      "company": "Amgen",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.amgen.com/en/job/hyderabad/lead-ml-platform-engineer/87/104712787920",
+      "posted": "2026-12-18T15:50:51.379965+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "702c399d5612693e",
+      "title": "Senior QA Engineer Hyderabad, India Dec. 17, 2026",
+      "company": "Alter Domus",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.alterdomus.com/en/job/hyderabad/senior-qa-engineer/38735/47856424640",
+      "posted": "2026-12-18T15:50:51.379874+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73b2c63aab6e6964",
+      "title": "Senior QA Automation Engineer \u2013 RPA & Application Testing (PL9149)",
+      "company": "Paralucent",
+      "location": "TS, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.paralucent.com/l/en/o/senior-qa-automation-engineer-rpa-application-testing-pl9149?source=Indeed",
+      "posted": "2026-12-18T15:50:51.379787+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a23e321d9757b7cb",
+      "title": "Manager - Tech Consulting - National - CNS - TC - Cyber Security - New Delhi",
+      "company": "EY",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/New-Delhi-Manager-Tech-Consulting-National-CNS-TC-Cyber-Security-New-Delhi-Nati-110037/1466568333/",
+      "posted": "2026-12-18T15:50:49.230905+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "34e8e051aad9b49e",
+      "title": "Lead Database Administrator",
+      "company": "ETS",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://etscareers-global.submit4jobs.com/index.cfm?fuseaction=85523.viewjobdetail&CID=85523&JID=370997&source=Indeed&utm_source=Indeed&utm_medium=IndeedFreePost",
+      "posted": "2026-12-18T15:50:49.230867+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3d0e86a71c1da85d",
+      "title": "Software Developer Trainee (Kanpur)",
+      "company": "W3villa Technologies Pvt. Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.kivo.ai/hiring/sTBmMeSI1x",
+      "posted": "2026-12-18T15:50:47.149518+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ec0d5bc83f5f41f",
+      "title": "Engineer - Access/Rights Management Tool, Microsoft Windows",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207643&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T15:50:47.149443+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e04e770050de981",
+      "title": "Laravel Developer",
+      "company": "ecphasis infotech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.ecphasisinfotech.com/career-detail/27",
+      "posted": "2026-12-18T15:50:45.153671+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2b2e05b1142cd504",
+      "title": "Senior Software Engineer, AVP",
+      "company": "NatWest Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18588633-senior-software-engineer-avp",
+      "posted": "2026-12-18T15:50:45.153515+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2bf99943999526d5",
+      "title": "Design Engineer",
+      "company": "Lincoln Electric",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lincolnelectric.com/job/Chennai-Design-Engineer-TN-603004/1467065133/",
+      "posted": "2026-12-18T15:50:45.153446+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7857c6724cf23acb",
+      "title": "Senior Software & AI Engineer",
+      "company": "Emerson",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26015116?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-18T15:50:45.153318+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a3ddb6ab7e51441",
+      "title": "Java Full Stack Developer \u2013 Spring Boot & Angular",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/java-full-stack-developer-spring-boot-and-angular/287/104755437920",
+      "posted": "2026-12-18T15:50:45.153255+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "9b091d006e637b85",
       "title": "Service Now - Developer",
