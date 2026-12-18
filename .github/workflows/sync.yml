@@ -1,37 +1,25 @@
-name: Sync Fresh ATS Jobs
+name: Sync Verified India Mass-Hiring Jobs
 on:
   schedule:
-    - cron: "0 */2 * * *"
-  issues:
-    types: [labeled]
+    - cron: '0 */6 * * *'
   workflow_dispatch:
-
-permissions:
-  contents: write
-  issues: read
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-      - run: |
-          pip install -r requirements.txt 2>/dev/null || pip install aiohttp httpx beautifulsoup4
-          if [ "${{ github.event_name }}" != "issues" ]; then
-            python3 sync_jobs.py --region all
-          fi
-          python3 import_github_issues.py
-          python3 update_digest.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-      - run: |
-          git config user.name "uto-bot"
-          git config user.email "uto-bot@github.com"
-          git add jobs.json sitemap.xml README.md
-          git diff --staged --quiet || (git commit -m "chore: auto-sync ATS & community jobs" && git push)
+          python-version: '3.12'
+      - name: Run Deep ATS Sync
+        run: python3 sync_india_deep.py
+      - name: Commit Updated Database & JSON
+        run: |
+          git config user.name "uto-jobs-bot"
+          git config user.email "bot@github.com"
+          git add jobs.json utojobs_deep.db
+          git diff --staged --quiet || git commit -m "chore: sync verified India mass-hiring jobs"
+          git push
