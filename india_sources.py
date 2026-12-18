@@ -11,8 +11,6 @@ India boost for sync_jobs.py
      RAPIDAPI_KEY                     JSearch on RapidAPI (free tier is small, runs once a day)
 """
 import asyncio
-import csv
-import io
 import json
 import os
 import re
@@ -53,37 +51,9 @@ def load_names(path="india_companies.txt"):
     return list(dict.fromkeys(names))
 
 
-async def listed_names(client):
-    """~2,000 NSE-listed companies (cached 7 days in nse_listed.csv) + your own extra_companies.txt."""
-    p = Path("nse_listed.csv")
-    text = None
-    if p.exists() and time.time() - p.stat().st_mtime < 7 * 86400:
-        text = p.read_text()
-    elif client is not None:
-        try:
-            r = await client.get("https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
-                                 headers={"User-Agent": "Mozilla/5.0", "Accept": "text/csv,*/*"}, timeout=30)
-            if r.status_code == 200 and "SYMBOL" in r.text[:300]:
-                text = r.text
-                p.write_text(text)
-        except Exception:
-            pass
-    if text is None and p.exists():
-        text = p.read_text()
-    names = []
-    if text:
-        for row in csv.DictReader(io.StringIO(text)):
-            row = {(k or "").strip(): (v or "").strip() for k, v in row.items()}
-            if row.get("NAME OF COMPANY"):
-                names.append(row["NAME OF COMPANY"])
-    names += load_names("extra_companies.txt")
-    names += await crawl_startup_directories(client)
-    return list(dict.fromkeys(names))
-
-
 async def enrich(client, cfg, fetchers, names_out, args):
     """Add discovered Indian-company boards to cfg; names_out maps slug -> real company name."""
-    names = list(dict.fromkeys(load_names() + await listed_names(client)))
+    names = load_names()
     if not names:
         return cfg
     cache_path = Path("discovered.json")
@@ -104,10 +74,7 @@ async def enrich(client, cfg, fetchers, names_out, args):
     todo = [n for n in names if n not in known and now - cache["miss"].get(n, 0) > 7 * 86400]
     if not todo:
         return cfg
-    batch = getattr(args, "discover_batch", 500)
-    left = len(todo) - min(batch, len(todo))
-    todo = todo[:batch]
-    print(f"  discovery: probing {len(todo)} companies, {left} more queued for later runs...")
+    print(f"  discovery: probing {len(todo)} companies (first run is slow, results are cached)...")
 
     async def probe(name, ats, slug):
         try:
@@ -116,7 +83,7 @@ async def enrich(client, cfg, fetchers, names_out, args):
             return name, None            # network error: unknown, do not mark as miss
         return name, ((ats, slug) if any(jobs) else False)
 
-    tasks = [probe(n, ats, slug) for n in todo for slug in slug_variants(n)[:2] for ats in fetchers]
+    tasks = [probe(n, ats, slug) for n in todo for slug in slug_variants(n)[:3] for ats in fetchers]
     results = await asyncio.gather(*tasks)
     hit_names, errored = set(), set()
     for name, res in results:
@@ -222,68 +189,11 @@ def _due(name, minutes):
 def api_groups(client, args, make_job):
     """Aggregator sources that have a key set and are due to run (rate-limit friendly)."""
     interval = getattr(args, "api_interval", 180)
-    out = [("HasGeek", hasgeek_india(client, make_job))]
+    out = []
     if os.getenv("ADZUNA_APP_ID") and os.getenv("ADZUNA_APP_KEY") and _due("adzuna", interval):
         out.append(("Adzuna", adzuna(client, make_job)))
     if os.getenv("JOOBLE_KEY") and _due("jooble", interval):
         out.append(("Jooble", jooble(client, make_job)))
     if os.getenv("RAPIDAPI_KEY") and _due("jsearch", 1440):
         out.append(("JSearch", jsearch(client, make_job)))
-    return out
-
-
-# --- India Startup Directories & Live Feeds Booster ---
-STARTUP_DIR_URLS = [
-    "https://topstartups.io",
-    "https://leadmagic.io",
-    "https://worldstartupmap.com",
-]
-
-async def crawl_startup_directories(client):
-    """Extract startup names from TopStartups, LeadMagic & WorldStartupMap (cached 24h)."""
-    cache_p = Path("startup_dirs_cache.json")
-    if cache_p.exists() and time.time() - cache_p.stat().st_mtime < 86400:
-        try:
-            return json.loads(cache_p.read_text())
-        except Exception:
-            pass
-    found = []
-    if client is not None:
-        for url in STARTUP_DIR_URLS:
-            try:
-                r = await client.get(url, timeout=15)
-                if r.status_code == 200:
-                    # Extract headings/card titles likely to be startup names
-                    for m in re.findall(r"<h[234][^>]*>([^<]{2,45})</h[234]>", r.text):
-                        clean = re.sub(r"\s+", " ", m).strip()
-                        if clean and not any(w in clean.lower() for w in ("startup", "filter", "subscribe", "jobs", "location", "funding", "investors", "menu", "search")):
-                            found.append(clean)
-            except Exception:
-                pass
-    found = list(dict.fromkeys(found))[:250]
-    if found:
-        cache_p.write_text(json.dumps(found, indent=1))
-    return found
-
-async def hasgeek_india(client, make_job):
-    """Fetch fresh startup tech/AI roles from HasGeek HasJob (Bengaluru/India)."""
-    out = []
-    try:
-        r = await client.get("https://hasjob.co", timeout=15)
-        if r.status_code == 200:
-            items = re.findall(r"<item>(.*?)</item>", r.text, re.S)
-            for it in items[:40]:
-                t = re.search(r"<title><!\[CDATA\[(.*?)\]\]></title>|<title>(.*?)</title>", it)
-                u = re.search(r"<link>(.*?)</link>", it)
-                d = re.search(r"<pubDate>(.*?)</pubDate>", it)
-                title_raw = (t.group(1) or t.group(2) or "").strip() if t else ""
-                link = (u.group(1) or "").strip() if u else ""
-                pub = (d.group(1) or "").strip() if d else ""
-                if title_raw and link:
-                    parts = title_raw.split(" at ", 1)
-                    role = parts[0].strip()
-                    comp = parts[1].strip() if len(parts) > 1 else "India Startup"
-                    out.append(make_job("HasGeek", comp, role, "Bengaluru, India", link, pub))
-    except Exception:
-        pass
     return out

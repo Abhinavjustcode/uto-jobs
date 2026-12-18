@@ -516,6 +516,14 @@ async def sync_once(args):
                 fetchers = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby,
                             "smartrecruiters": smartrecruiters, "workable": workable}
                 cfg = await india_sources.enrich(client, cfg, fetchers, NAMES, args)
+                try:
+                    import india_discovery_boost
+                    yc_slugs = await india_discovery_boost.fetch_yc_india_slugs(client)
+                    for board in ("greenhouse", "lever", "ashby", "smartrecruiters", "workable"):
+                        merged_slugs = india_discovery_boost.expand_india_slugs(set(cfg.get(board, [])) | yc_slugs)
+                        cfg[board] = sorted(merged_slugs)
+                except Exception as e:
+                    print("  india_discovery_boost warning:", e)
                 extra = india_sources.api_groups(client, args, make_job)
             except ImportError:
                 print("  india_sources.py not found, skipping India boost")
@@ -559,21 +567,14 @@ async def sync_once(args):
     for keep in ("Adzuna", "Jooble", "JSearch"):
         if keep not in ran:
             all_jobs += previous.get(keep, [])
-    seen, unique = set(), []
+    from pipeline_cleaner import clean_and_dedupe
+    fresh_raw = []
     for j in all_jobs:
         d = parse_dt(j["posted"])
         if d is None or d < cutoff or d > now() + timedelta(minutes=10):
             continue
-        if args.region == "india-remote" and not (j["country"] == "India" or (j["remote"] and j["country"] == "Worldwide")):
-            continue
-        key = j["id"]
-        alt = (j["company"].lower(), j["title"].lower(), j["location"].lower())
-        if key in seen or alt in seen:
-            continue
-        seen.add(key)
-        seen.add(alt)
-        unique.append(j)
-    unique.sort(key=lambda j: j["posted"], reverse=True)
+        fresh_raw.append(j)
+    unique = clean_and_dedupe(fresh_raw, region=args.region)
 
     payload = {"generated_at": now().isoformat(), "window_hours": args.hours, "count": len(unique),
                "sources": stats, "jobs": unique}
@@ -598,7 +599,7 @@ def main():
     ap.add_argument("--crawl", action="store_true", help="crawl careers_pages.txt with Crawl4AI + Ollama")
     ap.add_argument("--ollama", default="http://localhost:11434")
     ap.add_argument("--model", default="llama3.2")
-    ap.add_argument("--region", choices=["india-remote", "all"], default="india-remote",
+    ap.add_argument("--region", choices=["india", "india-remote", "all"], default="india",
                     help="india-remote (default): India + worldwide-remote only; all: every country")
     ap.add_argument("--discover-batch", type=int, default=500, help="new companies to probe per run (default 500)")
     ap.add_argument("--no-india", action="store_true", help="skip company discovery + aggregator APIs")
