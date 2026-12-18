@@ -1,7 +1,421 @@
 {
-  "generated_at": "2026-12-18T15:03:48.520452+00:00",
-  "total": 1943,
+  "generated_at": "2026-12-18T15:48:08.311431+00:00",
+  "total": 1961,
   "jobs": [
+    {
+      "id": "9b091d006e637b85",
+      "title": "Service Now - Developer",
+      "company": "dunnhumby",
+      "location": "HR, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/t746kxlt3us",
+      "posted": "2026-12-18T15:47:47.641430+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fe226130ee902909",
+      "title": "Junior Software Engineer - Fullstack",
+      "company": "Flight Centre Travel Group",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.pageuppeople.com/889/cw/en/job/533931/junior-software-engineer-fullstack",
+      "posted": "2026-12-18T15:47:47.641016+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "714f81cad243dea5",
+      "title": "Sales Officer/ Executive - Nestle Professional - Chennai",
+      "company": "Nestl\u00e9",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobdetails.nestle.com/job/Chennai-Sales-Officer-Executive-Nestle-Professional-Chennai/1467092433/?feedId=392933&utm_source=Indeed",
+      "posted": "2026-12-18T15:47:45.126748+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4d016d15ebfd0436",
+      "title": "FBS Agile Dev Team Member II",
+      "company": "Capgemini",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/274F743FBA",
+      "posted": "2026-12-18T15:47:42.698522+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "680732c77e8e825c",
+      "title": "Senior Test Lead - DO 178B",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205370&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T15:47:42.698492+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "180bf4549efe68b8",
+      "title": "Applied AI Platform Engineer II",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Product-Engineering-ERM-Firm-Software-Engineer-II-L35/378558",
+      "posted": "2026-12-18T15:47:42.698458+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb7e236111f66e5a",
+      "title": "Sr. Data Engineer 4B",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Sr-Data-Engineer-4B_JR10041519",
+      "posted": "2026-12-18T15:47:42.698077+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "08bbfd5e968a124b",
+      "title": "Technology Lead, QA",
+      "company": "OTIS",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://otis.wd504.myworkdayjobs.com/en-US/REC_Ext_Gateway/job/Unit-2A--2B-Octave-Block-6th-floor-Parcel---4-Salarpuria-Sattva---Knowledge-City-Madhapur-Hyderabad-Telangana-India-ZipPostal-Code-500081/Technology-Lead--QA_20173042",
+      "posted": "2026-12-18T15:47:42.697471+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c801ed5a04f428d",
+      "title": "Cloud Software Developer \u2014 MVC Backup and Data Integration",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1697&BRID=1359279&sbdid=936",
+      "posted": "2026-12-18T15:47:42.697382+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a36c337c9b0042c0",
+      "title": "Devops - Github / Harness",
+      "company": "Cognizant",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000358405/devops-github-harness/",
+      "posted": "2026-12-18T15:47:42.697322+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d112708ca931f6a9",
+      "title": "Devops Engineer",
+      "company": "Cognizant",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000344959/devops-engineer/",
+      "posted": "2026-12-18T15:47:42.697225+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1e893b1a52cc8b75",
+      "title": "Engineer",
+      "company": "Qualcomm",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app.eightfold.ai/careers/job/446722343492?domain=qualcomm.com",
+      "posted": "2026-12-18T15:47:42.697177+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4f14dda79ec2586d",
+      "title": "ServiceNow Engineer",
+      "company": "Cofco International",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cofcointernational.com/job/Hyderabad-ServiceNow-Engineer-Tela/1380480857/",
+      "posted": "2026-12-18T15:47:42.697142+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e4892232d3ce8656",
+      "title": "Associate IT Developer - LLM Engineer",
+      "company": "Medtronic",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Nanakramguda-Hyderabad-India/Associate-IT-Developer---LLM-Engineer_R83835-1",
+      "posted": "2026-12-18T15:47:42.696982+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "903228da7b8f71b1",
+      "title": "Python AWS Databricks",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J0626-0794&BRID=1312872&sbdid=936",
+      "posted": "2026-12-18T15:47:42.696955+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0c4fe80d0c5964af",
+      "title": "SW Engineer III",
+      "company": "NCR Atleos",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_apacatleos/job/HYDERABAD-IND/SW-Engineer-III_R1155591",
+      "posted": "2026-12-18T15:47:42.696908+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3260cacc49ecdaa8",
+      "title": "Forward Deployed Engineer",
+      "company": "Oracle",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354712",
+      "posted": "2026-12-18T15:47:42.696877+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ce0f7467f1f2680",
+      "title": "IND Associate/Engineer",
+      "company": "The Hartford",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.jointhehartford.com/job/7915/ind-associate-engineer-information-technology-in-telangana-hyderabad/",
+      "posted": "2026-12-18T15:47:42.696803+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "925375ada3d16d25",
       "title": "Senior Analyst - Data Product Engineer",
