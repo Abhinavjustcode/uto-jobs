@@ -1,7 +1,1019 @@
 {
-  "generated_at": "2026-12-18T14:57:52.825926+00:00",
-  "total": 1855,
+  "generated_at": "2026-12-18T15:00:50.934578+00:00",
+  "total": 1899,
   "jobs": [
+    {
+      "id": "664b3d44947e15aa",
+      "title": "System Administrator",
+      "company": "Aapna Infotheek Pvt. Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "http://www.aapnainfotech.com/jobs/#SA",
+      "posted": "2026-12-18T15:00:49.427588+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "611ca0be08dcc8f2",
+      "title": "Technical Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/technical-support-engineer/",
+      "posted": "2026-12-18T15:00:49.427534+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a0dcfdb08faa7374",
+      "title": "Technical Support Specialist - Spanish Language",
+      "company": "Avature",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12569&source=Indeed",
+      "posted": "2026-12-18T15:00:49.427498+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "adadfa860c10d887",
+      "title": "Desktop Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/desktop-support-engineer-7/",
+      "posted": "2026-12-18T15:00:49.427379+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dd50d36c0542e979",
+      "title": "[C]-Technical Associate - Application Support Level 5",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Unitech-Tower-8-SEZ-Unit-I-Noida/XMLNAME--C--Technical-Associate---Application-Support-Level-5_JR10041370",
+      "posted": "2026-12-18T15:00:49.427301+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e9ed9caa2f48770e",
+      "title": "Technical Support Representative",
+      "company": "TELUS Digital",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.telusdigital.com/en/jobs/18583825-technical-support-representative?tm_job=ReqEG-1175&tm_event=view&tm_company=94967",
+      "posted": "2026-12-18T15:00:49.427241+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6dff335a90f9b629",
+      "title": "Officer \u2013 Instructional Design and Technical Support (IDTS)",
+      "company": "ileadHR Career",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ileadhr.hiresome.ai/apply_form/officer-\u2013-instructional-design-and-technical-support-idts--6b2364c52637bcc99faee66a",
+      "posted": "2026-12-18T15:00:49.427209+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "297fac0a7661dd27",
+      "title": "SPE-CX-Multi Channel Helpdesk",
+      "company": "Cognizant",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000396066/spe-cx-multi-channel-helpdesk/",
+      "posted": "2026-12-18T15:00:49.427172+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8bafb52e4d77fdc5",
+      "title": "Technical Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/technical-support-engineer-4/",
+      "posted": "2026-12-18T15:00:49.427138+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad54b11121015d09",
+      "title": "Technical Support Specialist",
+      "company": "Posist Technologies",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.restroworks.com/jobs/Careers/720131000012752001/Technical-Support-Specialist?source=CareerSite",
+      "posted": "2026-12-18T15:00:49.427061+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5fac252067c58a98",
+      "title": "Senior Technical Support Specialist",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207241&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T15:00:49.427016+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b970d11c21145206",
+      "title": "IT Service Desk Manager, India & APAC",
+      "company": "Mobility Global",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mobility.wd503.myworkdayjobs.com/en-US/Mobility/job/Gurugram-Haryana/IT-Service-Desk-Manager--India---APAC_580",
+      "posted": "2026-12-18T15:00:49.426958+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "880bdbd571469bec",
+      "title": "Specialist - HR Business Partner (Global IT Services)",
+      "company": "RiverForest Connections Inc",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://riverforest.oorwin.ai/#/careers/index.html/job/details/e5c24fef2e7ac4ea6e51308c08fbdcf083e70c20?source=indeed&postedby=1",
+      "posted": "2026-12-18T15:00:49.426918+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "103c2c0337b6a7cc",
+      "title": "JUNIOR TECHNICAL SUPPORT ANALYST",
+      "company": "Lepton Software",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://leptonsoftware.keka.com/careers/jobdetails/100803",
+      "posted": "2026-12-18T15:00:49.426844+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "684999f85d1688a9",
+      "title": "Product Manager, Commercial Transformation",
+      "company": "TE Connectivity",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.te.com/job/Product-Manager%2C-Commercial-Transformation/162290-en_US",
+      "posted": "2026-12-18T15:00:46.738360+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4f4ac096de047c8d",
+      "title": "Senior Product Manager",
+      "company": "Nutanix",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=ok5dBfwX&s=Indeed",
+      "posted": "2026-12-18T15:00:46.738336+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "284cf50ee6bc45de",
+      "title": "Manager - Product Marketing",
+      "company": "SecPod Careers",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://secpod.keka.com/careers/jobdetails/174301?source=indeed%20job%20posts",
+      "posted": "2026-12-18T15:00:46.738297+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0d51f0d7774b34d5",
+      "title": "Manager, NEMA Product Competitiveness (flexible location)",
+      "company": "ABB",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Bangalore-Karnataka-India/Manager--NEMA-Product-Competitiveness--flexible-location-_JR00054357",
+      "posted": "2026-12-18T15:00:46.738273+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd9741aa8b9810fe",
+      "title": "Product Manager",
+      "company": "Applied Materials",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.appliedmaterials.com/careers/job/790319593691",
+      "posted": "2026-12-18T15:00:46.738231+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f2314d5cd09e5750",
+      "title": "Associate Product Manager - Bangalore",
+      "company": "LABRA IO TECHNOLOGIES PRIVATE LIMITED",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://labra.keka.com/careers/jobdetails/150288?source=indeed%20job%20posts",
+      "posted": "2026-12-18T15:00:46.738208+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83fd5ffc92731615",
+      "title": "Lead Product Manager",
+      "company": "Black Duck Software",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/epjmkm1a8us",
+      "posted": "2026-12-18T15:00:46.738184+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9df969e5708d1b2e",
+      "title": "Manager",
+      "company": "Merck KGaA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.emdgroup.com/us/en/job/MQAEGZUS306740EXTERNALENUS/Manager?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T15:00:46.738158+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a005eab44045ef65",
+      "title": "Senior Product Manager",
+      "company": "Oracle",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353734",
+      "posted": "2026-12-18T15:00:46.738133+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28c7708b55e5e210",
+      "title": "Staff Product Manager - Cards(Banking)",
+      "company": "Candescent (Digital First Holdings LLC)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://candescent.wd501.myworkdayjobs.com/Hiring/job/IN---Bengaluru---Office/Staff-Product-Manager_R0002522",
+      "posted": "2026-12-18T15:00:46.738110+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b7dd0ec30f189b96",
+      "title": "Associate Manager - Agentic Products & Solutions",
+      "company": "Indegene",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.indegene.com/job/Bangalore-Associate-Manager-Agentic-Products-&-Solutions/62457244",
+      "posted": "2026-12-18T15:00:46.738085+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5b534f9716a9ecac",
+      "title": "Data Product Manager",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206700&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T15:00:46.738062+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df40d379826bf880",
+      "title": "Senior Product Manager",
+      "company": "Cargill",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cargill.com/en/job/-/-/23251/104717938304",
+      "posted": "2026-12-18T15:00:46.738036+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fcbb657c4bbe2a4c",
+      "title": "Product Manager - Business Banking & Payment Rails (Money Movement)",
+      "company": "Candescent (Digital First Holdings LLC)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://candescent.wd501.myworkdayjobs.com/Hiring/job/IN---Bengaluru---Office/Product-Manager---Business-Banking---Payment-Rails--Money-Movement-_R0002609",
+      "posted": "2026-12-18T15:00:46.738009+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df5709ffcd5b7403",
+      "title": "Technical Product Manager",
+      "company": "Virallens",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/868EC535F1",
+      "posted": "2026-12-18T15:00:46.737983+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2463604a245ff05d",
+      "title": "Principal Product Manager",
+      "company": "Chubb Insurance",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/35797",
+      "posted": "2026-12-18T15:00:46.737958+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "93f70af18a3c7347",
+      "title": "Senior Technical Product Manager - CS & Trust & Safety",
+      "company": "Mercari India",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/5D4CEE9229",
+      "posted": "2026-12-18T15:00:46.737932+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "10ff8ad55d0fa2ff",
+      "title": "Senior Product Manager",
+      "company": "Visa",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W",
+      "posted": "2026-12-18T15:00:46.737871+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f2cbd3a1a1fa3713",
+      "title": "Junior Product Line Manager Apparel",
+      "company": "PUMA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://about.puma.com/node/29397",
+      "posted": "2026-12-18T15:00:46.737842+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bd7b95e879e6619e",
+      "title": "Program Manager, Product Rollouts",
+      "company": "Uber",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tnl2.jometer.com/v2/job?jz=5wqzscb50b8ace5062e20a98694e17f890484MYAAKAAAAABQ&utm_medium=jobboard&utm_source=joveo_indeed_organic",
+      "posted": "2026-12-18T15:00:46.737807+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15ed2da244531eb3",
+      "title": "Video Editor Intern",
+      "company": "Finowings Training Academy Pvt Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6ccd77d3f8c89dab",
+      "posted": "2026-12-18T15:00:43.306327+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "471a62904a83143a",
+      "title": "Video Editor Intern",
+      "company": "Finowings Training Academy Pvt. Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0fab01445c238a77",
+      "posted": "2026-12-18T15:00:43.306258+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a5ee172772d1a539",
+      "title": "Business Process Intern",
+      "company": "Pinnacleway Biz Solutions Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9bdd4572a3083be0",
+      "posted": "2026-12-18T15:00:43.306182+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb88d56602c40e16",
+      "title": "Business Development Associate Intern (or Sales Intern).",
+      "company": "Shizi Softwares",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=32b083ac891408f3",
+      "posted": "2026-12-18T15:00:43.306087+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "900837fc8a94f8bb",
+      "title": "Influencer Marketing Intern",
+      "company": "AppInventiv Technologies",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=78477b7f0d86bb84",
+      "posted": "2026-12-18T15:00:43.305938+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "36c27383c4e60b96",
+      "title": "Python Developer",
+      "company": "EPAM Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blta1ezcglmngw0io0l_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T15:00:40.670156+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee71b9709bc5c814",
+      "title": "Android Application Developer",
+      "company": "Genius Technology",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.geniustechnoindia.com/apply_now_aad.php",
+      "posted": "2026-12-18T15:00:37.110760+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "917da81db9036d7b",
+      "title": "DE-Cloud Native and Application Data Architect-GCP-GDSN02",
+      "company": "EY",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Kolkata-DE-Cloud-Native-and-Application-Data-Architect-GCP-GDSN02-WB-700091/1466731533/",
+      "posted": "2026-12-18T15:00:37.110706+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1decac5c8c62e34",
+      "title": "Sr. Developer - Application Development Microsoft N 4B",
+      "company": "Genpact",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Sr-Developer---Application-Development-Microsoft-N-4B_JR10028243",
+      "posted": "2026-12-18T15:00:37.110514+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4dfea58a18409157",
+      "title": "property Manager",
+      "company": "uniservice",
+      "location": "AP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://gointegra.zohorecruit.in/jobs/Careers/98891000005278147/property-Manager?source=CareerSite",
+      "posted": "2026-12-18T15:00:34.595796+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "91cff2b3d5c468f1",
       "title": "QA Engineer 3",
