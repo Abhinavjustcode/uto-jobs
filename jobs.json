@@ -1,7 +1,1019 @@
 {
-  "generated_at": "2026-12-18T15:00:50.934578+00:00",
-  "total": 1899,
+  "generated_at": "2026-12-18T15:03:48.520452+00:00",
+  "total": 1943,
   "jobs": [
+    {
+      "id": "925375ada3d16d25",
+      "title": "Senior Analyst - Data Product Engineer",
+      "company": "AstraZeneca",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.astrazeneca.com/job/chennai/senior-analyst-data-product-engineer/7684/104638415984",
+      "posted": "2026-12-18T15:03:47.017094+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c2fb576f6981596",
+      "title": "Senior Business Specialist - Data Analysis, Agile methodology",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=122290&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T15:03:47.017069+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d56cb7103e297e5b",
+      "title": "Senior Analyst (Finance Data & Analytics) Husky (India) Chennai\u200b",
+      "company": "Husky Injection Molding",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.husky.co/en/careers/portal/details/?id=CfDJ8Hgwk4KimBtLgNyxe9s39utnoEr2nocWkLT5UB8ugOKTr-JNhJ_-Be2hcJBYxa2z0QAzWQwu4hIVMbjKbAt0qzItof97zlGRfRhKURH_PlZXxAAsG8B4T_aoOGkZvLlYwg&title=Senior+Analyst+(Finance+Data+%26+Analytics)+Husky+(India)+Chennai%E2%80%8B",
+      "posted": "2026-12-18T15:03:47.017044+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab86b9a0255b4d02",
+      "title": "Lead - Business Analyst",
+      "company": "freshworks",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Freshworks/744000167468518-lead-business-analyst",
+      "posted": "2026-12-18T15:03:47.017016+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "683540944609b734",
+      "title": "Benefit Data and Enrollment Analyst",
+      "company": "Greif",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://greif.wd5.myworkdayjobs.com/en-US/Greif/job/Chennai-IND/Benefit-Data-and-Enrollment-Analyst_036366-1",
+      "posted": "2026-12-18T15:03:47.016991+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6c8038d05c658456",
+      "title": "Workday User Access Review Analyst",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16567&source=Indeed",
+      "posted": "2026-12-18T15:03:47.016950+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c2713ec0653a3950",
+      "title": "Senior Power BI Developer",
+      "company": "RX",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://relx.wd3.myworkdayjobs.com/en-US/ReedExhibitions/job/Chennai/Senior-Power-BI-Developer_R119412",
+      "posted": "2026-12-18T15:03:47.016924+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "36a238497e4ae60f",
+      "title": "Credit Portfolio Risk Analyst",
+      "company": "CRISIL",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/controls-governance-ra--chennai-tamil-nadu-india-gurugram-haryana-india-2026121118471511",
+      "posted": "2026-12-18T15:03:47.016897+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "58edd80aed6e4648",
+      "title": "Pension System Configuration Analyst - Junior",
+      "company": "Notified",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Chennai---Unit-5/Pension-System-Configuration-Analyst---Junior_R18064",
+      "posted": "2026-12-18T15:03:47.016870+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2001e1c2a271b815",
+      "title": "Analyst, Business Systems - Sr",
+      "company": "Cooper Standard",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cooperstandard.com/job/24328882/analyst-business-systems-sr-chennai-in/",
+      "posted": "2026-12-18T15:03:47.016846+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "53962850f61bb1f7",
+      "title": "Global Talent Acquisition Operations Partner (Senior Business Analyst)",
+      "company": "Worley",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.worley.com/careers/job/1133917436142",
+      "posted": "2026-12-18T15:03:47.016805+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "56766ebb668bbcdd",
+      "title": "Business Analyst",
+      "company": "Expleo Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2944",
+      "posted": "2026-12-18T15:03:47.016763+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "360d3e47224bb1e7",
+      "title": "Lead Data Analyst",
+      "company": "Vestas",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.vestas.com/job/Chennai-Lead-Data-Analyst-TN-600-117/1467083833",
+      "posted": "2026-12-18T15:03:47.016721+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cecb945fb00ee5df",
+      "title": "Endpoint Security Analyst",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/00070495251/endpoint-security-analyst/",
+      "posted": "2026-12-18T15:03:47.016689+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e989982c125fd95",
+      "title": "Application Support Analyst- Data & Azure",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16708&source=Indeed",
+      "posted": "2026-12-18T15:03:47.016662+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dfefb6358f29ca15",
+      "title": "KBS Process Analyst \u2013 Customer Master Data",
+      "company": "KONE",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kone.wd3.myworkdayjobs.com/en-US/Careers/job/Chennai-KTECKBS/KBS-Process-Analyst---Customer-Master-Data_R0667587-1",
+      "posted": "2026-12-18T15:03:47.016587+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4133e15901bd827f",
+      "title": "Data Analyst 4",
+      "company": "Comcast",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.comcast.com/job/-/-/45483/103507348416?source=ind_orga_at",
+      "posted": "2026-12-18T15:03:47.016540+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a891e77399615448",
+      "title": "Shopify Developer",
+      "company": "Cherry Crumble",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a25b6501a947f75c",
+      "posted": "2026-12-18T15:03:44.020026+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "82e7eb86d563dd8a",
+      "title": "Shopify Developer",
+      "company": "Indian Heirloom",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=db45f1b636868357",
+      "posted": "2026-12-18T15:03:44.019932+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "58fd6085baebdf7b",
+      "title": "Web Developer",
+      "company": "IZAGO IMMIGRATION ADVISORS",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9dfa8ae65baaa8ef",
+      "posted": "2026-12-18T15:03:44.019751+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "180a422f4fe51a68",
+      "title": "Full Stack Developer \u2013 React.js & Node.js",
+      "company": "HR Placers",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=46be9ac2aad0b996",
+      "posted": "2026-12-18T15:03:44.019397+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "920ca7d33cb0905b",
+      "title": "Associate Staff Engineer (OutSystems)",
+      "company": "Nagarro",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Nagarro1/744000167247328-associate-staff-engineer-outsystems-",
+      "posted": "2026-12-18T15:03:41.237143+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "90c410cf5cc90e87",
+      "title": "Senior IT Program & Project Management Analyst",
+      "company": "Conduent",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/FAvP0W1RKDBogdYhYE9sm501P0vZxmRvM_5i86dDny4=",
+      "posted": "2026-12-18T15:03:41.237120+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c182bef1b639c439",
+      "title": "Lead Engineer, Testing & QA 4C",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Pegasus-2-Plot-A-8A-Noida-UP/Lead-Engineer--Testing---QA-4C_JR10041072",
+      "posted": "2026-12-18T15:03:41.237096+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cdfe88a1c876c173",
+      "title": "Senior Engineer - Structures",
+      "company": "WSP",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101179",
+      "posted": "2026-12-18T15:03:41.237053+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cbd00a1690952fc9",
+      "title": "DevOps Engineer",
+      "company": "Avature",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16656&source=Indeed",
+      "posted": "2026-12-18T15:03:41.236993+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "431e11dd18df15a5",
+      "title": "Team Lead \u2013 Energy & Engineering",
+      "company": "JLL",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/fgsjup0YAVYIZn1SPjnM1YttjAkTVyn7b-a0TIbm2Pc=",
+      "posted": "2026-12-18T15:03:41.236952+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da7223449709e96f",
+      "title": "Senior Engineer - Facade",
+      "company": "WSP",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101352",
+      "posted": "2026-12-18T15:03:41.236883+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f54d96cdf298a451",
+      "title": "Associate - Roads (UK Roads )",
+      "company": "WSP",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101448",
+      "posted": "2026-12-18T15:03:41.236858+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28abcbdfb93c2c80",
+      "title": "Sr Engineer I - QA Automation",
+      "company": "Aristocrat",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.aristocrat.com/en/jobs/r0022131/sr-engineer-i-qa-automation/",
+      "posted": "2026-12-18T15:03:41.236772+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd4134608aa7b682",
+      "title": "Lead Specialist, DevSecOps",
+      "company": "Pentair",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pentair.wd5.myworkdayjobs.com/Pentair_Careers/job/Noida/Lead-Specialist--DevSecOps_R24643",
+      "posted": "2026-12-18T15:03:41.236729+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8460e43b5cc8df17",
+      "title": "Engineer - Structures",
+      "company": "WSP",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101453",
+      "posted": "2026-12-18T15:03:41.236701+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bcfe046addd75a78",
+      "title": "DevOps Engineer",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSJR2026000453EXTERNALENUS/DevOps-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T15:03:41.236672+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba0667c6ff0af8f8",
+      "title": "Automation_ QE",
+      "company": "Zensar Technologies",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/154954",
+      "posted": "2026-12-18T15:03:41.236634+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa195fcbbd22984d",
+      "title": "Senior Engineer, Alternative Investments Technology",
+      "company": "CPP Investments | Investissements RPC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cppib.wd10.myworkdayjobs.com/en-US/cppinvestments/job/Mumbai/Senior-Engineer--Alternative-Investments-Technology_JR01006",
+      "posted": "2026-12-18T15:03:38.203931+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "785d6d6e59a87cfe",
+      "title": "Senior Full Stack Engineer",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/senior-full-stack-engineer-mumbai-maharashtra-india-pune-maharashtra-india-2026062613100482",
+      "posted": "2026-12-18T15:03:38.203872+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c15f2a2d7386fca",
+      "title": "Azure Data Engineer (PySpark) \u2013 Mumbai | 5\u201310 yrs | Full-time",
+      "company": "Techila Global Services",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://techilaservices.com/careers/azure-data-engineer-pyspark-mumbai-5-10-yrs-mumbai-jb002322",
+      "posted": "2026-12-18T15:03:38.203845+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8c099754ac12ae1",
+      "title": "Manager, Data Engineering",
+      "company": "Pfizer",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Mumbai/Manager--Data-Engineering_4969289",
+      "posted": "2026-12-18T15:03:38.203814+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f8ca4ef275590964",
+      "title": "Python Developer - Senior Associate",
+      "company": "State Street",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Mumbai-India/Python-Developer---Senior-Associate_R-801488",
+      "posted": "2026-12-18T15:03:38.203768+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e7daa2fa6ecb362d",
+      "title": "Technical Architect",
+      "company": "Team Computers Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/technical-architect/",
+      "posted": "2026-12-18T15:03:38.203666+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "337882a86cd8e6cd",
+      "title": "AM-Asset Management",
+      "company": "Nomura",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.nomura.com/Nomura/job/Mumbai-AM-Asset-Management/1459846600/",
+      "posted": "2026-12-18T15:03:38.203537+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15485ef1880b9f3d",
+      "title": "Sr. Business Analyst",
+      "company": "Cognizant",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000339792/sr-business-analyst/",
+      "posted": "2026-12-18T15:03:35.537596+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4c60bff4ead15ba7",
+      "title": "Software Engineer Lead",
+      "company": "Optum",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2405388&lang=en",
+      "posted": "2026-12-18T15:03:33.015343+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b22460fd1a94666a",
+      "title": "Staff Engineer - Node & React",
+      "company": "REA Cyber City",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://talent500.com/jobs/rea-cyber-city/staff-engineer-node-react-gurgaon-T500-31663",
+      "posted": "2026-12-18T15:03:33.015191+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "664b3d44947e15aa",
       "title": "System Administrator",
