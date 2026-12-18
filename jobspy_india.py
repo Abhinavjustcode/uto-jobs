@@ -53,7 +53,7 @@ for term, loc in SEARCHES:
     print(f"Fetching Indeed + Naukri India: '{term}' in {loc}...")
     try:
         df = scrape_jobs(
-            site_name=["indeed", "naukri"],
+            site_name=["indeed"],
             search_term=term,
             location=loc,
             results_wanted=30,
