@@ -1,0 +1,288 @@
+(() => {
+  const KEY = "uto_pro_v2";
+  const state = JSON.parse(localStorage.getItem(KEY) || JSON.stringify({
+    resume: "",
+    pipeline: {},
+    profile: { name: "", role: "", skills: "", links: "", hub: "Bengaluru / Remote" }
+  }));
+  const save = () => localStorage.setItem(KEY, JSON.stringify(state));
+
+  let sharedCard = null;
+  if (location.hash.startsWith("#card=")) {
+    try { sharedCard = JSON.parse(decodeURIComponent(atob(location.hash.slice(6)))); } catch (_) {}
+  }
+
+  const esc = (s) => String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+  const tokenize = (s) => new Set((s || "").toLowerCase().replace(/[^a-z0-9+#.\s]/g, " ").split(/\s+/).filter(w => w.length > 2));
+
+  function detectATS(url = "") {
+    const u = url.toLowerCase();
+    if (u.includes("greenhouse.io")) return "Greenhouse Direct";
+    if (u.includes("ashbyhq.com")) return "Ashby Direct";
+    if (u.includes("lever.co")) return "Lever Direct";
+    if (u.includes("smartrecruiters.com")) return "SmartRecruiters";
+    if (u.includes("workable.com")) return "Workable Direct";
+    return "Direct Apply";
+  }
+
+  function calcScore(text, resumeSet) {
+    if (!resumeSet.size) return null;
+    const words = tokenize(text);
+    let hits = 0;
+    words.forEach(w => { if (resumeSet.has(w)) hits++; });
+    return Math.min(99, Math.round((hits / Math.max(4, words.size)) * 100));
+  }
+
+  function makePitch(title, company) {
+    const name = state.profile.name || "an engineer";
+    const skills = state.profile.skills || "building high-scale products";
+    const link = state.profile.links ? ` Portfolio/GitHub: ${state.profile.links}` : "";
+    return `Hi — I just applied directly for the ${title} role at ${company}. I'm ${name} (${skills}) and would love to connect briefly.${link}`;
+  }
+
+  function recruiterSearchUrl(company, title) {
+    const q = encodeURIComponent(`"${company}" ("hiring" OR "recruiter" OR "engineering manager" OR "founder") "${title.split(" ")[0]}"`);
+    return `https://google.com{q}`;
+  }
+
+  const style = document.createElement("style");
+  style.textContent = `
+    #uto-dock { position:fixed; bottom:16px; right:16px; z-index:99998; display:flex; gap:8px; flex-wrap:wrap; font-family:system-ui,-apple-system,sans-serif; }
+    .uto-btn { background:#0f172a; color:#f8fafc; border:1px solid #334155; padding:9px 14px; border-radius:999px; font-size:12.5px; font-weight:600; cursor:pointer; box-shadow:0 8px 24px rgba(0,0,0,.3); transition:.15s; }
+    .uto-btn:hover { background:#2563eb; border-color:#3b82f6; transform:translateY(-1px); }
+    #uto-modal { display:none; position:fixed; inset:0; background:rgba(2,6,23,.78); backdrop-filter:blur(5px); z-index:99999; align-items:center; justify-content:center; padding:14px; }
+    #uto-sheet { background:#0f172a; color:#f8fafc; width:min(920px,100%); max-height:88vh; overflow-y:auto; border-radius:16px; border:1px solid #1e293b; padding:20px; font-family:system-ui,-apple-system,sans-serif; }
+    .uto-tabs { display:flex; gap:8px; border-bottom:1px solid #1e293b; padding-bottom:12px; margin-bottom:14px; flex-wrap:wrap; }
+    .uto-tab { background:#1e293b; color:#cbd5e1; border:none; padding:7px 12px; border-radius:8px; cursor:pointer; font-size:12.5px; font-weight:600; }
+    .uto-tab.active { background:#2563eb; color:#fff; }
+    .uto-row { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; padding:12px; border:1px solid #1e293b; border-radius:10px; margin-bottom:9px; background:#020617; }
+    .uto-tag { display:inline-block; font-size:11px; padding:2px 8px; border-radius:999px; background:#1e293b; color:#38bdf8; margin-right:5px; font-weight:600; }
+    .uto-tag.hi { background:#064e3b; color:#34d399; }
+    .uto-in { width:100%; box-sizing:border-box; background:#020617; color:#f8fafc; border:1px solid #334155; border-radius:8px; padding:9px 11px; font-size:13px; margin-bottom:9px; }
+    .uto-inline-strip { display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin-top:8px; padding-top:8px; border-top:1px dashed rgba(148,163,184,.25); font-family:system-ui,sans-serif; }
+    .uto-mini { font-size:11px; padding:3px 8px; border-radius:6px; border:1px solid rgba(148,163,184,.3); background:rgba(15,23,42,.85); color:#e2e8f0; cursor:pointer; text-decoration:none; }
+    .uto-mini:hover { border-color:#38bdf8; color:#38bdf8; }
+    .uto-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; margin-bottom:14px; }
+    .uto-stat { background:#020617; border:1px solid #1e293b; border-radius:10px; padding:12px; }
+  `;
+  document.head.appendChild(style);
+
+  function enhanceDomCards() {
+    const resumeSet = tokenize(state.resume);
+    document.querySelectorAll("a[href]").forEach(a => {
+      const href = a.href || "";
+      if (!/greenhouse|ashbyhq|lever\.co|smartrecruiters|workable|jobs|careers|apply/i.test(href)) return;
+      const card = a.closest("article, li, .job-card, .card, div");
+      if (!card || card.dataset.utoEnhanced || card.innerText.length < 25 || card.innerText.length > 1500) return;
+      card.dataset.utoEnhanced = "1";
+
+      const lines = card.innerText.split("\n").map(l => l.trim()).filter(Boolean);
+      const title = lines[0] || "Role";
+      const company = lines[1] || "Company";
+      const pct = calcScore(card.innerText, resumeSet);
+      const ats = detectATS(href);
+
+      const strip = document.createElement("div");
+      strip.className = "uto-inline-strip";
+      strip.innerHTML = `
+        <span class="uto-tag hi">✓ ${esc(ats)}</span>
+        ${pct !== null ? `<span class="uto-tag hi">${pct}% Resume Match</span>` : ""}
+        <button type="button" class="uto-mini" data-inline-pitch>✉️ Cold Pitch</button>
+        <a class="uto-mini" href="${recruiterSearchUrl(company, title)}" target="_blank" rel="noopener">🔍 Find Hiring Manager</a>
+      `;
+      strip.querySelector("[data-inline-pitch]").onclick = (e) => {
+        e.preventDefault();
+        navigator.clipboard?.writeText(makePitch(title, company));
+        e.target.textContent = "✓ Pitch Copied";
+        setTimeout(() => (e.target.textContent = "✉️ Cold Pitch"), 1600);
+      };
+      card.appendChild(strip);
+    });
+  }
+
+  const observer = new MutationObserver(() => enhanceDomCards());
+  observer.observe(document.body, { childList: true, subtree: true });
+  setTimeout(enhanceDomCards, 800);
+
+  const dock = document.createElement("div");
+  dock.id = "uto-dock";
+  dock.innerHTML = `
+    <button class="uto-btn" data-open="match">🎯 Match & Radar (⌘K)</button>
+    <button class="uto-btn" data-open="pulse">📊 India & Global Pulse</button>
+    <button class="uto-btn" data-open="pipeline">📋 Tracker (${Object.keys(state.pipeline).length})</button>
+    <button class="uto-btn" data-open="card">🪪 Candidate Card</button>
+  `;
+  document.body.appendChild(dock);
+
+  const modal = document.createElement("div");
+  modal.id = "uto-modal";
+  modal.innerHTML = `<div id="uto-sheet"></div>`;
+  document.body.appendChild(modal);
+  modal.addEventListener("click", (e) => { if (e.target === modal) modal.style.display = "none"; });
+
+  document.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      openModal("match");
+    } else if (e.key === "Escape") {
+      modal.style.display = "none";
+    }
+  });
+
+  async function loadJobs() {
+    for (const p of ["./jobs.json", "jobs.json", "./data/jobs.json"]) {
+      try {
+        const r = await fetch(p);
+        if (r.ok) {
+          const d = await r.json();
+          return Array.isArray(d) ? d : (d.jobs || []);
+        }
+      } catch (_) {}
+    }
+    return [];
+  }
+
+  async function openModal(tab = "match") {
+    const sheet = document.getElementById("uto-sheet");
+    modal.style.display = "flex";
+    const jobs = await loadJobs();
+    const resumeSet = tokenize(state.resume);
+
+    const enriched = jobs.map((j, i) => {
+      const id = j.url || `${j.company}-${j.title}-${i}`;
+      const text = `${j.title} ${j.company} ${(j.tags || []).join(" ")} ${j.location || ""}`;
+      return { ...j, _id: id, _pct: calcScore(text, resumeSet), _ats: detectATS(j.url) };
+    }).sort((a, b) => (b._pct ?? -1) - (a._pct ?? -1));
+
+    const header = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <strong style="font-size:16px;">⚡ UTO Career OS — Direct ATS Engine</strong>
+        <button class="uto-tab" id="uto-x">✕</button>
+      </div>
+      <div class="uto-tabs">
+        <button class="uto-tab ${tab === "match" ? "active" : ""}" data-t="match">🎯 Smart Match (${enriched.length})</button>
+        <button class="uto-tab ${tab === "pulse" ? "active" : ""}" data-t="pulse">📊 Live Market Pulse</button>
+        <button class="uto-tab ${tab === "pipeline" ? "active" : ""}" data-t="pipeline">📋 Tracker (${Object.keys(state.pipeline).length})</button>
+        <button class="uto-tab ${tab === "card" ? "active" : ""}" data-t="card">🪪 Candidate Card</button>
+      </div>
+    `;
+
+    if (tab === "pulse") {
+      const hubs = ["Bengaluru", "Hyderabad", "Delhi", "Noida", "Mumbai", "Pune", "Remote", "India"];
+      const hubCounts = hubs.map(h => ({
+        name: h,
+        count: jobs.filter(j => `${j.location} ${j.country}`.toLowerCase().includes(h.toLowerCase())).length
+      }));
+      const directCount = jobs.filter(j => j.direct_ats || /greenhouse|ashby|lever|smartrecruiters|workable/i.test(j.url || "")).length;
+
+      sheet.innerHTML = header + `
+        <div class="uto-grid">
+          <div class="uto-stat"><div style="font-size:12px;color:#94a3b8;">Total Live Jobs</div><div style="font-size:24px;font-weight:800;">${jobs.length}</div></div>
+          <div class="uto-stat"><div style="font-size:12px;color:#94a3b8;">Direct ATS Links</div><div style="font-size:24px;font-weight:800;color:#34d399;">${directCount}</div></div>
+          <div class="uto-stat"><div style="font-size:12px;color:#94a3b8;">Tracked Applications</div><div style="font-size:24px;font-weight:800;color:#38bdf8;">${Object.keys(state.pipeline).length}</div></div>
+        </div>
+        <h4 style="margin:8px 0;">Hiring Velocity by Hub</h4>
+        ${hubCounts.map(h => `
+          <div class="uto-row" style="padding:8px 12px;">
+            <span>${esc(h.name)}</span>
+            <span class="uto-tag hi">${h.count} open roles</span>
+          </div>
+        `).join("")}
+      `;
+    } else if (tab === "card") {
+      const p = sharedCard || state.profile;
+      const shareUrl = `${location.origin}${location.pathname}#card=${btoa(encodeURIComponent(JSON.stringify(state.profile)))}`;
+      sheet.innerHTML = header + `
+        ${sharedCard ? `<div class="uto-row" style="border-color:#2563eb;"><div><span class="uto-tag hi">Shared Candidate Profile</span><h3>${esc(p.name)} — ${esc(p.role)}</h3><p style="font-size:13px;">Hub: ${esc(p.hub)} | Skills: ${esc(p.skills)}</p><p style="font-size:13px;color:#93c5fd;">${esc(p.links)}</p></div></div>` : ""}
+        <input class="uto-in" id="cp-name" placeholder="Full Name" value="${esc(state.profile.name)}">
+        <input class="uto-in" id="cp-role" placeholder="Target Role (e.g., Backend / AI Engineer)" value="${esc(state.profile.role)}">
+        <input class="uto-in" id="cp-hub" placeholder="Preferred Hub (e.g., Bengaluru / Noida / Remote)" value="${esc(state.profile.hub)}">
+        <input class="uto-in" id="cp-skills" placeholder="Core Stack (e.g., Python, React, FastAPI, AWS)" value="${esc(state.profile.skills)}">
+        <input class="uto-in" id="cp-links" placeholder="GitHub / Portfolio / X URL" value="${esc(state.profile.links)}">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="uto-btn" id="cp-save">Save Profile</button>
+          <button class="uto-btn" id="cp-copy">Copy Recruiter Link</button>
+        </div>
+        <p id="cp-link" style="font-size:11px;color:#64748b;word-break:break-all;margin-top:10px;">${esc(shareUrl)}</p>
+      `;
+      document.getElementById("cp-save").onclick = () => {
+        state.profile = {
+          name: document.getElementById("cp-name").value,
+          role: document.getElementById("cp-role").value,
+          hub: document.getElementById("cp-hub").value,
+          skills: document.getElementById("cp-skills").value,
+          links: document.getElementById("cp-links").value
+        };
+        save();
+        openModal("card");
+      };
+      document.getElementById("cp-copy").onclick = () => {
+        navigator.clipboard?.writeText(document.getElementById("cp-link").textContent);
+        alert("Recruiter profile link copied!");
+      };
+    } else {
+      const rows = (tab === "pipeline" ? enriched.filter(j => state.pipeline[j._id]) : enriched).slice(0, 60);
+      sheet.innerHTML = header + (tab === "match" ? `
+        <textarea class="uto-in" id="uto-res" rows="3" placeholder="Paste your resume or skills here — scores every card on the site + ranks top matches below...">${esc(state.resume)}</textarea>
+        <button class="uto-btn" id="uto-rank" style="margin-bottom:12px;">Score & Rank All Jobs</button>
+      ` : "") + (rows.map(j => `
+        <div class="uto-row">
+          <div>
+            <div style="font-weight:700;font-size:14px;">${esc(j.title)} @ <span style="color:#93c5fd;">${esc(j.company)}</span></div>
+            <div style="margin-top:5px;">
+              <span class="uto-tag hi">${esc(j._ats)}</span>
+              ${j._pct !== null ? `<span class="uto-tag hi">${j._pct}% Match</span>` : ""}
+              <span class="uto-tag">${esc(j.location || "Remote / India")}</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="uto-tab" data-pitch="${encodeURIComponent(JSON.stringify({ t: j.title, c: j.company }))}">✉️ Pitch</button>
+            <a class="uto-tab" style="text-decoration:none;" href="${recruiterSearchUrl(j.company || "", j.title || "")}" target="_blank" rel="noopener">🔍 Manager</a>
+            <select class="uto-tab" data-st="${encodeURIComponent(j._id)}">
+              <option value="">+ Track</option>
+              ${["Saved", "Applied", "Interview", "Offer"].map(s => `<option value="${s}" ${state.pipeline[j._id] === s ? "selected" : ""}>${s}</option>`).join("")}
+            </select>
+            <a class="uto-tab" style="text-decoration:none;background:#2563eb;color:#fff;" href="${esc(j.url || "#")}" target="_blank" rel="noopener">Apply ↗</a>
+          </div>
+        </div>
+      `).join("") || `<p style="color:#94a3b8;">No tracked jobs yet.</p>`);
+
+      if (tab === "match") {
+        document.getElementById("uto-rank").onclick = () => {
+          state.resume = document.getElementById("uto-res").value;
+          save();
+          document.querySelectorAll("[data-uto-enhanced]").forEach(el => {
+            delete el.dataset.utoEnhanced;
+            el.querySelector(".uto-inline-strip")?.remove();
+          });
+          enhanceDomCards();
+          openModal("match");
+        };
+      }
+      sheet.querySelectorAll("[data-pitch]").forEach(b => {
+        b.onclick = () => {
+          const d = JSON.parse(decodeURIComponent(b.dataset.pitch));
+          navigator.clipboard?.writeText(makePitch(d.t, d.c));
+          b.textContent = "✓ Copied";
+          setTimeout(() => (b.textContent = "✉️ Pitch"), 1500);
+        };
+      });
+      sheet.querySelectorAll("[data-st]").forEach(sel => {
+        sel.onchange = () => {
+          const id = decodeURIComponent(sel.dataset.st);
+          if (sel.value) state.pipeline[id] = sel.value;
+          else delete state.pipeline[id];
+          save();
+          dock.querySelector('[data-open="pipeline"]').textContent = `📋 Tracker (${Object.keys(state.pipeline).length})`;
+          openModal(tab);
+        };
+      });
+    }
+
+    document.getElementById("uto-x").onclick = () => (modal.style.display = "none");
+    sheet.querySelectorAll("[data-t]").forEach(b => (b.onclick = () => openModal(b.dataset.t)));
+  }
+
+  dock.querySelectorAll("[data-open]").forEach(b => (b.onclick = () => openModal(b.dataset.open)));
+  if (sharedCard) openModal("card");
+})();
