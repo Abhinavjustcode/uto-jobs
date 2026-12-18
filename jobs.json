@@ -1,7 +1,743 @@
 {
-  "generated_at": "2026-12-18T14:53:22.732098+00:00",
-  "total": 1761,
+  "generated_at": "2026-12-18T14:54:56.256148+00:00",
+  "total": 1793,
   "jobs": [
+    {
+      "id": "d2183ef529cb9417",
+      "title": "Mechanical Designer",
+      "company": "Philips",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Pune/Mechanical-Designer_596366-1",
+      "posted": "2026-12-18T14:54:54.750416+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bd5ac2437fc5ce6a",
+      "title": "Mechanical Designer- Packaging",
+      "company": "Philips",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Pune/Mechanical-Designer--Packaging_596602",
+      "posted": "2026-12-18T14:54:54.750345+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "359caa8ca5be0f89",
+      "title": "Sr AI Engineer",
+      "company": "Syngenta Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167364838-sr-ai-engineer",
+      "posted": "2026-12-18T14:54:54.750321+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d3ea863060cd1b6",
+      "title": "AI Engineer",
+      "company": "Syngenta Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167407088-ai-engineer",
+      "posted": "2026-12-18T14:54:54.750298+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8cfb0ad7fd7e4039",
+      "title": "Senior Full Stack Python Engineer",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/senior-full-stack-python-engineer/287/104712474336",
+      "posted": "2026-12-18T14:54:54.750274+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "67bfd9f28ee9d121",
+      "title": "Java Full Stack Development AI Lead",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-202611241729581",
+      "posted": "2026-12-18T14:54:54.750249+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "71e9adfe1af7b265",
+      "title": "Software Engineer II",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/6VAHC4uTbBvrF5PB_Y2dWaN2ftZXidJnac9cju-B5_A=",
+      "posted": "2026-12-18T14:54:54.750226+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "caa3033ea0f697ac",
+      "title": "Senior Associate Software Engineer",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Senior-Associate-Software-Engineer_R0078774",
+      "posted": "2026-12-18T14:54:54.750200+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb4a5b3b30262b20",
+      "title": "Full Stack Technical Lead - AVP",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/full-stack-technical-lead-avp/13015/95536470448",
+      "posted": "2026-12-18T14:54:54.750174+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f31e706173490385",
+      "title": "AI Full Stack Engineer ? Agentic AI",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/project-manager-india-pune-2026110311151087",
+      "posted": "2026-12-18T14:54:54.750149+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f9698d318b722baf",
+      "title": "Senior Full Stack Developer (Java, Camunda BPMN & Microservices) - VOIS",
+      "company": "Vodafone",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.vodafone.com/careers/job/563018698560999?utm_source=indeed&domain=vodafone.com",
+      "posted": "2026-12-18T14:54:54.750123+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c4163b3486eda17",
+      "title": "Senior Developer",
+      "company": "HCLTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206773&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T14:54:54.750095+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a3f25c3466795e85",
+      "title": "Senior Full Stack Java Developer with React",
+      "company": "EPAM Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltbanke02q1pucz68e_en?city=Pune&state=Maharashtra&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T14:54:54.750022+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "89194a0ce569a3ed",
+      "title": "Senior Java Developer with React",
+      "company": "EPAM Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt1uyrl21qn137wy8g_en?city=Pune&state=Maharashtra&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T14:54:54.749960+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "56127e7ecbce8fe4",
+      "title": "Full stack Engineer 4A",
+      "company": "Genpact",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Full-stack-Engineer-4A_JR10041816",
+      "posted": "2026-12-18T14:54:54.749875+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d2680916fda5180b",
+      "title": "Frontend Engineer 4A",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Frontend-Engineer-4A_JR10036520-1",
+      "posted": "2026-12-18T14:54:51.577838+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d869edd027eed303",
+      "title": "Senior Developer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/senior-developer-2/",
+      "posted": "2026-12-18T14:54:51.577760+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4caf749e401ade89",
+      "title": "AEM Senior Technical Specialist - JavaScript, HTML/CSS",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206739&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T14:54:51.577704+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "931c134e19a52a9e",
+      "title": "Senior Technical Specialist",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205983&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T14:54:51.577669+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "46b03dbe0296c681",
+      "title": "AI Product UX/UI Engineer",
+      "company": "Virtuos Digital",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://plumjob.com/jobs/ai-product-uxui-engineer",
+      "posted": "2026-12-18T14:54:51.577608+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1cfc51c23438f3b9",
+      "title": "AEM Senior Technical Lead - JavaScript, HTML/CSS",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207164&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T14:54:51.577561+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7870aabeaf7225b9",
+      "title": "Track Lead (Support & Operations)",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206643&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T14:54:48.891527+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fc4fc4bb3671dc10",
+      "title": "Subject Matter Expert (Tools&Automation)",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207644&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T14:54:48.891251+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "348b121278a1975b",
+      "title": "Operational Excellence Intern \u2013 Customer Experience",
+      "company": "Purplle.com",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://purplle.turbohire.co/job/publicjobs/_6x_%2FmquTcYNWVNJEqfJRMtXVpn1ZYI8WYRlAijrIpCzkdu3j87YnyuTQTldqSBf",
+      "posted": "2026-12-18T14:54:46.293752+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "43c7cea722a9ca8f",
+      "title": "Intern |Mumbai | Growth Office",
+      "company": "Deloitte",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Mumbai-Growth-Office/62395644/",
+      "posted": "2026-12-18T14:54:46.293561+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "def4d50d8d844d49",
+      "title": "LGL-Legal Counsel-Intern",
+      "company": "Nomura",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.nomura.com/Nomura/job/Mumbai-LGL-Legal-Counsel-Intern-400018/1459458500/",
+      "posted": "2026-12-18T14:54:46.293439+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0cef4611dac86476",
+      "title": "Investment Intern with Novo Holdings Asia (Based in Mumbai, India)",
+      "company": "Novo Holdings",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/F50145AF7F",
+      "posted": "2026-12-18T14:54:46.293354+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a9ee709f2ea808e9",
+      "title": "Intern - Investments",
+      "company": "Marsh",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marsh.com/global/en/job/R_374007/interninvestments",
+      "posted": "2026-12-18T14:54:46.293164+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d8fc81aba808833",
+      "title": "Support Specialist, Safety",
+      "company": "Airbnb",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/8rw74l821us",
+      "posted": "2026-12-18T14:54:43.251357+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "61b631866d73c065",
+      "title": "Assistant Manager - Domestic Rail Operations - Rail & Inland Terminals",
+      "company": "DP World",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ehpv.fa.em2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/28706",
+      "posted": "2026-12-18T14:54:43.251148+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73c5a196e8b5cd3f",
+      "title": "Team Lead",
+      "company": "Amazon.com",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632913/team-lead?cmpid=DA_INAD200785B",
+      "posted": "2026-12-18T14:54:43.251103+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "798fab9ca7a92ad0",
+      "title": "Software Engineer",
+      "company": "Cognizant",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000393871/software-engineer/",
+      "posted": "2026-12-18T14:54:39.683480+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "23573d9357b1d11e",
       "title": "Sales Co-ordinator",
