@@ -1,21 +1,18 @@
-import json, time, hashlib
+import json, time, random, hashlib
 from datetime import datetime, timezone
 from pathlib import Path
 from jobspy import scrape_jobs
 
-SEARCHES = [
-    ("software engineer", "Bengaluru"),
-    ("developer", "Hyderabad"),
-    ("software developer", "Noida"),
-    ("executive developer analyst", "Lucknow"),
-    ("software engineer", "Gurugram"),
-    ("developer", "Delhi"),
-    ("software engineer", "Mumbai"),
-    ("developer", "Pune"),
-    ("software engineer", "Chennai"),
-    ("fresher intern", "India"),
-    ("data analyst", "India"),
-    ("remote", "India")
+ROLES = [
+    "software engineer", "developer", "data analyst", "fresher", "intern",
+    "backend developer", "frontend developer", "full stack", "qa engineer",
+    "devops", "product manager", "business analyst", "technical support",
+    "sales executive", "operations", "java developer", "python developer"
+]
+
+CITIES = [
+    "Bengaluru", "Hyderabad", "Noida", "Lucknow", "Gurugram",
+    "Delhi", "Mumbai", "Pune", "Chennai", "Kolkata", "India"
 ]
 
 def map_level(title):
@@ -48,16 +45,19 @@ jobs_file = Path("jobs.json")
 existing = json.loads(jobs_file.read_text(encoding="utf-8")) if jobs_file.exists() else {"jobs": []}
 by_id = {j["id"]: j for j in existing.get("jobs", []) if "news.google" not in (j.get("url") or "")}
 
+# Pick 6 fresh role+city pairs every cycle so each 2.5m run discovers new Indian jobs fast
+pairs = [(random.choice(ROLES), c) for c in random.sample(CITIES, 6)]
+
 added = 0
-for term, loc in SEARCHES:
-    print(f"Fetching Indeed + Naukri India: '{term}' in {loc}...")
+for term, loc in pairs:
+    print(f"Fetching Indeed India: {term} in {loc}...")
     try:
         df = scrape_jobs(
             site_name=["indeed"],
             search_term=term,
             location=loc,
-            results_wanted=30,
-            hours_old=168,
+            results_wanted=25,
+            hours_old=72,
             country_indeed="India",
             verbose=0
         )
@@ -66,7 +66,6 @@ for term, loc in SEARCHES:
             comp = str(row.get("company") or "").strip()
             url = str(row.get("job_url_direct") or row.get("job_url") or "").strip()
             raw_loc = str(row.get("location") or f"{loc}, India").strip()
-            site = str(row.get("site") or "Indeed").capitalize()
             if not title or title == "nan" or not url or url == "nan":
                 continue
             if not comp or comp == "nan":
@@ -85,18 +84,18 @@ for term, loc in SEARCHES:
                     "remote": is_rem,
                     "level": map_level(title),
                     "category": map_cat(title),
-                    "source": site,
-                    "sources": [site],
+                    "source": "Indeed India",
+                    "sources": ["Indeed India"],
                     "url": url,
                     "posted": datetime.now(timezone.utc).isoformat(),
                     "direct_ats": bool(row.get("job_url_direct")),
                     "lang": "en",
-                    "tags": [loc, "India", site]
+                    "tags": [loc, "India", "Indeed"]
                 }
                 added += 1
     except Exception as e:
-        print(f"Skipped [{loc}]: {e}")
-    time.sleep(2)
+        print(f"Skip [{loc}]: {e}")
+    time.sleep(1.5)
 
 merged = sorted(by_id.values(), key=lambda x: x.get("posted", ""), reverse=True)
 jobs_file.write_text(json.dumps({
@@ -104,4 +103,4 @@ jobs_file.write_text(json.dumps({
     "total": len(merged),
     "jobs": merged
 }, indent=2), encoding="utf-8")
-print(f"\n✅ ZERO-PROXY INDIA SYNC DONE: +{added} real Indian jobs added | Total live jobs: {len(merged)}")
+print(f"DONE: +{added} new India jobs | Total: {len(merged)}")
