@@ -419,5 +419,12 @@ $('india-hubs').onclick = e => {
 syncControls();poll(true);
 </script>
   
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  if (typeof poll === 'function' && (!window.JOBS || !window.JOBS.length)) {
+    try { poll(true); } catch (e) { console.error(e); }
+  }
+});
+</script>
 </body>
 </html>
