@@ -1,7 +1,260 @@
 {
-  "generated_at": "2026-12-18T16:21:02.477065+00:00",
-  "total": 2276,
+  "generated_at": "2026-12-18T16:23:53.974956+00:00",
+  "total": 2287,
   "jobs": [
+    {
+      "id": "c5c095b8bc3a109d",
+      "title": "IT Administrator",
+      "company": "Rapyuta Robotics",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/EF242E0233",
+      "posted": "2026-12-18T16:23:52.468420+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a1f5e9a0dd91655a",
+      "title": "Junior Service Desk Engineer",
+      "company": "Guidehouse",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Chennai/Junior-Service-Desk-Engineer_45709",
+      "posted": "2026-12-18T16:23:52.468355+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a28baa8a317728fa",
+      "title": "SPE-CX-Multi Channel Helpdesk",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401560/spe-cx-multi-channel-helpdesk/",
+      "posted": "2026-12-18T16:23:52.468243+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d59e5a8cf719628",
+      "title": "Senior Specialist, IT Risk and Compliance",
+      "company": "Celestica",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.celestica.com/job/Guindy%2C-Chennai-Senior-Specialist%2C-IT-Risk-and-Compliance-TN/1467523733/",
+      "posted": "2026-12-18T16:23:52.468125+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d54492f505a5549",
+      "title": "Network Administrator",
+      "company": "Span Technology Services Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.spantechnologyservices.com/jobs/6b2510926bac8c368e1788a8/network-administrator-?dpt=null&spc=null&loc=null",
+      "posted": "2026-12-18T16:23:52.468081+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73370558eb30c6e8",
+      "title": "Senior Tech Support spec - IT Operations",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207807&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T16:23:52.467982+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b64be3618f857cd7",
+      "title": "Technical Support Admin-Electrical",
+      "company": "Nordex Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.nordex-online.com/job/Chennai-Technical-Support-Admin-Electrical-TN-600119/1467567633/",
+      "posted": "2026-12-18T16:23:52.467929+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ec639ac628a3856",
+      "title": "Technical Support Engineer - CSC",
+      "company": "Radware",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=54815",
+      "posted": "2026-12-18T16:23:52.467869+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "95c755ace34c7a06",
+      "title": "Data Optimization Analyst",
+      "company": "EXL Service",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/23852",
+      "posted": "2026-12-18T16:23:48.052887+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ccf9ef1151739099",
+      "title": "Senior Mobile Engineer - Android",
+      "company": "Chegg",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://osv-chegg.wd5.myworkdayjobs.com/en-US/Chegg/job/Jasola-New-Delhi/Senior-Mobile-Engineer---Android_R5449-1",
+      "posted": "2026-12-18T16:23:45.588078+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5d749622c4cf951d",
+      "title": "Administrative Assistant - Process Trainee",
+      "company": "Ameriprise Financial",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Gurugram-Haryana-India/Administrative-Assistant---Process-Trainee_R26_3589",
+      "posted": "2026-12-18T16:23:38.704850+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "5ee2c4a8a44363d0",
       "title": "ASIC Engineer, Frontend Implementation RDC/CDC",
