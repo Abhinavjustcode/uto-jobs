@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+jobs.db
+jobs.json
+discovered.json
+slug_report.json
+api_state.json
+nse_listed.csv
+startup_dirs_cache.json
+.env
