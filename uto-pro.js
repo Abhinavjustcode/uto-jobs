@@ -1359,3 +1359,46 @@
   }
   if (location.hash.startsWith("#ref=")) rb.click();
 })();
+
+// --- UNIFIED SINGLE-LAUNCHER BAR (KEEPS UI ULTRA-CLEAN ON MOBILE & DESKTOP) ---
+(() => {
+  const dock = document.getElementById("uto-dock");
+  if (!dock || document.getElementById("uto-unified-pill")) return;
+
+  // Hide individual secondary buttons and group them into a sleek expandable launcher + quick-jump bar
+  const buttons = Array.from(dock.querySelectorAll("button")).filter(b => b.id !== "uto-hub-toggle");
+  const legacyToggle = document.getElementById("uto-hub-toggle");
+  if (legacyToggle) legacyToggle.style.display = "none";
+
+  let menuOpen = false;
+  const pill = document.createElement("button");
+  pill.id = "uto-unified-pill";
+  pill.className = "uto-btn";
+  pill.style.cssText = "background:linear-gradient(135deg,#2563eb,#4f46e5);border-color:#60a5fa;font-weight:700;padding:10px 16px;";
+  pill.textContent = "⚡ Career OS (10 Tools)";
+
+  const syncVisibility = () => {
+    buttons.forEach(b => {
+      b.style.display = menuOpen ? "inline-flex" : "none";
+    });
+    pill.textContent = menuOpen ? "✕ Close Tools" : "⚡ Career OS (10 Tools)";
+  };
+
+  pill.onclick = () => {
+    menuOpen = !menuOpen;
+    syncVisibility();
+  };
+
+  // Auto-collapse tool tray right after user clicks any tool
+  buttons.forEach(b => {
+    b.addEventListener("click", () => {
+      menuOpen = false;
+      syncVisibility();
+    });
+  });
+
+  dock.style.flexDirection = "column-reverse";
+  dock.style.alignItems = "flex-end";
+  dock.appendChild(pill);
+  syncVisibility();
+})();

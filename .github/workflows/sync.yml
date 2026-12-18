@@ -2,10 +2,13 @@ name: Sync Fresh ATS Jobs
 on:
   schedule:
     - cron: "0 */2 * * *"
+  issues:
+    types: [labeled]
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: read
 
 jobs:
   sync:
@@ -17,9 +20,13 @@ jobs:
           python-version: "3.11"
       - run: |
           pip install -r requirements.txt 2>/dev/null || pip install aiohttp httpx beautifulsoup4
-          python3 sync_jobs.py --region india-remote
+          if [ "${{ github.event_name }}" != "issues" ]; then
+            python3 sync_jobs.py --region india-remote
+          fi
+          python3 import_github_issues.py
           python3 update_digest.py
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -27,4 +34,4 @@ jobs:
           git config user.name "uto-bot"
           git config user.email "uto-bot@github.com"
           git add jobs.json sitemap.xml README.md
-          git diff --staged --quiet || (git commit -m "chore: auto-sync jobs & live market digest" && git push)
+          git diff --staged --quiet || (git commit -m "chore: auto-sync ATS & community jobs" && git push)
