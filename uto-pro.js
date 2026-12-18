@@ -438,3 +438,122 @@
   });
   document.head.appendChild(s);
 })();
+
+// --- PWA INSTALLER + CTC/SALARY BENCHMARK & INTERVIEW PREP ENGINE ---
+(() => {
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  }
+
+  let deferredPrompt = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    const dock = document.getElementById("uto-dock");
+    if (dock && !document.getElementById("uto-install-btn")) {
+      const ib = document.createElement("button");
+      ib.id = "uto-install-btn";
+      ib.className = "uto-btn";
+      ib.style.background = "#4f46e5";
+      ib.style.borderColor = "#6366f1";
+      ib.textContent = "📲 Install App";
+      ib.onclick = async () => {
+        if (!deferredPrompt) return;
+        deferredPrompt.prompt();
+        await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        ib.remove();
+      };
+      dock.appendChild(ib);
+    }
+  });
+
+  function estimateComp(title = "", loc = "") {
+    const t = title.toLowerCase();
+    const isIndia = /india|bengaluru|bangalore|hyderabad|delhi|ncr|noida|gurgaon|gurugram|mumbai|pune|chennai|uttar pradesh|lucknow/i.test(loc);
+    let tier = "Mid-Level";
+    let inr = "₹14L – ₹28L LPA";
+    let usd = "$90k – $145k";
+
+    if (/intern|trainee|graduate|fresher/i.test(t)) {
+      tier = "Entry / Intern";
+      inr = "₹25k–₹80k/mo or ₹6L–₹14L LPA";
+      usd = "$35k – $75k";
+    } else if (/staff|principal|architect|director|head|vp/i.test(t)) {
+      tier = "Staff / Leadership";
+      inr = "₹45L – ₹95L+ LPA";
+      usd = "$180k – $280k+";
+    } else if (/senior|sr\.|lead|iii|3/i.test(t)) {
+      tier = "Senior";
+      inr = "₹28L – ₹55L LPA";
+      usd = "$135k – $200k";
+    }
+    return { tier, range: isIndia ? inr : `${usd} (${inr} eq.)` };
+  }
+
+  function buildPrepQuestions(title = "Software Engineer", company = "the company") {
+    const t = title.toLowerCase();
+    const core = /ai|ml|llm|data/i.test(t)
+      ? ["How do you evaluate latency vs. accuracy in production LLM/ML pipelines?", "Explain RAG chunking, embedding drift, and reranking trade-offs."]
+      : /frontend|react|ui|web/i.test(t)
+      ? ["How do you diagnose and eliminate unnecessary re-renders and Core Web Vitals bottlenecks?", "Design a resilient client-side caching & optimistic UI layer."]
+      : ["Design a high-throughput idempotent API handling 10k+ req/sec with zero duplicate writes.", "How do you debug tail-latency spikes across database connection pools and caches?"];
+    return [
+      `1. [Role Deep-Dive @ ${company}] ${core[0]}`,
+      `2. [System Architecture] ${core[1]}`,
+      `3. [Execution & Ownership] Walk through the hardest production incident you resolved end-to-end.`,
+      `4. [Smart Question to Ask ${company}] "What is the biggest technical bottleneck the ${title} team is solving in the next 90 days?"`
+    ].join("\n\n");
+  }
+
+  // Add "💰 CTC & Prep" button to the dock for instant role benchmarking
+  const dock = document.getElementById("uto-dock");
+  if (dock && !document.getElementById("uto-prep-btn")) {
+    const pb = document.createElement("button");
+    pb.id = "uto-prep-btn";
+    pb.className = "uto-btn";
+    pb.textContent = "💰 CTC & Prep";
+    dock.appendChild(pb);
+
+    pb.onclick = () => {
+      const modal = document.getElementById("uto-modal");
+      const sheet = document.getElementById("uto-sheet");
+      if (!modal || !sheet) return;
+      modal.style.display = "flex";
+      sheet.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <strong style="font-size:16px;">💰 Salary / CTC Estimator & 60-Second Interview Prep</strong>
+          <button class="uto-tab" id="uto-prep-x">✕</button>
+        </div>
+        <input class="uto-in" id="bp-role" placeholder="Role Title (e.g., Senior Backend Engineer, Founding AI Engineer)" value="Senior Software Engineer">
+        <input class="uto-in" id="bp-co" placeholder="Company Name (e.g., Razorpay, Sarvam AI, Stripe)" value="Sarvam AI">
+        <input class="uto-in" id="bp-loc" placeholder="Location (e.g., Bengaluru, Noida, Remote US)" value="Bengaluru, India">
+        <button class="uto-btn" id="bp-run" style="background:#2563eb;margin-bottom:12px;">Estimate Comp & Generate Questions</button>
+        <div id="bp-out"></div>
+      `;
+      const run = () => {
+        const r = document.getElementById("bp-role").value.trim() || "Software Engineer";
+        const c = document.getElementById("bp-co").value.trim() || "Company";
+        const l = document.getElementById("bp-loc").value.trim() || "India";
+        const est = estimateComp(r, l);
+        const qs = buildPrepQuestions(r, c);
+        document.getElementById("bp-out").innerHTML = `
+          <div class="uto-row" style="border-color:#10b981;flex-direction:column;">
+            <div><span class="uto-tag hi">${est.tier}</span> <span class="uto-tag">${l}</span></div>
+            <div style="font-size:18px;font-weight:800;color:#34d399;margin-top:6px;">Estimated Benchmark: ${est.range}</div>
+            <div style="font-size:11.5px;color:#94a3b8;margin-top:2px;">*Market estimate based on startup/product engineering bands; verify exact compensation with the recruiter.</div>
+          </div>
+          <pre style="white-space:pre-wrap;background:#020617;border:1px solid #1e293b;padding:12px;border-radius:10px;font-size:12.5px;line-height:1.5;color:#e2e8f0;">${qs}</pre>
+          <button class="uto-tab" id="bp-copy">📋 Copy Prep Sheet</button>
+        `;
+        document.getElementById("bp-copy").onclick = (e) => {
+          navigator.clipboard?.writeText(`${r} @ ${c} (${est.range})\n\n${qs}`);
+          e.target.textContent = "✓ Copied!";
+        };
+      };
+      document.getElementById("bp-run").onclick = run;
+      document.getElementById("uto-prep-x").onclick = () => (modal.style.display = "none");
+      run();
+    };
+  }
+})();
