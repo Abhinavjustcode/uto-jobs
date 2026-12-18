@@ -417,3 +417,24 @@
     };
   };
 })();
+
+// --- GOOGLE JOBS JSON-LD SCHEMA INJECTOR ---
+(() => {
+  if (document.getElementById("uto-jsonld")) return;
+  const s = document.createElement("script");
+  s.id = "uto-jsonld";
+  s.type = "application/ld+json";
+  s.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "UTO Jobs",
+    "url": "https://github.io",
+    "description": "Real-time direct-ATS job board for India and global remote roles.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://github.io{search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  });
+  document.head.appendChild(s);
+})();

@@ -18,6 +18,7 @@ jobs:
       - run: |
           pip install -r requirements.txt 2>/dev/null || pip install aiohttp httpx beautifulsoup4
           python3 sync_jobs.py --region india-remote
+          python3 update_digest.py
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -25,5 +26,5 @@ jobs:
       - run: |
           git config user.name "uto-bot"
           git config user.email "uto-bot@github.com"
-          git add jobs.json
-          git diff --staged --quiet || (git commit -m "chore: auto-sync fresh jobs" && git push)
+          git add jobs.json sitemap.xml README.md
+          git diff --staged --quiet || (git commit -m "chore: auto-sync jobs & live market digest" && git push)

@@ -29,3 +29,23 @@ Set any of these environment variables before running `sync_jobs.py` to pull lis
 - `ADZUNA_APP_ID` & `ADZUNA_APP_KEY`
 - `JOOBLE_KEY`
 - `RAPIDAPI_KEY`
+
+<!-- LIVE_STATS_START -->
+## 📊 Live Hiring Pulse (Updated `2026-12-18 UTC`)
+- **Total Verified Fresh Roles:** `43`
+- **Active Hiring Companies:** `17`
+
+| Hub / Region | Live Open Roles |
+| :--- | :---: |
+| Bengaluru | **20** |
+| Hyderabad | **3** |
+| Noida | **1** |
+| Delhi | **2** |
+| Mumbai | **5** |
+| Pune | **4** |
+| Uttar Pradesh | **1** |
+| Remote | **3** |
+| India | **43** |
+
+**Top Hiring Companies Right Now:** Sutherland (9), Swiggy (5), Castrol India (5), Datadog (5), Databricks (3), Paytm (2), Bureau (2), Zscaler (2), Hevodata (2), Lifted (an Upwork Company) (1)
+<!-- LIVE_STATS_END -->
