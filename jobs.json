@@ -1,7 +1,444 @@
 {
-  "generated_at": "2026-12-18T20:44:12.417450+00:00",
-  "total": 1919,
+  "generated_at": "2026-12-18T21:36:24.369132+00:00",
+  "total": 1938,
   "jobs": [
+    {
+      "id": "e3bdfbd2d7358bd2",
+      "title": "Senior Test Automation Engineer",
+      "company": "Globalli",
+      "location": "DL, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/tdr1li3u7us",
+      "posted": "2026-12-18T21:36:22.857533+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "676426f1f131c980",
+      "title": "Support Specialist, Safety",
+      "company": "Airbnb",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/8rw74l821us",
+      "posted": "2026-12-18T21:36:16.329612+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dda16edab8a4d55d",
+      "title": "Analyst - Operations",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017268",
+      "posted": "2026-12-18T21:36:16.329584+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7de2a8b77a5a65ed",
+      "title": "Operation Executive NHH 397585",
+      "company": "DHL",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV397585ENGLOBALEXTERNAL/Operation-Executive-NHH-397585?utm_source=indeed&utm_medium=phenom-feeds&utm_campaign=organic_indeed",
+      "posted": "2026-12-18T21:36:16.329557+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cf88bc7eafaab8ca",
+      "title": "Buyer-Supply Chain Operation",
+      "company": "Hero Moto Corp",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.heromotocorp.com/job/Gurgaon-Buyer-Supply-Chain-Operation-HR-122001/1371805466/",
+      "posted": "2026-12-18T21:36:16.329477+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d20dbbe37c46bce",
+      "title": "Customer Service Support Advisor",
+      "company": "BT Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.bt.com/job/Customer-Service-Support-Advisor/65622-en_GB",
+      "posted": "2026-12-18T21:36:16.329433+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b1c67cfc20f30cc1",
+      "title": "Back Office Executive",
+      "company": "Core Minds Tech Solutions",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.coremindstechsolutions.com/jobs/back-office-executive",
+      "posted": "2026-12-18T21:36:16.329228+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7db8b37b38def426",
+      "title": "Customer and Logistics Coordinator",
+      "company": "Accuray",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://accuray.wd5.myworkdayjobs.com/External/job/Remote---India/Global-Logistics-Operations-Lead_2929",
+      "posted": "2026-12-18T21:36:16.329191+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "25122536e5295d7b",
+      "title": "Principal Software Engineer",
+      "company": "Morningstar",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Principal-Software-Engineer_REQ-059553",
+      "posted": "2026-12-18T21:36:13.856293+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dfec8185d1d5ecab",
+      "title": "Dot net Developer",
+      "company": "Clann Staffing",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://clannstaffing.hiresome.ai/apply_form/dot-net-developer-6b2224a68d8261af8d202c59",
+      "posted": "2026-12-18T21:36:13.856263+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b4e33b2243fd3cc",
+      "title": "Software Engineer/ Full Stack(.Net/Angular/Azure)",
+      "company": "DOW",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Software-Engineer--Full-Stack-Net-Angular-Azure-_R2070404-1",
+      "posted": "2026-12-18T21:36:13.856067+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c7a7e59b52105fe",
+      "title": "(C1 English) Cloud Support Engineer (remotely)",
+      "company": "SupportYourApp",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/657FB7BA28",
+      "posted": "2026-12-18T21:36:13.855972+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac757c775f655e82",
+      "title": "AWS DevOps Support for BHC APAC - HC",
+      "company": "Bosch",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359678-aws-devops-support-for-bhc-apac-hc",
+      "posted": "2026-12-18T21:36:11.814768+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb4d92d308141c03",
+      "title": "Devops Engineer",
+      "company": "Everpure",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/zdsvl1x91us",
+      "posted": "2026-12-18T21:36:11.814726+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "98b5a60164c6b732",
+      "title": "SSE DevOPS Engineer",
+      "company": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.societegenerale.com/en/job-offers/sse-devops-engineer-26000FS4-en",
+      "posted": "2026-12-18T21:36:11.814700+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "09b6674c94eedfdf",
+      "title": "Senior Devops Engineer",
+      "company": "LSEG (London Stock Exchange Group)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Bangalore-A-RMZ-Infinity/Senior-Devops-Engineer_R0125897-1",
+      "posted": "2026-12-18T21:36:11.814565+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "96504ade4ba2b157",
+      "title": "Site Reliability Engineer",
+      "company": "LSEG (London Stock Exchange Group)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Site-Reliability-Engineer_R0124230",
+      "posted": "2026-12-18T21:36:11.814520+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "acf62e49224b8bae",
+      "title": "DevOps Infrastructure Engineer",
+      "company": "Cisco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cisco.com/global/en/job/2033530",
+      "posted": "2026-12-18T21:36:11.814471+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bcfe046addd75a78",
+      "title": "DevOps Engineer",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSJR2026000453EXTERNALENUS/DevOps-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T21:36:11.814430+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "8cc7adfa399e2c21",
       "title": "Manual Tester",
