@@ -1,7 +1,467 @@
 {
-  "generated_at": "2026-12-18T15:53:44.524105+00:00",
-  "total": 2054,
+  "generated_at": "2026-12-18T15:56:31.401628+00:00",
+  "total": 2074,
   "jobs": [
+    {
+      "id": "7de2a8b77a5a65ed",
+      "title": "Operation Executive NHH 397585",
+      "company": "DHL",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV397585ENGLOBALEXTERNAL/Operation-Executive-NHH-397585?utm_source=indeed&utm_medium=phenom-feeds&utm_campaign=organic_indeed",
+      "posted": "2026-12-18T15:56:29.894899+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fa0961cd37937731",
+      "title": "Senior Executive - Operations GGE 397606",
+      "company": "DHL",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV397606ENGLOBALEXTERNAL/Senior-Executive-Operations-GGE-397606?utm_source=indeed&utm_medium=phenom-feeds&utm_campaign=organic_indeed",
+      "posted": "2026-12-18T15:56:29.894871+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d20dbbe37c46bce",
+      "title": "Customer Service Support Advisor",
+      "company": "BT Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.bt.com/job/Customer-Service-Support-Advisor/65622-en_GB",
+      "posted": "2026-12-18T15:56:29.894810+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4ddaff3565746690",
+      "title": "Operations Support",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017865",
+      "posted": "2026-12-18T15:56:29.894697+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "89e90cbdbe68e387",
+      "title": "Collateral Operations Associate",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18556920-collateral-operations-associate",
+      "posted": "2026-12-18T15:56:29.894667+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "331f85387e9d7fc2",
+      "title": "Executive-Operations",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26016751",
+      "posted": "2026-12-18T15:56:29.894631+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2953a2c0857c66a",
+      "title": "Technical Lead - Test Automation and AI",
+      "company": "NeST Digital",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.nestdigital.com/apply?job=2840",
+      "posted": "2026-12-18T15:56:27.497887+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd1529bcd4e5bc1d",
+      "title": "Sr. Project Manager, Technology Delivery 4D",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Sr-Project-Manager--Technology-Delivery-4D_JR10041198-1",
+      "posted": "2026-12-18T15:56:27.497848+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3bdfbd2d7358bd2",
+      "title": "Senior Test Automation Engineer",
+      "company": "Globalli",
+      "location": "DL, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/tdr1li3u7us",
+      "posted": "2026-12-18T15:56:27.497780+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "973c46992c3228d3",
+      "title": "Junior Project Engineer",
+      "company": "COMBUSTION RESEARCH ASSOCIATES",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cra.zohorecruit.com/jobs/Careers/595624000022464002/Junior-Project-Engineer?source=CareerSite",
+      "posted": "2026-12-18T15:56:27.497658+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d4874cb77f5c4c2",
+      "title": "React.js Technical Specialist - JavaScript, Node.js",
+      "company": "HCLTech",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206402&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T15:56:25.317714+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3834f0d29d24e8e",
+      "title": "Java Full Stack Developer - Assistant Vice President",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/java-full-stack-developer-assistant-vice-president/287/104681030704",
+      "posted": "2026-12-18T15:56:23.333394+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fa48dbcca8a7db36",
+      "title": "Java Developer",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/java-developer/287/104670552496",
+      "posted": "2026-12-18T15:56:23.333362+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da79aa0f187956ca",
+      "title": "Technical Specialist - Python, Cloud, Microservices",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206175&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T15:56:23.333331+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f435c502520d55bd",
+      "title": "Senior Applications Developer, Java and Python",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/senior-applications-developer-java-and-python/287/104712472096",
+      "posted": "2026-12-18T15:56:23.333279+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b5928f341825ce8",
+      "title": "Senior Software Engineer",
+      "company": "Ford Motor Company",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.careers.ford.com/en/job/chennai/senior-software-engineer/48560/104709437520",
+      "posted": "2026-12-18T15:56:23.333247+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c037b6470d83d7af",
+      "title": "DE-Cloud API Integration Engineer-GDSN02",
+      "company": "EY",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Chennai-DE-Cloud-API-Integration-Engineer-GDSN02-TN-600032/1467302333/",
+      "posted": "2026-12-18T15:56:23.333176+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88058125927ce26b",
+      "title": "Development Engineer - Java / Spring Boot / Microservices",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=10515&source=Indeed",
+      "posted": "2026-12-18T15:56:23.333043+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eac6d79056843379",
+      "title": "Python Development Engineer 3",
+      "company": "Comcast India Engineering Center I, LLP",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/India---Chennai-Comcast-India-Engineering-Cent/Python-Development-Engineer-3_R442946",
+      "posted": "2026-12-18T15:56:23.332883+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "85455e475b516ab9",
+      "title": "Engineer 2 - Software Development & Engineering",
+      "company": "Comcast India Engineering Center I, LLP",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/India---Chennai-Comcast-India-Engineering-Cent/Engineer-2---Software-Development---Engineering_R442945-1",
+      "posted": "2026-12-18T15:56:23.332835+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "cd444990aacbee0b",
       "title": "Business Analyst(Investment Banking/Capital Markets domain)",
