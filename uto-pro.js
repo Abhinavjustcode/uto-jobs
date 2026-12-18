@@ -286,3 +286,50 @@
   dock.querySelectorAll("[data-open]").forEach(b => (b.onclick = () => openModal(b.dataset.open)));
   if (sharedCard) openModal("card");
 })();
+
+// --- RECRUITER DIRECT-POST INTAKE (#post-job) ---
+(() => {
+  const dock = document.getElementById("uto-dock");
+  if (!dock || document.getElementById("uto-post-btn")) return;
+
+  const btn = document.createElement("button");
+  btn.id = "uto-post-btn";
+  btn.className = "uto-btn";
+  btn.style.background = "#059669";
+  btn.style.borderColor = "#10b981";
+  btn.textContent = "+ Post Job (Free)";
+  dock.appendChild(btn);
+
+  btn.onclick = () => {
+    const modal = document.getElementById("uto-modal");
+    const sheet = document.getElementById("uto-sheet");
+    if (!modal || !sheet) return;
+    modal.style.display = "flex";
+    sheet.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <strong style="font-size:16px;">🚀 Post a Direct-Apply Role on UTO Jobs (Free)</strong>
+        <button class="uto-tab" id="uto-post-close">✕</button>
+      </div>
+      <p style="font-size:13px;color:#94a3b8;margin-bottom:12px;">
+        Reach engineers across India & Worldwide with zero middleman fees. Direct ATS links (Greenhouse, Ashby, Lever, Workable, or company career URLs) go live immediately after verification.
+      </p>
+      <input class="uto-in" id="pj-company" placeholder="Company Name (e.g., Razorpay, Sarvam AI)">
+      <input class="uto-in" id="pj-title" placeholder="Role Title (e.g., Founding AI Engineer)">
+      <input class="uto-in" id="pj-loc" placeholder="Location / Mode (e.g., Bengaluru / Remote India)">
+      <input class="uto-in" id="pj-url" placeholder="Direct Apply URL (https://...)">
+      <input class="uto-in" id="pj-ats" placeholder="ATS Slug if applicable (e.g., greenhouse:companyname)">
+      <button class="uto-btn" id="pj-submit" style="background:#2563eb;">Submit Role to UTO Index ↗</button>
+    `;
+    document.getElementById("uto-post-close").onclick = () => (modal.style.display = "none");
+    document.getElementById("pj-submit").onclick = () => {
+      const c = document.getElementById("pj-company").value.trim() || "Startup";
+      const t = document.getElementById("pj-title").value.trim() || "Software Engineer";
+      const l = document.getElementById("pj-loc").value.trim() || "India / Remote";
+      const u = document.getElementById("pj-url").value.trim();
+      const a = document.getElementById("pj-ats").value.trim();
+      const title = encodeURIComponent(`[Job Submission] ${t} @ ${c} (${l})`);
+      const body = encodeURIComponent(`**Company:** ${c}\n**Role:** ${t}\n**Location:** ${l}\n**Direct Apply URL:** ${u}\n**ATS Board Slug:** ${a || "N/A"}\n\n_Submitted via UTO Jobs Live Intake_`);
+      window.open(`https://github.com{title}&body=${body}`, "_blank", "noopener");
+    };
+  };
+})();

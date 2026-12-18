@@ -1,3 +1,19 @@
+
+# --- AUTO-OPTIMIZED VERIFIED SLUG CACHE ---
+def _apply_verified_slug_cache(cfg):
+    import json
+    from pathlib import Path
+    cache_p = Path("verified_slugs.json")
+    if cache_p.exists():
+        try:
+            cached = json.loads(cache_p.read_text(encoding="utf-8"))
+            for board, slugs in cached.items():
+                if board in cfg and isinstance(slugs, list) and slugs:
+                    cfg[board] = sorted(set(slugs))
+        except Exception:
+            pass
+    return cfg
+
 #!/usr/bin/env python3
 """
 UTO Jobs sync worker: pulls fresh jobs (default: last 24h) from open, public
@@ -516,6 +532,7 @@ async def sync_once(args):
                 fetchers = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby,
                             "smartrecruiters": smartrecruiters, "workable": workable}
                 cfg = await india_sources.enrich(client, cfg, fetchers, NAMES, args)
+    cfg = _apply_verified_slug_cache(cfg)
                 try:
                     import india_discovery_boost
                     yc_slugs = await india_discovery_boost.fetch_yc_india_slugs(client)
