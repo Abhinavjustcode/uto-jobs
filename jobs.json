@@ -1,7 +1,2284 @@
 {
-  "generated_at": "2026-12-18T18:17:49.531495+00:00",
-  "total": 1676,
+  "generated_at": "2026-12-18T18:58:24.727858+00:00",
+  "total": 1775,
   "jobs": [
+    {
+      "id": "d5f58604cb738c8f",
+      "title": "Pre Sales Executive From Automotive Industry",
+      "company": "Creatoo.co.in",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4214bb932caaba8e",
+      "posted": "2026-12-18T18:58:23.216796+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "253517cffaf07c6c",
+      "title": "Business Development Executive (IT Sales)",
+      "company": "Silicon IT Hub Pvt. Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ef4ddb3a5f3c1059",
+      "posted": "2026-12-18T18:58:23.216759+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cfc32b06962ead68",
+      "title": "Area Sales Manager (ASM) / Sales Executive",
+      "company": "Porcious",
+      "location": "AS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1a20fab240554e54",
+      "posted": "2026-12-18T18:58:23.216723+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7de9d59617add501",
+      "title": "Tele Caller Executive (Work from Home)",
+      "company": "ZyloDesk",
+      "location": "MP, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=413018ba830e5fb4",
+      "posted": "2026-12-18T18:58:23.216686+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5b57ecaa1925c9c1",
+      "title": "Blinkit Operations Executive",
+      "company": "Kiwi Kisan Window",
+      "location": "UL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1fa6a00eea69efc2",
+      "posted": "2026-12-18T18:58:23.216608+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "727a1ea5bca471dd",
+      "title": "Business Development Manager",
+      "company": "new travel zone",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=86656757151a4fdf",
+      "posted": "2026-12-18T18:58:23.216571+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "59497c6115ec8bbf",
+      "title": "Sales executive",
+      "company": "Aptronix",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4c58737e6a67cc34",
+      "posted": "2026-12-18T18:58:23.216532+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b0168d77fc113ee7",
+      "title": "Sales & Marketing Executive",
+      "company": "Horizon india private limited company",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=13d1cee08e670ac2",
+      "posted": "2026-12-18T18:58:23.216497+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83eda613270c0a1e",
+      "title": "AGM SALES",
+      "company": "Ramani Groups",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=815b8efa2cc22b8d",
+      "posted": "2026-12-18T18:58:23.216461+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f67d349e066a40a7",
+      "title": "We are hiring for real estate sales associate/executive",
+      "company": "Realex Servicon Pvt Ltd",
+      "location": "JH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0d81afe5c933b17c",
+      "posted": "2026-12-18T18:58:23.216425+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3730d023b82d678b",
+      "title": "Sales Executive",
+      "company": "Devesh Web Solutions",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=53109430c2df8d69",
+      "posted": "2026-12-18T18:58:23.216387+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "adc1ce5e5b30afc3",
+      "title": "Sales Executives",
+      "company": "Veda Dairy Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d521ad94dd361304",
+      "posted": "2026-12-18T18:58:23.216351+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1d06b9e842f5721b",
+      "title": "Sales Executive",
+      "company": "Viva Composite Panel Pvt. Ltd",
+      "location": "AS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cf35c51cc59c5875",
+      "posted": "2026-12-18T18:58:23.216314+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a089663be0133140",
+      "title": "Sales Executive",
+      "company": "StudyMore",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=02ccae6b39e58725",
+      "posted": "2026-12-18T18:58:23.216277+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "778945de18fd6bdd",
+      "title": "Area Sales Manager (ASM)",
+      "company": "Ecommex Logistic (OPC) Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=73f8a2163ae4dc9e",
+      "posted": "2026-12-18T18:58:23.216241+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad583d50f6a8a3fe",
+      "title": "Sales executive",
+      "company": "Smart vision enterprises",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=52c09fcac390de02",
+      "posted": "2026-12-18T18:58:23.216203+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a392a68660832b24",
+      "title": "Inside Sales Executive",
+      "company": "26 CARAT TECHNOLOGIES PRIVATE LIMITED",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=da78e128626a8a05",
+      "posted": "2026-12-18T18:58:23.216166+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a00b65a7bb34f9f6",
+      "title": "Sales Executive (Target-Based)",
+      "company": "Sense Sharemarket",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8403e916d248298b",
+      "posted": "2026-12-18T18:58:23.216129+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83e9e342b55d7f78",
+      "title": "International Sales Executive \u2013 UK Education",
+      "company": "Radiant Minds Education",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=af151d9df2fde12b",
+      "posted": "2026-12-18T18:58:23.216090+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "066ad7e5af94dc85",
+      "title": "Marketing Sales : TMT Bars",
+      "company": "QTONET PRIVATE LIMITED",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fded74f285edbb8f",
+      "posted": "2026-12-18T18:58:23.216052+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da2023b893398399",
+      "title": "Channel partner Sales Executive",
+      "company": "Zybra Private Limited",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cf6517eeda566094",
+      "posted": "2026-12-18T18:58:23.216012+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f29ef43b2eed926",
+      "title": "Area Sales Manager",
+      "company": "akira foods international pvt ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=74b05c19909c2082",
+      "posted": "2026-12-18T18:58:23.215970+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dee799131c65cf0c",
+      "title": "Sales Executive",
+      "company": "VINWORLD ENTERPRISES",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4f6f75db46a85c8c",
+      "posted": "2026-12-18T18:58:23.215924+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "522fc59ae304b6a0",
+      "title": "Sales Executive \u2013 Work From Home",
+      "company": "Next AI Digital",
+      "location": "UP, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ce27a49213d8c343",
+      "posted": "2026-12-18T18:58:23.215864+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e32dbf7fd04fffd5",
+      "title": "Account executive and system analyst",
+      "company": "Maxus Technologies Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=05332d770343fd52",
+      "posted": "2026-12-18T18:58:20.934647+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e5504ef0ddb48184",
+      "title": "HR Recruiter - Fresher",
+      "company": "Eggfirst Advertising & Design Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1ead076cfbdd6d2c",
+      "posted": "2026-12-18T18:58:20.934608+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2978648a96f80a64",
+      "title": "Game Tester",
+      "company": "Rendered Ideas Softgame Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8b542b9c28636655",
+      "posted": "2026-12-18T18:58:20.934557+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2a740bae86c6885e",
+      "title": "Travel Executive",
+      "company": "Khanna Holidays Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=41332fdc8c57e5a2",
+      "posted": "2026-12-18T18:58:20.934517+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "603094b7e028e605",
+      "title": "Personal Assistant",
+      "company": "Kryptomach Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e27ebc112c6a493f",
+      "posted": "2026-12-18T18:58:20.934476+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cff95537f76dc518",
+      "title": "Social Media Intern",
+      "company": "Studio Rare",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1f0c9d45b8927ab0",
+      "posted": "2026-12-18T18:58:20.934434+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e16a362a8e45d2a0",
+      "title": "Fresher- Executive Assistant",
+      "company": "BudgetCFS Terminals Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0cdcfe8cf54c2928",
+      "posted": "2026-12-18T18:58:20.934396+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8dac7fa3e49d0d38",
+      "title": "Production Supervisor",
+      "company": "Revantha Services Private Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c8d954f097af3902",
+      "posted": "2026-12-18T18:58:20.934357+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "17a256779ef83e3c",
+      "title": "Business Development Executive (BDE)",
+      "company": "Bee Online Communication Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=56ee09d234ad807b",
+      "posted": "2026-12-18T18:58:20.934317+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6681f31783af35fe",
+      "title": "Telesales Executive",
+      "company": "Mykess",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b8b7ab2fd8ff9276",
+      "posted": "2026-12-18T18:58:20.934275+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f3c7435f53a5b75f",
+      "title": "Data Entry Operator/Computer Operator",
+      "company": "KAFCO",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ce07da5bbc127ba0",
+      "posted": "2026-12-18T18:58:20.934235+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "861ded05ba9382ab",
+      "title": "Management Trainee",
+      "company": "DhanTarang Fintech Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bc4d348127947651",
+      "posted": "2026-12-18T18:58:20.934197+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27736d547688e585",
+      "title": "HR Assistant",
+      "company": "Retail Detailz India Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8ae42ded9c0964f5",
+      "posted": "2026-12-18T18:58:20.934161+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb72cf5a9f5ab2d3",
+      "title": "Receptionist",
+      "company": "Dynamic security and facility service",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1a709fe6fa37b625",
+      "posted": "2026-12-18T18:58:20.934120+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f0220950e1d26f2c",
+      "title": "Data Entry Executive",
+      "company": "Revantha Services Private Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bcfb74b7681643b4",
+      "posted": "2026-12-18T18:58:20.934078+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6bf67d208a1c7ba1",
+      "title": "Operation Executive",
+      "company": "Star Tours and Holidays PVT LTD",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8a3043d2f9dc2caf",
+      "posted": "2026-12-18T18:58:20.934040+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91730843788912c8",
+      "title": "CUSTOMER SERVICE EXECUTIVE \u2013 VOICE PROCESS Freshers",
+      "company": "outpace consulting services",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=841896354e1fd7c4",
+      "posted": "2026-12-18T18:58:20.933996+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8e4b4cc61a198b13",
+      "title": "We\u2019re Hiring Freshers! | Flutter Developer | React Developer | Next.js Developer",
+      "company": "Solution Cone",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d625194a0fa57f46",
+      "posted": "2026-12-18T18:58:20.933952+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "583766d75c02eeab",
+      "title": "Executive Assistant",
+      "company": "ZippyEcom Services Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6d02aa268bd182da",
+      "posted": "2026-12-18T18:58:20.933904+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6875f5b195d29269",
+      "title": "Sales Associate- IDFC Bank",
+      "company": "Medhansh Business Services Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c47a04a4ae39e9d7",
+      "posted": "2026-12-18T18:58:20.933861+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd91465c6efa5271",
+      "title": "Domestic and Export Documentation Associate",
+      "company": "Panama foods",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b4f6d21d508257c0",
+      "posted": "2026-12-18T18:58:20.933820+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ef0ba81b5002f633",
+      "title": "Loan KYC",
+      "company": "Scymes Service Private Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d83db30909e692c8",
+      "posted": "2026-12-18T18:58:20.933774+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e437bb2d1e8ba5f9",
+      "title": "Grade 1 Teacher",
+      "company": "The Green Acres Academy",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f59d2d5fb47d98b1",
+      "posted": "2026-12-18T18:58:20.933728+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b3c83af590a4105d",
+      "title": "Data Entry Operator",
+      "company": "Pratik Products",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fa25ab2fd979842f",
+      "posted": "2026-12-18T18:58:20.933674+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bee050777fc3d162",
+      "title": "Makeup Artist",
+      "company": "Mahi Entertainment",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=75298f17142283e6",
+      "posted": "2026-12-18T18:58:20.933607+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "599f380f51c23336",
+      "title": "General Manager - Supply Chain Business",
+      "company": "BiofuelCircle",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://biofuelcircle.keka.com/careers/jobdetails/2042?source=indeed%20job%20posts",
+      "posted": "2026-12-18T18:58:18.577910+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c80d66550d5156da",
+      "title": "Functional Analyst BI Product",
+      "company": "CRIF",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.crif.com/job/Pune-Functional-Analyst-BI-Product/1467099433/",
+      "posted": "2026-12-18T18:58:18.577801+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "525ba22ce3d57f5e",
+      "title": "Digital Talent, Learning and Development Product Lead",
+      "company": "Castrol",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/quiaou12teu",
+      "posted": "2026-12-18T18:58:18.577775+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8e6dff90bf4b1cf",
+      "title": "Senior Premier Service Manager(PSM)",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612830056",
+      "posted": "2026-12-18T18:58:18.577747+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "404825b0d0054847",
+      "title": "Digital Core HCM Product Lead",
+      "company": "Castrol",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/z30uwa92teu",
+      "posted": "2026-12-18T18:58:18.577720+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "53f67de42a520cd4",
+      "title": "Demand Generation Manager, AI & DA",
+      "company": "Wiley",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/job/Pune-Maharashtra-IND/Demand-Generation-Manager--AI---DA_R2601730",
+      "posted": "2026-12-18T18:58:18.577694+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da63f19f16c930af",
+      "title": "Global Trade Solutions - Sales Manager",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612833936",
+      "posted": "2026-12-18T18:58:18.577668+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "74bac1fde1cedebc",
+      "title": "Branch Manager| Khalapur",
+      "company": "CSB BANK LTD",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/1138103",
+      "posted": "2026-12-18T18:58:18.577640+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "672b34e4b218fcad",
+      "title": "GM - Product Manager",
+      "company": "Vodafone",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.vodafone.com/careers/job/563018698444670?utm_source=indeed&domain=vodafone.com",
+      "posted": "2026-12-18T18:58:18.577611+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1b16df82cfb8a1e5",
+      "title": "Digital Reward and Payroll Product Lead",
+      "company": "Castrol",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/v169ru12teu",
+      "posted": "2026-12-18T18:58:18.577585+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5d70f7599d5b01fc",
+      "title": "Business Analyst",
+      "company": "Expleo Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2944",
+      "posted": "2026-12-18T18:58:18.577557+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa701b3aff783de9",
+      "title": "Sales Manager",
+      "company": "Marriott International",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/sales-manager/job/PDX_MI_D1C914F1-B86B-4967-923B-34F51F9D744B_22328634?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-18T18:58:18.577530+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bea9d3fea844c204",
+      "title": "Director, Product Management - Technical",
+      "company": "Mastercard",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/ZrM-b4cQZhVVoHsWGsXrPLLcpHeNEWltHWI-llrTMqc=",
+      "posted": "2026-12-18T18:58:18.577503+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f5cb2d1fa169a245",
+      "title": "Lead Product Manager",
+      "company": "Mastercard",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/mtSX11ZHMOXLb-Pc3VbqY3oogQ-tmlH9bf0JYThamsk=",
+      "posted": "2026-12-18T18:58:18.577475+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6c79b7e1dc95132a",
+      "title": "Influencer Marketing",
+      "company": "AcquireX",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://acquirex.careers-page.com/jobs/f01cec41-5971-4efb-806c-65b7792a5046?utm_medium=free_job_board&utm_source=indeed",
+      "posted": "2026-12-18T18:58:18.577447+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1a0fb635f925aee3",
+      "title": "FPSL Product Manager",
+      "company": "UBS",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354223&codes=IINDD",
+      "posted": "2026-12-18T18:58:18.577399+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0630d36b3f7ebdc6",
+      "title": "Sales Manager",
+      "company": "VetterTec GmbH",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://vettertec.softgarden.io/job/69485133/Sales-Manager/?jobDbPVId=293926498",
+      "posted": "2026-12-18T18:58:18.577366+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f478af191371f4a6",
+      "title": "Assistant Marketing Manager",
+      "company": "Marriott International",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/assistant-marketing-manager/job/PDX_MI_4BCACE58-0234-4ACF-8527-A7753DA04BB4_22326614?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-18T18:58:18.577332+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "12fe8a8b1120c571",
+      "title": "Product Manager",
+      "company": "Luxoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/product-manager-30997",
+      "posted": "2026-12-18T18:58:18.577287+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6cdeef3c9b3e3c70",
+      "title": "Executive /Sr. Executive - Sales Operation Coordinator",
+      "company": "SKP SECURITIES LTD",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ff27059688f77970",
+      "posted": "2026-12-18T18:58:16.209084+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9e11a735d589ba39",
+      "title": "Indoor Sales Executive",
+      "company": "Secured Services",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c3838d2e439c092e",
+      "posted": "2026-12-18T18:58:16.209049+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "65806cb2419cc7a6",
+      "title": "Sales export executive",
+      "company": "Rajkishor Enterprise",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=103d8757edf24d0c",
+      "posted": "2026-12-18T18:58:16.209016+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04f442b414dc1217",
+      "title": "International Sales Executive",
+      "company": "CHOICE FORCE INFOTECH PVT LTD",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5a2576ebfd6b95e1",
+      "posted": "2026-12-18T18:58:16.208984+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d11eef94c0c20ce8",
+      "title": "Sales Executive",
+      "company": "Gathbandhan Matrimony",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f7e7bd3a6969d941",
+      "posted": "2026-12-18T18:58:16.208949+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3560c5536967131",
+      "title": "International Sales Executive \u2013 US Process (Freshers Welcome)",
+      "company": "PayGeek Soft Solutions Private Limited (Comparison Junction)",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d787e558d8037631",
+      "posted": "2026-12-18T18:58:16.208912+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b089d3cc076590c5",
+      "title": "Sales Executive",
+      "company": "Maruti flex trade LLP",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f7da69fa1a4eeb52",
+      "posted": "2026-12-18T18:58:16.208873+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "909dce5fb63598df",
+      "title": "HR Executive (Talent Acquisition Focus)",
+      "company": "BuyerForesight",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=22878bf663937017",
+      "posted": "2026-12-18T18:58:16.208836+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "72db44d55c384282",
+      "title": "Real Estate Salesperson",
+      "company": "Kolkataproperties",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d831e9ec6fddf785",
+      "posted": "2026-12-18T18:58:16.208800+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "600b6ec02cceb4e1",
+      "title": "Asst.General Manager / General Manager (Sales)",
+      "company": "Somani Realtors Pvt Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ad98ff7573a51ef4",
+      "posted": "2026-12-18T18:58:16.208760+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b24424c160b2f239",
+      "title": "Business Developement Executive",
+      "company": "Seacom Skill School",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ca8b66c594dd7cd6",
+      "posted": "2026-12-18T18:58:16.208720+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2b1b51a9d9122d5a",
+      "title": "Executive Accounts",
+      "company": "Modern Engineers and Fabricators",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=90e0d319b89fb2fa",
+      "posted": "2026-12-18T18:58:16.208681+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ebde2e673f8c6887",
+      "title": "Sales and Marketing Executive - M&S",
+      "company": "ViTWO",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2b80f98255f9c5ee",
+      "posted": "2026-12-18T18:58:16.208644+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4ca60b8c2ce80554",
+      "title": "Retail Fashion Sales",
+      "company": "VIACON MARKETING AND TECHNOLOGIES PRIVATE LIMITED",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=37a74f8e31e144da",
+      "posted": "2026-12-18T18:58:16.208601+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04088d62bcf67a09",
+      "title": "Export Sales Executive",
+      "company": "Rajkishor Enterprise",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=77f14a8f23596c73",
+      "posted": "2026-12-18T18:58:16.208565+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91965cb4c167268b",
+      "title": "HR & Administration Executive",
+      "company": "MEJOR INFO SERVICES",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b8a06da1b2590fda",
+      "posted": "2026-12-18T18:58:16.208515+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "34204a6acdb95126",
+      "title": "Sales Executive",
+      "company": "NAVP Consultancy",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e1854214b2f6a15d",
+      "posted": "2026-12-18T18:58:16.208477+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "749f99f236369cc1",
+      "title": "Call Centre Agent",
+      "company": "Fidloo Pvt. Ltd.",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=abafff4c69bc48dc",
+      "posted": "2026-12-18T18:58:16.208440+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d68a1943b0ea6e4",
+      "title": "Billing Executive",
+      "company": "NextGen Faclilities",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5a7936897714f28f",
+      "posted": "2026-12-18T18:58:16.208402+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7e546c9682314755",
+      "title": "Marketing & Sales Executive",
+      "company": "MONDAL PRINT & ADVERTISEMENTS PVT. LTD.",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c80ce87cc7100a8c",
+      "posted": "2026-12-18T18:58:16.208364+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4ee842c9927eac7a",
+      "title": "Industrial Sales Executive",
+      "company": "FINPLUS ADVISORY SERVICES PRIVATE LIMITED",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2f3ae9208e7a4653",
+      "posted": "2026-12-18T18:58:16.208324+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab0e0f8de2809031",
+      "title": "International Sales Executive- Website Consultant",
+      "company": "FM DIGIPOWER PVT. LTD.",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=25bbd52a957bb342",
+      "posted": "2026-12-18T18:58:16.208283+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1fd96fe22b167ac4",
+      "title": "Medical Sales Representative",
+      "company": "Pharma Traing & Placement",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9b1c6d72eea194b4",
+      "posted": "2026-12-18T18:58:16.208241+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7526b31de8feb4f4",
+      "title": "Sales Executive",
+      "company": "Nextgen Business Support Services (P) Ltd.",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3b974773ce8ac4f8",
+      "posted": "2026-12-18T18:58:16.208192+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ea97819ee75a4d8c",
+      "title": "Sales Executive",
+      "company": "Fliqa India Pvt Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9f3485edb1a6af00",
+      "posted": "2026-12-18T18:58:16.208130+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "abc57cc3b3bf48e8",
+      "title": "Branch Manager",
+      "company": "Varthana",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app79.workline.hr/Candidate/CanPRFApplyBL.aspx?PRFCode=3567&Flag=C",
+      "posted": "2026-12-18T18:58:13.902665+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "820c3d3e85243b3d",
+      "title": "Assistant Product Sales Manager_BRANCH BANKING_0733__1099447",
+      "company": "Kotak Securities Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281355",
+      "posted": "2026-12-18T18:58:13.902544+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "13ca9f04cc18989d",
+      "title": "Senior Technical Lead",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=202008&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T18:58:11.998634+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28354a79baff1ff1",
+      "title": "Technical Lead",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205473&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T18:58:11.998594+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a3ddb6ab7e51441",
+      "title": "Java Full Stack Developer \u2013 Spring Boot & Angular",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/java-full-stack-developer-spring-boot-and-angular/287/104755437920",
+      "posted": "2026-12-18T18:58:11.998425+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1561caa1bddb4145",
+      "title": "Senior Developer",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206360&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T18:58:11.998332+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "ee65d3d3cefc7233",
       "title": "Technical Consultant Int - Cloud-Product Support,OMS,Monitoring tools",
