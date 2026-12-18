@@ -1,7 +1,375 @@
 {
-  "generated_at": "2026-12-18T16:18:13.075090+00:00",
-  "total": 2260,
+  "generated_at": "2026-12-18T16:21:02.477065+00:00",
+  "total": 2276,
   "jobs": [
+    {
+      "id": "5ee2c4a8a44363d0",
+      "title": "ASIC Engineer, Frontend Implementation RDC/CDC",
+      "company": "Meta",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006aC5UAI&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F2279496732593803%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D7016195e-f8a5-11f1-a2bc-c1ad2dcc3695%26rx_job%3Da1KiE0000006aC5UAI%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T160405Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic",
+      "posted": "2026-12-18T16:21:00.970237+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5a3fb7a6f5691008",
+      "title": "Full Stack Developer (Python, AWS & React)",
+      "company": "Sopra Steria",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.soprasteria.com/job/full-stack-developer-python-aws-and-react-in-bengaluru-karnataka-india-jid-10833",
+      "posted": "2026-12-18T16:21:00.970194+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8f260479613b17bd",
+      "title": "Senior Java Full Stack Developer",
+      "company": "Persistent Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-bengaluru-2026120916204961",
+      "posted": "2026-12-18T16:21:00.970168+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91c13db79c6d6c73",
+      "title": "Mid Full Stack Developer with JavaScript -Pune/Vadodara",
+      "company": "Capco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/g2v8nlhy1us",
+      "posted": "2026-12-18T16:21:00.970141+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "44583a458f2db83f",
+      "title": "Node/React Technical Lead/ Web Developer",
+      "company": "Sopra Steria",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167364089-node-react-technical-lead-web-developer",
+      "posted": "2026-12-18T16:21:00.970114+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15e6916f27c5937c",
+      "title": "Sr Product Software Engineer I",
+      "company": "Disney (India) Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://join.disneycareers.com/global/en/job/TWNTWDUS10166393EXTERNALENGLOBAL/Sr-Product-Software-Engineer-I?utm_source=INDEED_FEED&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T16:21:00.970082+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab2dc72b94366c5c",
+      "title": "IT Analyst Applications - ReAct AI Engineer",
+      "company": "Caterpillar",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.caterpillar.com/en/jobs/r0000408996/it-analyst-applications-react-ai-engineer/",
+      "posted": "2026-12-18T16:21:00.970056+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "94243014c939b4b9",
+      "title": "Developer III - Software Engineering",
+      "company": "UST",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=w3IuhQODwT65JcVv4ZpS&lang=en&source=INDEED&ref=INDEED#detail/job/69753",
+      "posted": "2026-12-18T16:21:00.970030+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "edc374be9ae414ef",
+      "title": "Web Developer",
+      "company": "Indegene",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.indegene.com/job/Bangalore-Web-Developer/62418744",
+      "posted": "2026-12-18T16:21:00.969966+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45f7184801eeb4ae",
+      "title": "Senior Python Full-Stack Developer (React)",
+      "company": "EPAM Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltqlukjcrevkm5enea_en?city=Bangalore&state=Karnataka&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T16:21:00.969918+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7843cf1f4cfd0a76",
+      "title": "Principal - 3D Visualization & Frontend Engineering",
+      "company": "Jacobs",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.jacobs.com/en_US/careers/JobDetail/Principal-3D-Visualization-Frontend-Engineering/50045",
+      "posted": "2026-12-18T16:21:00.969855+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "37ae2dc45c8bb708",
+      "title": "4266- Senior Product Manager-Risk and Quality",
+      "company": "Innovaccer",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/B74A688BF2",
+      "posted": "2026-12-18T16:20:58.929626+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "171e3faeaf5a8af0",
+      "title": "Senior Consultant | Frontend Angular Developer | Bengaluru | Engineering | Platform Development & In",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-Frontend-Angular-Developer-Bengaluru-Engineering-Platform-Development-&-In/62424544/",
+      "posted": "2026-12-18T16:20:55.707993+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "674509ef0a45e034",
+      "title": "Senior Front End Developer - Web Platform 1",
+      "company": "Atlas Copco Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.jobs.atlascopcogroup.com/job/Senior-Front-End-Developer-Web-Platform-1/177144-en_US",
+      "posted": "2026-12-18T16:20:55.707921+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c662a1c47b705e3f",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://finstrat-management.breezy.hr/p/976fb07389ba-senior-software-engineer-ui-ux?source=indeed",
+      "posted": "2026-12-18T16:20:55.707849+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ccc36818c9b214b8",
+      "title": "Senior Front-End Developer (Python, Streamlit)",
+      "company": "EPAM Systems",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltgaq0gweogj4kzrlt_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T16:20:55.707598+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "9f8e738e78671109",
       "title": "Relationship Manager - Affluent_AFFLUENT_0411__1082775",
