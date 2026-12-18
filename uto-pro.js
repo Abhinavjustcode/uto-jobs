@@ -952,3 +952,119 @@
     }, 1000);
   };
 })();
+
+// --- UNIFIED COLLAPSIBLE DOCK & LIVE PUSH ALERT WATCHER ---
+(() => {
+  const dock = document.getElementById("uto-dock");
+  if (!dock || document.getElementById("uto-hub-toggle")) return;
+
+  const ALERT_KEY = "uto_seen_alert_urls_v1";
+  const seenUrls = new Set(JSON.parse(localStorage.getItem(ALERT_KEY) || "[]"));
+  let alertsEnabled = localStorage.getItem("uto_alerts_on") === "1";
+
+  // 1. Add Live Alerts toggle button
+  const ab = document.createElement("button");
+  ab.id = "uto-alert-btn";
+  ab.className = "uto-btn";
+  ab.style.background = alertsEnabled ? "#065f46" : "#0f172a";
+  ab.textContent = alertsEnabled ? "🔔 Alerts: ON" : "🔕 Alerts: OFF";
+  dock.appendChild(ab);
+
+  ab.onclick = async () => {
+    if (!("Notification" in window)) {
+      alert("Browser notifications are not supported in this browser.");
+      return;
+    }
+    if (!alertsEnabled) {
+      const perm = await Notification.requestPermission();
+      if (perm !== "granted") {
+        alert("Please allow notifications in your browser settings to receive live job alerts.");
+        return;
+      }
+      alertsEnabled = true;
+      localStorage.setItem("uto_alerts_on", "1");
+      ab.style.background = "#065f46";
+      ab.textContent = "🔔 Alerts: ON";
+      checkNewMatchingJobs(true);
+    } else {
+      alertsEnabled = false;
+      localStorage.setItem("uto_alerts_on", "0");
+      ab.style.background = "#0f172a";
+      ab.textContent = "🔕 Alerts: OFF";
+    }
+  };
+
+  // 2. Make the bottom-right dock collapsible so it stays sleek on mobile & desktop
+  let collapsed = localStorage.getItem("uto_dock_collapsed") === "1";
+  const toggleBtn = document.createElement("button");
+  toggleBtn.id = "uto-hub-toggle";
+  toggleBtn.className = "uto-btn";
+  toggleBtn.style.background = "#2563eb";
+  toggleBtn.style.borderColor = "#3b82f6";
+
+  const applyDockState = () => {
+    Array.from(dock.children).forEach(el => {
+      if (el.id !== "uto-hub-toggle") {
+        el.style.display = collapsed ? "none" : "inline-flex";
+      }
+    });
+    toggleBtn.textContent = collapsed ? "⚡ UTO Career OS" : "✕ Minimize";
+  };
+
+  toggleBtn.onclick = () => {
+    collapsed = !collapsed;
+    localStorage.setItem("uto_dock_collapsed", collapsed ? "1" : "0");
+    applyDockState();
+  };
+
+  dock.appendChild(toggleBtn);
+  applyDockState();
+
+  // 3. Background watcher: checks jobs.json every 3 minutes for fresh resume matches
+  async function checkNewMatchingJobs(isTest = false) {
+    if (!alertsEnabled || Notification.permission !== "granted") return;
+    try {
+      const res = await fetch("./jobs.json", { cache: "no-store" });
+      if (!res.ok) return;
+      const raw = await res.json();
+      const jobs = Array.isArray(raw) ? raw : (raw.jobs || []);
+      const state = JSON.parse(localStorage.getItem("uto_pro_v2") || "{}");
+      const keywords = (state.resume || state.profile?.skills || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9+#.\s]/g, " ")
+        .split(/\s+/)
+        .filter(w => w.length > 2);
+
+      // Seed existing jobs on first run so we don't spam 100 old notifications
+      if (seenUrls.size === 0 && !isTest) {
+        jobs.forEach(j => j.url && seenUrls.add(j.url));
+        localStorage.setItem(ALERT_KEY, JSON.stringify([...seenUrls].slice(-1000)));
+        return;
+      }
+
+      const freshMatches = [];
+      for (const j of jobs) {
+        if (!j.url || seenUrls.has(j.url)) continue;
+        seenUrls.add(j.url);
+        const hay = `${j.title || ""} ${j.company || ""} ${(j.tags || []).join(" ")}`.toLowerCase();
+        const matched = keywords.length === 0 || keywords.some(k => hay.includes(k));
+        if (matched) freshMatches.push(j);
+      }
+      localStorage.setItem(ALERT_KEY, JSON.stringify([...seenUrls].slice(-1000)));
+
+      if (freshMatches.length > 0) {
+        const top = freshMatches[0];
+        const n = new Notification(`⚡ ${freshMatches.length} New Job Match${freshMatches.length > 1 ? "es" : ""} on UTO Jobs`, {
+          body: `${top.title} @ ${top.company} (${top.location || "Remote / India"})`
+        });
+        n.onclick = () => window.open(top.url, "_blank");
+      } else if (isTest) {
+        new Notification("⚡ UTO Live Alerts Active", {
+          body: "You'll be notified automatically whenever new direct-ATS roles match your resume/skills."
+        });
+      }
+    } catch (_) {}
+  }
+
+  setInterval(() => checkNewMatchingJobs(false), 180000);
+})();
