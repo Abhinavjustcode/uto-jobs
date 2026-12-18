@@ -1,7 +1,697 @@
 {
-  "generated_at": "2026-12-18T16:02:06.291635+00:00",
-  "total": 2186,
+  "generated_at": "2026-12-18T16:04:53.661603+00:00",
+  "total": 2216,
   "jobs": [
+    {
+      "id": "60584109ae67729b",
+      "title": "Services \u2013 Full Time Analyst, India, 2027",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/mumbai/services-full-time-analyst-india-2027/287/104674273664",
+      "posted": "2026-12-18T16:04:52.155087+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "08aa7eaa8ad98010",
+      "title": "Analyst - Operations ROI",
+      "company": "MRO Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiting.ultipro.com/MRO1000MROC/JobBoard/84de441e-f248-432e-9857-ba2a003c4f55/OpportunityDetail?opportunityId=38491ea0-7087-4a1e-9fba-fc29b60d4a22&postingId=3bd85ce6-2637-4c87-83c7-e6944c3db9b9",
+      "posted": "2026-12-18T16:04:52.154903+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a9dd31db80f5e466",
+      "title": "Advisory Consultant - Google Cloud and AI Platform Engineer",
+      "company": "Optum",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2396636&lang=en",
+      "posted": "2026-12-18T16:04:49.974980+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dba62cab3aa5db07",
+      "title": "AL/ML Engineer-LMTS",
+      "company": "Siemens",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.siemens.com/externaljobs/JobDetail/532146?source=Indeed",
+      "posted": "2026-12-18T16:04:49.974928+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ed80958e41a3160c",
+      "title": "Senior Software Engineer (Questa AIML)",
+      "company": "Siemens",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.siemens.com/externaljobs/JobDetail/533129?source=Indeed",
+      "posted": "2026-12-18T16:04:49.974815+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2a366b338dad4fbb",
+      "title": "Senior Axiom Developer",
+      "company": "Luxoft",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/senior-axiom-developer-30843",
+      "posted": "2026-12-18T16:04:49.974787+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad4eb9a7556e0336",
+      "title": "Sr. Data Engineer 4B",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Sr-Data-Engineer-4B_JR10039703-1",
+      "posted": "2026-12-18T16:04:49.974714+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dd06b319adbd974f",
+      "title": "Architect - DevOps 4D",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Architect---DevOps-4D_JR10014396",
+      "posted": "2026-12-18T16:04:49.974684+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fafd55dd174917c4",
+      "title": "Principal Engineer, VP",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18584446-principal-engineer-vp",
+      "posted": "2026-12-18T16:04:49.974634+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "504106e93e06742f",
+      "title": "Analyst",
+      "company": "EXL Service",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/22744",
+      "posted": "2026-12-18T16:04:49.974327+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "10f156fa5541dc6a",
+      "title": "Senior Consultant - Tech Consulting - FS - CNS - TC - Java Developer - Mumbai",
+      "company": "EY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Mumbai-Senior-Consultant-Tech-Consulting-FS-CNS-TC-Java-Developer-Mumbai-MH-400028/1466134933/",
+      "posted": "2026-12-18T16:04:47.867592+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "25122536e5295d7b",
+      "title": "Principal Software Engineer",
+      "company": "Morningstar",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Principal-Software-Engineer_REQ-059553",
+      "posted": "2026-12-18T16:04:47.867549+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0def9939c7b8e721",
+      "title": "Solution Consultant - SAP ABAP (SAP ECC and SAP S/4HANA)",
+      "company": "HEMPEL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hempel.wd3.myworkdayjobs.com/en-US/hempelcareers/job/Mumbai-India/Solution-Consultant---SAP-ABAP--SAP-ECC-and-SAP-S-4HANA-_JR9780-1",
+      "posted": "2026-12-18T16:04:47.867495+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e05a8d104dbfa71d",
+      "title": "Specialist - Software Development",
+      "company": "Accelya Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://accelya.wd103.myworkdayjobs.com/en-US/Careers/job/India-Mumbai/Specialist---Software-Development_JR102347",
+      "posted": "2026-12-18T16:04:47.867408+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d5f93f15fee3486",
+      "title": "Consultant | SAP ABAP | Mumbai | SAP | DSA SAP Accounts",
+      "company": "Deloitte",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-SAP-ABAP-Mumbai-SAP-DSA-SAP-Accounts/62439144/",
+      "posted": "2026-12-18T16:04:47.866926+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "418f2b229fad09fe",
+      "title": "Software Specialist ( Java Developer)",
+      "company": "PTC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Pune-India/Software-Specialist---Java-Developer-_JR113175",
+      "posted": "2026-12-18T16:04:45.832318+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a7b5302aa1a4e0d",
+      "title": "Senior Java Software Engineer",
+      "company": "EPAM Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt9dc38tcup0y8xh47_en?city=Pune&state=Maharashtra&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T16:04:45.832094+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "228c76516070247d",
+      "title": "Java Springboot Senior Developer",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/java-springboot-senior-developer/287/104716272240",
+      "posted": "2026-12-18T16:04:45.832065+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd7266aef5bacf32",
+      "title": "Software Development Engineer in Test (SDET)",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/software-development-engineer-in-test-sdet/13015/104715845152",
+      "posted": "2026-12-18T16:04:45.832017+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bafed5ab285535fd",
+      "title": "ORMB, SQL, Java / Consultant Specialist",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612829194",
+      "posted": "2026-12-18T16:04:45.831969+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45e029ceb3732b07",
+      "title": "Senior Java Developer",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/senior-java-developer/287/104759104416",
+      "posted": "2026-12-18T16:04:45.831863+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5179926f7790c6f6",
+      "title": "Full Stack Java and React Software Engineer - Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/full-stack-java-and-react-software-engineer-vice-president/287/104755423904",
+      "posted": "2026-12-18T16:04:45.831831+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f85fca0e67ec2ac9",
+      "title": "Java development Lead",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/java-development-lead/287/104765092576",
+      "posted": "2026-12-18T16:04:45.831767+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b3eb278c2e4ec4b8",
+      "title": "CSC Chat Operations Manager",
+      "company": "U.S. Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260036855EXTERNALENGLOBAL/CSC-Chat-Operations-Manager?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T16:04:43.651353+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3cc5f7a02e8d2b2d",
+      "title": "Process Associate",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=204851&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T16:04:43.651280+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d113dc59514e5839",
+      "title": "Officer Trade Operations",
+      "company": "Standard Chartered Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Officer-Trade-Operations/67166-en_GB",
+      "posted": "2026-12-18T16:04:43.651254+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "72c73bdbd7401d43",
+      "title": "Shift Manager",
+      "company": "Ball Corporation",
+      "location": "AP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career4.successfactors.com/career?company=ballcorpor&career_ns=job_listing&career_job_req_id=52176&lang=en_GB&jobPipeline=Indeed",
+      "posted": "2026-12-18T16:04:43.651196+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7474310cafc0a0d5",
+      "title": "KYC Operations Analyst 1",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/kyc-operations-analyst-1/287/104722409904",
+      "posted": "2026-12-18T16:04:43.651166+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a65d2bbfc3694079",
+      "title": "Operations Manager",
+      "company": "U.S. Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260034778EXTERNALENGLOBAL/Operations-Manager?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T16:04:43.651064+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "31ae7a9f37fd5235",
+      "title": "Admin - Travel & Operations",
+      "company": "Axiom Solutions International, Inc.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://flextronics.wd1.myworkdayjobs.com/en-US/AXIOM_Careers/job/India-Chennai/Admin---Travel---Operations_WD237086",
+      "posted": "2026-12-18T16:04:43.651027+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "3ecc2ff4fda9e8d0",
       "title": "sales executive",
