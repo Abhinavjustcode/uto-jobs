@@ -1,7 +1,1364 @@
 {
-  "generated_at": "2026-12-18T13:59:04.244326+00:00",
-  "total": 1595,
+  "generated_at": "2026-12-18T14:00:25.660323+00:00",
+  "total": 1654,
   "jobs": [
+    {
+      "id": "b860fa6e6ae84fb5",
+      "title": "Sales & Marketing Executive - North America (India Night Shift)",
+      "company": "MNG INTERNATIONAL INC.",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=234406cfdc0ce0fd",
+      "posted": "2026-12-18T14:00:23.655641+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "24c64beb5cf34c05",
+      "title": "Tele Caller Executive",
+      "company": "Teleconnect Global Services",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=22de2922049f302a",
+      "posted": "2026-12-18T14:00:23.655606+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fbe009bfa1c015fd",
+      "title": "Work from home part time",
+      "company": "Lomnith Capital",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b78c58491db02fde",
+      "posted": "2026-12-18T14:00:23.655575+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b1f5aa3d01c20396",
+      "title": "Freelance Voice-Over & Dubbing Artists - Multiple Languages",
+      "company": "TransCurators",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=18206577dbcbd6d5",
+      "posted": "2026-12-18T14:00:23.655541+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "98463662a1674332",
+      "title": "Travel executive Remort (WFH)",
+      "company": "True Leisures",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8f9c141b749fdbfb",
+      "posted": "2026-12-18T14:00:23.655506+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bcb4afcb949c9035",
+      "title": "WordPress Developer (WORK FROM HOME)",
+      "company": "HIGH FLY TRIP",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b0deb04c2875d0fb",
+      "posted": "2026-12-18T14:00:23.655470+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d51a4c94f1b38ca3",
+      "title": "Telecalling Executive (fresher)",
+      "company": "India development",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c077674feb7662e8",
+      "posted": "2026-12-18T14:00:23.655436+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0634d7f4755ac5f3",
+      "title": "Virtual Assistant",
+      "company": "Global HealthOne Pvt. Ltd.",
+      "location": "MP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=00ece3c0957dd30f",
+      "posted": "2026-12-18T14:00:23.655400+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bbb8c7954a73998d",
+      "title": "Oficial assistant manager",
+      "company": "BISWAJIT ENTERPRISES",
+      "location": "AS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1f7b16319fd1143a",
+      "posted": "2026-12-18T14:00:23.655367+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1194b50f97af7a1f",
+      "title": "Video Editor",
+      "company": "Manual2ai Private Limited",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=05f4136d16a0c047",
+      "posted": "2026-12-18T14:00:23.655298+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "22d6b0c47035697d",
+      "title": "Social Media Marketing Intern",
+      "company": "Vybout",
+      "location": "RJ, India",
+      "country": "India",
+      "remote": true,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bca8196b31e9af02",
+      "posted": "2026-12-18T14:00:23.655265+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3bd1dacaa7ee186f",
+      "title": "Packaging Executive (Working Remotely from India)",
+      "company": "Madhoor Stores",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=835a63b5f48209e7",
+      "posted": "2026-12-18T14:00:23.655234+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "07be74bd536800f7",
+      "title": "Tele Caller Executive",
+      "company": "NeoBeam",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3ae2d182d41fd533",
+      "posted": "2026-12-18T14:00:23.655199+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6c05f897a4335811",
+      "title": "Student Counsellor, Online Education (Remote) | Admit Gate",
+      "company": "Admit Gate",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=41a908c3d06d168f",
+      "posted": "2026-12-18T14:00:23.655166+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "096d7d5cf3bddbf9",
+      "title": "copy editor",
+      "company": "Newgen KnowledgeWorks Pvt Ltd",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fcbc9d5df0ecf5be",
+      "posted": "2026-12-18T14:00:23.655131+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "37cb1ea9de6e70fc",
+      "title": "Work from home part time",
+      "company": "Enterpreneur team building motivation",
+      "location": "PB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=52282e2f8884a785",
+      "posted": "2026-12-18T14:00:23.655097+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f1d902b204d95624",
+      "title": "Career associate",
+      "company": "Pragya",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=520b72fcfdd2636b",
+      "posted": "2026-12-18T14:00:23.655062+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "75f229b866035e58",
+      "title": "Calling Executive",
+      "company": "Bright Star Enterprises",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=65271056c98e0e19",
+      "posted": "2026-12-18T14:00:23.655030+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5273951e40be43e7",
+      "title": "CSE (Customer Support Executive)",
+      "company": "Startek",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8414f5cd0c85076d",
+      "posted": "2026-12-18T14:00:23.654993+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d1179e14fdb6fc27",
+      "title": "Sales Executive \u2013 Work From Home",
+      "company": "Digital Beans",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2ca427788b32ec68",
+      "posted": "2026-12-18T14:00:23.654954+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab2208601933af24",
+      "title": "Customer Support Executive (CSE)",
+      "company": "Inspire Global Ventures Pvt Ltd.",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bb5adda3b2eaa65a",
+      "posted": "2026-12-18T14:00:23.654916+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c00e5c13a130274f",
+      "title": "Customer Support Associate",
+      "company": "ixigo",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d9cedffbf115f3b2",
+      "posted": "2026-12-18T14:00:23.654877+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c5edff2ebff66109",
+      "title": "Customer Support Associate",
+      "company": "Shipwares Logistics Private Limited",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b1a7ad00ecc455c8",
+      "posted": "2026-12-18T14:00:23.654845+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6b3834f762dc4224",
+      "title": "Digital Marketing Assistant",
+      "company": "X Social Media",
+      "location": "RJ, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=71842bc91928522e",
+      "posted": "2026-12-18T14:00:23.654812+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ed74b06ec5362e99",
+      "title": "Remote Front Desk Associate (Night Shift), Long-Term Role",
+      "company": "Smith Creek Resort",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=63c844029454d976",
+      "posted": "2026-12-18T14:00:23.654775+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b35909d61210cdd5",
+      "title": "Tele Caller Executive",
+      "company": "Scriptlet Solutions",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f53009f236f2e29d",
+      "posted": "2026-12-18T14:00:23.654738+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8c70806864dca822",
+      "title": "Malayalam Emotional Support Listener (Part-time, WFH job)",
+      "company": "Myhavenclub",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5d1ed1e1ba320b32",
+      "posted": "2026-12-18T14:00:23.654692+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0dc95b8c4f4d413f",
+      "title": "Online Tutor",
+      "company": "EDUWAVE",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0038def6ae9e6587",
+      "posted": "2026-12-18T14:00:23.654645+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fef3e75316046838",
+      "title": "Lead Generation Executive",
+      "company": "Fulcrum Resources pvt ltd",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=91a0480a69e7af45",
+      "posted": "2026-12-18T14:00:23.654585+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e5f0044fe8940e48",
+      "title": "Marketing & Sales Executive",
+      "company": "Made in India Trade",
+      "location": "BR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d83abecdea20c5dd",
+      "posted": "2026-12-18T14:00:11.320141+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee20bd925d2299f5",
+      "title": "Next AI Digital",
+      "company": "Next AI Digital",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ef9a9cd4a7383f8e",
+      "posted": "2026-12-18T14:00:11.320117+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba891e9772f40198",
+      "title": "Sales and Marketing Intern",
+      "company": "kreative idea",
+      "location": "AP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3e51b20e1fdaed21",
+      "posted": "2026-12-18T14:00:11.320077+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b0c0cdb4c0397277",
+      "title": "E-Commerce Intern",
+      "company": "Dripkode",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=88915230675b0ed3",
+      "posted": "2026-12-18T14:00:11.320055+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8f4b2348bc395dbc",
+      "title": "International Sales Consultant",
+      "company": "LUMOVIA PRIVATE LIMITED",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8c459513b0232b4e",
+      "posted": "2026-12-18T14:00:11.320031+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f1c3c73c0bfa9179",
+      "title": "Cosmetic",
+      "company": "Chemical X LLP",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4cd4eaf81a9b5ccc",
+      "posted": "2026-12-18T14:00:11.319845+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a5338509c58ded11",
+      "title": "SEO Internship",
+      "company": "Cerfy Technologies",
+      "location": "UL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b9a69f340016e8cf",
+      "posted": "2026-12-18T14:00:11.319803+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fc3f5ad8b2d0a0a2",
+      "title": "Business Development Executive (BDE)",
+      "company": "TOPPER SHIKSHA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=94939619515b5f24",
+      "posted": "2026-12-18T14:00:11.319727+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "916f9d99b3db34cf",
+      "title": "Content Writer & Strategist Intern",
+      "company": "Repair it",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ae399a31cc7ea87a",
+      "posted": "2026-12-18T14:00:11.319663+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0fcfb239b53d5a6d",
+      "title": "IT Sales Intern",
+      "company": "DOAGuru Info Systems",
+      "location": "MP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b55757361d4f8261",
+      "posted": "2026-12-18T14:00:11.319619+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5567ae2e48e0da61",
+      "title": "Full Stack Developer Intern / Fresher",
+      "company": "Teemers Global",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e7c3ea2d7a66aae8",
+      "posted": "2026-12-18T14:00:11.319515+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c7a7e59b52105fe",
+      "title": "(C1 English) Cloud Support Engineer (remotely)",
+      "company": "SupportYourApp",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://apply.workable.com/j/657FB7BA28",
+      "posted": "2026-12-18T13:59:55.017387+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a5501856c9c371a8",
+      "title": "Agentic Software Engineer II",
+      "company": "Bio-Rad Laboratories, Inc.",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://careers.bio-rad.com/jobs/agentic-software-engineer-ii-gurgaon-india",
+      "posted": "2026-12-18T13:59:45.268194+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3a7772f9dc35a455",
+      "title": "Software Engineer \u2013 Backend",
+      "company": "Fleetx",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://www.fleetx.ai/careers#currentOpenings",
+      "posted": "2026-12-18T13:59:45.268034+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "22ca26b0669d5a0d",
+      "title": "Full Stack Developer",
+      "company": "Scrubsy",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://scrubsy.zohorecruit.in/jobs/Careers/222825000000890852/Full-Stack-Developer?source=Indeed",
+      "posted": "2026-12-18T13:59:45.267876+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fa84d64f0c3e70ff",
+      "title": "Developer III - Software Engineering - .net",
+      "company": "UST",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=d5qCvaYejAKjPbUoEJFS&lang=en&source=INDEED&ref=INDEED#detail/job/69540",
+      "posted": "2026-12-18T13:59:32.182295+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e058881455e55c40",
+      "title": "Staff Engineer Software",
+      "company": "Palo Alto Networks",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Staff-Engineer-Software_JR-025680",
+      "posted": "2026-12-18T13:59:32.182068+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd7acc74b6ea80b7",
+      "title": "Java Full Stack Developer",
+      "company": "CRISIL",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/java-full-stack-developer-hyderabad-telangana-india-2026101413364518",
+      "posted": "2026-12-18T13:59:32.181862+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5348794dadb4cef5",
+      "title": "Head of Digital M&S Software Engineering",
+      "company": "Sanofi",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://jobs.sanofi.com/job/-/-/2649/40421364032",
+      "posted": "2026-12-18T13:59:32.180990+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "581427cc68fc3b5a",
+      "title": "Front-End Engineer II, Transportation Financial System",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632953/frontend-engineer-ii-transportation-financial-system?cmpid=DA_INAD200785B",
+      "posted": "2026-12-18T13:59:32.180624+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e0581b020253cd38",
+      "title": "Software Engineer II",
+      "company": "Honeywell",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/162991",
+      "posted": "2026-12-18T13:59:15.204289+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cf862a8b1e201743",
+      "title": "Software Engineer, PhD, Early Career, 2027",
+      "company": "Google",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://careers.google.com/jobs/results/123199446065259206-software-engineer/",
+      "posted": "2026-12-18T13:59:15.204241+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f38817aae4800838",
+      "title": "Software Engineer",
+      "company": "Texas Instruments",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020869",
+      "posted": "2026-12-18T13:59:15.204095+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a4215d38887ac651",
+      "title": "Software Development Engineer, Prime Video - Linear Experience",
+      "company": "Amazon.com",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10618709/software-development-engineer-prime-video--linear-experience?cmpid=DA_INAD200785B",
+      "posted": "2026-12-18T13:59:15.203981+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c1945b7eae8d393d",
+      "title": "Software Engineer",
+      "company": "Persistent Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-bengaluru-2026120810075647",
+      "posted": "2026-12-18T13:59:15.203876+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b3724b57d8acc2f6",
+      "title": "GBM - Public Dept-Bengaluru-Analyst-Software Engineering",
+      "company": "Goldman Sachs",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://higher.gs.com/roles/191100",
+      "posted": "2026-12-18T13:59:15.203761+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "31f05f4fd1cfcef4",
+      "title": "Software Engineer II - Full Stack",
+      "company": "NIKE",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://careers.nike.com/software-engineer-ii-full-stack/job/R-99031",
+      "posted": "2026-12-18T13:59:15.203605+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d21aac99911c327",
+      "title": "Software Engineer",
+      "company": "Cognizant",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000392815/software-engineer/",
+      "posted": "2026-12-18T13:59:15.203514+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "de1327e9f26b0eaa",
+      "title": "WoW - Software Engineer",
+      "company": "NatWest Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18502854-wow-software-engineer",
+      "posted": "2026-12-18T13:59:15.203455+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "511146de389695fd",
+      "title": "Software Engineer",
+      "company": "MAERSK",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed",
+      "sources": [
+        "Indeed"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/India-Bengaluru-560064/Software-Engineer_R204588-1",
+      "posted": "2026-12-18T13:59:15.203377+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "409c1fa167038e27",
       "title": "TOOLS ENGINEER L3(CONTRACT)",

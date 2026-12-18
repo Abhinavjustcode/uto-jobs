@@ -1,4 +1,4 @@
-import json, hashlib
+import json, time, hashlib
 from datetime import datetime, timezone
 from pathlib import Path
 from jobspy import scrape_jobs
@@ -7,7 +7,7 @@ SEARCHES = [
     ("software engineer", "Bengaluru"),
     ("developer", "Hyderabad"),
     ("software developer", "Noida"),
-    ("jobs", "Lucknow"),
+    ("executive developer analyst", "Lucknow"),
     ("software engineer", "Gurugram"),
     ("developer", "Delhi"),
     ("software engineer", "Mumbai"),
@@ -15,7 +15,7 @@ SEARCHES = [
     ("software engineer", "Chennai"),
     ("fresher intern", "India"),
     ("data analyst", "India"),
-    ("remote software engineer", "India")
+    ("remote", "India")
 ]
 
 def map_level(title):
@@ -50,13 +50,13 @@ by_id = {j["id"]: j for j in existing.get("jobs", []) if "news.google" not in (j
 
 added = 0
 for term, loc in SEARCHES:
-    print(f"Scraping Naukri + Indeed India for '{term}' in {loc}...")
+    print(f"Fetching Indeed + Naukri India: '{term}' in {loc}...")
     try:
         df = scrape_jobs(
-            site_name=["naukri", "indeed"],
+            site_name=["indeed", "naukri"],
             search_term=term,
             location=loc,
-            results_wanted=35,
+            results_wanted=30,
             hours_old=168,
             country_indeed="India",
             verbose=0
@@ -66,7 +66,7 @@ for term, loc in SEARCHES:
             comp = str(row.get("company") or "").strip()
             url = str(row.get("job_url_direct") or row.get("job_url") or "").strip()
             raw_loc = str(row.get("location") or f"{loc}, India").strip()
-            site = str(row.get("site") or "Naukri/Indeed").capitalize()
+            site = str(row.get("site") or "Indeed").capitalize()
             if not title or title == "nan" or not url or url == "nan":
                 continue
             if not comp or comp == "nan":
@@ -95,7 +95,8 @@ for term, loc in SEARCHES:
                 }
                 added += 1
     except Exception as e:
-        print(f"Note [{loc}]: {e}")
+        print(f"Skipped [{loc}]: {e}")
+    time.sleep(2)
 
 merged = sorted(by_id.values(), key=lambda x: x.get("posted", ""), reverse=True)
 jobs_file.write_text(json.dumps({
@@ -103,4 +104,4 @@ jobs_file.write_text(json.dumps({
     "total": len(merged),
     "jobs": merged
 }, indent=2), encoding="utf-8")
-print(f"\n✅ JOBSPY INDIA COMPLETE: +{added} real Indian jobs added | Total live jobs: {len(merged)}")
+print(f"\n✅ ZERO-PROXY INDIA SYNC DONE: +{added} real Indian jobs added | Total live jobs: {len(merged)}")
