@@ -1,7 +1,973 @@
 {
-  "generated_at": "2026-12-18T21:36:24.369132+00:00",
-  "total": 1938,
+  "generated_at": "2026-12-18T22:40:38.623663+00:00",
+  "total": 1980,
   "jobs": [
+    {
+      "id": "b9162ce8db910b60",
+      "title": "AI Developer II",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206261&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T22:25:30.951974+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d2fd7d4bb201d57d",
+      "title": "Junior Software Developer - 0 to 2 Years",
+      "company": "Smarther solutions",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.smarther.co/career/",
+      "posted": "2026-12-18T22:25:30.951932+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2a0f08a874b35b48",
+      "title": "Cloud Engineer",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000352906/cloud-engineer/",
+      "posted": "2026-12-18T22:25:30.951906+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ce9ac4e035c5839c",
+      "title": "Software Engineer II",
+      "company": "PDI Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7?lever-source=Indeed",
+      "posted": "2026-12-18T22:25:30.951864+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f476e1241a47c68c",
+      "title": "Software Engineer, Fullstack",
+      "company": "PayPal",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paypal.eightfold.ai/careers/job/274923957912",
+      "posted": "2026-12-18T22:25:30.951836+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ecb7d61854b6a4d2",
+      "title": "Developer",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401903/developer/",
+      "posted": "2026-12-18T22:25:30.951652+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "65aabda5a3e93977",
+      "title": "Reporting Developer",
+      "company": "Barclays",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/chennai/reporting-developer/13015/104770370272",
+      "posted": "2026-12-18T22:25:30.951607+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "61d626c7f03ec636",
+      "title": "TAC Network Engineer - Software",
+      "company": "Hewlett Packard Enterprise | HPE",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.hpe.com/us/en/job/HPE1US1213894EXTERNALENUS/TAC-Network-Engineer-Software?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T22:25:30.951576+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b1de9250ea6eaffd",
+      "title": "C# Developer",
+      "company": "Applied Materials",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.appliedmaterials.com/careers/job/790320110362",
+      "posted": "2026-12-18T22:25:30.951501+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4caf749e401ade89",
+      "title": "AEM Senior Technical Specialist - JavaScript, HTML/CSS",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206739&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T22:25:28.489595+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f87ec5b9e104c12f",
+      "title": "SOFTWARE DEVELOPER (FRONTEND)",
+      "company": "NextBits",
+      "location": "GJ, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.nextbitsgroup.com/careers/#",
+      "posted": "2026-12-18T22:25:28.489565+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "674509ef0a45e034",
+      "title": "Senior Front End Developer - Web Platform 1",
+      "company": "Atlas Copco Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.jobs.atlascopcogroup.com/job/Senior-Front-End-Developer-Web-Platform-1/177144-en_US",
+      "posted": "2026-12-18T22:25:28.489476+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c662a1c47b705e3f",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://finstrat-management.breezy.hr/p/976fb07389ba-senior-software-engineer-ui-ux?source=indeed",
+      "posted": "2026-12-18T22:25:28.489388+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d7f5ca0e26b044a",
+      "title": "Software Engineer III",
+      "company": "Insight",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://insight.eightfold.ai/careers/job/171844512371?domain=insight.com",
+      "posted": "2026-12-18T22:25:28.489357+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa22a978e36e97d7",
+      "title": "Senior Frontend Developer",
+      "company": "Newpage Digital Healthcare solutions",
+      "location": "OR, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://newpage.io/careers/L3ZDVGVoTWFOenFBOCtwcGZPYVZCQT09",
+      "posted": "2026-12-18T22:25:28.489285+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ccc36818c9b214b8",
+      "title": "Senior Front-End Developer (Python, Streamlit)",
+      "company": "EPAM Systems",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltgaq0gweogj4kzrlt_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T22:25:28.489152+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "baba8e6cd9910ddc",
+      "title": "Frontend software Engineer-React/Next.js (immediate Joiner)",
+      "company": "Tantransh Solutions",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.tantranshsolutions.com/careerIndex#",
+      "posted": "2026-12-18T22:25:28.489086+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fe09eaf74bd102c7",
+      "title": "Hospitality AGM - Sales",
+      "company": "Reputed Hotels PAN India",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4ea848871ff0d229",
+      "posted": "2026-12-18T22:25:26.387452+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b5a523f331c45d4e",
+      "title": "Software Engineer",
+      "company": "Qualys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0005382",
+      "posted": "2026-12-18T22:25:23.731764+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9132fe23f12b4703",
+      "title": "React.js Developer_RA",
+      "company": "nCircle Tech Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ncircletech.zohorecruit.com/jobs/Careers/675923000035456315/React-js-Developer_RA?source=CareerSite",
+      "posted": "2026-12-18T22:25:23.731713+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a4a5aa035515120",
+      "title": "Software Engineer, CX",
+      "company": "NiCE",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/sg18coq2teu",
+      "posted": "2026-12-18T22:25:23.731681+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f52c10c542f20ea7",
+      "title": "Software Engineer - AI",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104715844528",
+      "posted": "2026-12-18T22:25:23.731589+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e077d7bcc1c26b47",
+      "title": "Associate Software Engineer",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0078567-1",
+      "posted": "2026-12-18T22:25:23.731537+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "682e9625896f78b4",
+      "title": "AI Engineer",
+      "company": "Cummins",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cummins.jobs/EA3D4C6274024936B3263EA802E6B7E9/job/",
+      "posted": "2026-12-18T22:25:23.731459+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "70bf9f97b14b055c",
+      "title": "Senior Business Analyst, Sales and Use Tax",
+      "company": "Ryan, LLC",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ryan.wd1.myworkdayjobs.com/Experienced-Professionals/job/Hyderabad-Block-A/Senior-Business-Analyst--Sales-and-Use-Tax_R0016626-2",
+      "posted": "2026-12-18T22:25:21.157996+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a6ffeacda779b04b",
+      "title": "Quality Assurance Analyst, Application Engineering",
+      "company": "Ryan, LLC",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ryan.wd1.myworkdayjobs.com/Experienced-Professionals/job/Hyderabad-Block-A/Quality-Assurance-Analyst--Application-Engineering_R0021282-1",
+      "posted": "2026-12-18T22:25:21.157967+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f3279e3011a2ec21",
+      "title": "Project Controls Analyst - India",
+      "company": "Pinnacle",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pinnacle.wd1.myworkdayjobs.com/Pinnacle/job/Hyderabad-IND-Office/Project-Controls-Analyst---India_R1982",
+      "posted": "2026-12-18T22:25:21.157938+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb263fbbe7adc235",
+      "title": "Analyst, Risk, Reporting & Analysis",
+      "company": "Brookfield Asset Management",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Analyst--Risk--Reporting---Analysis_2026-577-1",
+      "posted": "2026-12-18T22:25:21.157908+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04b86fd7eab0e204",
+      "title": "Engineering Operations Analyst, Intermediate, Data & Systems",
+      "company": "Qualcomm",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app.eightfold.ai/careers/job/446722692679?domain=qualcomm.com",
+      "posted": "2026-12-18T22:25:21.157859+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0ffae92f88752a50",
+      "title": "BA-Business Transformation",
+      "company": "Cognizant",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000399628/ba-business-transformation/",
+      "posted": "2026-12-18T22:25:21.157827+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "82f7ca0e80fa3f17",
+      "title": "Principal Lead Business Integration Analyst - (SAP IBP)",
+      "company": "Collins Aerospace",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01894591&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01894591%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3D2f164240-f980-11f1-be6f-9322dccbe3b4%26rx_job%3D01894591%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T220405Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-18T22:25:21.157795+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e911f25f8a607f55",
+      "title": "Principal Lead Business Integration Analyst - (SAP Ariba)",
+      "company": "Collins Aerospace",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01894641&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01894641%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3D2eb46125-f980-11f1-8ff9-9322dccbe3b4%26rx_job%3D01894641%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T220405Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-18T22:25:21.157765+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27b67b3673afd3e6",
+      "title": "Quality Analyst",
+      "company": "Construction Specialties",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://efhn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/requisitions/preview/101618",
+      "posted": "2026-12-18T22:25:21.157733+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f8f8549eb7323342",
+      "title": "T&T | EAID | QE | Consultant | Payment - Business Analyst | Hyderabad | Engineering",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-T&T-EAID-QE-Consultant-Payment-Business-Analyst-Hyderabad-Engineering/62456544/",
+      "posted": "2026-12-18T22:25:21.157702+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8e4463426467b61f",
+      "title": "Business Analyst 4A",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Business-Analyst-4A_JR10017604",
+      "posted": "2026-12-18T22:25:21.157647+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c969868a3c45f9ee",
+      "title": "Data Analyst I - Operations",
+      "company": "Signant Health",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.dayforcehcm.com/en-US/signanthealth/CANDIDATEPORTAL/jobs/13179",
+      "posted": "2026-12-18T22:25:21.157613+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8d41e19fba54036c",
+      "title": "Analyst - Business Analytics",
+      "company": "Sanofi",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.sanofi.com/job/-/-/2649/47784541440",
+      "posted": "2026-12-18T22:25:21.157574+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "207833ecbe58d538",
+      "title": "Business Analyst",
+      "company": "Persistent Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/business-analyst-india-hyderabad-202612081901332",
+      "posted": "2026-12-18T22:25:21.157522+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1decac5c8c62e34",
+      "title": "Sr. Developer - Application Development Microsoft N 4B",
+      "company": "Genpact",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Sr-Developer---Application-Development-Microsoft-N-4B_JR10028243",
+      "posted": "2026-12-18T22:25:19.178830+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "754967da4f3af07f",
+      "title": "Manager | ABAP | Kolkata | SAP | DSA Metals, Mining and Industrial",
+      "company": "Deloitte",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Kolkata-Manager-ABAP-Kolkata-SAP-DSA-Metals%2C-Mining-and-Industrial/62466644/",
+      "posted": "2026-12-18T22:25:19.178759+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d4874cb77f5c4c2",
+      "title": "React.js Technical Specialist - JavaScript, Node.js",
+      "company": "HCLTech",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206402&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T22:25:19.178706+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "414b5f84c636fc70",
+      "title": "Spring Boot Technical Specialist - JavaScript",
+      "company": "HCLTech",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207746&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T22:25:19.178588+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e3bdfbd2d7358bd2",
       "title": "Senior Test Automation Engineer",
