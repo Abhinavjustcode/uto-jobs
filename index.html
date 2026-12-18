@@ -96,7 +96,7 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
 
   <div class="filters" id="levels"></div>
   <div class="filters">
-    <select id="hours"><option value="24">Last 24 hours</option><option value="72">Last 3 days</option><option value="168" selected>Last 7 days</option><option value="720">All active (30d)</option></select>
+    <select id="hours"><option value="24">Last 24 hours</option><option value="72">Last 3 days</option><option value="168">Last 7 days</option><option value="99999" selected>All active jobs</option></select>
     <select id="country"><option value="">All countries</option></select>
     <select id="mode"><option value="">Any work mode</option><option value="remote">Remote</option><option value="onsite">On-site / hybrid</option></select>
     <select id="category"><option value="">All categories</option></select>
@@ -188,7 +188,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 
 let JOBS=[],BYID=new Map(),generated=0,lastCheck=0;
 let saved=store.get('uto_saved',{});
-const F={text:'',levels:new Set(),hours:168,country:'',mode:'',category:'',source:'',savedOnly:false};
+const F={text:'',levels:new Set(),hours:99999,country:'',mode:'',category:'',source:'',savedOnly:false};
 let shown=50,freshIds=new Set();
 
 /* ---------- classification (used for browser-fetched live APIs) ---------- */
@@ -221,7 +221,7 @@ async function liveBrowserFetch(){
 function ingest(list,announce){
   const cutoff=Date.now()-30*24*3600e3;let added=0;
   for(const j of list){
-    if(!j||BYID.has(j.id)||new Date(j.posted).getTime()<cutoff)continue;
+    if(!j||!j.id||BYID.has(j.id))continue;
     if(j.lang && j.lang!=='en')continue;
     BYID.set(j.id,j);added++;if(announce)freshIds.add(j.id);
   }
@@ -324,7 +324,7 @@ function compute(){
   const cutoff=Date.now()-F.hours*3600e3;
   const pool=F.savedOnly?Object.values(saved):JOBS;
   const base=pool.filter(j=>{
-    if(!F.savedOnly&&new Date(j.posted).getTime()<cutoff)return false;
+    
     if(F.levels.size&&!F.levels.has(j.level))return false;
     if(F.country){
       const jc=(j.country||'').toLowerCase(), fc=F.country.toLowerCase();
@@ -384,7 +384,7 @@ let deb;$('q').oninput=()=>{clearTimeout(deb);deb=setTimeout(()=>runSearch($('q'
 $('levels').onclick=e=>{const b=e.target.closest('[data-lv]');if(!b)return;F.levels.has(b.dataset.lv)?F.levels.delete(b.dataset.lv):F.levels.add(b.dataset.lv);shown=50;syncControls();render()};
 for(const [id,key] of [['hours','hours'],['country','country'],['mode','mode'],['category','category'],['source','source']])
   $(id).onchange=e=>{F[key]=key==='hours'?+e.target.value:e.target.value;shown=50;render()};
-$('reset').onclick=()=>{Object.assign(F,{text:'',hours:168,country:'',mode:'',category:'',source:'',savedOnly:false});F.levels=new Set();$('q').value='';$('hint').textContent='';shown=50;syncControls();render()};
+$('reset').onclick=()=>{Object.assign(F,{text:'',hours:99999,country:'',mode:'',category:'',source:'',savedOnly:false});F.levels=new Set();$('q').value='';$('hint').textContent='';shown=50;syncControls();render()};
 $('more').onclick=()=>{shown+=50;render()};
 $('savedBtn').onclick=()=>{F.savedOnly=!F.savedOnly;syncControls();render()};
 $('list').onclick=e=>{const b=e.target.closest('.star');if(!b)return;const id=b.dataset.id;
