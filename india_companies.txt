@@ -1,15 +1,91 @@
-# Indian companies + global companies with big India teams. One or many per line, comma separated.
-Tata Consultancy Services, Infosys, Wipro, HCLTech, Tech Mahindra, LTIMindtree, Mphasis, Persistent Systems, Coforge, Cyient, Hexaware, Zensar, Birlasoft, Sonata Software, Mastek, KPIT, Tata Elxsi, Happiest Minds, Newgen, Intellect Design, Ramco Systems, Nucleus Software, Firstsource, Sutherland, Quess, Mindtree, Virtusa, Sasken, Datamatics, Tata Technologies, Cognizant, Capgemini, Accenture, Genpact, WNS, ExlService, Conduent, Concentrix, Teleperformance
-Flipkart, Myntra, Meesho, Swiggy, Zomato, Zepto, Blinkit, BigBasket, Dunzo, Ola, Ola Electric, Uber, Rapido, Paytm, PhonePe, Razorpay, CRED, Groww, Zerodha, Upstox, Angel One, Paisabazaar, PolicyBazaar, Pine Labs, BharatPe, Juspay, Cashfree, Slice, Jupiter, Fi Money, Navi, KreditBee, MoneyView, Lendingkart, Khatabook, OkCredit, Zeta
-Freshworks, Zoho, Chargebee, Postman, BrowserStack, Hasura, Druva, InMobi, Glance, ShareChat, Dailyhunt, Pocket FM, Kuku FM, Dream11, MPL, Games24x7, Nazara, WinZO
-Unacademy, PhysicsWallah, Vedantu, upGrad, Byjus, Scaler, Newton School, Coding Ninjas, Eruditus, Simplilearn, Great Learning, Cuemath, Testbook, Adda247, Classplus, Teachmint, Internshala, Unstop, Apna, WorkIndia
-Lenskart, Nykaa, Mamaearth, Purplle, boAt, Licious, FreshToHome, Urban Company, Housing.com, NoBroker, MagicBricks, CarDekho, Cars24, Spinny, Droom, Zetwerk, Delhivery, Shiprocket, Ecom Express, Xpressbees, BlackBuck, Porter, Udaan, Jumbotail, Ninjacart, DealShare, Pepperfry, FirstCry, Bewakoof
-Cult.fit, HealthifyMe, PharmEasy, 1mg, Practo, Innovaccer, Eka Care, Medikabazaar, Netmeds, Qure.ai, Niramai, Sprinklr, Whatfix, MoEngage, CleverTap, WebEngage, LeadSquared, Yellow.ai, Uniphore, Gupshup, Exotel, Ozonetel, Haptik, Observe.AI, Darwinbox, Keka, Mindtickle, Capillary Technologies, Zenoti, Icertis
-Ather Energy, Yulu, Bounce, Revolt Motors, Tata Motors, Mahindra, Maruti Suzuki, Bajaj Auto, Hero MotoCorp, TVS Motor, Eicher Motors, Ashok Leyland
-HDFC Bank, ICICI Bank, State Bank of India, Axis Bank, Kotak Mahindra Bank, IndusInd Bank, Yes Bank, IDFC First Bank, Bandhan Bank, Federal Bank, Bank of Baroda, Punjab National Bank, Canara Bank, Union Bank of India, IDBI Bank, RBL Bank, AU Small Finance Bank, Bajaj Finserv, Bajaj Finance, HDFC Life, SBI Life, ICICI Prudential, LIC, Max Life, Tata AIA, Muthoot Finance, Manappuram, Shriram Finance, L&T Finance, Aditya Birla Capital, Mahindra Finance, PNB Housing, CRISIL, ICRA, NSE, BSE, CDSL, NSDL, Motilal Oswal, ICICI Securities, Edelweiss, JM Financial, 5paisa, Dhan, Smallcase
-Reliance Industries, Reliance Jio, Jio Platforms, Tata Steel, Tata Power, Tata Consumer, Titan, Tata Communications, Adani Group, Adani Green, Larsen and Toubro, Bharti Airtel, Vodafone Idea, ITC, Hindustan Unilever, Nestle India, Asian Paints, Pidilite, Godrej, Dabur, Marico, Britannia, Havells, Thermax, BHEL, ONGC, Indian Oil, BPCL, HPCL, GAIL, NTPC, Power Grid, Coal India, SAIL, Hindalco, Vedanta, JSW, UltraTech, Grasim
-Sun Pharma, Dr Reddys, Cipla, Lupin, Zydus, Biocon, Divis Labs, Aurobindo, Torrent Pharma, Serum Institute, Bharat Biotech, Syngene, Apollo Hospitals, Fortis, Max Healthcare, Manipal, Narayana Health, Medanta
-Google, Microsoft, Amazon, Apple, Meta, Adobe, Intel, Qualcomm, NVIDIA, AMD, Texas Instruments, Cisco, Oracle, SAP, IBM, Dell, HP, VMware, Salesforce, ServiceNow, Atlassian, Walmart Global Tech, Target, Goldman Sachs, Morgan Stanley, JPMorgan, Barclays, Deutsche Bank, Wells Fargo, Citi, American Express, Mastercard, Visa, PayPal, Intuit, Autodesk, Cadence, Synopsys, Zscaler, Palo Alto Networks, NetApp, Nutanix, Broadcom, Western Digital, Micron, Samsung, Sony, Philips, GE Healthcare, Lowes
-McKinsey, BCG, Bain, Deloitte, EY, KPMG, PwC, Thoughtworks, Nagarro, Publicis Sapient, EPAM, Globant, Rubrik, Cohesity
-Skyroot Aerospace, Agnikul, Pixxel, Sarvam AI, Krutrim, Gnani.ai, Fractal Analytics, Mu Sigma, LatentView, Tiger Analytics, Tredence, Sigmoid, Course5, Open Financial
-Info Edge, Shaadi.com, Matrimony.com, JustDial, MakeMyTrip, Yatra, EaseMyTrip, ixigo, Cleartrip, RedBus, OYO, Treebo, IRCTC, IndiGo, Air India, SpiceJet, Akasa Air, Quikr, Sulekha
+acceldata
+acko
+agnikul
+ather energy, yulu, bounce, revolt motors, tata motors, mahindra, maruti suzuki, bajaj auto, hero motocorp, tvs motor, eicher motors, ashok leyland
+atherenergy
+atlan
+blinkit
+browserstack
+bureau
+cars24
+cashfree
+chargebee
+clevertap
+composio
+cred
+cult.fit, healthifyme, pharmeasy, 1mg, practo, innovaccer, eka care, medikabazaar, netmeds, qure.ai, niramai, sprinklr, whatfix, moengage, clevertap, webengage, leadsquared, yellow.ai, uniphore, gupshup, exotel, ozonetel, haptik, observe.ai, darwinbox, keka, mindtickle, capillary technologies, zenoti, icertis
+darwinbox
+delhivery
+digit
+druva
+epifi
+facilio
+fi-money
+flipkart, myntra, meesho, swiggy, zomato, zepto, blinkit, bigbasket, dunzo, ola, ola electric, uber, rapido, paytm, phonepe, razorpay, cred, groww, zerodha, upstox, angel one, paisabazaar, policybazaar, pine labs, bharatpe, juspay, cashfree, slice, jupiter, fi money, navi, kreditbee, moneyview, lendingkart, khatabook, okcredit, zeta
+freshworks
+freshworks, zoho, chargebee, postman, browserstack, hasura, druva, inmobi, glance, sharechat, dailyhunt, pocket fm, kuku fm, dream11, mpl, games24x7, nazara, winzo
+google, microsoft, amazon, apple, meta, adobe, intel, qualcomm, nvidia, amd, texas instruments, cisco, oracle, sap, ibm, dell, hp, vmware, salesforce, servicenow, atlassian, walmart global tech, target, goldman sachs, morgan stanley, jpmorgan, barclays, deutsche bank, wells fargo, citi, american express, mastercard, visa, paypal, intuit, autodesk, cadence, synopsys, zscaler, palo alto networks, netapp, nutanix, broadcom, western digital, micron, samsung, sony, philips, ge healthcare, lowes
+groww
+gupshup
+hasura
+hdfc bank, icici bank, state bank of india, axis bank, kotak mahindra bank, indusind bank, yes bank, idfc first bank, bandhan bank, federal bank, bank of baroda, punjab national bank, canara bank, union bank of india, idbi bank, rbl bank, au small finance bank, bajaj finserv, bajaj finance, hdfc life, sbi life, icici prudential, lic, max life, tata aia, muthoot finance, manappuram, shriram finance, l&t finance, aditya birla capital, mahindra finance, pnb housing, crisil, icra, nse, bse, cdsl, nsdl, motilal oswal, icici securities, edelweiss, jm financial, 5paisa, dhan, smallcase
+hevodata
+highradius
+hyperverge
+icertis
+info edge, shaadi.com, matrimony.com, justdial, makemytrip, yatra, easemytrip, ixigo, cleartrip, redbus, oyo, treebo, irctc, indigo, air india, spicejet, akasa air, quikr, sulekha
+jupiter
+juspay
+karza
+khatabook
+kissflow
+koreai
+krutrim
+lambdatest
+leegality
+lenskart, nykaa, mamaearth, purplle, boat, licious, freshtohome, urban company, housing.com, nobroker, magicbricks, cardekho, cars24, spinny, droom, zetwerk, delhivery, shiprocket, ecom express, xpressbees, blackbuck, porter, udaan, jumbotail, ninjacart, dealshare, pepperfry, firstcry, bewakoof
+mckinsey, bcg, bain, deloitte, ey, kpmg, pwc, thoughtworks, nagarro, publicis sapient, epam, globant, rubrik, cohesity
+meesho
+mindtickle
+moengage
+niyo
+olaelectric
+paytm
+perfios
+phonepe
+pixxel
+policybazaar
+porter
+portkey
+postman
+razorpay
+reliance industries, reliance jio, jio platforms, tata steel, tata power, tata consumer, titan, tata communications, adani group, adani green, larsen and toubro, bharti airtel, vodafone idea, itc, hindustan unilever, nestle india, asian paints, pidilite, godrej, dabur, marico, britannia, havells, thermax, bhel, ongc, indian oil, bpcl, hpcl, gail, ntpc, power grid, coal india, sail, hindalco, vedanta, jsw, ultratech, grasim
+sarvamai
+scrut
+setu
+shiprocket
+signzy
+skyroot
+skyroot aerospace, agnikul, pixxel, sarvam ai, krutrim, gnani.ai, fractal analytics, mu sigma, latentview, tiger analytics, tredence, sigmoid, course5, open financial
+slice
+smallcase
+spinny
+sprinklr
+sprinto
+sun pharma, dr reddys, cipla, lupin, zydus, biocon, divis labs, aurobindo, torrent pharma, serum institute, bharat biotech, syngene, apollo hospitals, fortis, max healthcare, manipal, narayana health, medanta
+superops
+swiggy
+tata consultancy services, infosys, wipro, hcltech, tech mahindra, ltimindtree, mphasis, persistent systems, coforge, cyient, hexaware, zensar, birlasoft, sonata software, mastek, kpit, tata elxsi, happiest minds, newgen, intellect design, ramco systems, nucleus software, firstsource, sutherland, quess, mindtree, virtusa, sasken, datamatics, tata technologies, cognizant, capgemini, accenture, genpact, wns, exlservice, conduent, concentrix, teleperformance
+testsigma
+truefoundry
+unacademy, physicswallah, vedantu, upgrad, byjus, scaler, newton school, coding ninjas, eruditus, simplilearn, great learning, cuemath, testbook, adda247, classplus, teachmint, internshala, unstop, apna, workindia
+urbancompany
+vwo
+webengage
+wingify
+yellowai
+zaggle
+zepto
+zerodha
+zoho
+zomato

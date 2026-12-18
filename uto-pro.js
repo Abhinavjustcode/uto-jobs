@@ -725,3 +725,103 @@
   const sheet = document.getElementById("uto-sheet");
   if (sheet) modalObserver.observe(sheet, { childList: true });
 })();
+
+// --- RECRUITER TALENT BOARD & CANDIDATE SHORTLIST (#talent) ---
+(() => {
+  const TALENT_KEY = "uto_talent_pool_v1";
+  const pool = JSON.parse(localStorage.getItem(TALENT_KEY) || "[]");
+  const savePool = () => localStorage.setItem(TALENT_KEY, JSON.stringify(pool));
+
+  // Auto-capture any shared #card= opened in the browser into the local Talent Pool
+  if (location.hash.startsWith("#card=")) {
+    try {
+      const card = JSON.parse(decodeURIComponent(atob(location.hash.slice(6))));
+      if (card && card.name && !pool.some(c => c.name === card.name && c.links === card.links)) {
+        pool.unshift({ ...card, addedAt: new Date().toISOString().slice(0, 10) });
+        savePool();
+      }
+    } catch (_) {}
+  }
+
+  const dock = document.getElementById("uto-dock");
+  if (!dock || document.getElementById("uto-talent-btn")) return;
+
+  const tb = document.createElement("button");
+  tb.id = "uto-talent-btn";
+  tb.className = "uto-btn";
+  tb.textContent = `🧑‍💻 Talent (${pool.length})`;
+  dock.appendChild(tb);
+
+  const openTalent = () => {
+    const modal = document.getElementById("uto-modal");
+    const sheet = document.getElementById("uto-sheet");
+    if (!modal || !sheet) return;
+    modal.style.display = "flex";
+
+    // Also include the user's own saved Candidate Card if present
+    const own = JSON.parse(localStorage.getItem("uto_pro_v2") || "{}").profile;
+    const allCandidates = [...pool];
+    if (own && own.name && !allCandidates.some(c => c.name === own.name)) {
+      allCandidates.unshift({ ...own, addedAt: "You" });
+    }
+
+    sheet.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <strong style="font-size:16px;">🧑‍💻 UTO Talent Board — Verified Builder Shortlist (${allCandidates.length})</strong>
+        <button class="uto-tab" id="uto-tal-x">✕</button>
+      </div>
+      <p style="font-size:12.5px;color:#94a3b8;margin-bottom:10px;">
+        Recruiters & founders: paste any candidate's <code>#card=...</code> link or share yours to compare engineers side-by-side with zero middlemen.
+      </p>
+      <div style="display:flex;gap:8px;margin-bottom:12px;">
+        <input class="uto-in" id="tal-import" style="margin:0;flex:1;" placeholder="Paste candidate #card=... URL to add to your shortlist...">
+        <button class="uto-btn" id="tal-add" style="background:#2563eb;">+ Add Candidate</button>
+      </div>
+      <div id="tal-list">
+        ${allCandidates.map((c, idx) => `
+          <div class="uto-row">
+            <div>
+              <div style="font-weight:700;font-size:14px;">${c.name || "Builder"} — <span style="color:#38bdf8;">${c.role || "Engineer"}</span></div>
+              <div style="margin-top:5px;">
+                <span class="uto-tag hi">${c.hub || "India / Remote"}</span>
+                <span class="uto-tag">${c.skills || "Full-Stack"}</span>
+              </div>
+              ${c.links ? `<div style="margin-top:6px;"><a href="${c.links}" target="_blank" rel="noopener" style="color:#93c5fd;font-size:12px;">${c.links} ↗</a></div>` : ""}
+            </div>
+            <div style="display:flex;gap:6px;">
+              ${c.links ? `<a class="uto-tab" style="text-decoration:none;background:#059669;color:#fff;" href="${c.links}" target="_blank" rel="noopener">Portfolio ↗</a>` : ""}
+              ${c.addedAt !== "You" ? `<button class="uto-tab" data-del-tal="${idx}">Remove</button>` : `<span class="uto-tag">Your Card</span>`}
+            </div>
+          </div>
+        `).join("") || `<p style="color:#94a3b8;">No candidates shortlisted yet. Create your own in <b>🪪 Candidate Card</b> or paste a shared <code>#card=</code> link above.</p>`}
+      </div>
+    `;
+
+    document.getElementById("uto-tal-x").onclick = () => (modal.style.display = "none");
+    document.getElementById("tal-add").onclick = () => {
+      const val = document.getElementById("tal-import").value.trim();
+      const idx = val.indexOf("#card=");
+      if (idx === -1) return alert("Please paste a valid URL containing #card=");
+      try {
+        const parsed = JSON.parse(decodeURIComponent(atob(val.slice(idx + 6))));
+        pool.unshift({ ...parsed, addedAt: new Date().toISOString().slice(0, 10) });
+        savePool();
+        tb.textContent = `🧑‍💻 Talent (${pool.length})`;
+        openTalent();
+      } catch (_) {
+        alert("Could not decode candidate card link.");
+      }
+    };
+    sheet.querySelectorAll("[data-del-tal]").forEach(btn => {
+      btn.onclick = () => {
+        pool.splice(Number(btn.dataset.delTal), 1);
+        savePool();
+        tb.textContent = `🧑‍💻 Talent (${pool.length})`;
+        openTalent();
+      };
+    });
+  };
+
+  tb.onclick = openTalent;
+  if (location.hash === "#talent") openTalent();
+})();
