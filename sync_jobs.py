@@ -640,3 +640,43 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def _send_webhook_alerts(jobs):
+    import os, json, urllib.request
+    tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    tg_chat = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    discord_url = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
+    if not ((tg_token and tg_chat) or discord_url) or not jobs:
+        return
+    top = jobs[:8]
+    lines = ["⚡ *UTO Jobs — Fresh Direct-ATS Roles*"]
+    for j in top:
+        lines.append(f"• {j.get('title','Role')} @ {j.get('company','Company')} ({j.get('location','Remote')}) -> {j.get('url','')}")
+    msg = "\n".join(lines)
+    try:
+        if tg_token and tg_chat:
+            req = urllib.request.Request(
+                f"https://telegram.org{tg_token}/sendMessage",
+                data=json.dumps({"chat_id": tg_chat, "text": msg}).encode(),
+                headers={"Content-Type": "application/json"}
+            )
+            urllib.request.urlopen(req, timeout=10)
+        if discord_url:
+            req = urllib.request.Request(
+                discord_url,
+                data=json.dumps({"content": msg[:1900]}).encode(),
+                headers={"Content-Type": "application/json"}
+            )
+            urllib.request.urlopen(req, timeout=10)
+    except Exception as e:
+        print("Webhook alert warning:", e)
+
+if __name__ == "__main__":
+    try:
+        import json; from pathlib import Path
+        if Path("jobs.json").exists():
+            _d = json.loads(Path("jobs.json").read_text(encoding="utf-8"))
+            _send_webhook_alerts(_d if isinstance(_d, list) else _d.get("jobs", []))
+    except Exception:
+        pass

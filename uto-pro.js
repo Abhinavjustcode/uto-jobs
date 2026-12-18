@@ -333,3 +333,87 @@
     };
   };
 })();
+
+// --- COMPANY DIRECTORY & INSTANT ALERTS MODULE ---
+(() => {
+  const dock = document.getElementById("uto-dock");
+  if (!dock || document.getElementById("uto-dir-btn")) return;
+
+  const btn = document.createElement("button");
+  btn.id = "uto-dir-btn";
+  btn.className = "uto-btn";
+  btn.textContent = "🏢 Companies & Alerts";
+  dock.appendChild(btn);
+
+  btn.onclick = async () => {
+    const modal = document.getElementById("uto-modal");
+    const sheet = document.getElementById("uto-sheet");
+    if (!modal || !sheet) return;
+    modal.style.display = "flex";
+
+    let jobs = [];
+    for (const p of ["./jobs.json", "jobs.json", "./data/jobs.json"]) {
+      try {
+        const r = await fetch(p);
+        if (r.ok) {
+          const d = await r.json();
+          jobs = Array.isArray(d) ? d : (d.jobs || []);
+          break;
+        }
+      } catch (_) {}
+    }
+
+    const byCompany = {};
+    jobs.forEach(j => {
+      const c = (j.company || "Unknown").trim();
+      if (!byCompany[c]) byCompany[c] = { name: c, count: 0, url: j.url || "#", loc: j.location || "Global / India" };
+      byCompany[c].count++;
+    });
+    const companies = Object.values(byCompany).sort((a, b) => b.count - a.count);
+    const jsonApiUrl = `${location.origin}${location.pathname.replace(/\/$/, "")}/jobs.json`;
+
+    sheet.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <strong style="font-size:16px;">🏢 Live Hiring Companies (${companies.length}) & Developer API</strong>
+        <button class="uto-tab" id="uto-dir-close">✕</button>
+      </div>
+
+      <div class="uto-row" style="border-color:#2563eb;flex-direction:column;">
+        <div style="font-weight:700;font-size:13px;">⚡ Open Developer & Bot Feed (Live JSON Endpoint)</div>
+        <div style="font-size:12px;color:#94a3b8;margin:4px 0;">Connect UTO Jobs directly to your own scripts, Raycast, or Telegram/Discord bots:</div>
+        <div style="display:flex;gap:8px;width:100%;align-items:center;flex-wrap:wrap;">
+          <code style="background:#020617;padding:6px 10px;border-radius:6px;border:1px solid #334155;font-size:11.5px;color:#38bdf8;flex:1;">${jsonApiUrl}</code>
+          <button class="uto-tab" id="uto-copy-api">Copy API URL</button>
+        </div>
+      </div>
+
+      <input class="uto-in" id="uto-co-search" placeholder="Filter ${companies.length} active hiring companies (e.g., Zepto, Razorpay, OpenAI, Sarvam)...">
+      <div id="uto-co-list"></div>
+    `;
+
+    const renderList = (q = "") => {
+      const filtered = companies.filter(c => c.name.toLowerCase().includes(q.toLowerCase())).slice(0, 80);
+      document.getElementById("uto-co-list").innerHTML = filtered.map(c => `
+        <div class="uto-row" style="padding:10px 12px;">
+          <div>
+            <strong style="font-size:14px;">${c.name}</strong>
+            <div style="font-size:12px;color:#94a3b8;margin-top:2px;">${c.loc}</div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span class="uto-tag hi">${c.count} live role${c.count > 1 ? "s" : ""}</span>
+            <a class="uto-tab" style="text-decoration:none;background:#2563eb;color:#fff;" href="${c.url}" target="_blank" rel="noopener">View Board ↗</a>
+          </div>
+        </div>
+      `).join("") || `<p style="color:#94a3b8;">No matching companies found.</p>`;
+    };
+
+    renderList();
+    document.getElementById("uto-co-search").oninput = (e) => renderList(e.target.value);
+    document.getElementById("uto-dir-close").onclick = () => (modal.style.display = "none");
+    document.getElementById("uto-copy-api").onclick = (e) => {
+      navigator.clipboard?.writeText(jsonApiUrl);
+      e.target.textContent = "✓ Copied!";
+      setTimeout(() => (e.target.textContent = "Copy API URL"), 1500);
+    };
+  };
+})();
