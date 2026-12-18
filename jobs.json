@@ -1,7 +1,1203 @@
 {
-  "generated_at": "2026-12-18T17:13:19.403415+00:00",
-  "total": 1624,
+  "generated_at": "2026-12-18T18:17:49.531495+00:00",
+  "total": 1676,
   "jobs": [
+    {
+      "id": "ee65d3d3cefc7233",
+      "title": "Technical Consultant Int - Cloud-Product Support,OMS,Monitoring tools",
+      "company": "Blue Yonder",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jda.wd5.myworkdayjobs.com/en-US/JDA_Careers/job/Bangalore/Technical-Consultant-Int---Cloud-Product-Support-OMS-Monitoring-tools_263918",
+      "posted": "2026-12-18T18:02:21.961455+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "26d997540d886624",
+      "title": "Predictive Maintenance IT Administrator",
+      "company": "ALSTOM",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobsearch.alstom.com/job/Bangalore-Predictive-Maintenance-IT-Administrator/1466787633/",
+      "posted": "2026-12-18T18:02:21.961429+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8fad02ad1c52a7da",
+      "title": "Sr. System Administrator 4B",
+      "company": "Genpact",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India--GF11-Pritech-Park-Bangalore/Sr-System-Administrator-4B_JR10041265",
+      "posted": "2026-12-18T18:02:21.961404+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "57f815e0d3061f48",
+      "title": "System Administrator I",
+      "company": "Disney (India) Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://join.disneycareers.com/global/en/job/TWNTWDUS10166884EXTERNALENGLOBAL/System-Administrator-I?utm_source=INDEED_FEED&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T18:02:21.961379+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "71d116979c5b3e92",
+      "title": "Senior Technical Support Analyst",
+      "company": "NetraDyne",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/j83d4pbr5us",
+      "posted": "2026-12-18T18:02:21.961352+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8dc683d789c4de94",
+      "title": "Windows & Application Support \u2013 L3 / Technical SME",
+      "company": "CGI",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1534&BRID=1358854&sbdid=936",
+      "posted": "2026-12-18T18:02:21.961327+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "286f9b8ffd7c0294",
+      "title": "Senior Associate, Help Desk/On-Site Support",
+      "company": "Nordson",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/India---Bangalore/Senior-Associate--Help-Desk-On-Site-Support_REQ54294",
+      "posted": "2026-12-18T18:02:21.961296+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fefc062a6624d63f",
+      "title": "Desktop Support Engineer L1",
+      "company": "Zones",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.zones.com/jobs/18583107-desktop-support-engineer-l1?tm_job=24679&tm_event=view&tm_company=13540",
+      "posted": "2026-12-18T18:02:21.961255+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "68cc306455543a5b",
+      "title": "Technical Support Engineer",
+      "company": "Zones",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.zones.com/jobs/18583052-technical-support-engineer?tm_job=24698&tm_event=view&tm_company=13540",
+      "posted": "2026-12-18T18:02:21.961229+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5bce20ed762e793a",
+      "title": "Senior Specialist, IT (Data Product Owner)",
+      "company": "Baxter",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.baxter.com/en/job/bengaluru/senior-specialist-it-data-product-owner/152/104711260112",
+      "posted": "2026-12-18T18:02:21.961155+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "11632e2c0c869773",
+      "title": "AWS System Administrator",
+      "company": "Avature",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16804&source=Indeed",
+      "posted": "2026-12-18T18:02:21.961129+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "39aeb3d382e36149",
+      "title": "Tech Specialist - Service Desk ( SD1 )",
+      "company": "Microland",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.microland.com/microland/jobview/tech-specialist-service-desk-sd1--ind-ka-bengaluru-btpcitrine-ml-2026121719503565",
+      "posted": "2026-12-18T18:02:21.961101+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "464ee4ada9b54188",
+      "title": "Junior Service Desk Analyst",
+      "company": "endava",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Endava/744000167589710-junior-service-desk-analyst",
+      "posted": "2026-12-18T18:02:21.961071+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b338982ff0da92fc",
+      "title": "Technical Support Engineer",
+      "company": "Airbus",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Technical-Support-Engineer_JR10466553",
+      "posted": "2026-12-18T18:02:21.961039+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ec7d2a1726a51c06",
+      "title": "DevOps Engineer and Software Developer",
+      "company": "EBIW INFO ANALYTICS PVT LTD",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=77dbd995d06cb0fe",
+      "posted": "2026-12-18T18:02:18.118563+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a65d2389c6a5c455",
+      "title": "Technical Manager_Product-Support_0627__1021668_HRR",
+      "company": "Kotak Securities Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/280863",
+      "posted": "2026-12-18T18:02:16.240881+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f2314d5cd09e5750",
+      "title": "Associate Product Manager - Bangalore",
+      "company": "LABRA IO TECHNOLOGIES PRIVATE LIMITED",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://labra.keka.com/careers/jobdetails/150288?source=indeed%20job%20posts",
+      "posted": "2026-12-18T18:02:16.240777+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd9741aa8b9810fe",
+      "title": "Product Manager",
+      "company": "Applied Materials",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.appliedmaterials.com/careers/job/790319593691",
+      "posted": "2026-12-18T18:02:16.240741+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8657b1c728c726db",
+      "title": "Branch Manager_BRANCH BANKING-Branch Head_Bhagwanpur",
+      "company": "Kotak Securities Ltd",
+      "location": "BR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/280979",
+      "posted": "2026-12-18T18:02:16.240684+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3031cb078c36e1d0",
+      "title": "Branch Manager_BRANCH BANKING-Branch Head_Naila Janjgir",
+      "company": "Kotak Securities Ltd",
+      "location": "CT, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/280941",
+      "posted": "2026-12-18T18:02:16.240579+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c4b19bc7fe691ba6",
+      "title": "Product Manager UC and Collaboration",
+      "company": "BT Group",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.bt.com/job/Product-Manager-UC-and-Collaboration/65495-en_GB",
+      "posted": "2026-12-18T18:02:16.240519+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5bc76acc9c77659a",
+      "title": "Relationship Manager_Tractors and Farm Equipments (TFE)-Retail Sales_Tembhurni",
+      "company": "Kotak Securities Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281217",
+      "posted": "2026-12-18T18:02:16.240411+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f2cbd3a1a1fa3713",
+      "title": "Junior Product Line Manager Apparel",
+      "company": "PUMA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://about.puma.com/node/29397",
+      "posted": "2026-12-18T18:02:16.240286+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee1521db2cd32ba5",
+      "title": "Senior Technical Lead",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=195592&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T18:02:13.906724+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d430bc8da67484c",
+      "title": "Senior Java Software Engineer",
+      "company": "EPAM Systems",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltnyvexgf22yfsupqj_en?city=Gurgaon&state=HAR&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T18:02:13.906589+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d0ea6edb22452f9e",
+      "title": "Senior Technical Lead - Java, Spring, Hibernate, MongoDB",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205256&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T18:02:13.906553+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "837ff6b9174c3c8b",
+      "title": "ASP. Net Developer(Senior) - Cards & Payments",
+      "company": "Cognizant",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401087/asp-net-developer-senior-cards-payments/",
+      "posted": "2026-12-18T18:02:13.906311+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "465e56bd0c854eaf",
+      "title": "ASP. Net Developer(Mid) - Cards & Payments",
+      "company": "Cognizant",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000408209/asp-net-developer-mid-cards-payments/",
+      "posted": "2026-12-18T18:02:13.906241+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2e56a8adf6810f9",
+      "title": "Internship HR Intern",
+      "company": "VR Enterprises",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bee1f47c369aa528",
+      "posted": "2026-12-18T18:02:11.828694+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b02cdb26c370a152",
+      "title": "HR Intern",
+      "company": "shadithya health careMs",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a4327214ea9fe44c",
+      "posted": "2026-12-18T18:02:11.828665+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "76d8e4c082f16232",
+      "title": "HR Intern",
+      "company": "Fyno Digital",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=964448cbf2d12586",
+      "posted": "2026-12-18T18:02:11.828637+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8fc564fc0a4859c0",
+      "title": "Business Development Intern",
+      "company": "Creative Trading",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e1cd19e513cae600",
+      "posted": "2026-12-18T18:02:11.828609+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4145798932d3ea3e",
+      "title": "Business Development Intern",
+      "company": "Cornixe Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b7ded8a4e23b1afb",
+      "posted": "2026-12-18T18:02:11.828579+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "00fb7fa40d3db828",
+      "title": "Administrative Assistant Intern",
+      "company": "Creative Trading",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b0fd4c092ee96be4",
+      "posted": "2026-12-18T18:02:11.828549+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "691bf1a42f5a16d7",
+      "title": "HR Intern",
+      "company": "Technexo Solutions",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=51627a065cbc6c92",
+      "posted": "2026-12-18T18:02:11.828518+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a279473b2875ba9",
+      "title": "AI Intern",
+      "company": "Iedeo Tech Labs",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7e757d5fa5a5e90b",
+      "posted": "2026-12-18T18:02:11.828467+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a1b5dd1a8a4308cd",
+      "title": "Intern Student",
+      "company": "Uniscans & Labs Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=66eb1b60228461c0",
+      "posted": "2026-12-18T18:02:11.828439+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1d4e9cea5deb00cb",
+      "title": "Procurement Intern",
+      "company": "IEPCC SOLUTIONS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c9b585aed60e329a",
+      "posted": "2026-12-18T18:02:11.828409+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fc117dcbe1888f88",
+      "title": "UAV Intern",
+      "company": "Daloft Aerospace Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fbb8fedc5e269d6b",
+      "posted": "2026-12-18T18:02:11.828379+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e165621dd97db5cd",
+      "title": "Data Science Intern",
+      "company": "Moyo Innovations",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=90f457ef6b6b5230",
+      "posted": "2026-12-18T18:02:11.828349+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "382a3e1e6bdeb1e6",
+      "title": "Human Resource Intern",
+      "company": "Global Consultings",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a5cde637e830b40c",
+      "posted": "2026-12-18T18:02:11.828321+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b2e362448ccc5a6a",
+      "title": "AI Engineer Intern",
+      "company": "MyProBuddy",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2be012e62164cd01",
+      "posted": "2026-12-18T18:02:11.828291+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6df8a2541ffecbd9",
+      "title": "HR Intern",
+      "company": "IEPCC SOLUTIONS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ca6cb1bc385c9ef8",
+      "posted": "2026-12-18T18:02:11.828262+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "320b9f3769f6d17c",
+      "title": "Embedded R&D Engineer Intern (Hardware)",
+      "company": "BARIFLO CYBERNETICS PRIVATE LIMITED",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c1ebbf6abc87c7da",
+      "posted": "2026-12-18T18:02:11.828233+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b133c281c56b2d0",
+      "title": "Graphic Designer Intern",
+      "company": "CXD Consulting",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7d6cb84e065e4064",
+      "posted": "2026-12-18T18:02:11.828201+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fbfbbe7d90708aea",
+      "title": "HR Intern",
+      "company": "Manvian",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b4892ade6cd7de3a",
+      "posted": "2026-12-18T18:02:11.828169+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cc354fa5d1f45e86",
+      "title": "Social Media Intern",
+      "company": "Rainbow Children's Hospital, Guindy",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3a7d7b8e01451236",
+      "posted": "2026-12-18T18:02:11.828137+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a03e91b07a0fff6c",
+      "title": "Management Intern \u2013 AI Business Consulting & Strategy",
+      "company": "Belsterns Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7b837080ca7e8d62",
+      "posted": "2026-12-18T18:02:11.828104+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "08bda8610336296b",
+      "title": "HR Intern",
+      "company": "SAVERA HOTEL",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a77a61b47514399c",
+      "posted": "2026-12-18T18:02:11.828068+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9e8aaeab2addf040",
+      "title": "Junior Accountant Intern \u2013 Fresher",
+      "company": "keykoders",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a42bb27b4b8e8dab",
+      "posted": "2026-12-18T18:02:11.828030+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "44049d7984c5ab72",
+      "title": "DATA ENTRY OPERATOR INTERN",
+      "company": "Yencode Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=40a9a0abcafaafb2",
+      "posted": "2026-12-18T18:02:11.827980+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28ef9be5a39b53da",
+      "title": "Student Placement",
+      "company": "SkillMary Learning Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f326fbe14d24ee82",
+      "posted": "2026-12-18T18:02:11.827915+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "18d368f7fc521dd0",
       "title": "Sr. Full stack Engineer, Product 4B",
