@@ -1,7 +1,536 @@
 {
-  "generated_at": "2026-12-18T22:40:38.623663+00:00",
-  "total": 1980,
+  "generated_at": "2026-12-18T23:30:06.140281+00:00",
+  "total": 2003,
   "jobs": [
+    {
+      "id": "403f4e236422573a",
+      "title": "Senior Java Full Stack Developer",
+      "company": "Persistent Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-hyderabad-2026120914333212",
+      "posted": "2026-12-18T23:30:04.628905+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "74d3953792a0a483",
+      "title": "Mid Full Stack Developer with JavaScript -Pune/Vadodara",
+      "company": "Capco",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/g2v8nlhy1us",
+      "posted": "2026-12-18T23:30:04.628855+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab769a11f56aa8fe",
+      "title": "Full Stack Developer (React + Java)",
+      "company": "Zensar Technologies",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/153584",
+      "posted": "2026-12-18T23:30:04.628773+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd5970a80788cb3c",
+      "title": "Frontend Engineer, BPR",
+      "company": "Apple",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699506-1052-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200699506-1052%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D72275d66-f990-11f1-935b-391bfe98b319%26rx_job%3D200699506-1052-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T220407Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-18T23:30:04.628686+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c56b5e5e54cdaa6c",
+      "title": "Senior Technical Lead",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=208271&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T23:30:04.628627+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "581427cc68fc3b5a",
+      "title": "Front-End Engineer II, Transportation Financial System",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632953/frontend-engineer-ii-transportation-financial-system?cmpid=DA_INAD200785B",
+      "posted": "2026-12-18T23:30:04.628503+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "54eed458f552243b",
+      "title": "Sales Officer/ Executive - Purina - Hyderabad",
+      "company": "Nestl\u00e9",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobdetails.nestle.com/job/Chennai-Sales-Officer-Executive-Purina-Hyderabad/1467094733/?feedId=392933&utm_source=Indeed",
+      "posted": "2026-12-18T23:30:02.670665+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2c9bd9fc6b73c0be",
+      "title": "Sales Officer/ Executive - GT - Calicut",
+      "company": "Nestl\u00e9",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobdetails.nestle.com/job/Chennai-Sales-Officer-Executive-GT-Calicut/1467097033/?feedId=392933&utm_source=Indeed",
+      "posted": "2026-12-18T23:30:02.670575+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "714f81cad243dea5",
+      "title": "Sales Officer/ Executive - Nestle Professional - Chennai",
+      "company": "Nestl\u00e9",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobdetails.nestle.com/job/Chennai-Sales-Officer-Executive-Nestle-Professional-Chennai/1467092433/?feedId=392933&utm_source=Indeed",
+      "posted": "2026-12-18T23:30:02.670514+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "54dd576575c70abd",
+      "title": "Data Analyst (Contract)",
+      "company": "Lotus and Phoenix LLP",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2d4ab8361aba1e6c",
+      "posted": "2026-12-18T23:30:00.505071+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "90f0833b46e80ae8",
+      "title": "Full Stack Engineer - Java and React",
+      "company": "Optum",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2388563&lang=en",
+      "posted": "2026-12-18T23:29:58.636396+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8f260479613b17bd",
+      "title": "Senior Java Full Stack Developer",
+      "company": "Persistent Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-bengaluru-2026120916204961",
+      "posted": "2026-12-18T23:29:56.110153+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5a3fb7a6f5691008",
+      "title": "Full Stack Developer (Python, AWS & React)",
+      "company": "Sopra Steria",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.soprasteria.com/job/full-stack-developer-python-aws-and-react-in-bengaluru-karnataka-india-jid-10833",
+      "posted": "2026-12-18T23:29:56.110105+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91c13db79c6d6c73",
+      "title": "Mid Full Stack Developer with JavaScript -Pune/Vadodara",
+      "company": "Capco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/g2v8nlhy1us",
+      "posted": "2026-12-18T23:29:56.110075+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "44583a458f2db83f",
+      "title": "Node/React Technical Lead/ Web Developer",
+      "company": "Sopra Steria",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167364089-node-react-technical-lead-web-developer",
+      "posted": "2026-12-18T23:29:56.110043+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15e6916f27c5937c",
+      "title": "Sr Product Software Engineer I",
+      "company": "Disney (India) Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://join.disneycareers.com/global/en/job/TWNTWDUS10166393EXTERNALENGLOBAL/Sr-Product-Software-Engineer-I?utm_source=INDEED_FEED&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T23:29:56.110013+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab2dc72b94366c5c",
+      "title": "IT Analyst Applications - ReAct AI Engineer",
+      "company": "Caterpillar",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.caterpillar.com/en/jobs/r0000408996/it-analyst-applications-react-ai-engineer/",
+      "posted": "2026-12-18T23:29:56.109983+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "94243014c939b4b9",
+      "title": "Developer III - Software Engineering",
+      "company": "UST",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=w3IuhQODwT65JcVv4ZpS&lang=en&source=INDEED&ref=INDEED#detail/job/69753",
+      "posted": "2026-12-18T23:29:56.109953+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8999f412f080f469",
+      "title": "Mobile App Developer (React Native)",
+      "company": "MrMed",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eazymedtechnologies.greythr.com/hire/jobs/forward-deployed-engineer-mobile",
+      "posted": "2026-12-18T23:29:56.109858+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45f7184801eeb4ae",
+      "title": "Senior Python Full-Stack Developer (React)",
+      "company": "EPAM Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltqlukjcrevkm5enea_en?city=Bangalore&state=Karnataka&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T23:29:56.109825+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6005058a6af86c47",
+      "title": "Senior Software Engineer (Frontend Fullstack)",
+      "company": "Navan",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/jilk0nkq1us",
+      "posted": "2026-12-18T23:29:56.109790+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7843cf1f4cfd0a76",
+      "title": "Principal - 3D Visualization & Frontend Engineering",
+      "company": "Jacobs",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.jacobs.com/en_US/careers/JobDetail/Principal-3D-Visualization-Frontend-Engineering/50045",
+      "posted": "2026-12-18T23:29:56.109751+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bab94ab75fe544be",
+      "title": "Senior Developer - Java, Microservices, React.js",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207717&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T23:29:56.109704+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "b9162ce8db910b60",
       "title": "AI Developer II",
