@@ -1402,3 +1402,44 @@
   dock.appendChild(pill);
   syncVisibility();
 })();
+
+// --- INSTANT TOP QUICK-FILTER RIBBON ---
+(() => {
+  if (document.getElementById("uto-quick-ribbon")) return;
+  const ribbon = document.createElement("div");
+  ribbon.id = "uto-quick-ribbon";
+  ribbon.style.cssText = "position:sticky;top:0;z-index:9990;background:rgba(2,6,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid #1e293b;padding:8px 14px;display:flex;gap:8px;overflow-x:auto;align-items:center;font-family:system-ui,-apple-system,sans-serif;";
+
+  const presets = [
+    ["All Live", ""],
+    ["🇮🇳 India", "india"],
+    ["🏙️ Bengaluru", "bengaluru"],
+    ["🏢 Noida / NCR", "noida"],
+    ["🤖 AI / ML", "ai"],
+    ["⚙️ Backend", "backend"],
+    ["💻 Frontend", "frontend"],
+    ["🎓 Intern / Fresher", "intern"],
+    ["🌍 Remote", "remote"]
+  ];
+
+  ribbon.innerHTML = `<span style="color:#38bdf8;font-weight:800;font-size:12px;white-space:nowrap;">⚡ FAST FILTERS:</span>` +
+    presets.map(([label, q]) =>
+      `<button type="button" data-qf="${q}" style="background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;">${label}</button>`
+    ).join("");
+
+  document.body.insertBefore(ribbon, document.body.firstChild);
+
+  ribbon.querySelectorAll("[data-qf]").forEach(btn => {
+    btn.onclick = () => {
+      const q = btn.dataset.qf;
+      ribbon.querySelectorAll("[data-qf]").forEach(b => (b.style.borderColor = "#334155"));
+      btn.style.borderColor = "#38bdf8";
+      const searchInput = document.querySelector('input[type="search"], input[placeholder*="Search" i], input[type="text"]');
+      if (searchInput) {
+        searchInput.value = q;
+        searchInput.dispatchEvent(new Event("input", { bubbles: true }));
+        searchInput.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+    };
+  });
+})();

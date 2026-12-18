@@ -679,3 +679,27 @@ if __name__ == "__main__":
             _send_webhook_alerts(_d if isinstance(_d, list) else _d.get("jobs", []))
     except Exception:
         pass
+
+# --- MERGE EXTRA HIGH-SIGNAL FEEDS ---
+try:
+    import extra_feeds
+    _extra = extra_feeds.fetch_extra_jobs()
+    if _extra and Path("jobs.json").exists():
+        import json
+        _raw = json.loads(Path("jobs.json").read_text(encoding="utf-8"))
+        _list = _raw["jobs"] if isinstance(_raw, dict) and "jobs" in _raw else (_raw if isinstance(_raw, list) else [])
+        _seen = {j.get("url") for j in _list if j.get("url")}
+        _added = 0
+        for ej in _extra:
+            if ej["url"] not in _seen:
+                _list.append(ej)
+                _seen.add(ej["url"])
+                _added += 1
+        if isinstance(_raw, dict) and "jobs" in _raw:
+            _raw["jobs"] = _list
+            Path("jobs.json").write_text(json.dumps(_raw, indent=2), encoding="utf-8")
+        else:
+            Path("jobs.json").write_text(json.dumps(_list, indent=2), encoding="utf-8")
+        print(f"Merged {_added} extra jobs from WeWorkRemotely & WorkingNomads (Total: {len(_list)})")
+except Exception as _e:
+    print("extra_feeds hook warning:", _e)
