@@ -557,3 +557,171 @@
     };
   }
 })();
+
+// --- GITHUB PROOF-OF-WORK ENRICHER & OFFER COMPARATOR ---
+(() => {
+  const dock = document.getElementById("uto-dock");
+  if (!dock || document.getElementById("uto-offer-btn")) return;
+
+  // 1. Add "⚖️ Offer Calc" button to dock
+  const ob = document.createElement("button");
+  ob.id = "uto-offer-btn";
+  ob.className = "uto-btn";
+  ob.textContent = "⚖️ Offer Calc";
+  dock.appendChild(ob);
+
+  function calcInHandINR(lpa, city = "Bengaluru") {
+    const gross = Math.max(0, Number(lpa) || 0) * 100000;
+    // Approximate India New Tax Regime (FY25-26 slabs with ₹75k std deduction)
+    const taxable = Math.max(0, gross - 75000);
+    let tax = 0;
+    if (taxable > 1200000) {
+      const slabs = [
+        [400000, 0], [400000, 0.05], [400000, 0.10],
+        [400000, 0.15], [400000, 0.20], [400000, 0.25], [Infinity, 0.30]
+      ];
+      let rem = taxable;
+      for (const [span, rate] of slabs) {
+        const chunk = Math.min(rem, span);
+        tax += chunk * rate;
+        rem -= chunk;
+        if (rem <= 0) break;
+      }
+      tax *= 1.04; // 4% cess
+    }
+    const pf = Math.min(gross * 0.06, 21600);
+    const annualNet = Math.max(0, gross - tax - pf);
+    const monthlyNet = Math.round(annualNet / 12);
+    const colIndex = { "Remote / Lucknow": 1.0, "Noida / Delhi NCR": 1.25, "Hyderabad / Pune": 1.25, "Bengaluru / Mumbai": 1.45 }[city] || 1.25;
+    const adjustedPower = Math.round(monthlyNet / colIndex);
+    return { monthlyNet, annualTax: Math.round(tax), adjustedPower };
+  }
+
+  ob.onclick = () => {
+    const modal = document.getElementById("uto-modal");
+    const sheet = document.getElementById("uto-sheet");
+    if (!modal || !sheet) return;
+    modal.style.display = "flex";
+    sheet.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <strong style="font-size:16px;">⚖️ Side-by-Side Offer & Purchasing Power Calculator (INR)</strong>
+        <button class="uto-tab" id="uto-off-x">✕</button>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;">
+        <div class="uto-stat">
+          <div style="font-weight:700;color:#38bdf8;margin-bottom:8px;">Offer A</div>
+          <input class="uto-in" id="oa-name" value="Startup A (Remote)" placeholder="Company Name">
+          <input class="uto-in" id="oa-lpa" type="number" step="0.5" value="18" placeholder="Base CTC (LPA)">
+          <input class="uto-in" id="oa-esop" type="number" step="0.5" value="4" placeholder="Annual ESOP / Bonus (LPA)">
+          <select class="uto-in" id="oa-city">
+            <option>Remote / Lucknow</option>
+            <option>Noida / Delhi NCR</option>
+            <option>Hyderabad / Pune</option>
+            <option>Bengaluru / Mumbai</option>
+          </select>
+        </div>
+        <div class="uto-stat">
+          <div style="font-weight:700;color:#34d399;margin-bottom:8px;">Offer B</div>
+          <input class="uto-in" id="ob-name" value="Unicorn B (Bengaluru)" placeholder="Company Name">
+          <input class="uto-in" id="ob-lpa" type="number" step="0.5" value="24" placeholder="Base CTC (LPA)">
+          <input class="uto-in" id="ob-esop" type="number" step="0.5" value="6" placeholder="Annual ESOP / Bonus (LPA)">
+          <select class="uto-in" id="ob-city">
+            <option>Bengaluru / Mumbai</option>
+            <option>Noida / Delhi NCR</option>
+            <option>Hyderabad / Pune</option>
+            <option>Remote / Lucknow</option>
+          </select>
+        </div>
+      </div>
+      <div id="off-res" style="margin-top:12px;"></div>
+    `;
+
+    const recompute = () => {
+      const aLpa = Number(document.getElementById("oa-lpa").value) || 0;
+      const aEsop = Number(document.getElementById("oa-esop").value) || 0;
+      const aCity = document.getElementById("oa-city").value;
+      const bLpa = Number(document.getElementById("ob-lpa").value) || 0;
+      const bEsop = Number(document.getElementById("ob-esop").value) || 0;
+      const bCity = document.getElementById("ob-city").value;
+
+      const a = calcInHandINR(aLpa, aCity);
+      const b = calcInHandINR(bLpa, bCity);
+      const winner = a.adjustedPower >= b.adjustedPower
+        ? `${document.getElementById("oa-name").value} wins on real monthly savings power!`
+        : `${document.getElementById("ob-name").value} wins on real monthly savings power!`;
+
+      document.getElementById("off-res").innerHTML = `
+        <div class="uto-row" style="border-color:#2563eb;flex-direction:column;">
+          <span class="uto-tag hi">🏆 ${winner}</span>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;margin-top:8px;font-size:13px;">
+            <div>
+              <strong>${document.getElementById("oa-name").value}</strong><br>
+              Total Comp: <b>₹${(aLpa + aEsop).toFixed(1)} LPA</b><br>
+              Est. Monthly In-Hand: <b style="color:#38bdf8;">₹${a.monthlyNet.toLocaleString("en-IN")}/mo</b><br>
+              Cost-of-Living Adjusted: <b>₹${a.adjustedPower.toLocaleString("en-IN")}/mo</b>
+            </div>
+            <div>
+              <strong>${document.getElementById("ob-name").value}</strong><br>
+              Total Comp: <b>₹${(bLpa + bEsop).toFixed(1)} LPA</b><br>
+              Est. Monthly In-Hand: <b style="color:#34d399;">₹${b.monthlyNet.toLocaleString("en-IN")}/mo</b><br>
+              Cost-of-Living Adjusted: <b>₹${b.adjustedPower.toLocaleString("en-IN")}/mo</b>
+            </div>
+          </div>
+          <div style="font-size:11px;color:#94a3b8;margin-top:6px;">*Illustrative estimate using standard deductions; actual take-home depends on employer allowance structure.</div>
+        </div>
+      `;
+    };
+
+    sheet.querySelectorAll("input, select").forEach(el => (el.oninput = recompute));
+    document.getElementById("uto-off-x").onclick = () => (modal.style.display = "none");
+    recompute();
+  };
+
+  // 2. Enhance Candidate Card modal dynamically with 1-Click GitHub Proof-of-Work Fetcher
+  const modalObserver = new MutationObserver(() => {
+    const nameInput = document.getElementById("cp-name");
+    if (!nameInput || document.getElementById("cp-gh-row")) return;
+
+    const ghRow = document.createElement("div");
+    ghRow.id = "cp-gh-row";
+    ghRow.style.cssText = "display:flex;gap:8px;margin-bottom:10px;";
+    ghRow.innerHTML = `
+      <input class="uto-in" id="cp-gh-user" style="margin:0;flex:1;" placeholder="GitHub username (e.g., abhinavjustcode) to auto-verify repos & stack">
+      <button type="button" class="uto-btn" id="cp-gh-fetch" style="background:#2563eb;">⚡ Import GitHub</button>
+    `;
+    nameInput.parentNode.insertBefore(ghRow, nameInput);
+
+    document.getElementById("cp-gh-fetch").onclick = async () => {
+      const user = document.getElementById("cp-gh-user").value.trim().replace(/^@/, "");
+      if (!user) return;
+      const btn = document.getElementById("cp-gh-fetch");
+      btn.textContent = "Fetching...";
+      try {
+        const [uRes, rRes] = await Promise.all([
+          fetch(`https://github.com{encodeURIComponent(user)}`),
+          fetch(`https://github.com{encodeURIComponent(user)}/repos?sort=updated&per_page=15`)
+        ]);
+        if (!uRes.ok) throw new Error("User not found");
+        const u = await uRes.json();
+        const repos = rRes.ok ? await rRes.json() : [];
+        const langs = [...new Set(repos.map(r => r.language).filter(Boolean))].slice(0, 6);
+        const stars = repos.reduce((s, r) => s + (r.stargazers_count || 0), 0);
+
+        if (u.name) document.getElementById("cp-name").value = u.name;
+        const skillField = document.getElementById("cp-skills");
+        if (langs.length) {
+          skillField.value = `${langs.join(", ")} (${u.public_repos || repos.length} public repos, ${stars}★)`;
+        }
+        document.getElementById("cp-links").value = u.blog || u.html_url || `https://github.com{user}`;
+        btn.textContent = "✓ Imported!";
+        setTimeout(() => (btn.textContent = "⚡ Import GitHub"), 1600);
+      } catch (_) {
+        btn.textContent = "Not found";
+        setTimeout(() => (btn.textContent = "⚡ Import GitHub"), 1600);
+      }
+    };
+  });
+
+  const sheet = document.getElementById("uto-sheet");
+  if (sheet) modalObserver.observe(sheet, { childList: true });
+})();
