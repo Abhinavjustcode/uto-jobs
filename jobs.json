@@ -1,7 +1,1916 @@
 {
-  "generated_at": "2026-12-18T15:59:18.610381+00:00",
-  "total": 2103,
+  "generated_at": "2026-12-18T16:02:06.291635+00:00",
+  "total": 2186,
   "jobs": [
+    {
+      "id": "3ecc2ff4fda9e8d0",
+      "title": "sales executive",
+      "company": "Bodycare International Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8ff18803c0023a83",
+      "posted": "2026-12-18T16:02:04.787785+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "58b284cc9f21d4a8",
+      "title": "Social Media Specialist",
+      "company": "Click Boost Media",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=eac482d130f3337e",
+      "posted": "2026-12-18T16:02:04.787746+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aab2e1fa640a2fed",
+      "title": "Urgent Hiring SEO Intern",
+      "company": "CoreSwipe Technologies (OPC) Private Limited",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=46a6fb260f0d0280",
+      "posted": "2026-12-18T16:02:04.787705+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "be2b8549672aa06b",
+      "title": "Accounts Trainee",
+      "company": "Accelerate Productx Ventures Private Limited",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f3dbaa88cde04cbd",
+      "posted": "2026-12-18T16:02:04.787668+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "31a1a7a919bd7c71",
+      "title": "Payments Administrator (Fresher)",
+      "company": "Career Strategy Solutions",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cf9654b09be1a30c",
+      "posted": "2026-12-18T16:02:04.787632+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1e8337d42239134f",
+      "title": "Retail Assistant Store Manager",
+      "company": "Rare Planet Handicraft Pvt. Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b7fc95d5eedeb030",
+      "posted": "2026-12-18T16:02:04.787593+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ccafd7d125a7b356",
+      "title": "Sales Associate",
+      "company": "Webnest",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cd348bab6cae2ffb",
+      "posted": "2026-12-18T16:02:04.787550+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "44bd45e87183f161",
+      "title": "Client Servicing Executive",
+      "company": "Upthrive",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2e80ac06255319b8",
+      "posted": "2026-12-18T16:02:04.787513+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c97f81a0a843e82a",
+      "title": "Operations Executive",
+      "company": "Bizfoc business solutions pvt ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=096e0bdbaa909b8d",
+      "posted": "2026-12-18T16:02:04.787444+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a6187dd2d83e5844",
+      "title": "Sales Intern",
+      "company": "Harold",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f48ce9049dd53337",
+      "posted": "2026-12-18T16:02:04.787402+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "38b0495821dfd9d0",
+      "title": "Administration Trainee",
+      "company": "Habitat Enviro Solutions Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a620f566d4bdf456",
+      "posted": "2026-12-18T16:02:04.787365+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4cbe3a0c57be580c",
+      "title": "Software Developer Intern",
+      "company": "You Heard It Right Solutions & Yes We Connect Dots",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f7b7629ccb55abfe",
+      "posted": "2026-12-18T16:02:04.787329+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6eeeb62322c3e13f",
+      "title": "Quality Analyst",
+      "company": "PANSARI INDUSTRIES",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=575e1428b7398ca0",
+      "posted": "2026-12-18T16:02:04.787291+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a6334b117ee80c58",
+      "title": "Travel Associate | Fresher | @Newdelhi",
+      "company": "Venture Quest Technologies India Pvt. Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=346a56131b2edcbf",
+      "posted": "2026-12-18T16:02:04.787252+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7864d23c822c5218",
+      "title": "Sales Intern",
+      "company": "seenagers holidays",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=095ad25fc740f671",
+      "posted": "2026-12-18T16:02:04.787212+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9029a34e650d4186",
+      "title": "Telesales Agent",
+      "company": "Max Vision",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9cd0333ff3457881",
+      "posted": "2026-12-18T16:02:04.787174+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "11a91d03f8c543d7",
+      "title": "Admission Counsellor",
+      "company": "SMRRC NARNAUL",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d2e459a51978f5d0",
+      "posted": "2026-12-18T16:02:04.787132+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9c9d8e2fc0e04e36",
+      "title": "Travel Consultant",
+      "company": "Travel Junky",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=dc9e6842591d15c0",
+      "posted": "2026-12-18T16:02:04.787089+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3788ff33a093588a",
+      "title": "NDR Calling & Customer Support Executive",
+      "company": "PureFlow Tape",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d1518fc2c48358a5",
+      "posted": "2026-12-18T16:02:04.787046+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "61ea6c5ba5db51d5",
+      "title": "Tele Marketing Executive",
+      "company": "Silaris Informations (India) Pvt. Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b538213191492d70",
+      "posted": "2026-12-18T16:02:04.786969+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fa7cbf7438e12e49",
+      "title": "Data Entry Executive",
+      "company": "Frammer Ai Private Limited",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=937c43afbbd319b8",
+      "posted": "2026-12-18T16:02:04.786922+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b26cfd9e9e75c3fe",
+      "title": "HR Intern",
+      "company": "Skillbee India private limited",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f1aa2b0ad2187669",
+      "posted": "2026-12-18T16:02:04.786874+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1dc164d60800ef96",
+      "title": "Administrative Executive / Admin Officer",
+      "company": "IIFM",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=373e99f8df4ff9f7",
+      "posted": "2026-12-18T16:02:04.786807+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0213dfaa938a33a7",
+      "title": "Lead - Data Analyst| Mumbai",
+      "company": "CSB BANK LTD",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/1138029",
+      "posted": "2026-12-18T16:02:00.369982+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7ad5285c9bc4b23a",
+      "title": "Analyst, Specialist Customer Experience Analytics and Reporting, Consumer anking Group",
+      "company": "DBS Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Regional-Office-Mumbai/Analyst--Specialist-Customer-Experience-Analytics-and-Reporting--Consumer-anking-Group_WD91727",
+      "posted": "2026-12-18T16:02:00.369956+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "148630727d6f9df0",
+      "title": "Business Analyst",
+      "company": "QKTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-qualitykiosk.peoplestrong.com/job/detail/R-0047232-02",
+      "posted": "2026-12-18T16:02:00.369907+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a98c2a59169520a6",
+      "title": "Senior Test Analyst (Automation, playwright, Appium)",
+      "company": "NEC Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/NECSWS/744000167427969-senior-test-analyst-automation-playwright-appium-",
+      "posted": "2026-12-18T16:02:00.369880+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e9ef448024e2f283",
+      "title": "Analyst / Senior Analyst, Accounting & Reporting",
+      "company": "Colgate-Palmolive",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.colgate.com/job/Mumbai-Analyst-Senior-Analyst%2C-Accounting-&-Reporting-MH/1459075300/?feedId=168900&utm_source=Indeed&utm_campaign=Colgate_Indeed",
+      "posted": "2026-12-18T16:02:00.369817+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04f869e7aef0d150",
+      "title": "Executive Analyst - Internal Business Controls",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/executive-analyst-internal-business-controls-mumbai-maharashtra-india-202612111614366",
+      "posted": "2026-12-18T16:02:00.369789+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "78dde3d3ad5db341",
+      "title": "Business Finance Senior Analyst, AS",
+      "company": "Deutsche Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Business-Finance-Senior-Analyst_R0456375",
+      "posted": "2026-12-18T16:02:00.369763+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9464fac547d3680e",
+      "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai",
+      "company": "EY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1467444033/",
+      "posted": "2026-12-18T16:02:00.369735+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "87bd51a312bad760",
+      "title": "Senior Data Analyst",
+      "company": "Brandtech+",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/19qbbxoa1us",
+      "posted": "2026-12-18T16:02:00.369706+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "99dfde54e25cb9ed",
+      "title": "Assistant Vice President - Strategic Business Intelligence",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612819961",
+      "posted": "2026-12-18T16:02:00.369678+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bdd87aef4d0c3ee5",
+      "title": "Sr. D&T Analyst \u2013 Business Intelligence",
+      "company": "General Mills",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-D-T-Analyst---Business-Intelligence_10128433",
+      "posted": "2026-12-18T16:02:00.369647+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "583a01318386b7d7",
+      "title": "Fleet Operations Officer - JR401",
+      "company": "Anglo Eastern Ship Management",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/C2D06A74C8",
+      "posted": "2026-12-18T16:02:00.369615+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "72cae408a92370e2",
+      "title": "Senior Business Analyst",
+      "company": "MUFG",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16408/",
+      "posted": "2026-12-18T16:02:00.369585+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "632592654c2c21ea",
+      "title": "Risk Reporting 2LOD Senior Analyst, Assistant Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/mumbai/risk-reporting-2lod-senior-analyst-assistant-vice-president/287/104759104128",
+      "posted": "2026-12-18T16:02:00.369535+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "03db7d8eb694f66f",
+      "title": "BI and Data Visualization Specialist",
+      "company": "EMPLOYEE RELATIONS ASSOCIATES TECHNOLOGY PRIVATE LIMITED",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/A25CEBDECC9AEA5D35A01B3EAE1501A6/jobs/43033?source=Indeed",
+      "posted": "2026-12-18T16:02:00.369504+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "92f44ac00ab5aaa9",
+      "title": "Murex BO Business Analyst",
+      "company": "Luxoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/murex-bo-business-analyst-31004",
+      "posted": "2026-12-18T16:02:00.369470+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5128821fb6bc1980",
+      "title": "Senior Business Analyst",
+      "company": "BNP Paribas",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://group.bnpparibas/en/careers/job-offer/senior-business-analyst-22",
+      "posted": "2026-12-18T16:02:00.369398+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ecdf45b461a9005f",
+      "title": "Cold caller",
+      "company": "Million Pixels",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=74e91cdb8e04e30d",
+      "posted": "2026-12-18T16:01:58.346762+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2e56a8adf6810f9",
+      "title": "Internship HR Intern",
+      "company": "VR Enterprises",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bee1f47c369aa528",
+      "posted": "2026-12-18T16:01:58.346727+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b02cdb26c370a152",
+      "title": "HR Intern",
+      "company": "shadithya health careMs",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a4327214ea9fe44c",
+      "posted": "2026-12-18T16:01:58.346693+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "76d8e4c082f16232",
+      "title": "HR Intern",
+      "company": "Fyno Digital",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=964448cbf2d12586",
+      "posted": "2026-12-18T16:01:58.346661+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8fc564fc0a4859c0",
+      "title": "Business Development Intern",
+      "company": "Creative Trading",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e1cd19e513cae600",
+      "posted": "2026-12-18T16:01:58.346629+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4145798932d3ea3e",
+      "title": "Business Development Intern",
+      "company": "Cornixe Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b7ded8a4e23b1afb",
+      "posted": "2026-12-18T16:01:58.346596+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "00fb7fa40d3db828",
+      "title": "Administrative Assistant Intern",
+      "company": "Creative Trading",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b0fd4c092ee96be4",
+      "posted": "2026-12-18T16:01:58.346562+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad55ee1e09dca578",
+      "title": "Fitness Coach Trainee",
+      "company": "GoFam",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c44850c574c617bd",
+      "posted": "2026-12-18T16:01:58.346516+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1d4e9cea5deb00cb",
+      "title": "Procurement Intern",
+      "company": "IEPCC SOLUTIONS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c9b585aed60e329a",
+      "posted": "2026-12-18T16:01:58.346484+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "691bf1a42f5a16d7",
+      "title": "HR Intern",
+      "company": "Technexo Solutions",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=51627a065cbc6c92",
+      "posted": "2026-12-18T16:01:58.346450+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a1b5dd1a8a4308cd",
+      "title": "Intern Student",
+      "company": "Uniscans & Labs Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=66eb1b60228461c0",
+      "posted": "2026-12-18T16:01:58.346417+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a279473b2875ba9",
+      "title": "AI Intern",
+      "company": "Iedeo Tech Labs",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7e757d5fa5a5e90b",
+      "posted": "2026-12-18T16:01:58.346383+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e165621dd97db5cd",
+      "title": "Data Science Intern",
+      "company": "Moyo Innovations",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=90f457ef6b6b5230",
+      "posted": "2026-12-18T16:01:58.346326+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fc117dcbe1888f88",
+      "title": "UAV Intern",
+      "company": "Daloft Aerospace Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fbb8fedc5e269d6b",
+      "posted": "2026-12-18T16:01:58.346294+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "382a3e1e6bdeb1e6",
+      "title": "Human Resource Intern",
+      "company": "Global Consultings",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a5cde637e830b40c",
+      "posted": "2026-12-18T16:01:58.346260+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6df8a2541ffecbd9",
+      "title": "HR Intern",
+      "company": "IEPCC SOLUTIONS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ca6cb1bc385c9ef8",
+      "posted": "2026-12-18T16:01:58.346226+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b2e362448ccc5a6a",
+      "title": "AI Engineer Intern",
+      "company": "MyProBuddy",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2be012e62164cd01",
+      "posted": "2026-12-18T16:01:58.346192+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b133c281c56b2d0",
+      "title": "Graphic Designer Intern",
+      "company": "CXD Consulting",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7d6cb84e065e4064",
+      "posted": "2026-12-18T16:01:58.346158+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cc354fa5d1f45e86",
+      "title": "Social Media Intern",
+      "company": "Rainbow Children's Hospital, Guindy",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3a7d7b8e01451236",
+      "posted": "2026-12-18T16:01:58.346123+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a03e91b07a0fff6c",
+      "title": "Management Intern \u2013 AI Business Consulting & Strategy",
+      "company": "Belsterns Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7b837080ca7e8d62",
+      "posted": "2026-12-18T16:01:58.346086+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "08bda8610336296b",
+      "title": "HR Intern",
+      "company": "SAVERA HOTEL",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a77a61b47514399c",
+      "posted": "2026-12-18T16:01:58.346048+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9e8aaeab2addf040",
+      "title": "Junior Accountant Intern \u2013 Fresher",
+      "company": "keykoders",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a42bb27b4b8e8dab",
+      "posted": "2026-12-18T16:01:58.346008+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "44049d7984c5ab72",
+      "title": "DATA ENTRY OPERATOR INTERN",
+      "company": "Yencode Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=40a9a0abcafaafb2",
+      "posted": "2026-12-18T16:01:58.345958+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28ef9be5a39b53da",
+      "title": "Student Placement",
+      "company": "SkillMary Learning Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f326fbe14d24ee82",
+      "posted": "2026-12-18T16:01:58.345898+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3869ceb089fa0910",
+      "title": "Solution Analyst - Supply Chain - Procurement 4A",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Solution-Analyst---Supply-Chain---Procurement-4A_JR10041149",
+      "posted": "2026-12-18T16:01:56.245865+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee5a74032c1531be",
+      "title": "Analyst, WFM Reporting",
+      "company": "Concentrix",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cnx.wd1.myworkdayjobs.com/external_global/job/IND-Gurgaon---Bld-14-IT-SEZ-Unit-1-5th-6th-and-17th-Flr/Analyst--WFM-Reporting_R1785618?source=Indeed",
+      "posted": "2026-12-18T16:01:56.245839+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "13343570b9832d7e",
+      "title": "Analyst - Impairment Reporting",
+      "company": "Barclays",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/gurugram/analyst-impairment-reporting/13015/104686568944",
+      "posted": "2026-12-18T16:01:56.245780+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e6d87b4a7a4817e9",
+      "title": "Research Analyst \u2013 Low-Carbon M&A",
+      "company": "S&P Global",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2",
+      "posted": "2026-12-18T16:01:56.245737+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f9d3e38def85c03e",
+      "title": "Sr. Analyst, BI, Reporting and Data Visualization 4B",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-D-4-Sec-59-Noida/Sr-Analyst--BI--Reporting-and-Data-Visualization-4B_JR10041236",
+      "posted": "2026-12-18T16:01:56.245708+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a3d92eaa0a85b8c3",
+      "title": "Sr. Data Analyst 4B",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Candor-Tower-8-9th-Floor-Sector-48-Gurugram/Sr-Data-Analyst-4B_JR10041227",
+      "posted": "2026-12-18T16:01:56.245663+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c0908dc96cc5a128",
+      "title": "Analyst-Data Science",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017556",
+      "posted": "2026-12-18T16:01:56.245637+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "59ca7b955358f476",
+      "title": "Business Analyst-Data Analytics",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017111",
+      "posted": "2026-12-18T16:01:56.245612+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c61e4083824a361",
+      "title": "Associate Business Analyst- Client Insights, CSO",
+      "company": "Gartner",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://gartner.wd5.myworkdayjobs.com/en-US/EXT/job/Gurgaon/Associate-Business-Analyst---Client-Insights--CSO_116567",
+      "posted": "2026-12-18T16:01:56.245585+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a32a0ed073677618",
+      "title": "Analyst - Reporting & Insights",
+      "company": "Barclays",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/gurugram/analyst-reporting-and-insights/13015/104727837568",
+      "posted": "2026-12-18T16:01:56.245541+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d8367ddaf16a4e25",
+      "title": "Analyst - AO Business Strategy & Insight",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSGGN00002735EXTERNALENUS/Analyst-AO-Business-Strategy-Insight?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T16:01:56.245514+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9cc87f75eec919e7",
+      "title": "Analyst, Intelligent Data Management 5A",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-2-3-FL-22A-STPI-Gurgaon/Analyst--Intelligent-Data-Management-5A_JR10041703",
+      "posted": "2026-12-18T16:01:56.245486+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4148a7e45ebe7d0a",
+      "title": "Data Analyst, AVP",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18589070-data-analyst-avp",
+      "posted": "2026-12-18T16:01:56.245458+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b12e0339f7fb076b",
+      "title": "Senior Business Analyst",
+      "company": "Ameriprise Financial",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Gurugram-Haryana-India/Senior-Business-Analyst_R26_4871-1",
+      "posted": "2026-12-18T16:01:56.245392+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e15174bb15f468bc",
+      "title": "IA-Consultant-Health Data Analytics",
+      "company": "Evalueserve",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lighthouse.darwinbox.com/ms/candidatev2/main/careers/jobDetails/a68418a7caf07f",
+      "posted": "2026-12-18T16:01:56.245354+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "68f46107e385520b",
+      "title": "Quality Analyst",
+      "company": "Roblox",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.roblox.com/jobs/8443993",
+      "posted": "2026-12-18T16:01:56.245297+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "20de77ecfbdf3ed9",
+      "title": "Intern - Data Analytics",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSGGN00002711EXTERNALENUS/Intern-Data-Analytics?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T16:01:56.245249+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4e78a4652f704b57",
+      "title": "Junior Officer Warehouse",
+      "company": "Abbott",
+      "location": "HP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.jobs.abbott/us/en/job/ABLAUS31170040ENUSEXTERNAL/Junior-Officer-Warehouse?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T16:01:53.969292+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c41c28b82f7922a8",
+      "title": "IJP- Operation Manager",
+      "company": "Jai Ambey Emergency Services",
+      "location": "MP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hr1.to//454839",
+      "posted": "2026-12-18T16:01:53.969204+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "9ad7d7a82bb45a75",
       "title": "Analyst-MDM Data Steward",
