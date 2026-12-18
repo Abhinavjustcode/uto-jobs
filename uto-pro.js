@@ -1068,3 +1068,140 @@
 
   setInterval(() => checkNewMatchingJobs(false), 180000);
 })();
+
+// --- VIRAL SOCIAL THREAD GENERATOR & VISUAL HIRING TRENDS ---
+(() => {
+  const dock = document.getElementById("uto-dock");
+  const toggleBtn = document.getElementById("uto-hub-toggle");
+  if (!dock || document.getElementById("uto-viral-btn")) return;
+
+  const insertBeforeToggle = (el) => {
+    if (toggleBtn) dock.insertBefore(el, toggleBtn);
+    else dock.appendChild(el);
+  };
+
+  const vb = document.createElement("button");
+  vb.id = "uto-viral-btn";
+  vb.className = "uto-btn";
+  vb.textContent = "📣 Viral Post & Trends";
+  insertBeforeToggle(vb);
+
+  vb.onclick = async () => {
+    const modal = document.getElementById("uto-modal");
+    const sheet = document.getElementById("uto-sheet");
+    if (!modal || !sheet) return;
+    modal.style.display = "flex";
+
+    let jobs = [];
+    for (const p of ["./jobs.json", "jobs.json", "./data/jobs.json"]) {
+      try {
+        const r = await fetch(p);
+        if (r.ok) {
+          const d = await r.json();
+          jobs = Array.isArray(d) ? d : (d.jobs || []);
+          break;
+        }
+      } catch (_) {}
+    }
+
+    const total = jobs.length;
+    const hubs = ["Bengaluru", "Hyderabad", "Noida", "Delhi", "Mumbai", "Pune", "Uttar Pradesh", "Remote"];
+    const hubStats = hubs.map(h => ({
+      name: h,
+      count: jobs.filter(j => `${j.location || ""} ${j.country || ""}`.toLowerCase().includes(h.toLowerCase())).length
+    })).sort((a, b) => b.count - a.count);
+
+    const atsBuckets = { Greenhouse: 0, Ashby: 0, Lever: 0, SmartRecruiters: 0, Workable: 0, Other: 0 };
+    jobs.forEach(j => {
+      const u = (j.url || "").toLowerCase();
+      if (u.includes("greenhouse")) atsBuckets.Greenhouse++;
+      else if (u.includes("ashby")) atsBuckets.Ashby++;
+      else if (u.includes("lever")) atsBuckets.Lever++;
+      else if (u.includes("smartrecruiters")) atsBuckets.SmartRecruiters++;
+      else if (u.includes("workable")) atsBuckets.Workable++;
+      else atsBuckets.Other++;
+    });
+
+    const topRoles = jobs.slice(0, 5).map(j => `• ${j.title} @ ${j.company} (${j.location || "Remote"})`).join("\n");
+    const liveUrl = `${location.origin}${location.pathname}`;
+
+    const linkedinPost = [
+      `🚀 ${total.toLocaleString()} fresh direct-apply tech roles just went live (zero recruiter middlemen).`,
+      ``,
+      `Instead of applying into LinkedIn black holes with 2,000+ applicants, here are 5 roles posted straight on company ATS boards right now:`,
+      topRoles,
+      ``,
+      `📍 Top active hubs today: ${hubStats.slice(0, 4).map(h => `${h.name} (${h.count})`).join(" • ")}`,
+      ``,
+      `Browse the live feed, check your resume match %, and apply directly here 👇`,
+      liveUrl,
+      ``,
+      `#Hiring #SoftwareEngineering #TechJobs #IndiaTech #RemoteWork #Startups`
+    ].join("\n");
+
+    const xThread = [
+      `1/ 🚨 ${total} fresh direct-ATS roles just dropped (Greenhouse, Ashby, Lever, Workable).\n\nSkip Easy Apply spam. Apply direct:\n${topRoles}\n\nLive radar: ${liveUrl}`,
+      `2/ 📊 Today's hiring pulse by hub:\n${hubStats.slice(0, 5).map(h => `• ${h.name}: ${h.count} open roles`).join("\n")}\n\nIncludes built-in Resume Match %, Cold Pitch generator & In-Hand CTC calculator.`
+    ].join("\n\n---\n\n");
+
+    const maxAts = Math.max(1, ...Object.values(atsBuckets));
+
+    sheet.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <strong style="font-size:16px;">📣 1-Click Viral Hiring Post & Visual ATS Trends</strong>
+        <button class="uto-tab" id="vp-close">✕</button>
+      </div>
+
+      <div class="uto-row" style="flex-direction:column;border-color:#2563eb;">
+        <strong style="font-size:13px;margin-bottom:8px;">📊 Live ATS Source Distribution (${total} Roles)</strong>
+        ${Object.entries(atsBuckets).map(([name, cnt]) => {
+          const w = Math.round((cnt / maxAts) * 100);
+          return `
+            <div style="width:100%;margin-bottom:6px;">
+              <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:2px;">
+                <span>${name}</span><b>${cnt}</b>
+              </div>
+              <div style="background:#1e293b;border-radius:999px;height:7px;overflow:hidden;">
+                <div style="background:#38bdf8;width:${w}%;height:100%;"></div>
+              </div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:10px;">
+        <div class="uto-stat">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="color:#38bdf8;font-size:13px;">LinkedIn Viral Post</strong>
+            <button class="uto-tab" id="copy-li">📋 Copy LinkedIn</button>
+          </div>
+          <textarea class="uto-in" rows="10" style="font-size:12px;line-height:1.45;">${linkedinPost}</textarea>
+        </div>
+        <div class="uto-stat">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="color:#34d399;font-size:13px;">X / Twitter Hiring Thread</strong>
+            <button class="uto-tab" id="copy-x">📋 Copy X Thread</button>
+          </div>
+          <textarea class="uto-in" rows="10" style="font-size:12px;line-height:1.45;">${xThread}</textarea>
+        </div>
+      </div>
+    `;
+
+    document.getElementById("vp-close").onclick = () => (modal.style.display = "none");
+    document.getElementById("copy-li").onclick = (e) => {
+      navigator.clipboard?.writeText(linkedinPost);
+      e.target.textContent = "✓ Copied!";
+      setTimeout(() => (e.target.textContent = "📋 Copy LinkedIn"), 1500);
+    };
+    document.getElementById("copy-x").onclick = (e) => {
+      navigator.clipboard?.writeText(xThread);
+      e.target.textContent = "✓ Copied!";
+      setTimeout(() => (e.target.textContent = "📋 Copy X Thread"), 1500);
+    };
+  };
+
+  // Respect collapsed state if user minimized the dock
+  if (localStorage.getItem("uto_dock_collapsed") === "1") {
+    vb.style.display = "none";
+  }
+})();
