@@ -532,7 +532,6 @@ async def sync_once(args):
                 fetchers = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby,
                             "smartrecruiters": smartrecruiters, "workable": workable}
                 cfg = await india_sources.enrich(client, cfg, fetchers, NAMES, args)
-    cfg = _apply_verified_slug_cache(cfg)
                 try:
                     import india_discovery_boost
                     yc_slugs = await india_discovery_boost.fetch_yc_india_slugs(client)
@@ -616,7 +615,7 @@ def main():
     ap.add_argument("--crawl", action="store_true", help="crawl careers_pages.txt with Crawl4AI + Ollama")
     ap.add_argument("--ollama", default="http://localhost:11434")
     ap.add_argument("--model", default="llama3.2")
-    ap.add_argument("--region", choices=["india", "india-remote", "all"], default="india",
+    ap.add_argument("--region", choices=["india", "india-remote", "all"], default="all",
                     help="india-remote (default): India + worldwide-remote only; all: every country")
     ap.add_argument("--discover-batch", type=int, default=500, help="new companies to probe per run (default 500)")
     ap.add_argument("--no-india", action="store_true", help="skip company discovery + aggregator APIs")
