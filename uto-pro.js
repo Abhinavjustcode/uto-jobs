@@ -825,3 +825,130 @@
   tb.onclick = openTalent;
   if (location.hash === "#talent") openTalent();
 })();
+
+// --- TIMED MOCK INTERVIEW & SYSTEM DESIGN SIMULATOR (⏱️ Mock Lab) ---
+(() => {
+  const dock = document.getElementById("uto-dock");
+  if (!dock || document.getElementById("uto-mock-btn")) return;
+
+  const mb = document.createElement("button");
+  mb.id = "uto-mock-btn";
+  mb.className = "uto-btn";
+  mb.textContent = "⏱️ Mock Lab";
+  dock.appendChild(mb);
+
+  const TRACKS = {
+    "Backend & Distributed Systems": [
+      "Design a real-time job ingestion pipeline that crawls 5,000 ATS boards every 2 hours without hitting rate limits or serving stale listings.",
+      "How do you guarantee idempotency when payment webhooks or job submission workers retry under network partitions?",
+      "Your PostgreSQL query latency spikes from 12ms to 1.8s at peak traffic. Walk through your exact diagnosis and mitigation steps."
+    ],
+    "AI / LLM Engineering": [
+      "Design a low-latency semantic resume-to-job matching engine for 50,000 live roles with sub-100ms query response.",
+      "How do you prevent prompt injection and hallucinated salary/location fields when parsing unstructured startup career pages?",
+      "Compare hybrid search (BM25 + dense embeddings) vs. pure vector search for technical skill matching."
+    ],
+    "Frontend & Product Engineering": [
+      "Architect a zero-framework web app that renders 10,000+ live job cards smoothly at 60fps with instant client-side filtering and offline PWA support.",
+      "How do you eliminate layout shifts, race conditions in live polling, and memory leaks in long-lived browser tabs?",
+      "Design a privacy-first client-side state sync architecture using URL hashes and localStorage without a backend database."
+    ],
+    "Fresher / SDE-1 Fundamentals": [
+      "Given a stream of millions of job postings with duplicate URLs and slightly different titles, design an O(1) average-time deduplication strategy.",
+      "Explain the lifecycle of an HTTPS request from DNS resolution to TLS handshake and browser rendering.",
+      "How would you design a rate limiter (Token Bucket vs. Sliding Window) for a public API?"
+    ]
+  };
+
+  let timerId = null;
+
+  mb.onclick = () => {
+    const modal = document.getElementById("uto-modal");
+    const sheet = document.getElementById("uto-sheet");
+    if (!modal || !sheet) return;
+    modal.style.display = "flex";
+    if (timerId) clearInterval(timerId);
+
+    const trackNames = Object.keys(TRACKS);
+    let currentTrack = trackNames[0];
+    let qIdx = 0;
+    let secondsLeft = 900; // 15 minutes
+
+    const renderLab = () => {
+      const q = TRACKS[currentTrack][qIdx];
+      const mins = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+      const secs = String(secondsLeft % 60).padStart(2, "0");
+
+      sheet.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <strong style="font-size:16px;">⏱️ Live 15-Min Interview & System Design Simulator</strong>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span id="ml-clock" class="uto-tag hi" style="font-size:13px;">${mins}:${secs}</span>
+            <button class="uto-tab" id="ml-close">✕</button>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+          ${trackNames.map(t => `<button class="uto-tab ${t === currentTrack ? "active" : ""}" data-track="${t}">${t}</button>`).join("")}
+        </div>
+        <div class="uto-row" style="border-color:#38bdf8;flex-direction:column;">
+          <div style="display:flex;justify-content:space-between;width:100%;align-items:center;">
+            <span class="uto-tag">Prompt ${qIdx + 1} of ${TRACKS[currentTrack].length}</span>
+            <button class="uto-tab" id="ml-next">Next Question →</button>
+          </div>
+          <p style="font-size:14.5px;font-weight:600;line-height:1.5;margin:10px 0 4px;">${q}</p>
+        </div>
+        <textarea class="uto-in" id="ml-notes" rows="7" placeholder="Structure your answer here: 1) Clarifying constraints & scale, 2) High-level architecture / API, 3) Bottlenecks, failure modes & trade-offs..."></textarea>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button class="uto-btn" id="ml-score" style="background:#059669;">✅ Self-Grade Answer</button>
+          <button class="uto-tab" id="ml-reset">Reset 15m Timer</button>
+        </div>
+        <div id="ml-feedback" style="margin-top:12px;"></div>
+      `;
+
+      document.getElementById("ml-close").onclick = () => {
+        if (timerId) clearInterval(timerId);
+        modal.style.display = "none";
+      };
+      sheet.querySelectorAll("[data-track]").forEach(b => {
+        b.onclick = () => { currentTrack = b.dataset.track; qIdx = 0; renderLab(); };
+      });
+      document.getElementById("ml-next").onclick = () => {
+        qIdx = (qIdx + 1) % TRACKS[currentTrack].length;
+        renderLab();
+      };
+      document.getElementById("ml-reset").onclick = () => {
+        secondsLeft = 900;
+        renderLab();
+      };
+      document.getElementById("ml-score").onclick = () => {
+        const ans = document.getElementById("ml-notes").value.toLowerCase();
+        const checks = [
+          ["Scale & Constraints", /qps|latency|throughput|scale|users|mb|gb|ms|sla|cap/i.test(ans)],
+          ["Storage & Caching", /db|postgres|redis|cache|index|shard|partition|s3|queue|kafka/i.test(ans)],
+          ["Failure Modes & Trade-offs", /retry|fallback|idempoten|timeout|trade-off|bottleneck|replica|deadlock/i.test(ans)],
+          ["Structured Depth (60+ words)", ans.split(/\s+/).filter(Boolean).length >= 60]
+        ];
+        const passed = checks.filter(c => c[1]).length;
+        document.getElementById("ml-feedback").innerHTML = `
+          <div class="uto-row" style="border-color:#10b981;flex-direction:column;">
+            <span class="uto-tag hi">Readiness Score: ${passed}/4 Pillars Covered</span>
+            <div style="margin-top:8px;font-size:13px;line-height:1.6;">
+              ${checks.map(([label, ok]) => `${ok ? "✅" : "⚠️"} <b>${label}</b>`).join("<br>")}
+            </div>
+          </div>
+        `;
+      };
+    };
+
+    renderLab();
+    timerId = setInterval(() => {
+      if (secondsLeft > 0) secondsLeft--;
+      const el = document.getElementById("ml-clock");
+      if (el) {
+        const m = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+        const s = String(secondsLeft % 60).padStart(2, "0");
+        el.textContent = `${m}:${s}`;
+      }
+    }, 1000);
+  };
+})();

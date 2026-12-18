@@ -242,3 +242,23 @@ def clean_and_dedupe(jobs: list[dict], region: str = "india") -> list[dict]:
     os.replace(tmp_state, STATE_FILE)
 
     return sorted(merged.values(), key=lambda x: x["posted"], reverse=True)
+
+def enrich_experience_tags(jobs):
+    import re
+    for j in jobs:
+        title = (j.get("title") or "").lower()
+        tags = list(j.get("tags") or [])
+        if re.search(r"\b(intern|internship|trainee|apprentice|graduate|grad|2025|2026|fresher|entry[- ]level|associate)\b", title):
+            if "Fresher / Intern" not in tags:
+                tags.append("Fresher / Intern")
+        elif re.search(r"\b(staff|principal|director|head|vp|distinguished)\b", title):
+            if "Staff / Leadership" not in tags:
+                tags.append("Staff / Leadership")
+        elif re.search(r"\b(senior|sr\.?|lead|iii|3)\b", title):
+            if "Senior" not in tags:
+                tags.append("Senior")
+        else:
+            if "Mid-Level" not in tags:
+                tags.append("Mid-Level")
+        j["tags"] = tags
+    return jobs
