@@ -1,7 +1,1433 @@
 {
-  "generated_at": "2026-12-18T14:54:56.256148+00:00",
-  "total": 1793,
+  "generated_at": "2026-12-18T14:57:52.825926+00:00",
+  "total": 1855,
   "jobs": [
+    {
+      "id": "91cff2b3d5c468f1",
+      "title": "QA Engineer 3",
+      "company": "Amadeus",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Bangalore/QA-Engineer-3_R37828",
+      "posted": "2026-12-18T14:57:51.321411+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8cc7adfa399e2c21",
+      "title": "Manual Tester",
+      "company": "Gainwell Technologies LLC",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.gainwelltechnologies.com/job/Chennai-Manual-Tester-TN-600032/1459094900/",
+      "posted": "2026-12-18T14:57:51.321382+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fcb346f9b8148f71",
+      "title": "QA Analyst",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/q--JFqALF-UbvntS-XgG1dRAsqcwdAoZtIJ0JRNIv9Y=",
+      "posted": "2026-12-18T14:57:51.321333+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "82b8e1d9b95df959",
+      "title": "QA Engineer - In-House & Vendor Quality",
+      "company": "L&T Technology Services Ltd.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1941282/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-18T14:57:51.321179+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d52c8da16f06d1c5",
+      "title": "Quality Assurance Engineer, Echo Performance Team",
+      "company": "Amazon.com",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632566/quality-assurance-engineer-echo-performance-team?cmpid=DA_INAD200785B",
+      "posted": "2026-12-18T14:57:51.321147+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b21b1f1219b058a0",
+      "title": "Engineer Associate, Quality",
+      "company": "Giant Eagle",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/qdOI6-oC5whEqaSkqPHtQ8LTYsI8UJNcgrS86koRY7U=",
+      "posted": "2026-12-18T14:57:51.321114+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d265368383487f2a",
+      "title": "Senior Manual QA Engineer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/qa-lead-india-pune-2026112615163793",
+      "posted": "2026-12-18T14:57:51.321028+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bc501e3b1463ac1c",
+      "title": "ASSOCIATE QA ENGINEER , Software",
+      "company": "Light & Wonder",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/ASSOCIATE-QA-ENGINEER---Software_R323341",
+      "posted": "2026-12-18T14:57:51.320988+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f4c5841d64221323",
+      "title": "Senior Manager-CRM",
+      "company": "L&T Technology Services Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1959001/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-18T14:57:47.669823+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a6ab628752080638",
+      "title": "Digital Marketing Manager",
+      "company": "Fleetx",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.fleetx.ai/careers#currentOpenings",
+      "posted": "2026-12-18T14:57:47.669794+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "deae7e782c179e83",
+      "title": "Specialist, Distributions(Reservations), South Asia",
+      "company": "Radisson Hotel Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/RHG/744000167377408-specialist-distributions-reservations-south-asia",
+      "posted": "2026-12-18T14:57:47.669747+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1e5a8a2fe6495051",
+      "title": "Lead Associate - Banking Survey - Gurugram",
+      "company": "SKP Business Consulting LLP",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.nexdigm.com/career-details?id=a6b222e700a87b",
+      "posted": "2026-12-18T14:57:47.669716+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ab5c3d4dfaac436",
+      "title": "BUSINESS ANALYST L4",
+      "company": "Wipro",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/BUSINESS-ANALYST-L4/226931-en_US",
+      "posted": "2026-12-18T14:57:47.669652+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f3922378d21e6c9c",
+      "title": "Key Account Manager",
+      "company": "Fleetx",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.fleetx.ai/careers#currentOpenings",
+      "posted": "2026-12-18T14:57:47.669623+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d924f3aae6fa493c",
+      "title": "Lead Associate - Mystery Survey",
+      "company": "SKP Business Consulting LLP",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.nexdigm.com/career-details?id=a6b12a4b2e303c",
+      "posted": "2026-12-18T14:57:47.669593+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af17c9bd51260705",
+      "title": "Associate Area Business Manager - Agency - Business Partner",
+      "company": "Hdfc Life Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.hdfclife.com/hdfc-careers/find-your-fit.html?jobRole=%20&location=&reqId=27500",
+      "posted": "2026-12-18T14:57:47.669545+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "52d7beab51b5a2da",
+      "title": "Regional Product Lead, Media Effectiveness",
+      "company": "Google",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.google.com/jobs/results/89613364451254982-regional-product-lead/",
+      "posted": "2026-12-18T14:57:47.669405+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c4b19bc7fe691ba6",
+      "title": "Product Manager UC and Collaboration",
+      "company": "BT Group",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.bt.com/job/Product-Manager-UC-and-Collaboration/65495-en_GB",
+      "posted": "2026-12-18T14:57:47.669371+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4c7b5b4ee74a2f0b",
+      "title": "Assistant Manager Sales - Proactive",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/assistant-manager-sales-proactive/job/PDX_MI_84847F9F-6868-46B1-9E61-BB34B577A047_22690763?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-18T14:57:47.669328+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4696dcb7840ce56b",
+      "title": "Customer Marketing Manager",
+      "company": "Roquette",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://roquette.wd3.myworkdayjobs.com/en-US/External/job/Mumbai/Customer-Marketing-Manager_R0027471",
+      "posted": "2026-12-18T14:57:44.220313+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ae37f85e1ba86c7b",
+      "title": "Manager - Sales",
+      "company": "L&T Technology Services Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1959201/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-18T14:57:44.220274+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "40f966f71e585e20",
+      "title": "General Manager - Strategic Initiatives",
+      "company": "Tata Communications",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.tatacommunications.com/jobs/3489957147",
+      "posted": "2026-12-18T14:57:44.220235+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3997e56e0687870c",
+      "title": "CC-Product Manager-SPC Concierge",
+      "company": "HDFC Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/14158",
+      "posted": "2026-12-18T14:57:44.220065+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bca95680ff4dfba2",
+      "title": "Product Designer 3_Digital Banking Kotak 811_0434__1017589",
+      "company": "Kotak Securities Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281114",
+      "posted": "2026-12-18T14:57:44.220010+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bdf9061cc402ff29",
+      "title": "CC-Product Manager Unified & CX-Incremental 4K",
+      "company": "HDFC Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/79661",
+      "posted": "2026-12-18T14:57:44.219984+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7433fafd4b22d474",
+      "title": "Prime Banking- Supervisor",
+      "company": "HDFC Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/23426",
+      "posted": "2026-12-18T14:57:44.219923+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7fb2dac5cd32fc59",
+      "title": "Client Service Manager - Phoenix",
+      "company": "Standard Chartered Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Client-Service-Manager-Phoenix/64925-en_GB",
+      "posted": "2026-12-18T14:57:44.219886+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aedd60861f04e540",
+      "title": "Wintel Senior Engineer",
+      "company": "Mastercard",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/CQG5puYGNwjXDHrl5ywdgqFgppt4wwTm2_nauudM1I0=",
+      "posted": "2026-12-18T14:57:41.313019+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2dc38e6db0dc80f",
+      "title": "DevOps Engineer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-2026120911123147",
+      "posted": "2026-12-18T14:57:41.312993+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ffbf1856331788f",
+      "title": "Senior CI/CD Engineer (SRE)",
+      "company": "BMW TechWorks India",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-bmwtechworks.peoplestrong.com/api/cp/rest/altone/cp/job/1958093/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-18T14:57:41.312949+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15076e3ff574cc3a",
+      "title": "Junior QA Analyst",
+      "company": "AssetSoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://assetsoft.zohorecruit.com/jobs/Careers/532147000017121059/Junior-QA-Analyst?source=CareerSite",
+      "posted": "2026-12-18T14:57:41.312922+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e0cc741f20daf73",
+      "title": "Specialist - Cloud & Infra Management",
+      "company": "LTM Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ltm.ripplehire.com/candidate/?token=IpPkPTn3dbI3UIaRE78X&lang=en&source=INDEED&ref=INDEED#detail/job/914367",
+      "posted": "2026-12-18T14:57:41.312898+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "63c52c9322170283",
+      "title": "Senior Software Engineer - DevOps",
+      "company": "Rockwell Automation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/Senior-Software-Engineer---DevOps_R26-8559",
+      "posted": "2026-12-18T14:57:41.312871+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3b199885e3bff563",
+      "title": "Senior Technical Lead - DevOps, Python, Kubernetes",
+      "company": "HCLTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201849&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T14:57:41.312845+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9a796ddfdd3c0ea6",
+      "title": "Specialist - Cloud Engineering",
+      "company": "LTM Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ltm.ripplehire.com/candidate/?token=VhdzZGjK4kLjXglRRs8S&lang=en&source=INDEED&ref=INDEED#detail/job/914365",
+      "posted": "2026-12-18T14:57:41.312818+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac34c551403972ea",
+      "title": "AWS Migration Engineer",
+      "company": "Infosys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257754&sourceId=4010",
+      "posted": "2026-12-18T14:57:41.312791+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ec2f4920c2d0096",
+      "title": "CRM SDK, Dynamics CRM, Azure, CI/CD / Senior Consultant Specialist",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612829190",
+      "posted": "2026-12-18T14:57:41.312764+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1cbbc33f89d205f3",
+      "title": "Sr Administrator (Support & Operations)",
+      "company": "HCLTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207162&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T14:57:41.312734+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b7f9394b99d13cbd",
+      "title": "ReactJS Developer/Consultant Specialist",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612825280",
+      "posted": "2026-12-18T14:57:41.312667+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "23cd5c56cd9e23fb",
+      "title": "Developer Experience and DevOps Lead - Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/developer-experience-and-devops-lead-vice-president/287/104722408272",
+      "posted": "2026-12-18T14:57:41.312639+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f38be5eabab96683",
+      "title": "Senior System/Cloud Engineer (Immediate Joiners Preferred)",
+      "company": "Ergomed",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Ergomed/744000167677423-senior-system-cloud-engineer-immediate-joiners-preferred-",
+      "posted": "2026-12-18T14:57:41.312611+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a87ec7d1739ac267",
+      "title": "D365 Finance & Supply Chain Management (F&O/SCM) Administrator \u2013 Pune (Baner)",
+      "company": "ReWise Analytics and Technologies",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.rewiseglobal.com/job-details/d365-finance-supply-chain-management-fo-scm-administrator-pune-baner/",
+      "posted": "2026-12-18T14:57:41.312580+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ef410813f3e72ef",
+      "title": "Senior DevSecOps Engineer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/dev-lead-india-pune-2026121011585526",
+      "posted": "2026-12-18T14:57:41.312547+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "057bcb686362fe45",
+      "title": "D&T Associate Manager - Platform Engineering",
+      "company": "Aramex International L. L. C.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.aramex.com/job/D&T-Associate-Manager-Platform-Engineering/8923-en_US",
+      "posted": "2026-12-18T14:57:41.312499+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f52c10c542f20ea7",
+      "title": "Software Engineer - AI",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104715844528",
+      "posted": "2026-12-18T14:57:41.312467+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "518cc0f1aadd68f7",
+      "title": "Senior DevOps Engineer",
+      "company": "MUFG",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16530/",
+      "posted": "2026-12-18T14:57:41.312436+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a67285b98b6b0a47",
+      "title": "GCP Platform / DevOps Engineer",
+      "company": "Newvision Softcom & Consultancy Pvt. Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-newvision.peoplestrong.com/api/cp/rest/altone/cp/job/NVS_GP-DE_1960393/v2?part=basic,organisational,descriprion&isReqId=false",
+      "posted": "2026-12-18T14:57:41.312345+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3291de364a1bba5e",
+      "title": "Business Analytics Lead Analyst - HIH - Evernorth",
+      "company": "The Cigna Group",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.thecignagroup.com/us/en/job/CIGNUS26015045EXTERNALENUS/Business-Analytics-Lead-Analyst-HIH-Evernorth?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T14:57:35.983604+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a6ffeacda779b04b",
+      "title": "Quality Assurance Analyst, Application Engineering",
+      "company": "Ryan, LLC",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ryan.wd1.myworkdayjobs.com/Experienced-Professionals/job/Hyderabad-Block-A/Quality-Assurance-Analyst--Application-Engineering_R0021282-1",
+      "posted": "2026-12-18T14:57:35.983577+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "70bf9f97b14b055c",
+      "title": "Senior Business Analyst, Sales and Use Tax",
+      "company": "Ryan, LLC",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ryan.wd1.myworkdayjobs.com/Experienced-Professionals/job/Hyderabad-Block-A/Senior-Business-Analyst--Sales-and-Use-Tax_R0016626-2",
+      "posted": "2026-12-18T14:57:35.983551+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f3279e3011a2ec21",
+      "title": "Project Controls Analyst - India",
+      "company": "Pinnacle",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pinnacle.wd1.myworkdayjobs.com/Pinnacle/job/Hyderabad-IND-Office/Project-Controls-Analyst---India_R1982",
+      "posted": "2026-12-18T14:57:35.983524+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb263fbbe7adc235",
+      "title": "Analyst, Risk, Reporting & Analysis",
+      "company": "Brookfield Asset Management",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Analyst--Risk--Reporting---Analysis_2026-577-1",
+      "posted": "2026-12-18T14:57:35.983497+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "76ae8b6570d87cd5",
+      "title": "Sr. Analyst, BI, Reporting and Data Visualization 4B",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Analyst--BI--Reporting-and-Data-Visualization-4B_JR10041237",
+      "posted": "2026-12-18T14:57:35.983470+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04b86fd7eab0e204",
+      "title": "Engineering Operations Analyst, Intermediate, Data & Systems",
+      "company": "Qualcomm",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app.eightfold.ai/careers/job/446722692679?domain=qualcomm.com",
+      "posted": "2026-12-18T14:57:35.983443+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0ffae92f88752a50",
+      "title": "BA-Business Transformation",
+      "company": "Cognizant",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000399628/ba-business-transformation/",
+      "posted": "2026-12-18T14:57:35.983396+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "82f7ca0e80fa3f17",
+      "title": "Principal Lead Business Integration Analyst - (SAP IBP)",
+      "company": "Collins Aerospace",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01894591&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01894591%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3D2f164240-f980-11f1-be6f-9322dccbe3b4%26rx_job%3D01894591%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T140408Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-18T14:57:35.983366+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e911f25f8a607f55",
+      "title": "Principal Lead Business Integration Analyst - (SAP Ariba)",
+      "company": "Collins Aerospace",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01894641&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01894641%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3D2eb46125-f980-11f1-8ff9-9322dccbe3b4%26rx_job%3D01894641%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T140408Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-18T14:57:35.983339+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27b67b3673afd3e6",
+      "title": "Quality Analyst",
+      "company": "Construction Specialties",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://efhn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/requisitions/preview/101618",
+      "posted": "2026-12-18T14:57:35.983311+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f8f8549eb7323342",
+      "title": "T&T | EAID | QE | Consultant | Payment - Business Analyst | Hyderabad | Engineering",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-T&T-EAID-QE-Consultant-Payment-Business-Analyst-Hyderabad-Engineering/62456544/",
+      "posted": "2026-12-18T14:57:35.983264+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "741170d4f5d9296d",
+      "title": "Automotive Business Analyst",
+      "company": "Quest Global",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125650EXTERNALENGLOBAL/Automotive-Business-Analyst?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T14:57:35.983231+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "207833ecbe58d538",
+      "title": "Business Analyst",
+      "company": "Persistent Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/business-analyst-india-hyderabad-202612081901332",
+      "posted": "2026-12-18T14:57:35.983172+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8d41e19fba54036c",
+      "title": "Analyst - Business Analytics",
+      "company": "Sanofi",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.sanofi.com/job/-/-/2649/47784541440",
+      "posted": "2026-12-18T14:57:35.983123+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "d2183ef529cb9417",
       "title": "Mechanical Designer",
