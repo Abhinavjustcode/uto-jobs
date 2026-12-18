@@ -1,7 +1,536 @@
 {
-  "generated_at": "2026-12-18T16:04:53.661603+00:00",
-  "total": 2216,
+  "generated_at": "2026-12-18T16:15:25.720859+00:00",
+  "total": 2239,
   "jobs": [
+    {
+      "id": "7d46c784f39a39a0",
+      "title": "Performance QA Engineer",
+      "company": "Qualys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Performance-QA-Engineer_R0005388",
+      "posted": "2026-12-18T16:15:24.215139+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bb35295f0a0a9036",
+      "title": "QA Automation Engineer",
+      "company": "Qualys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/QA-Automation-Engineer_R0005387",
+      "posted": "2026-12-18T16:15:24.215111+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c66793bd8a1c97ab",
+      "title": "Software Engineer - SDET",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Software-Engineer---SDET_R0078135-1",
+      "posted": "2026-12-18T16:15:24.215084+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9724cc3746131773",
+      "title": "Senior QA Automation Engineer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/manual-tester-india-pune-2026110415544838",
+      "posted": "2026-12-18T16:15:24.215021+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0619f31b99f59cc7",
+      "title": "QA Architect - Storage",
+      "company": "DDN",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ashbyhq.com/ddn/568ee65c-3f50-4d75-994a-3392ca4d0996?utm_source=56xdpNy2B3",
+      "posted": "2026-12-18T16:15:24.214993+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a398fbb560852201",
+      "title": "Senior Technical Lead",
+      "company": "HCLTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=197850&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T16:15:24.214944+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "87b742c274491c74",
+      "title": "Senior CSV Validation Engineer",
+      "company": "E Tech Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/w3l1p5mi4us",
+      "posted": "2026-12-18T16:15:24.214916+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "925626e54bfe091e",
+      "title": "Senior QA Engineer -Linux",
+      "company": "Quest Global",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125639EXTERNALENGLOBAL/Senior-QA-Engineer-Linux?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T16:15:24.214887+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cb1aaebac90c41ff",
+      "title": "QA Engineer",
+      "company": "Amadeus",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Pune/QA-Engineer_R35419-1",
+      "posted": "2026-12-18T16:15:24.214840+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e91cb473367dc892",
+      "title": "Implementation Consultant",
+      "company": "Siemens",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.siemens.com/externaljobs/JobDetail/533113?source=Indeed",
+      "posted": "2026-12-18T16:15:24.214734+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e939fd928fd06a4a",
+      "title": "Software Development Engineer in Test - Assistant Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/software-development-engineer-in-test-assistant-vice-president/287/104765113968",
+      "posted": "2026-12-18T16:15:24.214685+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac39e311091026fc",
+      "title": "Lead Software Development Engineer in Test",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/lead-software-development-engineer-in-test/287/104759103168",
+      "posted": "2026-12-18T16:15:24.214650+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1d6507f88ace0ce6",
+      "title": "SENIOR ASSOCIATE QA ENGINEER SOFTWARE",
+      "company": "Light & Wonder",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/SENIOR-ASSOCIATE-QA-ENGINEER-SOFTWARE_R323007",
+      "posted": "2026-12-18T16:15:24.214603+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8108205696da35d0",
+      "title": "Senior IT Business Analyst (Corporate IT Service Strategy & Lifecycle)",
+      "company": "Coupang",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/92j35y1w1us",
+      "posted": "2026-12-18T16:15:22.152247+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6cd2f003436d9f01",
+      "title": "Business Analyst, VP",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18575347-business-analyst-vp",
+      "posted": "2026-12-18T16:15:22.152154+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "226f6ad0c88300c8",
+      "title": "Senior Business Analyst",
+      "company": "Fidelity International",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fil.wd3.myworkdayjobs.com/en-US/jobs/job/Gurgaon-Office/Senior-Business-Analyst_J72183",
+      "posted": "2026-12-18T16:15:22.151900+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "57a6e1f574486e6e",
+      "title": "QA Manual Tester (Payments Domain)",
+      "company": "Expleo Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2977",
+      "posted": "2026-12-18T16:15:19.839776+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "98dc5611a65fd048",
+      "title": "Design Quality Engineer - Data Analytics",
+      "company": "Philips",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bangalore/Design-Quality-Engineer---Data-Analytics_593207",
+      "posted": "2026-12-18T16:15:17.601413+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fe15ca2294082d92",
+      "title": "Accounting & Reporting Analyst",
+      "company": "ABB",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Bangalore-Karnataka-India/Accounting---Reporting-Analyst_JR00055543",
+      "posted": "2026-12-18T16:15:17.601319+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "534bc05d6f93caa3",
+      "title": "Senior Business Analyst \u2013 Airline Tech",
+      "company": "Sabre",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://sabre.wd1.myworkdayjobs.com/en-US/SabreJobs/job/Bengaluru-Karnataka-India/Senior-Business-Analyst---Airline-Tech_JR109122",
+      "posted": "2026-12-18T16:15:17.601222+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8c20d007468c535f",
+      "title": "Sr. Analyst, Domain Analytics, SCM 4A",
+      "company": "Genpact",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Sr-Analyst--Domain-Analytics--SCM-4A_JR10038079",
+      "posted": "2026-12-18T16:15:17.601023+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd5875cd48ac6c89",
+      "title": "Senior Software Engineer (Autofill Coverage)",
+      "company": "Bitwarden",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/n6oksv3j3us",
+      "posted": "2026-12-18T16:15:15.367750+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ea16348575a2ea8a",
+      "title": "Adv. Eng. II, Invest Tech",
+      "company": "Invesco",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Hyderabad-Telangana/Adv-Eng-II--Invest-Tech_R-15616",
+      "posted": "2026-12-18T16:15:13.087813+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "60584109ae67729b",
       "title": "Services \u2013 Full Time Analyst, India, 2027",
