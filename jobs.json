@@ -1,7 +1,1249 @@
 {
-  "generated_at": "2026-12-18T19:43:33.119503+00:00",
-  "total": 1865,
+  "generated_at": "2026-12-18T20:44:12.417450+00:00",
+  "total": 1919,
   "jobs": [
+    {
+      "id": "8cc7adfa399e2c21",
+      "title": "Manual Tester",
+      "company": "Gainwell Technologies LLC",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.gainwelltechnologies.com/job/Chennai-Manual-Tester-TN-600032/1459094900/",
+      "posted": "2026-12-18T20:44:10.906298+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91cff2b3d5c468f1",
+      "title": "QA Engineer 3",
+      "company": "Amadeus",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Bangalore/QA-Engineer-3_R37828",
+      "posted": "2026-12-18T20:44:10.906241+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fcb346f9b8148f71",
+      "title": "QA Analyst",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/q--JFqALF-UbvntS-XgG1dRAsqcwdAoZtIJ0JRNIv9Y=",
+      "posted": "2026-12-18T20:44:10.906187+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d52c8da16f06d1c5",
+      "title": "Quality Assurance Engineer, Echo Performance Team",
+      "company": "Amazon.com",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632566/quality-assurance-engineer-echo-performance-team?cmpid=DA_INAD200785B",
+      "posted": "2026-12-18T20:44:10.906010+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "82b8e1d9b95df959",
+      "title": "QA Engineer - In-House & Vendor Quality",
+      "company": "L&T Technology Services Ltd.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1941282/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-18T20:44:10.905973+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b21b1f1219b058a0",
+      "title": "Engineer Associate, Quality",
+      "company": "Giant Eagle",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/qdOI6-oC5whEqaSkqPHtQ8LTYsI8UJNcgrS86koRY7U=",
+      "posted": "2026-12-18T20:44:10.905936+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d265368383487f2a",
+      "title": "Senior Manual QA Engineer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/qa-lead-india-pune-2026112615163793",
+      "posted": "2026-12-18T20:44:10.905879+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bc501e3b1463ac1c",
+      "title": "ASSOCIATE QA ENGINEER , Software",
+      "company": "Light & Wonder",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/ASSOCIATE-QA-ENGINEER---Software_R323341",
+      "posted": "2026-12-18T20:44:10.905750+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "82e7eb86d563dd8a",
+      "title": "Shopify Developer",
+      "company": "Indian Heirloom",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=db45f1b636868357",
+      "posted": "2026-12-18T20:44:08.681748+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6791cf7059677fce",
+      "title": "Service Desk L2 Technician",
+      "company": "Milestone Technologies",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=COVESTIC2&cws=37&rid=14745",
+      "posted": "2026-12-18T20:44:06.572977+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "14c32e51404664f2",
+      "title": "Service Desk L1 Technician",
+      "company": "Milestone Technologies",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=COVESTIC2&cws=37&rid=14747",
+      "posted": "2026-12-18T20:44:06.572946+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "18488a25d0ff2f90",
+      "title": "Senior Systems Administrator, IT Applications",
+      "company": "Ryan, LLC",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Hyderabad-Block-A/Senior-Systems-Administrator--IT-Applications_R0020235-2",
+      "posted": "2026-12-18T20:44:06.572911+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e3ad032b579ab84",
+      "title": "Engineer, Service Desk 4A",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Engineer--Service-Desk-4A_JR10034893",
+      "posted": "2026-12-18T20:44:06.572855+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb33e4c41cd5b934",
+      "title": "SPE-CX-Multi Channel Helpdesk",
+      "company": "Cognizant",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000399781/spe-cx-multi-channel-helpdesk/",
+      "posted": "2026-12-18T20:44:06.572822+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "985ca803073edda8",
+      "title": "Senior - T1/T2 Database Infrastructure Support Engineer",
+      "company": "LPL Financial Global Capability Center",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Senior---T1-T2--Database-Infrastructure-Support-Engineer_R-055046",
+      "posted": "2026-12-18T20:44:06.572788+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "207988131100dbd2",
+      "title": "Job Requisition: R-055037 Senior - T1/T2 Database Infrastructure Support Engineer",
+      "company": "LPL Financial Global Capability Center",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Job-Requisition--R-055037-Senior---T1-T2--Database-Infrastructure-Support-Engineer_R-055045",
+      "posted": "2026-12-18T20:44:06.572754+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b896c6a91ca7f5e3",
+      "title": "Sr. Network Administrator 4B",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Network-Administrator-4B_JR10041511",
+      "posted": "2026-12-18T20:44:06.572698+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bb35e8d7a833c3a2",
+      "title": "Manager GES DTS Service Desk",
+      "company": "dsm-firmenich",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.dsm-firmenich.com/careers/job/562949979092296?hl=en_US&domain=dsm.com",
+      "posted": "2026-12-18T20:44:06.572663+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8c3f4c4a2bd07fe2",
+      "title": "Senior Administrator - IT security",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207208&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-18T20:44:06.572628+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c4a865e1a9a56aee",
+      "title": "USI-Consulting-HC-IIO-HR Helpdesk-Operations Lead Junior Associate",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-HC-IIO-HR-Helpdesk-Operations-Lead-Junior-Associate/358061",
+      "posted": "2026-12-18T20:44:06.572593+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1090d709c045332e",
+      "title": "System Administrator",
+      "company": "RadCube",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.radcube.com/jobs/Careers/208841000009546420/System-Administrator?source=CareerSite",
+      "posted": "2026-12-18T20:44:06.572560+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ced816a27cda48fb",
+      "title": "Associate Specialist, Onsite IT Support",
+      "company": "MSD",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.msd.com/gb/en/job/R431956",
+      "posted": "2026-12-18T20:44:06.572525+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c089ecaa53e8a468",
+      "title": "Tech Associate, Service Desk 5A",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10041844",
+      "posted": "2026-12-18T20:44:06.572490+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "725ec8b57ea5927d",
+      "title": "Analyst, Service Desk 5B",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Analyst--Service-Desk-5B_JR10041847",
+      "posted": "2026-12-18T20:44:06.572452+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e9369b8767a2504",
+      "title": "Technical Support Executive",
+      "company": "TechDome",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://techdome.keka.com/careers/jobdetails/174624?source=indeed%20job%20posts",
+      "posted": "2026-12-18T20:44:06.572377+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa195fcbbd22984d",
+      "title": "Senior Engineer, Alternative Investments Technology",
+      "company": "CPP Investments | Investissements RPC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cppib.wd10.myworkdayjobs.com/en-US/cppinvestments/job/Mumbai/Senior-Engineer--Alternative-Investments-Technology_JR01006",
+      "posted": "2026-12-18T20:44:04.251737+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af755e7b443d8db2",
+      "title": "Senior / Lead Full stack Engineer",
+      "company": "MASTER MIND CONSULTANCY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mmcindia.oorwin.ai/#/careers/index.html/job/details/ce19147335afb509cea545d5efbff1e3982b04eb?source=indeed&postedby=109",
+      "posted": "2026-12-18T20:44:04.251692+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d2dd203691ac27b5",
+      "title": "Senior Test Engineer",
+      "company": "QKTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-qualitykiosk.peoplestrong.com/job/detail/R-0047364-01",
+      "posted": "2026-12-18T20:44:04.251656+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "75c7ae9a818d3ae1",
+      "title": "Test Engineer",
+      "company": "QKTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-qualitykiosk.peoplestrong.com/job/detail/REP-01133-01",
+      "posted": "2026-12-18T20:44:04.251621+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b6a9b5882868830a",
+      "title": "Site reliability engineer (Java,Unix,Dynatrace and Splunk)",
+      "company": "FIS",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.fisglobal.com/us/en/job/FIGLUSJR0311254EXTERNAL/Site-reliability-engineer-Java-Unix-Dynatrace-and-Splunk?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-18T20:44:04.251585+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e05a8d104dbfa71d",
+      "title": "Specialist - Software Development",
+      "company": "Accelya Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://accelya.wd103.myworkdayjobs.com/en-US/Careers/job/India-Mumbai/Specialist---Software-Development_JR102347",
+      "posted": "2026-12-18T20:44:04.251545+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "530d78758b57fef7",
+      "title": "Mid Full Stack Developer with JavaScript -Pune/Vadodara",
+      "company": "Capco",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/g2v8nlhy1us",
+      "posted": "2026-12-18T20:44:04.251508+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "00be7626150d64e2",
+      "title": "Java Full Stack Developer",
+      "company": "Capco",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/j7tm2lky1us",
+      "posted": "2026-12-18T20:44:04.251468+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "785d6d6e59a87cfe",
+      "title": "Senior Full Stack Engineer",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/senior-full-stack-engineer-mumbai-maharashtra-india-pune-maharashtra-india-2026062613100482",
+      "posted": "2026-12-18T20:44:04.251408+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "18276362d696cab1",
+      "title": "Lead II - Software Engineering (Java Developer)",
+      "company": "UST",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=wOr4qiFV6TYeNXockJOd&lang=en&source=INDEED&ref=INDEED#detail/job/70000",
+      "posted": "2026-12-18T20:44:04.251368+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "edecda08bcfcf02b",
+      "title": "Tech Lead - Application Development JAVA N 4C",
+      "company": "Genpact",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Tech-Lead---Application-Development-JAVA-N-4C_JR10030811-1",
+      "posted": "2026-12-18T20:44:04.251243+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9a796ddfdd3c0ea6",
+      "title": "Specialist - Cloud Engineering",
+      "company": "LTM Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ltm.ripplehire.com/candidate/?token=VhdzZGjK4kLjXglRRs8S&lang=en&source=INDEED&ref=INDEED#detail/job/914365",
+      "posted": "2026-12-18T20:44:01.889259+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0b1114765e582b66",
+      "title": "GEN AI Technical Specialist-App Development",
+      "company": "Birlasoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.birlasoft.com/job/Pune-GEN-AI-Technical-Specialist-App-Development-INDI/62391744/",
+      "posted": "2026-12-18T20:44:01.889230+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6fc0f75c39b4ad57",
+      "title": "ECT2_Embedded-IoT-TestEngineer_Kadi",
+      "company": "Bosch",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167360248-ect2-embedded-iot-testengineer-kadi",
+      "posted": "2026-12-18T20:44:01.889203+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9bd457fadf2bfdc0",
+      "title": "FBS Agile Dev Team Member II",
+      "company": "Capgemini",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/335AFA169A",
+      "posted": "2026-12-18T20:44:01.889174+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "22184540b768b6c1",
+      "title": "Agentic AI Developer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-202612071124436",
+      "posted": "2026-12-18T20:44:01.889125+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5194afc74f7bc95d",
+      "title": "Python Lead",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/architect-india-pune-2026112312172929",
+      "posted": "2026-12-18T20:44:01.889080+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "81416a3f5194f82d",
+      "title": "StreamSet Developer, AVP",
+      "company": "Deutsche Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Pune---Business-Bay/StreamSet-Developer--AVP_R0458585-1",
+      "posted": "2026-12-18T20:44:01.889033+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f8bc7194948bc6f",
+      "title": "Software Engineer \u2013 CMM (AI-Assisted Modernisation)",
+      "company": "Siemens",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.siemens.com/externaljobs/JobDetail/531169?source=Indeed",
+      "posted": "2026-12-18T20:44:01.889004+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f9648968adf53f16",
+      "title": "Associate - Credit Risk Engineer - Risk Teh",
+      "company": "Jefferies LLC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5223",
+      "posted": "2026-12-18T20:44:01.888934+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e9a7cd4e7166ace1",
+      "title": "AVP - Credit Risk Engineer - Risk Tech",
+      "company": "Jefferies LLC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5225",
+      "posted": "2026-12-18T20:44:01.888905+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "880c0363f131aca9",
+      "title": "IT Test Professional",
+      "company": "Sandvik",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://sandvik.wd3.myworkdayjobs.com/en-US/sandvik-jobs/job/India-Pune/IT-Test-Professional_R0100698-1",
+      "posted": "2026-12-18T20:44:01.888874+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df4bd0093e59211f",
+      "title": "Senior Python Developer",
+      "company": "EPAM Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blttkboijbp9fvu3ocg_en?city=Pune&state=Maharashtra&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-18T20:44:01.888844+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0f5c855549b30e78",
+      "title": "Associate - Credit Risk Engineer - Risk Tech",
+      "company": "Jefferies LLC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5224",
+      "posted": "2026-12-18T20:44:01.888813+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "378d60ef35f3457d",
+      "title": "Senior Assoicate Software Engineer - SDET",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Senior-Assoicate-Software-Engineer---SDET_R0078680",
+      "posted": "2026-12-18T20:44:01.888743+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6cc637cb2c1c2f5a",
+      "title": "Trainee, AI & PLM Development",
+      "company": "Konecranes",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Konecranes/744000167858368-trainee-ai-plm-development",
+      "posted": "2026-12-18T20:44:01.888707+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "30559c9349a0e9c4",
+      "title": "Application Developer",
+      "company": "Plug Power Inc",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://plugpower.wd5.myworkdayjobs.com/temptoperm/job/India-Office/Application-Developer_R7272",
+      "posted": "2026-12-18T20:44:01.888670+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bec68f1f25a29b18",
+      "title": "Sales Executive",
+      "company": "W3villa Technologies Pvt. Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.kivo.ai/hiring/BrAuXpI6hf",
+      "posted": "2026-12-18T20:43:59.739789+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e4008cdd4c217302",
+      "title": "Field Sales Executive \u2013 Lucknow",
+      "company": "Subhag",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://subhag.in/careers",
+      "posted": "2026-12-18T20:43:59.739590+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "55f2a9c0cf815e37",
       "title": "Sr Manager, AI Solutions Engineer",
