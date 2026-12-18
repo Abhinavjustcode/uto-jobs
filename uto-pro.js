@@ -1205,3 +1205,157 @@
     vb.style.display = "none";
   }
 })();
+
+// --- REFERRAL BOARD & PORTABLE STATE BACKUP/RESTORE ---
+(() => {
+  const dock = document.getElementById("uto-dock");
+  const toggleBtn = document.getElementById("uto-hub-toggle");
+  if (!dock || document.getElementById("uto-ref-btn")) return;
+
+  const insertBeforeToggle = (el) => {
+    if (toggleBtn) dock.insertBefore(el, toggleBtn);
+    else dock.appendChild(el);
+  };
+
+  const REF_KEY = "uto_referrals_v1";
+  const defaultRefs = [
+    { company: "Direct ATS Radar", role: "All Engineering & AI Roles", referrer: "UTO Verified Feed", link: "https://github.io", note: "Zero middlemen — goes straight to company Greenhouse/Ashby/Lever portals." }
+  ];
+  const refs = JSON.parse(localStorage.getItem(REF_KEY) || JSON.stringify(defaultRefs));
+  const saveRefs = () => localStorage.setItem(REF_KEY, JSON.stringify(refs));
+
+  // Auto-import shared referral link if URL has #ref=
+  if (location.hash.startsWith("#ref=")) {
+    try {
+      const r = JSON.parse(decodeURIComponent(atob(location.hash.slice(5))));
+      if (r && r.company && !refs.some(x => x.company === r.company && x.link === r.link)) {
+        refs.unshift(r);
+        saveRefs();
+      }
+    } catch (_) {}
+  }
+
+  const rb = document.createElement("button");
+  rb.id = "uto-ref-btn";
+  rb.className = "uto-btn";
+  rb.textContent = "🤝 Referrals & Sync";
+  insertBeforeToggle(rb);
+
+  rb.onclick = () => {
+    const modal = document.getElementById("uto-modal");
+    const sheet = document.getElementById("uto-sheet");
+    if (!modal || !sheet) return;
+    modal.style.display = "flex";
+
+    sheet.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <strong style="font-size:16px;">🤝 Employee Referral Exchange & Cross-Device Sync</strong>
+        <button class="uto-tab" id="ref-x">✕</button>
+      </div>
+
+      <div class="uto-row" style="flex-direction:column;border-color:#10b981;">
+        <strong style="font-size:13.5px;color:#34d399;margin-bottom:6px;">Offer or Share a Referral Link</strong>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;width:100%;">
+          <input class="uto-in" id="rf-co" style="margin:0;" placeholder="Company (e.g., Razorpay, Zepto)">
+          <input class="uto-in" id="rf-role" style="margin:0;" placeholder="Roles Covered (e.g., SDE-1 / SDE-2)">
+          <input class="uto-in" id="rf-who" style="margin:0;" placeholder="Your Name / Handle">
+          <input class="uto-in" id="rf-url" style="margin:0;" placeholder="Referral URL or Contact Link">
+        </div>
+        <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
+          <button class="uto-btn" id="rf-add" style="background:#059669;">+ Save & Copy Shareable Referral Link</button>
+          <a class="uto-tab" style="text-decoration:none;" href="https://github.com" target="_blank" rel="noopener">Publish Globally via GitHub ↗</a>
+        </div>
+      </div>
+
+      <div style="margin:12px 0;">
+        ${refs.map((r, i) => `
+          <div class="uto-row">
+            <div>
+              <strong>${r.company}</strong> — <span style="color:#38bdf8;">${r.role}</span>
+              <div style="font-size:12px;color:#94a3b8;margin-top:3px;">By ${r.referrer} ${r.note ? `• ${r.note}` : ""}</div>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <a class="uto-tab" style="text-decoration:none;background:#2563eb;color:#fff;" href="${r.link}" target="_blank" rel="noopener">Open ↗</a>
+              ${i > 0 ? `<button class="uto-tab" data-del-ref="${i}">✕</button>` : ""}
+            </div>
+          </div>
+        `).join("")}
+      </div>
+
+      <div class="uto-row" style="flex-direction:column;border-color:#334155;">
+        <strong style="font-size:13.5px;margin-bottom:4px;">💾 Portable Career OS Backup (Move Across Phone & Laptop)</strong>
+        <p style="font-size:12px;color:#94a3b8;margin-bottom:8px;">Export your saved resume, application tracker, candidate card, and talent shortlist as a single JSON file:</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="uto-btn" id="uto-export-json">⬇️ Download Backup (.json)</button>
+          <label class="uto-btn" style="cursor:pointer;">
+            ⬆️ Restore Backup (.json)
+            <input type="file" id="uto-import-json" accept=".json" style="display:none;">
+          </label>
+        </div>
+      </div>
+    `;
+
+    document.getElementById("ref-x").onclick = () => (modal.style.display = "none");
+
+    document.getElementById("rf-add").onclick = () => {
+      const entry = {
+        company: document.getElementById("rf-co").value.trim() || "Tech Startup",
+        role: document.getElementById("rf-role").value.trim() || "Engineering",
+        referrer: document.getElementById("rf-who").value.trim() || "Community Member",
+        link: document.getElementById("rf-url").value.trim() || location.href
+      };
+      refs.unshift(entry);
+      saveRefs();
+      const shareUrl = `${location.origin}${location.pathname}#ref=${btoa(encodeURIComponent(JSON.stringify(entry)))}`;
+      navigator.clipboard?.writeText(shareUrl);
+      alert("Referral saved & shareable #ref= URL copied to clipboard!");
+      rb.click();
+    };
+
+    sheet.querySelectorAll("[data-del-ref]").forEach(b => {
+      b.onclick = () => {
+        refs.splice(Number(b.dataset.delRef), 1);
+        saveRefs();
+        rb.click();
+      };
+    });
+
+    document.getElementById("uto-export-json").onclick = () => {
+      const bundle = {
+        exportedAt: new Date().toISOString(),
+        careerOS: JSON.parse(localStorage.getItem("uto_pro_v2") || "{}"),
+        talentPool: JSON.parse(localStorage.getItem("uto_talent_pool_v1") || "[]"),
+        referrals: JSON.parse(localStorage.getItem(REF_KEY) || "[]")
+      };
+      const blob = new Blob([JSON.stringify(bundle, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `uto-career-os-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+    };
+
+    document.getElementById("uto-import-json").onchange = (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const data = JSON.parse(reader.result);
+          if (data.careerOS) localStorage.setItem("uto_pro_v2", JSON.stringify(data.careerOS));
+          if (data.talentPool) localStorage.setItem("uto_talent_pool_v1", JSON.stringify(data.talentPool));
+          if (data.referrals) localStorage.setItem(REF_KEY, JSON.stringify(data.referrals));
+          alert("Career OS backup restored! Reloading...");
+          location.reload();
+        } catch (_) {
+          alert("Invalid backup JSON file.");
+        }
+      };
+      reader.readAsText(file);
+    };
+  };
+
+  if (localStorage.getItem("uto_dock_collapsed") === "1") {
+    rb.style.display = "none";
+  }
+  if (location.hash.startsWith("#ref=")) rb.click();
+})();
