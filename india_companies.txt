@@ -1,91 +1,1031 @@
+1mg
+5paisa
+91springboard
+ALTBalaji
+AMD
+AMD India
+AU Small Finance Bank
+AbhiBus
+Absolutdata
+Absolute Foods
+Accenture
+Accenture India
+Acko
+Active.ai
+Adani Enterprises
+Adani Green Energy
+Adani Ports
+Adani Power
+Adda247
+Adobe
+Advantage Club
+Aereo
+AgNext
+Agnikul Cosmos
+Aha Video
+Airbnb
+Akamai
+Akamai India
+Akbar Travels
+Alkem Laboratories
+Allcargo Logistics
+Altigreen
+Amagi
+Amazon
+Amazon India
+Anarock
+Anchanto
+Angel One
+Apollo Hospitals
+Apple
+Apple India
+Arista Networks
+Arista Networks India
+Arya.ai
+Asana
+Asana India
+Ashok Leyland
+Asteria Aerospace
+Ather
+Ather Energy
+Atlan
+Atlassian
+Atos
+Atos India
+Augmont
+Aurobindo Pharma
+Auth0
+Auth0 India
+Awfis
+Axio
+Axis Bank
+Aye Finance
+BHIVE Workspace
+Bain & Company India
+Bain Company
+Bajaj Auto
+Bajaj Finance
+Bajaj Finserv
+Bandhan Bank
+BankBazaar
+Barclays
+Bata
+Bata India
+Battery Smart
+Beardo
+Bellatrix Aerospace
+Bewakoof
+Bharat Forge
+BharatPe
+Biba
+BigBasket
+Bijak
+Bijnis
+Biocon
+Bira 91
+Birlasoft
+BlackBuck
+Blinkit
+Blowhorn
+BluSmart
+Blue Dart
+Blue Tokai Coffee
+BlueStone
+Bombay Shaving Company
+BookMyShow
+Borzo
+Boston Consulting Group
+Boston Consulting Group India
+Bounce
+Box
+Box India
+Brigade Group
+Britannia Industries
+Broadcom
+Broadcom India
+Browntape
+BrowserStack
+Bulbul
+Byju's
+Byjus
+CASHe
+CGI
+CGI India
+CRED
+Campus Activewear
+Canva
+Canva India
+Capgemini
+Capgemini India
+Capillary
+Capillary Technologies
+CarDekho
+CaratLane
+Cars24
+Cartesian Consulting
+CashKaro
+Cashfree Payments
+Chalo
+ChargeZone
+Chargebee
+Check Point
+Check Point India
+Chingari
+Chumbak
+Cion
+Cipla
+Cisco
+Cisco India
+Citrix
+Citrix India
+CityMall
+Classplus
+Clear
+ClearTax
+CleverTap
+ClickPost
+CoWrks
+Coforge
+Cognizant
+Cognizant India
+CoinDCX
+CoinSwitch
+ConfirmTkt
+Country Delight
+CouponDunia
+Course5 Intelligence
+CoutLoot
+Coverfox
+Cox & Kings
+Cox Kings
+CredAvenue
+CreditMantri
+CropIn
+CrowdStrike
+CrowdStrike India
+Cuemath
+Cure.fit
+Cyient
+DLF
+DLF Limited
+DTDC
+DXC
+DXC Technology India
+Dabur
+Dabur India
+Darwinbox
+Datadog
+Datadog India
+DeHaat
+DealShare
+Decentro
+Delhivery
+Dell
+Dell Technologies India
+Deloitte
+Deloitte India
+Deutsche Bank
+Dhan
+Dhruva Space
+Digit Insurance
+Dineout
+Disney Hotstar
+Disney+ Hotstar
+District by Zomato
+Divi's Laboratories
+Divis Laboratories
+DocuSign
+DocuSign India
+Dot & Key
+Dot Key
+Dozee
+Dr. Reddy's Laboratories
+Dr. Reddys Laboratories
+Dream11
+Droom
+Dropbox
+Dropbox India
+Druva
+Dunzo
+ET Money
+EXL Service
+EY India
+EarlySalary
+EaseMyTrip
+EazyDiner
+Ecom Express
+Eicher Motors
+ElasticRun
+Eloelo
+Entropik Tech
+Eros Now
+Eruditus
+Euler Motors
+Exponent Energy
+FPL
+FPL Technologies
+FabHotels
+Fabindia
+Faircent
+FamPay
+FarEye
+Fasal
+Fastly
+Fastly India
+Federal Bank
+Fi Money
+Fibe
+Fidelity Investments
+Figma
+Figma India
+Finbox
+Finzy
+FirstCry
+Firstsource
+Firstsource Solutions
+FlexiLoans
+Flipkart
+Fortinet
+Fortinet India
+Fortis Healthcare
+Fractal Analytics
+Freshworks
+Fujitsu
+Fujitsu India
+Furlenco
+Fyers
+Gaana
+GalaxEye
+Games24x7
+Garuda Aerospace
+Gati
+Genpact
+Glance
+Glenmark Pharmaceuticals
+Glida
+GlowRoad
+Gnani.ai
+Godrej Consumer Products
+Godrej Properties
+Goibibo
+Goldman Sachs
+Good Glamm Group
+Google
+Google India
+Gramener
+Groww
+Gullak
+Gupshup
+HCLTech
+HDFC Bank
+HDFC Securities
+HP India
+HackerEarth
+HackerRank
+Happiest Minds
+Haptik
+Hasura
+HealthifyMe
+Hero MotoCorp
+Hevo Data
+Hewlett Packard Enterprise
+Hewlett Packard Enterprise India
+Hexaware
+Hexaware Technologies
+HighRadius
+Hindalco Industries
+Hindustan Unilever
+Hindustan Zinc
+HireXP
+Hoichoi
+HomeLane
+Honasa Consumer
+Hono HR
+Housing.com
+Hungama
+HyperVerge
+IBM
+IBM India
+ICICI Bank
+ICICI Securities
+IDFC First Bank
+IDfy
+INDmoney
+ITC
+ITC Limited
+Icertis
+Imagine Marketing
+InMobi
+Increff
+IndiQube
+IndiaLends
+Indiagold
+Indifi
+IndusInd Bank
+Info Edge
+Infosys
+Infra.Market
+Innov8
+Innovaccer
+Intel
+Intel India
+Intello
+Intello Labs
+Intercom
+Intercom India
+InterviewBit
+IntrCity
+Intuit
+Ixigo
+JLL
+JLL India
+JPMorgan Chase
+JSW Energy
+JSW Steel
+Jai Kisan
+Jar
+Jio Platforms
+JioCinema
+JioSaavn
+Josh
+Jumbotail
+Juniper Networks
+Juniper Networks India
+Junoon
+Jupiter
+Juspay
+KPIT
+KPIT Technologies
+KPMG
+KPMG India
+Kalyan Jewellers
+Karbon Card
+Karza
+Karza Technologies
+Kazam
+Keka HR
+Khatabook
+Kinara Capital
+Kissflow
+Kissht
+Koo
+Kore.ai
+Kotak Mahindra Bank
+Kotak Securities
+KreditBee
+Krutrim
+Kuku FM
+Kuvera
+L&T Technology Services
+LEAD School
+LTIMindtree
+LambdaTest
+Larsen & Toubro
+Larsen Toubro
+LatentView Analytics
+Lazypay
+LeadSquared
+LendenClub
+Lendingkart
+Lenskart
+LetsTransport
+Lido Learning
+LinkedIn
+Livspace
+LoadShare
+Loco
+Lodha Group
+LogiNext
+Loop Health
+Lowe's
+Lowes
+Lupin
+MX Player
+Macrotech Developers
+Mad Street Den
+Magenta Mobility
+MagicBricks
+Magicpin
+Mahindra & Mahindra
+Mahindra Logistics
+Mahindra Mahindra
+MakeMyTrip
+Malabar Gold
+Mamaearth
+Manipal Hospitals
+Mankind Pharma
+Manyavar
+Marico
+Maruti Suzuki
+Mastek
+Matter Motor
+Max Healthcare
+McKinsey & Company India
+McKinsey Company
+Medanta
+Meesho
+Melorra
+Mercer Mettl
+Meta
+Meta India
+Metro Brands
+Microsoft
+Microsoft India
+Mihup
+Milkbasket
+Mindtickle
+Minimalist
+Mintifi
+Miro
+Miro India
+Mitron
+MoEngage
+MobiKwik
+Mobile Premier League
+Moglix
+Moj
+Monday.com
+Monday.com India
+MoneyTap
+Morgan Stanley
+Motilal Oswal
+Mphasis
+Mu Sigma
+Mudrex
+Musafir
+MyGlamm
+MyMoneyMantra
+Myntra
+NEC
+NEC India
+NTT Data
+NTT Data India
+Namaste Credit
+Narayana Health
+Navi
+Navi Technologies
+Nazara
+Nazara Technologies
+Nearbuy
+NeoGrowth
+Nestle
+Nestle India
+NetApp
+NetApp India
+Netflix
+Netflix India
+NeuroTags
+NimbusPost
+Ninjacart
+Niramai
+Niyo
+NoBroker
+Notion
+Notion India
+Nova Benefits
+Numocity
+Nutanix
+Nutanix India
+Nvidia
+Nvidia India
+Nykaa
+Nykaa Fashion
+OYO
+Oberoi Realty
+Observe.AI
+OfBusiness
+OkCredit
+Okta
+Okta India
+Ola Cabs
+Ola Electric
+Oliveboard
+OneCard
+Onsurity
+Oracle
+Oracle India
+Orowealth
+Oxyzo
+Oyo
+Paisabazaar
+Palantir
+Palantir India
+Palo Alto Networks
+Palo Alto Networks India
+PayPal
+PayU
+PayU India
+Paytm
+Paytm Insider
+Paytm Money
+Pazcare
+PeopleStrong
+Pepperfry
+Perfios
+Persistent Systems
+PharmEasy
+PhonePe
+PhysicsWallah
+Pickrr
+Pidge
+Pine
+Pine Labs
+Pixxel
+Plum
+Plum Goodness
+Pocket FM
+Policybazaar
+Porter
+Postman
+Practo
+Pratilipi
+Prestige Group
+Pristyn Care
+Progcap
+PropTiger
+Publicis Sapient
+Puravankara
+Pure Storage
+Pure Storage India
+Purplle
+PwC
+PwC India
+Qualcomm
+Qualcomm India
+Quess
+Quess Corp
+Qure.ai
+RBL Bank
+Rage Coffee
+RailYatri
+Rapido
+Razorpay
+RedBus
+Refyne
+Regus
+Regus India
+Relaxo
+Reliance Industries
+Rentomojo
+Revolt Motors
+Rheo TV
+Rivigo
+Rooter
+Roposo
+Royal Enfield
+Rupeek
+Rupifi
+SAP
+SAP Labs India
+SOTC
+SafeGold
+Safeexpress
+Salesforce
+Samunnati
+Sarvam AI
+Sasken
+Sasken Technologies
+SatSure
+Scaler
+Scripbox
+Scrut Automation
+Senseforth.ai
+ServiceNow
+ServiceNow India
+Setu
+Shadowfax
+ShareChat
+Shemaroo
+Shiprocket
+ShopKirana
+Shuttl
+Shyplite
+SigTuple
+Signzy
+SimSim
+Simpl
+Simple Energy
+Simplilearn
+SirionLabs
+Skit.ai
+Skylark Drones
+Skyroot Aerospace
+Slack
+Slack India
+Sleepy Owl Coffee
+Sleepyhead
+Slice
+Smallcase
+Smartworks
+Snowflake
+Snowflake India
+Sobha
+Sobha Limited
+Sonata Software
+SonyLIV
+Sopra Steria
+Sopra Steria India
+Spinny
+Splunk
+Splunk India
+Spoton Logistics
+Springworks
+Sprinklr
+Sprinto
+Square Yards
+Stage
+Stashfin
+Statiq
+Stellapps
+Sugar Cosmetics
+Sun Mobility
+Sun Pharma
+Supr Daily
+Swiggy
+Syngene International
+TCI Express
+TCS
+TVS Motor Company
+TVS Supply Chain
+Talview
+Target
+Tartanhq
+Tartansense
+Tata 1mg
+Tata Chemicals
+Tata Consumer Products
+Tata Elxsi
+Tata Motors
+Tata Power
+Tata Steel
+Teachmint
+TeamLease
+Tech Mahindra
+Tekion
+Testbook
+Testsigma
+Texas Instruments
+Texas Instruments India
+The Hosteller
+The Man Company
+Third Wave Coffee
+Thomas Cook
+Thomas Cook India
+Tiger Analytics
+Titan Company
+Toppr
+Tork Motors
+Torrent Pharmaceuticals
+Tredence
+Treebo
+Trell
+Tricog Health
+Truemeds
+Trukker
+Turtlemint
+Twilio
+Twilio India
+Uber
+Udaan
+Ultraviolette Automotive
+Unacademy
+Unicommerce
+Uniphore
+Unisys
+Unisys India
+Upstox
+Urban Company
+Urban Ladder
+Ustraa
+VMware
+VMware India
+VRL Logistics
+Vahak
+Vamaship
+Vantage Circle
+Vayana Network
+Vedant Fashions
+Vedanta
+Vedantu
+VerSe Innovation
+Vernacular.ai
+Vinculum
+Visa
+Vistaar Finance
+Vogo
+Vue.ai
+W for Woman
+WNS
+WNS Global Services
+WOW Skin Science
+Wakefit
+Walmart Global Tech
+Walmart Tech
+WayCool
+WazirX
+WeFast
+WeWork
+WeWork India
+WebEngage
+Wells Fargo
+Whatfix
+Wheebox
+Wheelseye
+WhiteHat Jr
+WinZO
+Wingify
+Wipro
+WoodenStreet
+Workday
+Workday India
+Wynk Music
+Xoxoday
+Xpressbees
+Yatra
+Yellow.ai
+Yes Bank
+Yubi
+Yulu
+ZEE5
+Zaggle
+ZebPay
+Zendesk
+Zendesk India
+Zensar
+Zensar Technologies
+Zepto
+Zerodha
+ZestMoney
+Zetwerk
+ZingHR
+Zoho
+Zomato
+Zomato Live
+Zoom
+Zoom India
+Zostel
+Zydus Lifesciences
+Zypp
+Zypp Electric
 acceldata
 acko
+adda247
+adobe
+adyen
 agnikul
+airbnb
+airtable
+airwallex
+amagi
+anarock
+arista
+ather energy yulu bounce revolt motors tata motors mahindra maruti suzuki bajaj auto hero motocorp tvs motor eicher motors ashok leyland
 ather energy, yulu, bounce, revolt motors, tata motors, mahindra, maruti suzuki, bajaj auto, hero motocorp, tvs motor, eicher motors, ashok leyland
 atherenergy
 atlan
+atlassian
+awfis
+blackbuck
 blinkit
+bluestone
+broadcom
 browserstack
 bureau
+bureau.id
+canva
+caratlane
+cardekho
 cars24
 cashfree
 chargebee
+cisco
+classplus
+cleartax
+cleartrip
 clevertap
+cloudflare
+cohesity
+coinbase
 composio
+confluent
 cred
+crowdstrike
+cult.fit healthifyme pharmeasy 1mg practo innovaccer eka care medikabazaar netmeds qure.ai niramai sprinklr whatfix moengage clevertap webengage leadsquared yellow.ai uniphore gupshup exotel ozonetel haptik observe.ai darwinbox keka mindtickle capillary zenoti icertis
 cult.fit, healthifyme, pharmeasy, 1mg, practo, innovaccer, eka care, medikabazaar, netmeds, qure.ai, niramai, sprinklr, whatfix, moengage, clevertap, webengage, leadsquared, yellow.ai, uniphore, gupshup, exotel, ozonetel, haptik, observe.ai, darwinbox, keka, mindtickle, capillary technologies, zenoti, icertis
+curefit
 darwinbox
+databricks
+datadog
+decentro
+deel
 delhivery
 digit
+dream11
 druva
+eClerx
+elastic
+epaylater
 epifi
+eruditus
 facilio
+fareye
 fi-money
+fibe
+flipkart myntra meesho swiggy zomato zepto blinkit bigbasket dunzo ola ola electric uber rapido paytm phonepe razorpay cred groww zerodha upstox angel one paisabazaar policybazaar pine bharatpe juspay cashfree slice jupiter fi money navi kreditbee moneyview lendingkart khatabook okcredit zeta
 flipkart, myntra, meesho, swiggy, zomato, zepto, blinkit, bigbasket, dunzo, ola, ola electric, uber, rapido, paytm, phonepe, razorpay, cred, groww, zerodha, upstox, angel one, paisabazaar, policybazaar, pine labs, bharatpe, juspay, cashfree, slice, jupiter, fi money, navi, kreditbee, moneyview, lendingkart, khatabook, okcredit, zeta
+fortinet
+fractal
 freshworks
+freshworks zoho chargebee postman browserstack hasura druva inmobi glance sharechat dailyhunt pocket fm kuku fm dream11 mpl games24x7 nazara winzo
 freshworks, zoho, chargebee, postman, browserstack, hasura, druva, inmobi, glance, sharechat, dailyhunt, pocket fm, kuku fm, dream11, mpl, games24x7, nazara, winzo
+furlenco
+games24x7
+gitlab
+glance
+goSTOPS
+google microsoft amazon apple meta adobe intel qualcomm nvidia amd texas instruments cisco oracle sap ibm dell hp vmware salesforce servicenow atlassian walmart tech target goldman sachs morgan stanley jpmorgan barclays deutsche bank wells fargo citi american express mastercard visa paypal intuit autodesk cadence synopsys zscaler palo alto networks netapp nutanix broadcom western digital micron samsung sony philips ge healthcare lowes
 google, microsoft, amazon, apple, meta, adobe, intel, qualcomm, nvidia, amd, texas instruments, cisco, oracle, sap, ibm, dell, hp, vmware, salesforce, servicenow, atlassian, walmart global tech, target, goldman sachs, morgan stanley, jpmorgan, barclays, deutsche bank, wells fargo, citi, american express, mastercard, visa, paypal, intuit, autodesk, cadence, synopsys, zscaler, palo alto networks, netapp, nutanix, broadcom, western digital, micron, samsung, sony, philips, ge healthcare, lowes
+greytHR
+greythr
 groww
 gupshup
+hackerearth
+hackerrank
+hashicorp
 hasura
+hdfc bank icici bank state bank of axis bank kotak mahindra bank indusind bank yes bank idfc first bank bandhan bank federal bank bank of baroda punjab national bank canara bank union bank of idbi bank rbl bank au small finance bank bajaj finserv bajaj finance hdfc life sbi life icici prudential lic max life tata aia muthoot finance manappuram shriram finance lt finance aditya birla capital mahindra finance pnb housing crisil icra nse bse cdsl nsdl motilal oswal icici securities edelweiss jm financial 5paisa dhan smallcase
 hdfc bank, icici bank, state bank of india, axis bank, kotak mahindra bank, indusind bank, yes bank, idfc first bank, bandhan bank, federal bank, bank of baroda, punjab national bank, canara bank, union bank of india, idbi bank, rbl bank, au small finance bank, bajaj finserv, bajaj finance, hdfc life, sbi life, icici prudential, lic, max life, tata aia, muthoot finance, manappuram, shriram finance, l&t finance, aditya birla capital, mahindra finance, pnb housing, crisil, icra, nse, bse, cdsl, nsdl, motilal oswal, icici securities, edelweiss, jm financial, 5paisa, dhan, smallcase
+healthifyme
 hevodata
 highradius
+hubspot
+hubspot India
 hyperverge
+iMocha
+iThink Logistics
 icertis
+ideaForge
+ideaforge
+idfy
+increff
+indiqube
+info edge shaadi.com matrimony.com justdial makemytrip yatra easemytrip ixigo cleartrip redbus oyo treebo irctc indigo air spicejet akasa air quikr sulekha
 info edge, shaadi.com, matrimony.com, justdial, makemytrip, yatra, easemytrip, ixigo, cleartrip, redbus, oyo, treebo, irctc, indigo, air india, spicejet, akasa air, quikr, sulekha
+inmobi
+innovaccer
+interviewbit
+intuit
+ixigo
 jupiter
 juspay
 karza
+keka
 khatabook
 kissflow
 koreai
 krutrim
+kukufm
 lambdatest
+latentview
+leadsquared
 leegality
+lenskart
+lenskart nykaa mamaearth purplle boat licious freshtohome urban company housing.com nobroker magicbricks cardekho cars24 spinny droom zetwerk delhivery shiprocket ecom express xpressbees blackbuck porter udaan jumbotail ninjacart dealshare pepperfry firstcry bewakoof
 lenskart, nykaa, mamaearth, purplle, boat, licious, freshtohome, urban company, housing.com, nobroker, magicbricks, cardekho, cars24, spinny, droom, zetwerk, delhivery, shiprocket, ecom express, xpressbees, blackbuck, porter, udaan, jumbotail, ninjacart, dealshare, pepperfry, firstcry, bewakoof
+livspace
+locus
+locus.sh
+log9 Materials
+loginext
+loophealth
+mCaffeine
+makemytrip
+mckinsey bcg bain deloitte ey kpmg pwc thoughtworks nagarro publicis sapient epam globant rubrik cohesity
 mckinsey, bcg, bain, deloitte, ey, kpmg, pwc, thoughtworks, nagarro, publicis sapient, epam, globant, rubrik, cohesity
 meesho
 mindtickle
+miro
+mobikwik
 moengage
+moglix
+mongodb
+monzo
+mpl
+navi
+netapp
 niyo
+nobroker
+nvidia
+nykaa
+observeai
+ofbusiness
+okta
 olaelectric
+onecard
+onsurity
+oracle
+oyorooms
+palantir
+paloaltonetworks
 paytm
+payu
+peoplestrong
+pepperfry
 perfios
+pharmeasy
 phonepe
+physicswallah
+pinelabs
 pixxel
+plumhq
+pocketfm
 policybazaar
 porter
 portkey
 postman
+practo
+pratilipi
+qualcomm
+qureai
+rapido
 razorpay
+redbus
+reliance industries reliance jio jio platforms tata steel tata power tata consumer titan tata communications adani group adani green larsen and toubro bharti airtel vodafone idea itc hindustan unilever nestle asian paints pidilite godrej dabur marico britannia havells thermax bhel ongc indian oil bpcl hpcl gail ntpc power grid coal sail hindalco vedanta jsw ultratech grasim
 reliance industries, reliance jio, jio platforms, tata steel, tata power, tata consumer, titan, tata communications, adani group, adani green, larsen and toubro, bharti airtel, vodafone idea, itc, hindustan unilever, nestle india, asian paints, pidilite, godrej, dabur, marico, britannia, havells, thermax, bhel, ongc, indian oil, bpcl, hpcl, gail, ntpc, power grid, coal india, sail, hindalco, vedanta, jsw, ultratech, grasim
+rentomojo
+revolut
+robinhood
+rubrik
+salesforce
+sap
 sarvamai
+scaler
 scrut
+servicenow
 setu
+shadowfax
+sharechat
 shiprocket
 signzy
+sirionlabs
 skyroot
+skyroot aerospace agnikul pixxel sarvam ai krutrim gnani.ai fractal analytics mu sigma latentview tiger analytics tredence sigmoid course5 open financial
 skyroot aerospace, agnikul, pixxel, sarvam ai, krutrim, gnani.ai, fractal analytics, mu sigma, latentview, tiger analytics, tredence, sigmoid, course5, open financial
 slice
 smallcase
+snowflake
+solv
 spinny
+splunk
 sprinklr
 sprinto
+squareyards
+statiq
+stripe
+sun pharma dr reddys cipla lupin zydus biocon divis aurobindo torrent pharma serum institute bharat biotech syngene apollo hospitals fortis max healthcare manipal narayana health medanta
 sun pharma, dr reddys, cipla, lupin, zydus, biocon, divis labs, aurobindo, torrent pharma, serum institute, bharat biotech, syngene, apollo hospitals, fortis, max healthcare, manipal, narayana health, medanta
 superops
 swiggy
+tata consultancy infosys wipro hcltech tech mahindra ltimindtree mphasis persistent systems coforge cyient hexaware zensar birlasoft sonata software mastek kpit tata elxsi happiest minds newgen intellect design ramco systems nucleus software firstsource sutherland quess mindtree virtusa sasken datamatics tata cognizant capgemini accenture genpact wns exlservice conduent concentrix teleperformance
 tata consultancy services, infosys, wipro, hcltech, tech mahindra, ltimindtree, mphasis, persistent systems, coforge, cyient, hexaware, zensar, birlasoft, sonata software, mastek, kpit, tata elxsi, happiest minds, newgen, intellect design, ramco systems, nucleus software, firstsource, sutherland, quess, mindtree, virtusa, sasken, datamatics, tata technologies, cognizant, capgemini, accenture, genpact, wns, exlservice, conduent, concentrix, teleperformance
+teachmint
+tekion
+testbook
 testsigma
+tigeranalytics
+tredence
 truefoundry
+truemeds
+twilio
+uber
+udaan
+unacademy
+unacademy physicswallah vedantu upgrad byjus scaler newton school coding ninjas eruditus simplilearn great learning cuemath testbook adda247 classplus teachmint internshala unstop apna workindia
 unacademy, physicswallah, vedantu, upgrad, byjus, scaler, newton school, coding ninjas, eruditus, simplilearn, great learning, cuemath, testbook, adda247, classplus, teachmint, internshala, unstop, apna, workindia
+unicommerce
+uniphore
+upGrad
+upgrad
 urbancompany
+vmware
 vwo
+wakefit
 webengage
+whatfix
 wingify
+winzo
+wise
+workday
+xpressbees
 yellowai
+yubi
+yulu
 zaggle
 zepto
 zerodha
+zetwerk
 zoho
 zomato
+zscaler
+zuppa
+zypp
