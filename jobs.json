@@ -1,7 +1,490 @@
 {
-  "generated_at": "2026-12-19T16:07:03.380838+00:00",
-  "total": 2004,
+  "generated_at": "2026-12-19T16:09:50.896742+00:00",
+  "total": 2025,
   "jobs": [
+    {
+      "id": "20873e65750639cd",
+      "title": "Flutter Developer Intern",
+      "company": "Fyno Digital",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b86fd30c1f33abba",
+      "posted": "2026-12-19T16:09:42.385239+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d7f9fcdb8c66ab81",
+      "title": "Marketing & Sales Intern",
+      "company": "JKAP Technologies Pvt. Ltd.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bf867030d4584925",
+      "posted": "2026-12-19T16:09:42.385081+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1e4e6ed680bfcd5e",
+      "title": "BILLING OPERATOR INTERN",
+      "company": "Yencode Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=74d8a829948e4400",
+      "posted": "2026-12-19T16:09:42.385056+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "320b9f3769f6d17c",
+      "title": "Embedded R&D Engineer Intern (Hardware)",
+      "company": "BARIFLO CYBERNETICS PRIVATE LIMITED",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c1ebbf6abc87c7da",
+      "posted": "2026-12-19T16:09:42.384937+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1d2cadf5265fe7c9",
+      "title": "Senior Analyst- Project Management",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017919",
+      "posted": "2026-12-19T16:09:38.260193+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "13343570b9832d7e",
+      "title": "Analyst - Impairment Reporting",
+      "company": "Barclays",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/gurugram/analyst-impairment-reporting/13015/104686568944",
+      "posted": "2026-12-19T16:09:38.260142+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a13557d69feedf54",
+      "title": "Analyst - Tech Consulting - National - CNS - TC - AI AND DATA - Gurgaon",
+      "company": "EY",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Gurugram-Analyst-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Gurgaon-HR-122003/1466577733/",
+      "posted": "2026-12-19T16:09:38.260120+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "226f6ad0c88300c8",
+      "title": "Senior Business Analyst",
+      "company": "Fidelity International",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fil.wd3.myworkdayjobs.com/en-US/jobs/job/Gurgaon-Office/Senior-Business-Analyst_J72183",
+      "posted": "2026-12-19T16:09:38.260082+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "32563b61c8c5055b",
+      "title": "Oracle BI Lead Technical Consultant",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207564&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T16:09:38.260042+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1b292a7ae0710a00",
+      "title": "Global Install Base (PTR) Data Steward & Change Analyst",
+      "company": "Aristocrat",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.aristocrat.com/en/jobs/r0023203/global-install-base-ptr-data-steward-change-analyst/",
+      "posted": "2026-12-19T16:09:38.260018+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "456f01efe18fab48",
+      "title": "Senior Analyst- International Investment Optimization and Measurement Analytics",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017952",
+      "posted": "2026-12-19T16:09:38.259995+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3b015553b18a4f2",
+      "title": "Analyst - Business Consulting Risk - CHS - CNS - Risk - Process & Controls - Gurgaon",
+      "company": "EY",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Gurugram-Analyst-Business-Consulting-Risk-CHS-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1467166933/",
+      "posted": "2026-12-19T16:09:38.259975+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9155bac273943124",
+      "title": "Senior Financial Analyst",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26018266",
+      "posted": "2026-12-19T16:09:38.259952+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "74c749e9d93a315b",
+      "title": "Business Analyst",
+      "company": "Team Computers Pvt Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/business-analyst/",
+      "posted": "2026-12-19T16:09:38.259923+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d8367ddaf16a4e25",
+      "title": "Analyst - AO Business Strategy & Insight",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSGGN00002735EXTERNALENUS/Analyst-AO-Business-Strategy-Insight?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T16:09:38.259897+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4148a7e45ebe7d0a",
+      "title": "Data Analyst, AVP",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18589070-data-analyst-avp",
+      "posted": "2026-12-19T16:09:38.259843+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9cc87f75eec919e7",
+      "title": "Analyst, Intelligent Data Management 5A",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-2-3-FL-22A-STPI-Gurgaon/Analyst--Intelligent-Data-Management-5A_JR10041703",
+      "posted": "2026-12-19T16:09:38.259819+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b12e0339f7fb076b",
+      "title": "Senior Business Analyst",
+      "company": "Ameriprise Financial",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Gurugram-Haryana-India/Senior-Business-Analyst_R26_4871-1",
+      "posted": "2026-12-19T16:09:38.259776+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "146b1cd392d7cdce",
+      "title": "Lead Analyst",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26018308",
+      "posted": "2026-12-19T16:09:38.259750+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab5cfa8c29ce8b48",
+      "title": "Sr. Analyst, BI, Reporting and Data Visualization 4B",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Sr-Analyst--BI--Reporting-and-Data-Visualization-4B_JR10041946",
+      "posted": "2026-12-19T16:09:38.259720+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "68f46107e385520b",
+      "title": "Quality Analyst",
+      "company": "Roblox",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.roblox.com/jobs/8443993",
+      "posted": "2026-12-19T16:09:38.259682+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "c0908dc96cc5a128",
       "title": "Analyst-Data Science",
