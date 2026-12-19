@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T17:50:42.948656+00:00",
-  "total": 2408,
+  "generated_at": "2026-12-19T17:53:30.089187+00:00",
+  "total": 2412,
   "jobs": [
+    {
+      "id": "68eb8be90c73d8a5",
+      "title": "Senior Software Engineer - Boomi Integration Developer",
+      "company": "EPAM Systems",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltl854p95tjvm5dsml_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T17:53:20.391830+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5bc73aa09403911a",
+      "title": "Lead Software Engineer - Platform Services",
+      "company": "Caterpillar",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.caterpillar.com/en/jobs/r0000408710/lead-software-engineer-platform-services/",
+      "posted": "2026-12-19T17:53:20.391798+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1f784243a1c4e287",
+      "title": "Github Actions, Jenkins (Must of any one Typescript, Java, Node.js0",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000394162/github-actions-jenkins-must-of-any-one-typescript-java-nodejs0/",
+      "posted": "2026-12-19T17:53:20.391763+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a322eba63bb266f3",
+      "title": "AI Automation Intern (n8n, Claude Code & Web Development)",
+      "company": "Your Next Edit",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0e72a2e02c6c5056",
+      "posted": "2026-12-19T17:53:17.992898+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "61bcd45896cfc740",
       "title": "Oracle Cloud Infra Admin-Database Developer- PostgreSQL-AWS-Manager",
