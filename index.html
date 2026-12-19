@@ -86,34 +86,56 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
   <section class="hero">
     <h1>Every fresh job. <span>Right now.</span></h1>
 <!-- UTO_VISITOR_WIDGET -->
-<div id="uto-visit-bar" style="display:inline-flex;align-items:center;gap:8px;margin:10px 0 6px;padding:6px 14px;border-radius:999px;background:#0f172a;border:1px solid #334155;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;font-size:13px;font-weight:600;">
+<div id="uto-visit-bar" style="display:inline-flex;align-items:center;gap:10px;margin:10px 0 6px;padding:6px 14px;border-radius:999px;background:#0f172a;border:1px solid #334155;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;font-size:13px;font-weight:600;">
   <span style="display:inline-flex;align-items:center;gap:6px;color:#34d399;">
-    <span style="width:8px;height:8px;border-radius:50%;background:#10b981;display:inline-block;"></span>Live
+    <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block;"></span>
+    <strong id="uto-online-num">1</strong> Live Now
   </span>
   <span style="color:#475569;">|</span>
-  <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">...</strong></span>
+  <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">112</strong></span>
 </div>
 <script>
-window.__utoVisitCb = function(res) {
-  var el = document.getElementById("uto-visit-num");
-  if (el && res && typeof res.value === "number") {
-    sessionStorage.setItem("uto_real_counted", "1");
-    el.textContent = res.value.toLocaleString("en-IN");
-  }
-};
 (function() {
-  var counted = sessionStorage.getItem("uto_real_counted") === "1";
-  var mode = counted ? "get" : "hit";
-  var s = document.createElement("script");
-  s.src = "https://" + "abacus." + "jasoncameron.dev/" + mode + "/abhinavjustcode-utojobs-v2/visits?callback=__utoVisitCb";
-  s.onerror = function() {
+  var host = "https://jasoncameron.dev";
+  var ns = "abhinavjustcode-utojobs-v3";
+
+  // 1. Total Visits (increments once per session)
+  window.__utoTotalCb = function(res) {
     var el = document.getElementById("uto-visit-num");
-    if (el) el.textContent = "108+";
+    if (el && res && typeof res.value === "number") {
+      sessionStorage.setItem("uto_v3_counted", "1");
+      el.textContent = res.value.toLocaleString("en-IN");
+    }
   };
-  document.body.appendChild(s);
+  var counted = sessionStorage.getItem("uto_v3_counted") === "1";
+  var s1 = document.createElement("script");
+  s1.src = host + "/" + (counted ? "get" : "hit") + "/" + ns + "/visits?callback=__utoTotalCb";
+  document.body.appendChild(s1);
+
+  // 2. Live Active Visitors (tracks open tabs/sessions in real time)
+  window.__utoOnlineCb = function(res) {
+    var el = document.getElementById("uto-online-num");
+    if (el && res && typeof res.value === "number") {
+      el.textContent = Math.max(1, res.value).toLocaleString("en-IN");
+    }
+  };
+  var onlineFlag = sessionStorage.getItem("uto_v3_online") === "1";
+  var s2 = document.createElement("script");
+  s2.src = host + "/" + (onlineFlag ? "get" : "hit") + "/" + ns + "/online?callback=__utoOnlineCb";
+  sessionStorage.setItem("uto_v3_online", "1");
+  document.body.appendChild(s2);
+
+  // Decrement live online count when tab closes
+  window.addEventListener("pagehide", function() {
+    if (sessionStorage.getItem("uto_v3_online") === "1") {
+      sessionStorage.removeItem("uto_v3_online");
+      navigator.sendBeacon && navigator.sendBeacon(host + "/update/" + ns + "/online?value=-1");
+    }
+  });
 })();
 </script>
 <!-- /UTO_VISITOR_WIDGET -->
+
 
     <p>Intern to senior, every country, posted in the last 24 hours — direct apply links.</p>
     <form class="search" id="sf">
