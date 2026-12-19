@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-19T17:22:40.218312+00:00",
-  "total": 2330,
+  "generated_at": "2026-12-19T17:25:29.582991+00:00",
+  "total": 2333,
   "jobs": [
+    {
+      "id": "1de3ad31889154f6",
+      "title": "Trainee Security Analyst",
+      "company": "ProArch",
+      "location": "TS, India",
+      "country": "India",
+      "remote": true,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/29A3252690",
+      "posted": "2026-12-19T17:25:28.079864+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e17a2462d8bc8989",
+      "title": "Trainee Product Documentation & Branding Associate",
+      "company": "LEDFLEX",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ledflexgroup.com/careers/position/?id=Trainee+Product+Documentation+%26+Branding+Associate&lid=Hyderabad%2C+India",
+      "posted": "2026-12-19T17:25:28.079767+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d29f3ec37d47615d",
+      "title": "Development Engineer 2",
+      "company": "Comcast India Engineering Center I, LLP",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/India---Chennai-Comcast-India-Engineering-Cent/Development-Engineer-2_R450708",
+      "posted": "2026-12-19T17:25:21.252704+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "f69e26a86501fdc5",
       "title": "Software Engineer",
