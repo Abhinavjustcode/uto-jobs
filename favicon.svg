@@ -1,0 +1,10 @@
+<svg xmlns="http://w3.org" viewBox="0 0 512 512" shape-rendering="geometricPrecision">
+  <defs>
+    <radialGradient id="utoGrad" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#118A25"/>
+      <stop offset="100%" stop-color="#085A15"/>
+    </radialGradient>
+  </defs>
+  <circle cx="256" cy="256" r="248" fill="url(#utoGrad)"/>
+  <text x="256" y="315" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="172" fill="#66FF66" text-anchor="middle" letter-spacing="4">UTO</text>
+</svg>
