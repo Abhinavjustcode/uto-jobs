@@ -1,7 +1,674 @@
 {
-  "generated_at": "2026-12-19T16:32:07.975172+00:00",
-  "total": 2153,
+  "generated_at": "2026-12-19T16:34:54.988545+00:00",
+  "total": 2182,
   "jobs": [
+    {
+      "id": "e2699d4ef3454ea8",
+      "title": "HR & Admin Associate \u2013 Freshers Welcome",
+      "company": "Corelift Global Solutions",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=074e27c76e871ba7",
+      "posted": "2026-12-19T16:34:51.410236+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fba5f02c38d2ea65",
+      "title": "Production and quality control",
+      "company": "aaba international",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2158c124a12be5ba",
+      "posted": "2026-12-19T16:34:51.410191+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "17a256779ef83e3c",
+      "title": "Business Development Executive (BDE)",
+      "company": "Bee Online Communication Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=56ee09d234ad807b",
+      "posted": "2026-12-19T16:34:51.410148+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88365dcd900e661e",
+      "title": "Tele Caller Executive",
+      "company": "Vasai Smart City",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e815e70b370e1f3d",
+      "posted": "2026-12-19T16:34:51.410106+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3fd73969ce3d391",
+      "title": "Urgent Hiring For International Voice Process Airoli",
+      "company": "ENHANCE PLUS CONSULTANT",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7cbd14315df5c00a",
+      "posted": "2026-12-19T16:34:51.410057+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "60d20fb961dfe81b",
+      "title": "SOCIAL NINJA INTERNSHIP",
+      "company": "Habhit Wellness Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e28e61314986a910",
+      "posted": "2026-12-19T16:34:51.410018+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6bf67d208a1c7ba1",
+      "title": "Operation Executive",
+      "company": "Star Tours and Holidays PVT LTD",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8a3043d2f9dc2caf",
+      "posted": "2026-12-19T16:34:51.409977+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb72cf5a9f5ab2d3",
+      "title": "Receptionist",
+      "company": "Dynamic security and facility service",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1a709fe6fa37b625",
+      "posted": "2026-12-19T16:34:51.409925+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f3c7435f53a5b75f",
+      "title": "Data Entry Operator/Computer Operator",
+      "company": "KAFCO",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ce07da5bbc127ba0",
+      "posted": "2026-12-19T16:34:51.409877+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f0220950e1d26f2c",
+      "title": "Data Entry Executive",
+      "company": "Revantha Services Private Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bcfb74b7681643b4",
+      "posted": "2026-12-19T16:34:51.409821+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c1651af7c3cc3e0b",
+      "title": "Inside Sales Executive",
+      "company": "Zell Education",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d425d236177cdd5c",
+      "posted": "2026-12-19T16:34:51.409727+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8e4b4cc61a198b13",
+      "title": "We\u2019re Hiring Freshers! | Flutter Developer | React Developer | Next.js Developer",
+      "company": "Solution Cone",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d625194a0fa57f46",
+      "posted": "2026-12-19T16:34:51.409590+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ef0ba81b5002f633",
+      "title": "Loan KYC",
+      "company": "Scymes Service Private Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d83db30909e692c8",
+      "posted": "2026-12-19T16:34:51.409529+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd91465c6efa5271",
+      "title": "Domestic and Export Documentation Associate",
+      "company": "Panama foods",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b4f6d21d508257c0",
+      "posted": "2026-12-19T16:34:51.409491+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b3c83af590a4105d",
+      "title": "Data Entry Operator",
+      "company": "Pratik Products",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fa25ab2fd979842f",
+      "posted": "2026-12-19T16:34:51.409444+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ecdbf6efe68951e8",
+      "title": "Marketing Assistant",
+      "company": "Illusion Dental Laboratory Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=71c5fc5fae5513b3",
+      "posted": "2026-12-19T16:34:51.409406+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5457e9d0251598f6",
+      "title": "Sales Coordinator - Manufacturing",
+      "company": "Adya Services",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=97573c23499b72a3",
+      "posted": "2026-12-19T16:34:51.409368+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d65653031b47da6",
+      "title": "Front Desk Receptionist",
+      "company": "Raj Realty Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7be38b6277b235ab",
+      "posted": "2026-12-19T16:34:51.409328+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "963619b3710e32e9",
+      "title": "Company Secretary",
+      "company": "Nikunj Kanabar & Associates",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=621cee002fc8125f",
+      "posted": "2026-12-19T16:34:51.409289+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cca3f854d66eb167",
+      "title": "Business Development Associate",
+      "company": "12Grids",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5ee73b08dad59e52",
+      "posted": "2026-12-19T16:34:51.409248+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c0ad5af8ca16dc1",
+      "title": "Customer Support Executive",
+      "company": "Fluent Academy",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c9bf75e167de2961",
+      "posted": "2026-12-19T16:34:51.409203+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8657f9f49a209c0",
+      "title": "Telesales Executive",
+      "company": "Edit & Silica Institute",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d3a1950a6dad149d",
+      "posted": "2026-12-19T16:34:51.409159+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7f17afdeab9ac5cf",
+      "title": "Implementation Executive",
+      "company": "VJAI Solutions",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1e7b2b1702d2af43",
+      "posted": "2026-12-19T16:34:51.409103+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c499abfd6ea9f48",
+      "title": "Business Analyst",
+      "company": "Sate Development",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=147fbcc2e29d477e",
+      "posted": "2026-12-19T16:34:51.409047+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4b53ec9b8845c304",
+      "title": "Back Office Executive- Data Entry & Excel",
+      "company": "docterz health tech labs",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=77b2fe2bb4f18780",
+      "posted": "2026-12-19T16:34:51.408975+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "54eed458f552243b",
+      "title": "Sales Officer/ Executive - Purina - Hyderabad",
+      "company": "Nestl\u00e9",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobdetails.nestle.com/job/Chennai-Sales-Officer-Executive-Purina-Hyderabad/1467094733/?feedId=392933&utm_source=Indeed",
+      "posted": "2026-12-19T16:34:49.179919+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2c9bd9fc6b73c0be",
+      "title": "Sales Officer/ Executive - GT - Calicut",
+      "company": "Nestl\u00e9",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobdetails.nestle.com/job/Chennai-Sales-Officer-Executive-GT-Calicut/1467097033/?feedId=392933&utm_source=Indeed",
+      "posted": "2026-12-19T16:34:49.179765+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "714f81cad243dea5",
+      "title": "Sales Officer/ Executive - Nestle Professional - Chennai",
+      "company": "Nestl\u00e9",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobdetails.nestle.com/job/Chennai-Sales-Officer-Executive-Nestle-Professional-Chennai/1467092433/?feedId=392933&utm_source=Indeed",
+      "posted": "2026-12-19T16:34:49.179692+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f9648968adf53f16",
+      "title": "Associate - Credit Risk Engineer - Risk Teh",
+      "company": "Jefferies LLC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5223",
+      "posted": "2026-12-19T16:34:42.930389+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "04a2627075bf5640",
       "title": "QUALITY ANALYST",
