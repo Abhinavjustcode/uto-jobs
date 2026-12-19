@@ -1,7 +1,536 @@
 {
-  "generated_at": "2026-12-19T14:28:16.531177+00:00",
-  "total": 2836,
+  "generated_at": "2026-12-19T14:31:06.529816+00:00",
+  "total": 2859,
   "jobs": [
+    {
+      "id": "e2699d4ef3454ea8",
+      "title": "HR & Admin Associate \u2013 Freshers Welcome",
+      "company": "Corelift Global Solutions",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=074e27c76e871ba7",
+      "posted": "2026-12-19T14:31:05.028670+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fba5f02c38d2ea65",
+      "title": "Production and quality control",
+      "company": "aaba international",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2158c124a12be5ba",
+      "posted": "2026-12-19T14:31:05.028593+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "74176103abfe48aa",
+      "title": "Customer Service Executive",
+      "company": "Wink Lifestyles Private Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=22b6ea9734f45de6",
+      "posted": "2026-12-19T14:31:05.028483+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88365dcd900e661e",
+      "title": "Tele Caller Executive",
+      "company": "Vasai Smart City",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e815e70b370e1f3d",
+      "posted": "2026-12-19T14:31:05.028445+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "60d20fb961dfe81b",
+      "title": "SOCIAL NINJA INTERNSHIP",
+      "company": "Habhit Wellness Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e28e61314986a910",
+      "posted": "2026-12-19T14:31:05.028383+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "67cbcadc2686a912",
+      "title": "Trainee - Sales and Marketing",
+      "company": "Pregna International Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a89b824033323d54",
+      "posted": "2026-12-19T14:31:05.028245+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c1651af7c3cc3e0b",
+      "title": "Inside Sales Executive",
+      "company": "Zell Education",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d425d236177cdd5c",
+      "posted": "2026-12-19T14:31:05.028213+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ecdbf6efe68951e8",
+      "title": "Marketing Assistant",
+      "company": "Illusion Dental Laboratory Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=71c5fc5fae5513b3",
+      "posted": "2026-12-19T14:31:05.028099+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5457e9d0251598f6",
+      "title": "Sales Coordinator - Manufacturing",
+      "company": "Adya Services",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=97573c23499b72a3",
+      "posted": "2026-12-19T14:31:05.028061+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d65653031b47da6",
+      "title": "Front Desk Receptionist",
+      "company": "Raj Realty Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7be38b6277b235ab",
+      "posted": "2026-12-19T14:31:05.028020+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cca3f854d66eb167",
+      "title": "Business Development Associate",
+      "company": "12Grids",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5ee73b08dad59e52",
+      "posted": "2026-12-19T14:31:05.027978+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8657f9f49a209c0",
+      "title": "Telesales Executive",
+      "company": "Edit & Silica Institute",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d3a1950a6dad149d",
+      "posted": "2026-12-19T14:31:05.027906+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c499abfd6ea9f48",
+      "title": "Business Analyst",
+      "company": "Sate Development",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=147fbcc2e29d477e",
+      "posted": "2026-12-19T14:31:05.027816+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f96c4740f9a8dd96",
+      "title": "Technical Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "MP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/technical-support-engineer-2/",
+      "posted": "2026-12-19T14:31:02.866235+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b3c24f074ee6a356",
+      "title": "IT Support Specialist",
+      "company": "canpack",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://giorgiglobal.wd3.myworkdayjobs.com/pl-PL/canpack/job/Aurangabad/IT-Support-Specialist_R4383",
+      "posted": "2026-12-19T14:31:02.866191+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "de1160cd98a3fa3e",
+      "title": "Technical Lead (Support & Operations)",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207797&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:31:02.866075+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3bb659dda41f7fb2",
+      "title": "Technical Support Engineer",
+      "company": "Ovation Law Firm",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ovationlawfirm.bamboohr.com/careers/171?source=indeed&src=indeed&postedDate=2026-12-18",
+      "posted": "2026-12-19T14:31:02.865613+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8d7ce0a83a391126",
+      "title": "Demand Manager",
+      "company": "Ericsson",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ericsson.com/careers/job/563121777803957?domain=ericsson.com",
+      "posted": "2026-12-19T14:30:58.065524+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "37ae2dc45c8bb708",
+      "title": "4266- Senior Product Manager-Risk and Quality",
+      "company": "Innovaccer",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/B74A688BF2",
+      "posted": "2026-12-19T14:30:58.065472+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af17c9bd51260705",
+      "title": "Associate Area Business Manager - Agency - Business Partner",
+      "company": "Hdfc Life Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.hdfclife.com/hdfc-careers/find-your-fit.html?jobRole=%20&location=&reqId=27500",
+      "posted": "2026-12-19T14:30:58.065435+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d924f3aae6fa493c",
+      "title": "Lead Associate - Mystery Survey",
+      "company": "SKP Business Consulting LLP",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.nexdigm.com/career-details?id=a6b12a4b2e303c",
+      "posted": "2026-12-19T14:30:58.065375+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "137279bcb17dcd44",
+      "title": "Senior SailPoint Developer",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/00069878931/senior-sailpoint-developer/",
+      "posted": "2026-12-19T14:30:53.601363+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "58117d7ee8f39054",
+      "title": "QA Tester \u2013 Sitecore AI Web Testing & Automation",
+      "company": "Guidehouse",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Chennai/QA-Tester---Sitecore-AI-Web-Testing---Automation_45381",
+      "posted": "2026-12-19T14:30:53.601321+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "7d5f12edc1ca09c0",
       "title": "Relationship Manager_CORPORATE REAL ESTATE (CRE)_0412__1051352_HRR",
