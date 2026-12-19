@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T18:24:29.923076+00:00",
-  "total": 2439,
+  "generated_at": "2026-12-19T18:27:17.173150+00:00",
+  "total": 2441,
   "jobs": [
+    {
+      "id": "eb14b69b7588f8c3",
+      "title": "Lead Software Engineer",
+      "company": "Virtuos Digital",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://plumjob.com/jobs/lead-software-engineer",
+      "posted": "2026-12-19T18:27:15.666354+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e8acf4b1145b7abe",
+      "title": "SME-Customer Service PR",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000400213/sme-customer-service-pr/",
+      "posted": "2026-12-19T18:27:11.240113+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "66dc0f566e1ded4f",
       "title": "Technical Delivery Manager (Client Delivery, Agile & Production Operations)",
