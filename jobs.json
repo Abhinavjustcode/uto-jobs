@@ -1,7 +1,559 @@
 {
-  "generated_at": "2026-12-19T04:50:02.091456+00:00",
-  "total": 2208,
+  "generated_at": "2026-12-19T04:52:49.683846+00:00",
+  "total": 2232,
   "jobs": [
+    {
+      "id": "f667e0fd5187472b",
+      "title": "CA Intern",
+      "company": "UBS",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354896&codes=IINDD",
+      "posted": "2026-12-19T04:52:48.176593+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a421a6d9631e9606",
+      "title": "EIC Intern",
+      "company": "Cushman & Wakefield",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cw.wd1.myworkdayjobs.com/External/job/Client-Site---IND---PNQ---PDS---ILV-Logistics-Parks-Private-Limited---PH-II/EIC-Intern_R347218",
+      "posted": "2026-12-19T04:52:48.176419+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a5c4653a943617f4",
+      "title": "Product Support Intern",
+      "company": "Veradigm",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Pune-India/Contractor_JR11262",
+      "posted": "2026-12-19T04:52:48.176373+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c15f2a2d7386fca",
+      "title": "Azure Data Engineer (PySpark) \u2013 Mumbai | 5\u201310 yrs | Full-time",
+      "company": "Techila Global Services",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://techilaservices.com/careers/azure-data-engineer-pyspark-mumbai-5-10-yrs-mumbai-jb002322",
+      "posted": "2026-12-19T04:52:46.029446+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8c099754ac12ae1",
+      "title": "Manager, Data Engineering",
+      "company": "Pfizer",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Mumbai/Manager--Data-Engineering_4969289",
+      "posted": "2026-12-19T04:52:46.029403+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e7daa2fa6ecb362d",
+      "title": "Technical Architect",
+      "company": "Team Computers Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/technical-architect/",
+      "posted": "2026-12-19T04:52:46.029243+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "337882a86cd8e6cd",
+      "title": "AM-Asset Management",
+      "company": "Nomura",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.nomura.com/Nomura/job/Mumbai-AM-Asset-Management/1459847500/",
+      "posted": "2026-12-19T04:52:46.029192+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "664b3d44947e15aa",
+      "title": "System Administrator",
+      "company": "Aapna Infotheek Pvt. Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "http://www.aapnainfotech.com/jobs/#SA",
+      "posted": "2026-12-19T04:52:43.980819+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "611ca0be08dcc8f2",
+      "title": "Technical Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/technical-support-engineer/",
+      "posted": "2026-12-19T04:52:43.980780+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "adadfa860c10d887",
+      "title": "Desktop Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/desktop-support-engineer-7/",
+      "posted": "2026-12-19T04:52:43.980712+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dd50d36c0542e979",
+      "title": "[C]-Technical Associate - Application Support Level 5",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Unitech-Tower-8-SEZ-Unit-I-Noida/XMLNAME--C--Technical-Associate---Application-Support-Level-5_JR10041370",
+      "posted": "2026-12-19T04:52:43.980688+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e9ed9caa2f48770e",
+      "title": "Technical Support Representative",
+      "company": "TELUS Digital",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.telusdigital.com/en/jobs/18583825-technical-support-representative?tm_job=ReqEG-1175&tm_event=view&tm_company=94967",
+      "posted": "2026-12-19T04:52:43.980665+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1da23e6bbf05355a",
+      "title": "IT Infrastructure Specialist",
+      "company": "Thales",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347295EXTERNALENGLOBAL/IT-Infrastructure-Specialist?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T04:52:43.980640+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "297fac0a7661dd27",
+      "title": "SPE-CX-Multi Channel Helpdesk",
+      "company": "Cognizant",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000396066/spe-cx-multi-channel-helpdesk/",
+      "posted": "2026-12-19T04:52:43.980615+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8bafb52e4d77fdc5",
+      "title": "Technical Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/technical-support-engineer-4/",
+      "posted": "2026-12-19T04:52:43.980576+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5fac252067c58a98",
+      "title": "Senior Technical Support Specialist",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207326&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T04:52:43.980550+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad54b11121015d09",
+      "title": "Technical Support Specialist",
+      "company": "Posist Technologies",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.restroworks.com/jobs/Careers/720131000012752001/Technical-Support-Specialist?source=CareerSite",
+      "posted": "2026-12-19T04:52:43.980510+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "880bdbd571469bec",
+      "title": "Specialist - HR Business Partner (Global IT Services)",
+      "company": "RiverForest Connections Inc",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://riverforest.oorwin.ai/#/careers/index.html/job/details/e5c24fef2e7ac4ea6e51308c08fbdcf083e70c20?source=indeed&postedby=1",
+      "posted": "2026-12-19T04:52:43.980469+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eadc979a96135aab",
+      "title": "Lead IT Service Management Specialist",
+      "company": "Mobility Global",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mobility.wd503.myworkdayjobs.com/en-US/Mobility/job/Gurugram-Haryana/Lead-IT-Service-Management-Specialist_669",
+      "posted": "2026-12-19T04:52:43.980442+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b970d11c21145206",
+      "title": "IT Service Desk Manager, India & APAC",
+      "company": "Mobility Global",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mobility.wd503.myworkdayjobs.com/en-US/Mobility/job/Gurugram-Haryana/IT-Service-Desk-Manager--India---APAC_580",
+      "posted": "2026-12-19T04:52:43.980414+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6a8a61a22682230c",
+      "title": "Service Delivery Manager - HR Service Desk",
+      "company": "Bureau Veritas",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career012.successfactors.eu/career?company=BVPROD&career_ns=job_listing&career_job_req_id=215815&lang=en_GB&jobPipeline=Indeed",
+      "posted": "2026-12-19T04:52:43.980385+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "103c2c0337b6a7cc",
+      "title": "JUNIOR TECHNICAL SUPPORT ANALYST",
+      "company": "Lepton Software",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://leptonsoftware.keka.com/careers/jobdetails/100803",
+      "posted": "2026-12-19T04:52:43.980348+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e669b55a47e2a799",
+      "title": "Supply Chain - Intern",
+      "company": "Micro Genomics India Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e6c02bf4822b0fa9",
+      "posted": "2026-12-19T04:52:39.266551+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "644c60442de0554a",
+      "title": "Test Automation Engineer",
+      "company": "Siemens",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.siemens.com/externaljobs/JobDetail/532776?source=Indeed",
+      "posted": "2026-12-19T04:52:37.149736+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "7af6cfcf67a20b0a",
       "title": "Business Development Manager",
