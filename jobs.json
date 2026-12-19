@@ -1,7 +1,536 @@
 {
-  "generated_at": "2026-12-18T23:30:06.140281+00:00",
-  "total": 2003,
+  "generated_at": "2026-12-19T00:23:48.822927+00:00",
+  "total": 2026,
   "jobs": [
+    {
+      "id": "cbe895e3572b2392",
+      "title": "Backend Developer",
+      "company": "Tlc Worldwide",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tlcworldwide.teamtailor.com/jobs/8906431-backend-developer",
+      "posted": "2026-12-19T00:23:47.310200+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e9cf16d3ab7e454d",
+      "title": "Java Backend Developer-Legacy Application",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/java-backend-developer-legacy-application/287/104755435888",
+      "posted": "2026-12-19T00:23:47.310031+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0b6ecc5b103e7509",
+      "title": "Specialist - Software Engineering",
+      "company": "LTM Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ltm.ripplehire.com/candidate/?token=6uNP1TJl4MZ3I4JWR3Ly&lang=en&source=INDEED&ref=INDEED#detail/job/878471",
+      "posted": "2026-12-19T00:23:44.755487+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3692a03340b018f9",
+      "title": "Software Engineer - Embedded C MATLAB",
+      "company": "Harman",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-Embedded-C-MATLAB/33502",
+      "posted": "2026-12-19T00:23:44.755372+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "753509716c1f370e",
+      "title": "Software Engineer - Python",
+      "company": "PTC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Pune-India/Software-Engineer---Python_JR113285",
+      "posted": "2026-12-19T00:23:44.755208+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8108205696da35d0",
+      "title": "Senior IT Business Analyst (Corporate IT Service Strategy & Lifecycle)",
+      "company": "Coupang",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/92j35y1w1us",
+      "posted": "2026-12-19T00:23:42.473211+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ab5c3d4dfaac436",
+      "title": "BUSINESS ANALYST L4",
+      "company": "Wipro",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/BUSINESS-ANALYST-L4/226931-en_US",
+      "posted": "2026-12-19T00:23:42.473073+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "683540944609b734",
+      "title": "Benefit Data and Enrollment Analyst",
+      "company": "Greif",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://greif.wd5.myworkdayjobs.com/en-US/Greif/job/Chennai-IND/Benefit-Data-and-Enrollment-Analyst_036366-1",
+      "posted": "2026-12-19T00:23:38.701360+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab86b9a0255b4d02",
+      "title": "Lead - Business Analyst",
+      "company": "freshworks",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Freshworks/744000167468518-lead-business-analyst",
+      "posted": "2026-12-19T00:23:38.701332+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "360d3e47224bb1e7",
+      "title": "Lead Data Analyst",
+      "company": "Vestas",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.vestas.com/job/Chennai-Lead-Data-Analyst-TN-600-117/1467083833",
+      "posted": "2026-12-19T00:23:38.701269+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "53962850f61bb1f7",
+      "title": "Global Talent Acquisition Operations Partner (Senior Business Analyst)",
+      "company": "Worley",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.worley.com/careers/job/1133917436142",
+      "posted": "2026-12-19T00:23:38.701241+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2001e1c2a271b815",
+      "title": "Analyst, Business Systems - Sr",
+      "company": "Cooper Standard",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cooperstandard.com/job/24328882/analyst-business-systems-sr-chennai-in/",
+      "posted": "2026-12-19T00:23:38.701212+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "adb6d345340594df",
+      "title": "Lead Agile Business Analyst",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=204989&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T00:23:38.701164+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e31191d5cb55974f",
+      "title": "Senior Lead Product Analyst",
+      "company": "infinite Computer Solution",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.infinite.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62463",
+      "posted": "2026-12-19T00:23:38.701136+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b20b60d80163bfa5",
+      "title": "Lead Product Analyst",
+      "company": "infinite Computer Solution",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.infinite.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62466",
+      "posted": "2026-12-19T00:23:38.701107+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8904c1f8e2bacaf9",
+      "title": "Snr Manager, Business Analyst - Core Finance",
+      "company": "Standard Chartered Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Snr-Manager%2C-Business-Analyst-Core-Finance/68028-en_GB",
+      "posted": "2026-12-19T00:23:38.701059+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4133e15901bd827f",
+      "title": "Data Analyst 4",
+      "company": "Comcast",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.comcast.com/job/-/-/45483/103507348416?source=ind_orga_at",
+      "posted": "2026-12-19T00:23:38.701030+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e989982c125fd95",
+      "title": "Application Support Analyst- Data & Azure",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16708&source=Indeed",
+      "posted": "2026-12-19T00:23:38.701000+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f557879c6e0f0ea4",
+      "title": "WAM-BA-Senior",
+      "company": "EY",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Chennai-WAM-BA-Senior-TN-600032/1467452033/",
+      "posted": "2026-12-19T00:23:38.700968+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "99390ce09a543c81",
+      "title": "Associate Software QA Analyst",
+      "company": "Expleo Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2752",
+      "posted": "2026-12-19T00:23:38.700935+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bb696c22a56b21a5",
+      "title": "Consultant - BI",
+      "company": "CHRYSELYS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://chryselys.keka.com/careers/jobdetails/150307?source=indeed%20job%20posts",
+      "posted": "2026-12-19T00:23:38.700901+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "56766ebb668bbcdd",
+      "title": "Business Analyst",
+      "company": "Expleo Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2746",
+      "posted": "2026-12-19T00:23:38.700864+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dfefb6358f29ca15",
+      "title": "KBS Process Analyst \u2013 Customer Master Data",
+      "company": "KONE",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kone.wd3.myworkdayjobs.com/en-US/Careers/job/Chennai-KTECKBS/KBS-Process-Analyst---Customer-Master-Data_R0667587-1",
+      "posted": "2026-12-19T00:23:38.700819+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "403f4e236422573a",
       "title": "Senior Java Full Stack Developer",
