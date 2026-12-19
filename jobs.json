@@ -1,7 +1,444 @@
 {
-  "generated_at": "2026-12-19T11:31:33.095324+00:00",
-  "total": 2569,
+  "generated_at": "2026-12-19T12:16:51.769384+00:00",
+  "total": 2588,
   "jobs": [
+    {
+      "id": "2efb70bc3b9eb656",
+      "title": "Senior Manager, Business Development, Emerging Fund Managers",
+      "company": "Allocator One Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://join.com/companies/allocator/17046049-senior-manager-business-development-emerging-fund-managers?pid=a13795120131dbe48464",
+      "posted": "2026-12-19T12:16:48.140494+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "40f966f71e585e20",
+      "title": "General Manager - Strategic Initiatives",
+      "company": "Tata Communications",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.tatacommunications.com/jobs/3489957147",
+      "posted": "2026-12-19T12:16:48.140463+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bdf9061cc402ff29",
+      "title": "CC-Product Manager Unified & CX-Incremental 4K",
+      "company": "HDFC Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/79661",
+      "posted": "2026-12-19T12:16:48.140384+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3997e56e0687870c",
+      "title": "CC-Product Manager-SPC Concierge",
+      "company": "HDFC Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/14158",
+      "posted": "2026-12-19T12:16:48.140355+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "023f96013bfa573f",
+      "title": "Business Analyst",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/business-analyst-mumbai-maharashtra-india-2026121519100154",
+      "posted": "2026-12-19T12:16:48.140290+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "42eb1718ad4b271d",
+      "title": "Indusind-pvt rm-Kalpesh Joshi -Mum-Priyanka-Q3 (Diksha)",
+      "company": "Bharti Consultants",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.caypro.io/Home/ViewJobDetail?Id=B1XK%2fzfErPRV1t%2fG6EobnIM0NMAml7GcqVTaZtls08GChj0PWT9s1wgK%2fA6SljvVzc2EyLhLZ3zMPsUNCbeiUg%3d%3d",
+      "posted": "2026-12-19T12:16:48.140261+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bca95680ff4dfba2",
+      "title": "Product Designer 3_Digital Banking Kotak 811_0434__1017589",
+      "company": "Kotak Securities Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281114",
+      "posted": "2026-12-19T12:16:48.140228+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7a6de5d47c0eb14f",
+      "title": "General Manager - Sales",
+      "company": "Akal Information Systems Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.akalinfo.com/careers/job-details/TP74160820260010",
+      "posted": "2026-12-19T12:16:48.140141+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7fb2dac5cd32fc59",
+      "title": "Client Service Manager - Phoenix",
+      "company": "Standard Chartered Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Client-Service-Manager-Phoenix/64925-en_GB",
+      "posted": "2026-12-19T12:16:48.140073+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4c1b3786fc67eed1",
+      "title": "Product Manager_Digital Banking Kotak 811_0434__1039053",
+      "company": "Kotak Securities Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281395",
+      "posted": "2026-12-19T12:16:48.140038+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8ac43af6d027e6ae",
+      "title": "Product Manager_Digital Banking Kotak 811_0434__1059689",
+      "company": "Kotak Securities Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281394",
+      "posted": "2026-12-19T12:16:48.139980+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "431e11dd18df15a5",
+      "title": "Team Lead \u2013 Energy & Engineering",
+      "company": "JLL",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/fgsjup0YAVYIZn1SPjnM1YttjAkTVyn7b-a0TIbm2Pc=",
+      "posted": "2026-12-19T12:16:44.068236+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f54d96cdf298a451",
+      "title": "Associate - Roads (UK Roads )",
+      "company": "WSP",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101448",
+      "posted": "2026-12-19T12:16:44.068187+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "973c46992c3228d3",
+      "title": "Junior Project Engineer",
+      "company": "COMBUSTION RESEARCH ASSOCIATES",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cra.zohorecruit.com/jobs/Careers/595624000022464002/Junior-Project-Engineer?source=CareerSite",
+      "posted": "2026-12-19T12:16:44.068161+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28abcbdfb93c2c80",
+      "title": "Sr Engineer I - QA Automation",
+      "company": "Aristocrat",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.aristocrat.com/en/jobs/r0022131/sr-engineer-i-qa-automation/",
+      "posted": "2026-12-19T12:16:44.068119+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8460e43b5cc8df17",
+      "title": "Engineer - Structures",
+      "company": "WSP",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101453",
+      "posted": "2026-12-19T12:16:44.067990+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba0667c6ff0af8f8",
+      "title": "Automation_ QE",
+      "company": "Zensar Technologies",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/154954",
+      "posted": "2026-12-19T12:16:44.067959+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee776aa9ace62b79",
+      "title": "Quality Engineer - (ETL + Python)",
+      "company": "Mobility Global",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mobility.wd503.myworkdayjobs.com/en-US/Mobility/job/Gurugram-Haryana/Quality-Engineer----ETL---Python-_722",
+      "posted": "2026-12-19T12:16:44.067890+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8c156dcd24d3112c",
+      "title": "T&C Engineer - Mech ( STT DC03 Noida )",
+      "company": "Blue Star Limited",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://bluestar.workline.hr/CandidatePortal/ad96b910-17aa-4634-8f20-8fd63fe3b9f4/TC-Engineer---Mech-(-STT-DC03-Noida-)-Job-in-Gurugram-25828",
+      "posted": "2026-12-19T12:16:44.067781+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e9d717aaf62ff76f",
       "title": "Senior Staff Technical Support Engineer",
