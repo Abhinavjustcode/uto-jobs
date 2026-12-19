@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-19T14:05:55.020112+00:00",
-  "total": 2737,
+  "generated_at": "2026-12-19T14:08:44.092330+00:00",
+  "total": 2740,
   "jobs": [
+    {
+      "id": "96715591ce50d108",
+      "title": "Sr. System Administrator 4B",
+      "company": "Genpact",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Sr-System-Administrator-4B_JR10041523",
+      "posted": "2026-12-19T14:08:30.668115+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6b8b908ea341beb9",
+      "title": "Senior Principal Manager-Infrastructure Engineering_SUPPORT SERVICES_0748__1113561_HRR",
+      "company": "Kotak Securities Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/280847",
+      "posted": "2026-12-19T14:08:30.667910+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1587e5d56dc00388",
+      "title": "ICT Design Engineer",
+      "company": "Arup",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.arup.com/jobs/ict-design-engineer-37967",
+      "posted": "2026-12-19T14:08:30.667829+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "fab47fa24773efc2",
       "title": "Sr Software Engineer",
