@@ -1,7 +1,214 @@
 {
-  "generated_at": "2026-12-19T15:10:20.372373+00:00",
-  "total": 1784,
+  "generated_at": "2026-12-19T15:13:07.943576+00:00",
+  "total": 1793,
   "jobs": [
+    {
+      "id": "404998799e735041",
+      "title": "Lead Logistics Customer Experience & Operations Specialist",
+      "company": "MAERSK",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/India-Airoli-400708/Lead-Logistics-Customer-Experience---Operations-Specialist_R198201-1",
+      "posted": "2026-12-19T15:13:06.437595+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9632403d5d081ddf",
+      "title": "Customer Experience Partner-SCM",
+      "company": "MAERSK",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/IN---Mumbai/Customer-Experience-Partner-SCM_R206960",
+      "posted": "2026-12-19T15:13:06.437243+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a28baa8a317728fa",
+      "title": "SPE-CX-Multi Channel Helpdesk",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401560/spe-cx-multi-channel-helpdesk/",
+      "posted": "2026-12-19T15:13:01.870660+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d59e5a8cf719628",
+      "title": "Senior Specialist, IT Risk and Compliance",
+      "company": "Celestica",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.celestica.com/job/Guindy%2C-Chennai-Senior-Specialist%2C-IT-Risk-and-Compliance-TN/1467523733/",
+      "posted": "2026-12-19T15:13:01.870517+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d54492f505a5549",
+      "title": "Network Administrator",
+      "company": "Span Technology Services Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.spantechnologyservices.com/jobs/6b2510926bac8c368e1788a8/network-administrator-?dpt=null&spc=null&loc=null",
+      "posted": "2026-12-19T15:13:01.870446+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73370558eb30c6e8",
+      "title": "Senior Tech Support spec - IT Operations",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207807&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:13:01.870400+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b64be3618f857cd7",
+      "title": "Technical Support Admin-Electrical",
+      "company": "Nordex Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.nordex-online.com/job/Chennai-Technical-Support-Admin-Electrical-TN-600119/1467567633/",
+      "posted": "2026-12-19T15:13:01.870326+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ec639ac628a3856",
+      "title": "Technical Support Engineer - CSC",
+      "company": "Radware",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=54815",
+      "posted": "2026-12-19T15:13:01.870266+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "75cbf3010af25b18",
+      "title": "Intern",
+      "company": "AGROSTAR",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://agrostar.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b0e6c776a6ef",
+      "posted": "2026-12-19T15:12:57.671436+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "98dc5611a65fd048",
       "title": "Design Quality Engineer - Data Analytics",
