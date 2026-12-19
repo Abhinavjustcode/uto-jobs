@@ -1,7 +1,260 @@
 {
-  "generated_at": "2026-12-19T08:44:53.120011+00:00",
-  "total": 2496,
+  "generated_at": "2026-12-19T09:30:07.679502+00:00",
+  "total": 2507,
   "jobs": [
+    {
+      "id": "e120e4d8f8aa354b",
+      "title": "BUSINESS ANALYST L3",
+      "company": "Wipro",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/BUSINESS-ANALYST-L3/227477-en_US",
+      "posted": "2026-12-19T09:30:06.167182+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bea78e67d178a1d2",
+      "title": "Manager, IT Support Automation",
+      "company": "eClinical Solutions, LLC",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/p7t1q58m7us",
+      "posted": "2026-12-19T09:30:01.505500+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "05833bd77882600a",
+      "title": "Technical Support Engineer II",
+      "company": "Couchbase, Inc.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/n6x07vot6us",
+      "posted": "2026-12-19T09:30:01.505335+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2cdc5a01bd1a2116",
+      "title": "Mainframe MQ System Administrator",
+      "company": "Infosys",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257876&sourceId=4010",
+      "posted": "2026-12-19T09:30:01.505272+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a673f71863f83953",
+      "title": "D365 Technical Support & Operations Specialist",
+      "company": "CGI",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0529&BRID=1359627&sbdid=936",
+      "posted": "2026-12-19T09:30:01.505216+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e90f2f0479110a67",
+      "title": "Desktop Support Engineer",
+      "company": "Conneqt",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/273540",
+      "posted": "2026-12-19T09:30:01.505177+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f50532196f05d15c",
+      "title": "Desktop Support Engineer",
+      "company": "Computer Junction",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.cjpl.in/job/desktop-support-engineer/",
+      "posted": "2026-12-19T09:30:01.505135+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f3922378d21e6c9c",
+      "title": "Key Account Manager",
+      "company": "Fleetx",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.fleetx.ai/careers#currentOpenings",
+      "posted": "2026-12-19T09:29:59.508086+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c768c683623bebb6",
+      "title": "Performance Marketing Manager (Amazon & Blinkit)",
+      "company": "Adways VC India Private Limited",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruit.vcommission.com/jobs/careers/564174000031838139/Performance-Marketing-Manager-Amazon-Blinkit-?source=CareerSite",
+      "posted": "2026-12-19T09:29:59.508017+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "52d7beab51b5a2da",
+      "title": "Regional Product Lead, Media Effectiveness",
+      "company": "Google",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.google.com/jobs/results/89613364451254982-regional-product-lead/",
+      "posted": "2026-12-19T09:29:59.507837+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7749760d0b8351f9",
+      "title": "Software Engineer",
+      "company": "Mastek Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.mastek.com/job/Mumbai-Software-Engineer/62462844/",
+      "posted": "2026-12-19T09:29:55.415510+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "a7cf3c20465eeb80",
       "title": "Software Engineer",
