@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T22:18:36.250524+00:00",
-  "total": 2512,
+  "generated_at": "2026-12-19T23:12:00.805998+00:00",
+  "total": 2514,
   "jobs": [
+    {
+      "id": "137279bcb17dcd44",
+      "title": "Senior SailPoint Developer",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/00069878931/senior-sailpoint-developer/",
+      "posted": "2026-12-19T23:11:57.074539+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3e2e2264a9504bec",
+      "title": "Application Developer-II_SUPPORT SERVICES_0748_8147_1102758",
+      "company": "Kotak Securities Ltd",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/275366",
+      "posted": "2026-12-19T22:56:14.262848+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "1a94543d133e8d0c",
       "title": "Analyst - Tech Consulting - National - CNS - TC - PLATFORMS - Chennai",
