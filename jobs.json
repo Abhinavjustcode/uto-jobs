@@ -1,7 +1,536 @@
 {
-  "generated_at": "2026-12-19T06:39:37.145162+00:00",
-  "total": 2463,
+  "generated_at": "2026-12-19T07:43:59.443493+00:00",
+  "total": 2486,
   "jobs": [
+    {
+      "id": "9828e02e49cb75bb",
+      "title": "Principal Product Manager - Virtualisation",
+      "company": "Everpure",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/n6i6uvbp1us",
+      "posted": "2026-12-19T07:43:56.039579+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4f4ac096de047c8d",
+      "title": "Senior Product Manager",
+      "company": "Nutanix",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=ok5dBfwX&s=Indeed",
+      "posted": "2026-12-19T07:43:56.039555+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9867a15b6d2cec13",
+      "title": "Senior Manager, Product Management, Technical, WW Vendor Experience",
+      "company": "Amazon.com",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10630315/senior-manager-product-management-technical-ww-vendor-experience?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T07:43:56.039532+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0d51f0d7774b34d5",
+      "title": "Manager, NEMA Product Competitiveness (flexible location)",
+      "company": "ABB",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Bangalore-Karnataka-India/Manager--NEMA-Product-Competitiveness--flexible-location-_JR00054357",
+      "posted": "2026-12-19T07:43:56.039491+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83fd5ffc92731615",
+      "title": "Lead Product Manager",
+      "company": "Black Duck Software",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/epjmkm1a8us",
+      "posted": "2026-12-19T07:43:56.039433+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a005eab44045ef65",
+      "title": "Senior Product Manager",
+      "company": "Oracle",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353734",
+      "posted": "2026-12-19T07:43:56.039410+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b7dd0ec30f189b96",
+      "title": "Associate Manager - Agentic Products & Solutions",
+      "company": "Indegene",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.indegene.com/job/Bangalore-Associate-Manager-Agentic-Products-&-Solutions/62457244",
+      "posted": "2026-12-19T07:43:56.039387+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5b534f9716a9ecac",
+      "title": "Data Product Manager",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206700&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T07:43:56.039363+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fcbb657c4bbe2a4c",
+      "title": "Product Manager - Business Banking & Payment Rails (Money Movement)",
+      "company": "Candescent (Digital First Holdings LLC)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://candescent.wd501.myworkdayjobs.com/Hiring/job/IN---Bengaluru---Office/Product-Manager---Business-Banking---Payment-Rails--Money-Movement-_R0002609",
+      "posted": "2026-12-19T07:43:56.039339+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28c7708b55e5e210",
+      "title": "Staff Product Manager - Cards(Banking)",
+      "company": "Candescent (Digital First Holdings LLC)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://candescent.wd501.myworkdayjobs.com/Hiring/job/IN---Bengaluru---Office/Staff-Product-Manager_R0002522",
+      "posted": "2026-12-19T07:43:56.039314+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df40d379826bf880",
+      "title": "Senior Product Manager",
+      "company": "Cargill",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cargill.com/en/job/-/-/23251/104717938304",
+      "posted": "2026-12-19T07:43:56.039290+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df5709ffcd5b7403",
+      "title": "Technical Product Manager",
+      "company": "Virallens",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/868EC535F1",
+      "posted": "2026-12-19T07:43:56.039265+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "02e23e2ae9789b2a",
+      "title": "Senior Manager Business Analysis Product Owner",
+      "company": "Weekday",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/weekdayworks/7c04655c-34ea-4288-9db2-eb3251bd9250?lever-source=Indeed",
+      "posted": "2026-12-19T07:43:56.039239+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88374d8391532062",
+      "title": "Technical Product Manager - Data & Reporting",
+      "company": "Cybrilla",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cybrilla.recruiterbox.com/jobs/fk0z4bn?fjb_hash=ezLpq610",
+      "posted": "2026-12-19T07:43:56.039196+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "099f2b1a830279a8",
+      "title": "Sr Product Manager",
+      "company": "Microsoft",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771?utm_source=indeed&domain=microsoft.com",
+      "posted": "2026-12-19T07:43:56.039163+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "671dadb512cc3ab3",
+      "title": "IOA-Sr Process Executive",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000400221/ioa-sr-process-executive/",
+      "posted": "2026-12-19T07:43:53.539716+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d20133fc7cdd113f",
+      "title": "Specialist",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=202984&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T07:43:53.539605+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "695f0f4133f8b627",
+      "title": "Shift Incharge",
+      "company": "JSW Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://myjsw.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b24f5e6c5254",
+      "posted": "2026-12-19T07:43:53.539304+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1b157c2e735d9f73",
+      "title": "Power Platform Developer",
+      "company": "Lloyds Technology Centre",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lbg.wd3.myworkdayjobs.com/en-US/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Power-Platform-Developer_167442-1",
+      "posted": "2026-12-19T07:43:49.232701+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3c4c9a1b59ebe3cd",
+      "title": "Full stack Engineer 4A",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Full-stack-Engineer-4A_JR10041835",
+      "posted": "2026-12-19T07:43:49.232483+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af1188faf0567263",
+      "title": "Real Estate Sales Executive",
+      "company": "Addressofchoice Realty Private Limited",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=aefa8b50f5411d11",
+      "posted": "2026-12-19T07:43:46.911235+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "478d97721a58784f",
+      "title": "Inside Sales Executive \u2013 Cloud Sales (AWS)",
+      "company": "Sanrish Technologies",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1f231b305822157a",
+      "posted": "2026-12-19T07:43:46.911138+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f581be16c07669f9",
+      "title": "Software Engineer - Data, AI/ML & Analytics",
+      "company": "Kerliv AI Innovation Lab",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3b11c96f349211c8",
+      "posted": "2026-12-19T07:43:44.608195+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e44f038288a3edb1",
       "title": "Azure DevOps Lead Engineer",
