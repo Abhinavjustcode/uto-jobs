@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-19T14:22:42.119741+00:00",
-  "total": 2823,
+  "generated_at": "2026-12-19T14:25:28.997461+00:00",
+  "total": 2828,
   "jobs": [
+    {
+      "id": "803347f45f6a647f",
+      "title": "Production Officer/ Executive - Moga Factory",
+      "company": "Nestl\u00e9",
+      "location": "PB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobdetails.nestle.com/job/Moga-Production-Officer-Executive-Moga-Factory/1466742933/?feedId=392933&utm_source=Indeed",
+      "posted": "2026-12-19T14:25:27.490570+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "13596b3ce62443c3",
+      "title": "EXECUTIVE N - SMARTCARE",
+      "company": "ASIAN Paints",
+      "location": "KL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.asianpaints.com/job/Trivandrum-EXECUTIVE-N-SMARTCARE-KL/1459446000/",
+      "posted": "2026-12-19T14:25:27.490466+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a7625daed0a65087",
+      "title": "EXECUTIVE N - WOOD FINISHES",
+      "company": "ASIAN Paints",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.asianpaints.com/job/Gulbarga-EXECUTIVE-N-WOOD-FINISHES-KA/1459457500/",
+      "posted": "2026-12-19T14:25:27.490258+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8ab177bb65a971d9",
+      "title": "Sales & Business Development Intern",
+      "company": "Sigmen Technologies Solutions",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://sigmentech.com/career/#",
+      "posted": "2026-12-19T14:25:22.867350+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3f8c30b54e27a96b",
+      "title": "Sr. Business Analyst",
+      "company": "Synoris Information Systems Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a110762a283beb47",
+      "posted": "2026-12-19T14:25:16.860940+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e9ae777cb4f49d9d",
       "title": "Assistant Manager - Sales",
