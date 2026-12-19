@@ -1,7 +1,283 @@
 {
-  "generated_at": "2026-12-19T17:28:16.868662+00:00",
-  "total": 2336,
+  "generated_at": "2026-12-19T17:31:05.111160+00:00",
+  "total": 2348,
   "jobs": [
+    {
+      "id": "94243014c939b4b9",
+      "title": "Developer III - Software Engineering",
+      "company": "UST",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=w3IuhQODwT65JcVv4ZpS&lang=en&source=INDEED&ref=INDEED#detail/job/69753",
+      "posted": "2026-12-19T17:30:59.164147+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8999f412f080f469",
+      "title": "Mobile App Developer (React Native)",
+      "company": "MrMed",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eazymedtechnologies.greythr.com/hire/jobs/forward-deployed-engineer-mobile",
+      "posted": "2026-12-19T17:30:59.164069+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45f7184801eeb4ae",
+      "title": "Senior Python Full-Stack Developer (React)",
+      "company": "EPAM Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltqlukjcrevkm5enea_en?city=Bangalore&state=Karnataka&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T17:30:59.163999+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6005058a6af86c47",
+      "title": "Senior Software Engineer (Frontend Fullstack)",
+      "company": "Navan",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/jilk0nkq1us",
+      "posted": "2026-12-19T17:30:59.163926+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7843cf1f4cfd0a76",
+      "title": "Principal - 3D Visualization & Frontend Engineering",
+      "company": "Jacobs",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.jacobs.com/en_US/careers/JobDetail/Principal-3D-Visualization-Frontend-Engineering/50045",
+      "posted": "2026-12-19T17:30:59.163789+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a1b0b83380d9cea",
+      "title": "Senior UI Developer",
+      "company": "Coforge",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/d45137d17us",
+      "posted": "2026-12-19T17:30:59.163687+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9eafe003b4d766ab",
+      "title": "Product Engineer - NPD",
+      "company": "Trane Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.tranetechnologies.com/global/en/job/JR-21214",
+      "posted": "2026-12-19T17:30:52.358539+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "13ca9f04cc18989d",
+      "title": "Senior Technical Lead",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206163&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T17:30:52.358497+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "78e310405880987f",
+      "title": "Product Engineer-Sustaining-2",
+      "company": "Trane Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.tranetechnologies.com/global/en/job/JR-21220",
+      "posted": "2026-12-19T17:30:52.358451+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b4ac6b0f4d343d37",
+      "title": ".NET Software Engineer",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=15642&source=Indeed",
+      "posted": "2026-12-19T17:30:52.358407+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "84665a28988c47b2",
+      "title": "Software & AI Architect",
+      "company": "Emerson",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26015115?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T17:30:52.358326+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7857c6724cf23acb",
+      "title": "Senior Software & AI Engineer",
+      "company": "Emerson",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26015116?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T17:30:52.358256+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "ec78ab066ad4cdab",
       "title": "Medical equipment Sales Executive",
