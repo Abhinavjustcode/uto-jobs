@@ -1,7 +1,398 @@
 {
-  "generated_at": "2026-12-19T17:11:24.228393+00:00",
-  "total": 2281,
+  "generated_at": "2026-12-19T17:14:15.634541+00:00",
+  "total": 2298,
   "jobs": [
+    {
+      "id": "de1160cd98a3fa3e",
+      "title": "Technical Lead (Support & Operations)",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207797&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T17:14:14.126394+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa701b3aff783de9",
+      "title": "Sales Manager",
+      "company": "Marriott International",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/sales-manager/job/PDX_MI_D1C914F1-B86B-4967-923B-34F51F9D744B_22328634?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T17:14:07.639126+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1b16df82cfb8a1e5",
+      "title": "Digital Reward and Payroll Product Lead",
+      "company": "Castrol",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/v169ru12teu",
+      "posted": "2026-12-19T17:14:07.639080+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da63f19f16c930af",
+      "title": "Global Trade Solutions - Sales Manager",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612833936",
+      "posted": "2026-12-19T17:14:07.639036+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "53f67de42a520cd4",
+      "title": "Demand Generation Manager, AI & DA",
+      "company": "Wiley",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/job/Pune-Maharashtra-IND/Demand-Generation-Manager--AI---DA_R2601730",
+      "posted": "2026-12-19T17:14:07.639009+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "74bac1fde1cedebc",
+      "title": "Branch Manager| Khalapur",
+      "company": "CSB BANK LTD",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/1138103",
+      "posted": "2026-12-19T17:14:07.638984+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "525ba22ce3d57f5e",
+      "title": "Digital Talent, Learning and Development Product Lead",
+      "company": "Castrol",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/quiaou12teu",
+      "posted": "2026-12-19T17:14:07.638957+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "404825b0d0054847",
+      "title": "Digital Core HCM Product Lead",
+      "company": "Castrol",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/z30uwa92teu",
+      "posted": "2026-12-19T17:14:07.638913+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8e6dff90bf4b1cf",
+      "title": "Senior Premier Service Manager(PSM)",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612830056",
+      "posted": "2026-12-19T17:14:07.638887+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bea9d3fea844c204",
+      "title": "Director, Product Management - Technical",
+      "company": "Mastercard",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/ZrM-b4cQZhVVoHsWGsXrPLLcpHeNEWltHWI-llrTMqc=",
+      "posted": "2026-12-19T17:14:07.638856+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f5cb2d1fa169a245",
+      "title": "Lead Product Manager",
+      "company": "Mastercard",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/mtSX11ZHMOXLb-Pc3VbqY3oogQ-tmlH9bf0JYThamsk=",
+      "posted": "2026-12-19T17:14:07.638830+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "672b34e4b218fcad",
+      "title": "GM - Product Manager",
+      "company": "Vodafone",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.vodafone.com/careers/job/563018698444670?utm_source=indeed&domain=vodafone.com",
+      "posted": "2026-12-19T17:14:07.638805+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0630d36b3f7ebdc6",
+      "title": "Sales Manager",
+      "company": "VetterTec GmbH",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://vettertec.softgarden.io/job/69485133/Sales-Manager/?jobDbPVId=293926498",
+      "posted": "2026-12-19T17:14:07.638755+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6c79b7e1dc95132a",
+      "title": "Influencer Marketing",
+      "company": "AcquireX",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://acquirex.careers-page.com/jobs/f01cec41-5971-4efb-806c-65b7792a5046?utm_medium=free_job_board&utm_source=indeed",
+      "posted": "2026-12-19T17:14:07.638710+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f478af191371f4a6",
+      "title": "Assistant Marketing Manager",
+      "company": "Marriott International",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/assistant-marketing-manager/job/PDX_MI_4BCACE58-0234-4ACF-8527-A7753DA04BB4_22326614?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T17:14:07.638676+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1a0fb635f925aee3",
+      "title": "FPSL Product Manager",
+      "company": "UBS",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354223&codes=IINDD",
+      "posted": "2026-12-19T17:14:07.638641+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "12fe8a8b1120c571",
+      "title": "Product Manager",
+      "company": "Luxoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/product-manager-30997",
+      "posted": "2026-12-19T17:14:07.638591+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "8292c2f428845fc9",
       "title": "DLP Analyst",
