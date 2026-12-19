@@ -1,7 +1,1295 @@
 {
-  "generated_at": "2026-12-19T14:45:17.301523+00:00",
-  "total": 1441,
+  "generated_at": "2026-12-19T14:48:04.234411+00:00",
+  "total": 1497,
   "jobs": [
+    {
+      "id": "e3bdfbd2d7358bd2",
+      "title": "Senior Test Automation Engineer",
+      "company": "Globalli",
+      "location": "DL, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/tdr1li3u7us",
+      "posted": "2026-12-19T14:48:00.863616+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f667e0fd5187472b",
+      "title": "CA Intern",
+      "company": "UBS",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354896&codes=IINDD",
+      "posted": "2026-12-19T14:47:58.917836+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a421a6d9631e9606",
+      "title": "EIC Intern",
+      "company": "Cushman & Wakefield",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cw.wd1.myworkdayjobs.com/External/job/Client-Site---IND---PNQ---PDS---ILV-Logistics-Parks-Private-Limited---PH-II/EIC-Intern_R347218",
+      "posted": "2026-12-19T14:47:58.917701+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a5c4653a943617f4",
+      "title": "Product Support Intern",
+      "company": "Veradigm",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Pune-India/Contractor_JR11262",
+      "posted": "2026-12-19T14:47:58.917614+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab86b9a0255b4d02",
+      "title": "Lead - Business Analyst",
+      "company": "freshworks",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Freshworks/744000167468518-lead-business-analyst",
+      "posted": "2026-12-19T14:47:56.935567+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "683540944609b734",
+      "title": "Benefit Data and Enrollment Analyst",
+      "company": "Greif",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://greif.wd5.myworkdayjobs.com/en-US/Greif/job/Chennai-IND/Benefit-Data-and-Enrollment-Analyst_036366-1",
+      "posted": "2026-12-19T14:47:56.935538+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af55b57ed7743499",
+      "title": "Senior Technical Consultant \u2013 Shift Lead (Power BI Tenant Migration)",
+      "company": "Programmers.io",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://programmers.io/job-opening-detail/?jobId=701",
+      "posted": "2026-12-19T14:47:56.935491+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c2713ec0653a3950",
+      "title": "Senior Power BI Developer",
+      "company": "RX",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://relx.wd3.myworkdayjobs.com/en-US/ReedExhibitions/job/Chennai/Senior-Power-BI-Developer_R119412",
+      "posted": "2026-12-19T14:47:56.935457+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6c8038d05c658456",
+      "title": "Workday User Access Review Analyst",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16567&source=Indeed",
+      "posted": "2026-12-19T14:47:56.935428+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "36a238497e4ae60f",
+      "title": "Credit Portfolio Risk Analyst",
+      "company": "CRISIL",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/controls-governance-ra--chennai-tamil-nadu-india-gurugram-haryana-india-2026121118471511",
+      "posted": "2026-12-19T14:47:56.935400+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "53962850f61bb1f7",
+      "title": "Global Talent Acquisition Operations Partner (Senior Business Analyst)",
+      "company": "Worley",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.worley.com/careers/job/1133917436142",
+      "posted": "2026-12-19T14:47:56.935372+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2001e1c2a271b815",
+      "title": "Analyst, Business Systems - Sr",
+      "company": "Cooper Standard",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cooperstandard.com/job/24328882/analyst-business-systems-sr-chennai-in/",
+      "posted": "2026-12-19T14:47:56.935324+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "56766ebb668bbcdd",
+      "title": "Business Analyst",
+      "company": "Expleo Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2944",
+      "posted": "2026-12-19T14:47:56.935278+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "360d3e47224bb1e7",
+      "title": "Lead Data Analyst",
+      "company": "Vestas",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.vestas.com/job/Chennai-Lead-Data-Analyst-TN-600-117/1467083833",
+      "posted": "2026-12-19T14:47:56.935230+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cecb945fb00ee5df",
+      "title": "Endpoint Security Analyst",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/00070495251/endpoint-security-analyst/",
+      "posted": "2026-12-19T14:47:56.935202+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bb696c22a56b21a5",
+      "title": "Consultant - BI",
+      "company": "CHRYSELYS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://chryselys.keka.com/careers/jobdetails/150307?source=indeed%20job%20posts",
+      "posted": "2026-12-19T14:47:56.935172+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e989982c125fd95",
+      "title": "Application Support Analyst- Data & Azure",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16708&source=Indeed",
+      "posted": "2026-12-19T14:47:56.935141+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4133e15901bd827f",
+      "title": "Data Analyst 4",
+      "company": "Comcast",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.comcast.com/job/-/-/45483/103507348416?source=ind_orga_at",
+      "posted": "2026-12-19T14:47:56.935073+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dfefb6358f29ca15",
+      "title": "KBS Process Analyst \u2013 Customer Master Data",
+      "company": "KONE",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kone.wd3.myworkdayjobs.com/en-US/Careers/job/Chennai-KTECKBS/KBS-Process-Analyst---Customer-Master-Data_R0667587-1",
+      "posted": "2026-12-19T14:47:56.935014+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e120e4d8f8aa354b",
+      "title": "BUSINESS ANALYST L3",
+      "company": "Wipro",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/BUSINESS-ANALYST-L3/227477-en_US",
+      "posted": "2026-12-19T14:47:56.934967+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "51970f3b1603a3d4",
+      "title": "Sales Executive",
+      "company": "Duraframe Window and Door Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7779f51707262d08",
+      "posted": "2026-12-19T14:47:54.906225+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8e1c4246eb8369fe",
+      "title": "Sales Executive \u2013 Business Development",
+      "company": "DETALE DESIGN SOLUTIONS OPC PRIVATE LIMITED",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ca4390e8700858d8",
+      "posted": "2026-12-19T14:47:54.906194+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e50fa980f93967e2",
+      "title": "Payment Operations & Reconciliation Executive",
+      "company": "Rebel Commerce and Sales LLC, Sheridan, WY, US",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f3890cec42d9fa14",
+      "posted": "2026-12-19T14:47:54.906160+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "be484692b6704054",
+      "title": "Telesales Executive || Bengaluru || English-Hindi || Upto 5.5 LPA",
+      "company": "Venture Quest",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0655131fffec606e",
+      "posted": "2026-12-19T14:47:54.906127+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dccd3debb7613f47",
+      "title": "Team Lead \u2013 Sales & Business Development (EdTech \u2013 B2C)",
+      "company": "Zap India",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=87085b3f5e8d9b83",
+      "posted": "2026-12-19T14:47:54.906094+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "37c92ae105c12047",
+      "title": "Field Sales Executive",
+      "company": "Skill Mantra Tech Ventures LLP",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=26040868069d25bb",
+      "posted": "2026-12-19T14:47:54.906059+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6f06f29d7c255410",
+      "title": "Real Estate Agent",
+      "company": "Best Concern Services",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1dc1586cba4ec4c6",
+      "posted": "2026-12-19T14:47:54.906028+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c34ec1e8a67415e3",
+      "title": "Business Development Executive (BDE)",
+      "company": "Aryush Infotech India Pvt. Ltd.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=154ce2e365390401",
+      "posted": "2026-12-19T14:47:54.905996+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "69cc6eac3da625ba",
+      "title": "BDE (Business Development Executive)",
+      "company": "Shutter Beat Stories",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9f707f15ede5b682",
+      "posted": "2026-12-19T14:47:54.905964+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88f8b1fa87498198",
+      "title": "Area Sales Manager",
+      "company": "Ecommex Logistic (OPC) Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f2dda309ecc051ae",
+      "posted": "2026-12-19T14:47:54.905931+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fcce5af64006cfcd",
+      "title": "CRM Executive",
+      "company": "Vaibhav Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=172d04c08aa2f4ca",
+      "posted": "2026-12-19T14:47:54.905900+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f61c506bc4d11693",
+      "title": "Inside Sales & Support Executive",
+      "company": "CustomElements Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5ce538d3926ef1f2",
+      "posted": "2026-12-19T14:47:54.905868+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d1179e14fdb6fc27",
+      "title": "Sales Executive \u2013 Work From Home",
+      "company": "Digital Beans",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2ca427788b32ec68",
+      "posted": "2026-12-19T14:47:54.905835+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0bdaa3b56211e707",
+      "title": "Lead Generation Executive (Cloud/IT Sales)",
+      "company": "CloudFirst Technology Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2d64411301b093c2",
+      "posted": "2026-12-19T14:47:54.905797+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba5d2c8c559c9756",
+      "title": "Team Leader - Business Development",
+      "company": "Adopfide Technologies Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0dfee29012562c66",
+      "posted": "2026-12-19T14:47:54.905764+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "734823c8acc24858",
+      "title": "Sales Executive",
+      "company": "Mongoose Minds Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b16adde88a1e4016",
+      "posted": "2026-12-19T14:47:54.905730+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8fdefce1de1db7b0",
+      "title": "Cloud Sales Executive",
+      "company": "CloudFirst Technology Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ac571f1ec872a00d",
+      "posted": "2026-12-19T14:47:54.905700+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ec1723f9d5d119d",
+      "title": "Marketing Coordinator",
+      "company": "Cult fit",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=78578243070fd53c",
+      "posted": "2026-12-19T14:47:54.905668+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2988b479e33d224d",
+      "title": "Inside Sales Executive",
+      "company": "Brick&Bolt",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=70aa72247bfcab4d",
+      "posted": "2026-12-19T14:47:54.905635+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1c8b633c66a4c09",
+      "title": "Hiring: Area Sales Manager (ASM)",
+      "company": "Team HR",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4119f22292d1f8f2",
+      "posted": "2026-12-19T14:47:54.905601+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a9ccfdf545113c31",
+      "title": "Inside Sales Executive",
+      "company": "Ayu Devices Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8ec8076dcffd59fb",
+      "posted": "2026-12-19T14:47:54.905566+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "419a345f6749d85b",
+      "title": "Sales Executive",
+      "company": "SeedWill Consulting",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=604fe402a0529269",
+      "posted": "2026-12-19T14:47:54.905528+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b65452133ff476e1",
+      "title": "sales executive",
+      "company": "Syso",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=169882fc6db2f54a",
+      "posted": "2026-12-19T14:47:54.905491+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "94e2741f1c34529f",
+      "title": "Presales Manager",
+      "company": "NoBroker Technologies Solutions pvt ltd",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=83efe0d707138b6c",
+      "posted": "2026-12-19T14:47:54.905448+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "22c37cfb486ea1c7",
+      "title": "Real Estate Sales Consultant",
+      "company": "Full Basket Property Service Pvt. Ltd.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b6f9adace934fbb6",
+      "posted": "2026-12-19T14:47:54.905390+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba21df078712f049",
+      "title": "Application Engineer - III",
+      "company": "Vanguard",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=vanguard&p=web&se_ca=indeed&se_ac=click&se_la=24323790&u=http%3A%2F%2Fwww.vanguardjobs.com%2Fjob%2F24323790%2Fapplication-engineer-iii-hyderabad-in%2F%3Futm_medium%3Dsymphonytalent-jobads%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DApplication%2520Engineer%2520-%2520III%26utm_term%3D183491%26utm_source%3DIndeed%26source%3DIndeed&se_pr=8f19ecbbec75fd01&se_va=1190&tr_af=organic&ti_id=1938_183491&signature=jF-Jx9OggEWw34mUBiTsGkucdKioAG1qRMZDTT8cC1U",
+      "posted": "2026-12-19T14:47:52.060174+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c3f388f977058de9",
+      "title": "Senior Java Developer",
+      "company": "p99soft",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://p99soft.keka.com/careers/jobdetails/100957?source=indeed%20job%20posts",
+      "posted": "2026-12-19T14:47:52.060103+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4e68b3b32429ec9f",
+      "title": "Senior Software Engineer (Java)",
+      "company": "EPAM Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt7367yxuw64odc8ks_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T14:47:52.060080+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "89a2af9973756eb9",
+      "title": "Senior Associate | Fullstack Java | Hyderabad | Engineering as a Service/ Operate",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Associate-Fullstack-Java-Hyderabad-Engineering-as-a-Service-Operate/62434344/",
+      "posted": "2026-12-19T14:47:52.060056+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1129f042e61f14e4",
+      "title": "Software Engineer",
+      "company": "Recruise",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiterflow.com/db_ca0d9b9e8fb1eabad524495291339a4a/jobs/6089?source=indeed&utm_channel=recruiterflow-posting&location=2",
+      "posted": "2026-12-19T14:47:52.060031+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5dff2bf6d4b917a2",
+      "title": "Fullstack Engineer - Enterprise Business Apps",
+      "company": "Apple",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200700703-1052-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200700703-1052%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Daca8ecd3-fa16-11f1-ae70-4be0bd6c9db5%26rx_job%3D200700703-1052-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T140406Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-19T14:47:52.059992+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ce0f7467f1f2680",
+      "title": "IND Associate/Engineer",
+      "company": "The Hartford",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.jointhehartford.com/job/7915/ind-associate-engineer-information-technology-in-telangana-hyderabad/",
+      "posted": "2026-12-19T14:47:52.059857+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "36c27383c4e60b96",
+      "title": "Python Developer",
+      "company": "EPAM Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blta1ezcglmngw0io0l_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T14:47:52.059814+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bf7e9e888a1c49b1",
+      "title": "Software Engineer III - Java, Spring Framework, AWS, Python, Kafka",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576942",
+      "posted": "2026-12-19T14:47:52.059764+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "accef3cca3d9a484",
+      "title": "Software Engineer III - Python, AWS, Amazon Connect",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576535",
+      "posted": "2026-12-19T14:47:52.059726+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88a649f9a8e09d74",
+      "title": "Software Engineer III - Java Backend, Kafka, Cassandra, Cloud",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576793",
+      "posted": "2026-12-19T14:47:52.059668+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "403f4e236422573a",
       "title": "Senior Java Full Stack Developer",
