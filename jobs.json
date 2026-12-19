@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-19T16:43:16.264797+00:00",
-  "total": 2194,
+  "generated_at": "2026-12-19T16:46:03.506566+00:00",
+  "total": 2195,
   "jobs": [
+    {
+      "id": "ad6ac7878525933b",
+      "title": "Desktop Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/desktop-support-engineer-8/",
+      "posted": "2026-12-19T16:45:57.460183+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "722dec00168ad228",
       "title": "Full-Stack Engineer III",
