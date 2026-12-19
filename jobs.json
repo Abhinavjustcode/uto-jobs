@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T16:37:42.234295+00:00",
-  "total": 2186,
+  "generated_at": "2026-12-19T16:40:29.022977+00:00",
+  "total": 2190,
   "jobs": [
+    {
+      "id": "3e1201ce83573262",
+      "title": "Technical Lead",
+      "company": "HCLTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=148817&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T16:40:27.516896+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d94add1a3b5da3c5",
+      "title": "QA Manual Tester (Payments Domain)",
+      "company": "Expleo Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2977",
+      "posted": "2026-12-19T16:40:27.516745+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c7395a6ef9633096",
+      "title": "Sr Business Analyst - SAP GTS",
+      "company": "Illumina",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/India---Bengaluru---Manyata/Sr-Business-Analyst---SAP-GTS_43871-JOB",
+      "posted": "2026-12-19T16:40:17.409147+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9f4e01c1ebaed330",
+      "title": "Sales Support & Business Operations - Senior Analyst",
+      "company": "Information Services Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=oNYfBfwl&s=Indeed",
+      "posted": "2026-12-19T16:40:17.408902+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "ccc36818c9b214b8",
       "title": "Senior Front-End Developer (Python, Streamlit)",
