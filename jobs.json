@@ -1,7 +1,927 @@
 {
-  "generated_at": "2026-12-19T01:12:54.608427+00:00",
-  "total": 2076,
+  "generated_at": "2026-12-19T02:17:23.467208+00:00",
+  "total": 2116,
   "jobs": [
+    {
+      "id": "950ab154c001da9c",
+      "title": "Process Associate",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=203614&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T02:17:20.034698+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "90cdd5b5bdc20500",
+      "title": "CA Industrial Trainee (12 Months)",
+      "company": "HSBC",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612862307",
+      "posted": "2026-12-19T02:17:20.034463+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "63c52c9322170283",
+      "title": "Senior Software Engineer - DevOps",
+      "company": "Rockwell Automation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/Senior-Software-Engineer---DevOps_R26-8559",
+      "posted": "2026-12-19T02:17:17.924785+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15076e3ff574cc3a",
+      "title": "Junior QA Analyst",
+      "company": "AssetSoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://assetsoft.zohorecruit.com/jobs/Careers/532147000017121059/Junior-QA-Analyst?source=CareerSite",
+      "posted": "2026-12-19T02:17:17.924740+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e0cc741f20daf73",
+      "title": "Specialist - Cloud & Infra Management",
+      "company": "LTM Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ltm.ripplehire.com/candidate/?token=IpPkPTn3dbI3UIaRE78X&lang=en&source=INDEED&ref=INDEED#detail/job/914367",
+      "posted": "2026-12-19T02:17:17.924717+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ffbf1856331788f",
+      "title": "Senior CI/CD Engineer (SRE)",
+      "company": "BMW TechWorks India",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-bmwtechworks.peoplestrong.com/api/cp/rest/altone/cp/job/1958093/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-19T02:17:17.924690+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3b199885e3bff563",
+      "title": "Senior Technical Lead - DevOps, Python, Kubernetes",
+      "company": "HCLTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201849&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T02:17:17.924645+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac34c551403972ea",
+      "title": "AWS Migration Engineer",
+      "company": "Infosys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257754&sourceId=4010",
+      "posted": "2026-12-19T02:17:17.924618+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "057bcb686362fe45",
+      "title": "D&T Associate Manager - Platform Engineering",
+      "company": "Aramex International L. L. C.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.aramex.com/job/D&T-Associate-Manager-Platform-Engineering/8923-en_US",
+      "posted": "2026-12-19T02:17:17.924591+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a87ec7d1739ac267",
+      "title": "D365 Finance & Supply Chain Management (F&O/SCM) Administrator \u2013 Pune (Baner)",
+      "company": "ReWise Analytics and Technologies",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.rewiseglobal.com/job-details/d365-finance-supply-chain-management-fo-scm-administrator-pune-baner/",
+      "posted": "2026-12-19T02:17:17.924564+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f66e1af1781c4b23",
+      "title": "Generative AI and DevOps Platform Lead - Senior Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/generative-ai-and-devops-platform-lead-senior-vice-president/287/104712471200",
+      "posted": "2026-12-19T02:17:17.924480+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1cbbc33f89d205f3",
+      "title": "Sr Administrator (Support & Operations)",
+      "company": "HCLTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207162&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T02:17:17.924454+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "43033e1b48dd66f6",
+      "title": "Senior SME - Cloud ( CL2 )",
+      "company": "Microland",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.microland.com/microland/jobview/senior-sme-cloud-cl2--ind-mh-pune-cl-2026121718004655",
+      "posted": "2026-12-19T02:17:17.924426+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "23cd5c56cd9e23fb",
+      "title": "Developer Experience and DevOps Lead - Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/developer-experience-and-devops-lead-vice-president/287/104722408272",
+      "posted": "2026-12-19T02:17:17.924399+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "518cc0f1aadd68f7",
+      "title": "Senior DevOps Engineer",
+      "company": "MUFG",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16530/",
+      "posted": "2026-12-19T02:17:17.924369+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "54a4e668d7e0c777",
+      "title": "Process Manager",
+      "company": "eClerx",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/86139",
+      "posted": "2026-12-19T02:17:17.924325+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a67285b98b6b0a47",
+      "title": "GCP Platform / DevOps Engineer",
+      "company": "Newvision Softcom & Consultancy Pvt. Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-newvision.peoplestrong.com/api/cp/rest/altone/cp/job/NVS_GP-DE_1960393/v2?part=basic,organisational,descriprion&isReqId=false",
+      "posted": "2026-12-19T02:17:17.924296+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "53a6221d2fe55e45",
+      "title": "Lead DevOps Engineer",
+      "company": "Hansen Technologies",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5324",
+      "posted": "2026-12-19T02:17:17.924246+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd51cb995c5ffbf7",
+      "title": "AGM - DevOps Delivery",
+      "company": "VodafoneZiggo",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.vodafoneidea.com/job/Pune-AGM-DevOps-Delivery-Maha/1464150933/",
+      "posted": "2026-12-19T02:17:17.924210+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f18119946688c224",
+      "title": "Expert Systems Engineer",
+      "company": "Altera Digital Health",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://harriscomputer.wd3.myworkdayjobs.com/en-US/Altera/job/Remote-Pune-Baroda-India/Expert-Systems-Engineer_R0475355-2",
+      "posted": "2026-12-19T02:17:17.924166+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3a7772f9dc35a455",
+      "title": "Software Engineer \u2013 Backend",
+      "company": "Fleetx",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.fleetx.ai/careers#currentOpenings",
+      "posted": "2026-12-19T02:17:15.578058+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "798d0f227fe76536",
+      "title": "Tech Lead - Application Development N 4C",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Tech-Lead---Application-Development-N-4C_JR10034093",
+      "posted": "2026-12-19T02:17:15.578020+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8d9902e7c35a2202",
+      "title": "Full stack Tech Lead 4C",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Full-stack-Tech-Lead-4C_JR10041313",
+      "posted": "2026-12-19T02:17:15.577941+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "22ca26b0669d5a0d",
+      "title": "Full Stack Developer",
+      "company": "Scrubsy",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://scrubsy.zohorecruit.in/jobs/Careers/222825000000890852/Full-Stack-Developer?source=Indeed",
+      "posted": "2026-12-19T02:17:15.577880+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3af9e883cac0db19",
+      "title": "Senior Java Full Stack Developer",
+      "company": "Arting Digital Private Limited",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://artingdigital.zohorecruit.in/jobs/Careers/107457000081355105/Senior-Java-Full-Stack-Developer?source=Indeed",
+      "posted": "2026-12-19T02:17:15.577576+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "917da81db9036d7b",
+      "title": "DE-Cloud Native and Application Data Architect-GCP-GDSN02",
+      "company": "EY",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Kolkata-DE-Cloud-Native-and-Application-Data-Architect-GCP-GDSN02-WB-700091/1466731533/",
+      "posted": "2026-12-19T02:01:47.690117+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb52ad6f22483b38",
+      "title": "Full Stack Engineer",
+      "company": "Adobe",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.adobe.com/us/en/job/ADOBUSR174197EXTERNALENUS/Full-Stack-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T02:01:45.777710+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6a373227cad4b21d",
+      "title": "Technical Specialist",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206461&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T02:01:45.777686+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1223af2c07ed33f5",
+      "title": "Senior Developer - Java Development",
+      "company": "Standard Chartered Bank",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Senior-Developer-Java-Development/68216-en_GB",
+      "posted": "2026-12-19T02:01:45.777663+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5b072aca94313abd",
+      "title": "Snowflake Senior Data Engineer",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205887&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T02:01:45.777640+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1e65998d3520c61c",
+      "title": "Software Engineer - Support Tools",
+      "company": "GLEAN",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/b0df912d5us",
+      "posted": "2026-12-19T02:01:45.777616+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab664f311e601ba6",
+      "title": "IT - Full Stack Developer",
+      "company": "Motorola Solutions",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/IT---Full-Stack-Developer_R71769",
+      "posted": "2026-12-19T02:01:45.777546+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7389b7211106f77f",
+      "title": "Full Stack Developer (IT)",
+      "company": "Motorola Solutions",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Full-Stack-Developer--IT-_R71772",
+      "posted": "2026-12-19T02:01:45.777507+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d90aacf86e252463",
+      "title": "Senior Software Engineer, AVP",
+      "company": "NatWest Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18588634-senior-software-engineer-avp",
+      "posted": "2026-12-19T02:01:45.777450+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ab8c6d7ce6161d1",
+      "title": "Firmware + Python Automation",
+      "company": "UST",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=oy4d2ZOA8FyLrHx09HMT&lang=en&source=INDEED&ref=INDEED#detail/job/70021",
+      "posted": "2026-12-19T02:01:45.777425+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a6f23d8cc7bef9a",
+      "title": "Python AI/ML Engineer",
+      "company": "ExxonMobil",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=exxonmobilP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=110527&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=6MPyCSBRjdArNSoQykSizIrzo13WCSPQDaQ56Ujaoi0%3d",
+      "posted": "2026-12-19T02:01:45.777400+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0ded66aff8735ab3",
+      "title": "Python Developer - Senior Associate",
+      "company": "State Street",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Bangalore-India/Python-Developer---Senior-Associate_R-801489-1",
+      "posted": "2026-12-19T02:01:45.777374+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e77708d283125104",
+      "title": "Algorithm Developer",
+      "company": "Applied Materials",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.appliedmaterials.com/careers/job/790320072957",
+      "posted": "2026-12-19T02:01:45.777349+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "25c3c02c4e216c27",
+      "title": "Senior Software Engineer II (Flutter Developer)",
+      "company": "GeekyAnts",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://topgeek.io/company/geekyants-india-pvt-ltd/openings/senior-software-engineer-ii-1b87#singleopening",
+      "posted": "2026-12-19T02:01:45.777283+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e81dad742946064",
+      "title": "ServiceNow AI Developer",
+      "company": "Bosch",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167808603-servicenow-ai-developer",
+      "posted": "2026-12-19T02:01:45.777194+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "a13557d69feedf54",
       "title": "Analyst - Tech Consulting - National - CNS - TC - AI AND DATA - Gurgaon",
