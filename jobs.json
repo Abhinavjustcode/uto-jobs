@@ -1,7 +1,260 @@
 {
-  "generated_at": "2026-12-19T14:17:07.185216+00:00",
-  "total": 2793,
+  "generated_at": "2026-12-19T14:19:54.501218+00:00",
+  "total": 2804,
   "jobs": [
+    {
+      "id": "7474310cafc0a0d5",
+      "title": "KYC Operations Analyst 1",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/kyc-operations-analyst-1/287/104722409904",
+      "posted": "2026-12-19T14:19:52.993081+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba9e4c1e5f55de77",
+      "title": "Jr Engineer - Cybersecurity Operations",
+      "company": "Tata Communications",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.tatacommunications.com/jobs/1698718391",
+      "posted": "2026-12-19T14:19:52.992824+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "792043d08bd8d0df",
+      "title": "Executive -Store",
+      "company": "Computer Junction",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.cjpl.in/job/executive-store/",
+      "posted": "2026-12-19T14:19:52.992657+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "94cbaeb868fc1fe0",
+      "title": "Associate Specialist, Data Science - AI Engineer, Agentic Products - FDE",
+      "company": "MSD",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.msd.com/gb/en/job/R428022",
+      "posted": "2026-12-19T14:19:50.749228+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cf69ccb94f39dd05",
+      "title": "Senior Java Software Engineer",
+      "company": "EPAM Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blthh03u0d6f353tvqa_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T14:19:50.749185+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73c5a196e8b5cd3f",
+      "title": "Team Lead",
+      "company": "Amazon.com",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632913/team-lead?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T14:19:46.710562+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "61b631866d73c065",
+      "title": "Assistant Manager - Domestic Rail Operations - Rail & Inland Terminals",
+      "company": "DP World",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ehpv.fa.em2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/28706",
+      "posted": "2026-12-19T14:19:46.710498+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c83f8b0222fb0785",
+      "title": "Front Desk cum Admin Executive",
+      "company": "Computer Junction",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.cjpl.in/job/front-desk-cum-admin-executive/",
+      "posted": "2026-12-19T14:19:46.710334+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ae71788e987e087a",
+      "title": "Customer Support Associate",
+      "company": "Hamiast recruitment service",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a4b31ed1813cba5e",
+      "posted": "2026-12-19T14:19:44.437742+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "404facc3167e4a63",
+      "title": "Digital Marketing Intern",
+      "company": "A & S COMPUTER SERVICES",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cc136c83fe659975",
+      "posted": "2026-12-19T14:19:44.437676+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b0c7ef44d3b0dd36",
+      "title": "Senior Software Engineer - Boomi Integration Developer",
+      "company": "EPAM Systems",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltl854p95tjvm5dsml_en?city=Gurgaon&state=HAR&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T14:19:42.281142+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "7f889241d85f4fe5",
       "title": "Process Specialist",
