@@ -1596,3 +1596,71 @@
     return origAdd.call(this, type, listener, options);
   };
 })();
+
+
+// ==========================================================
+// UTO Zero-Lag Virtualized List & Search Debouncer
+// ==========================================================
+(function() {
+  const BATCH_SIZE = 50;
+  let visibleLimit = BATCH_SIZE;
+
+  // 1. Debounce search inputs so typing never freezes the UI
+  function attachDebounce() {
+    const searchInput = document.querySelector('input[type="search"], input[placeholder*="Search" i], input[placeholder*="Try" i]');
+    if (!searchInput || searchInput.dataset.debounced) return;
+    searchInput.dataset.debounced = "1";
+
+    let timer = null;
+    searchInput.addEventListener('input', function(e) {
+      if (!e.isTrusted) return;
+      visibleLimit = BATCH_SIZE; // Reset window on new search
+      e.stopImmediatePropagation();
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        searchInput.dispatchEvent(new Event('input', { bubbles: true }));
+      }, 140);
+    }, true);
+  }
+
+  // 2. Hide off-screen DOM nodes beyond visibleLimit & reveal smoothly on scroll
+  function enforceDomWindow() {
+    const cards = document.querySelectorAll('.job-card, .card, [class*="job-item"], article');
+    if (cards.length <= BATCH_SIZE) return;
+
+    for (let i = 0; i < cards.length; i++) {
+      const shouldShow = i < visibleLimit;
+      if (shouldShow && cards[i].style.display === 'none' && cards[i].dataset.utoHidden === '1') {
+        cards[i].style.display = '';
+        delete cards[i].dataset.utoHidden;
+      } else if (!shouldShow && cards[i].style.display !== 'none') {
+        cards[i].style.display = 'none';
+        cards[i].dataset.utoHidden = '1';
+      }
+    }
+  }
+
+  // Expand visible window when user scrolls near bottom
+  window.addEventListener('scroll', () => {
+    if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 900) {
+      visibleLimit += BATCH_SIZE;
+      enforceDomWindow();
+    }
+  }, { passive: true });
+
+  const initZeroLag = () => {
+    attachDebounce();
+    enforceDomWindow();
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initZeroLag);
+  } else {
+    initZeroLag();
+  }
+
+  new MutationObserver(() => {
+    attachDebounce();
+    enforceDomWindow();
+  }).observe(document.documentElement, { childList: true, subtree: true });
+})();
