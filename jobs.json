@@ -1,7 +1,421 @@
 {
-  "generated_at": "2026-12-19T02:57:35.762674+00:00",
-  "total": 2148,
+  "generated_at": "2026-12-19T03:58:16.476924+00:00",
+  "total": 2166,
   "jobs": [
+    {
+      "id": "c5c095b8bc3a109d",
+      "title": "IT Administrator",
+      "company": "Rapyuta Robotics",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/EF242E0233",
+      "posted": "2026-12-19T03:58:12.531142+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "30e00d30b282da00",
+      "title": "Github Action, Jenkins, (Javascript / Typescript / Node.JS)",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000340384/github-action-jenkins-javascript-typescript-nodejs/",
+      "posted": "2026-12-19T03:58:12.531115+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3638785e9fa4b0d3",
+      "title": "DevOps Infrastructure Specialist",
+      "company": "Nordex Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.nordex-online.com/job/Chennai-DevOps-Infrastructure-Specialist-TN-600119/1466583733/",
+      "posted": "2026-12-19T03:58:12.531067+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5999f016d294c769",
+      "title": "Senior Manager, Development",
+      "company": "Standard Chartered Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Senior-Manager%2C-Development/67264-en_GB",
+      "posted": "2026-12-19T03:58:12.531038+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1f784243a1c4e287",
+      "title": "Github Actions, Jenkins (Must of any one Typescript, Java, Node.js0",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000394162/github-actions-jenkins-must-of-any-one-typescript-java-nodejs0/",
+      "posted": "2026-12-19T03:58:12.531010+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "489fbd006cad56e3",
+      "title": "Systems Engineering Associate",
+      "company": "DTCC",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ebxr.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/215343",
+      "posted": "2026-12-19T03:58:12.530980+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9a36ee85e32e1dcc",
+      "title": "Senior DevOps and MLOps Engineer, Robotics",
+      "company": "Numentica",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruit.zoho.com/recruit/ViewJob.na?digest=vdse4pa3UG.8eZ1tXmZI9sLX2SKzH86q9Yta2.JMzlo-&embedsource=Indeed",
+      "posted": "2026-12-19T03:58:12.530936+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "98ba3a708aeb25e3",
+      "title": "DE-Cloud Infrastructure and Observability Engineer-GDSN02",
+      "company": "EY",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Chennai-DE-Cloud-Infrastructure-and-Observability-Engineer-GDSN02-TN-600032/1467302533/",
+      "posted": "2026-12-19T03:58:12.530908+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eec7d437cc105f7c",
+      "title": "DE-Cloud Infra Release Management Engineer-GDSN02",
+      "company": "EY",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Chennai-DE-Cloud-Infra-Release-Management-Engineer-GDSN02-TN-600032/1467302133/",
+      "posted": "2026-12-19T03:58:12.530860+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "be2389b30bd424fa",
+      "title": "AWS Admin with Devops",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000408526/aws-admin-with-devops/",
+      "posted": "2026-12-19T03:58:12.530813+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8aecc2905982dc23",
+      "title": "Customer Service Executive - Service Delivery & Management",
+      "company": "Tata Communications",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.tatacommunications.com/jobs/4044902131",
+      "posted": "2026-12-19T03:58:12.530710+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0a3338e56de60f5b",
+      "title": "Senior Technical Lead - DevOps, Python, Kubernetes",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=186559&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T03:58:12.530678+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eef10ecfb13293a1",
+      "title": "Associate Engineer - IT SIPAT",
+      "company": "AstraZeneca",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.astrazeneca.com/job/chennai/associate-engineer-it-sipat/7684/104752233760",
+      "posted": "2026-12-19T03:58:12.530647+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "397e7358f9adc373",
+      "title": "Principal Site Reliability Engineer",
+      "company": "Optum",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dsp.prng.co/v1sd_Ib",
+      "posted": "2026-12-19T03:58:12.530614+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dd5c2b6133c809c4",
+      "title": "Technical lead - DevOps, Python, Kubernetes",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207165&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T03:58:12.530570+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "16f46d500c23316b",
+      "title": "Interior Design Sales Consultant",
+      "company": "Corvi Technologies",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.corvitechnologies.com/310304",
+      "posted": "2026-12-19T03:58:10.182146+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "55f84abf2cd4ccc7",
+      "title": "Sales Executive",
+      "company": "Accor",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000167590438-sales-executive",
+      "posted": "2026-12-19T03:58:10.182105+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8617bdab297b5bcf",
+      "title": "Senior MERN Stack Developer",
+      "company": "Kushagra Infotech Services",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e102b6b2ebe06e45",
+      "posted": "2026-12-19T03:58:07.741160+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e3045f8acd5e685a",
       "title": "Data Engineer I",
