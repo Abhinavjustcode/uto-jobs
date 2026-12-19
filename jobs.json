@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T17:53:30.089187+00:00",
-  "total": 2412,
+  "generated_at": "2026-12-19T17:56:17.503846+00:00",
+  "total": 2416,
   "jobs": [
+    {
+      "id": "a52ee2d839ea1611",
+      "title": "SDE-II, Alexa Subscriptions Growth",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632018/sdeii-alexa-subscriptions-growth?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T17:56:11.632960+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f54ea7431eeb3e25",
+      "title": "Education Relationship Telecaller",
+      "company": "My First Choice",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=afc69bcd87798b39",
+      "posted": "2026-12-19T17:56:07.025950+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5559460e96050b3e",
+      "title": "ServiceNow CMDB Developer (ITIL) \u2013 Pune | 4\u20138 yrs | Contract",
+      "company": "Techila Global Services",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://techilaservices.com/careers/servicenow-cmdb-developer-itil-pune-4-8-yrs-pune-jb002320",
+      "posted": "2026-12-19T17:56:04.985798+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "de7af033ed8140bd",
+      "title": "Senior Engineering Lead",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-2026110314161823",
+      "posted": "2026-12-19T17:56:04.985639+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "68eb8be90c73d8a5",
       "title": "Senior Software Engineer - Boomi Integration Developer",
