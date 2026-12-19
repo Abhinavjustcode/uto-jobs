@@ -1497,7 +1497,7 @@
 (function() {
   const hideOllama = () => {
     document.querySelectorAll('button, div, dialog').forEach(el => {
-      if (el.textContent && (el.textContent.includes('Search AI (optional)') || el.textContent.trim() === '⚙')) {
+      if (el.textContent && (el.textContent.includes('Search AI (optional)') || el.textContent.trim() === '⚙' || el.textContent.includes('WhatsApp'))) {
         const box = el.closest('dialog, .modal, .overlay') || el;
         box.remove();
       }
