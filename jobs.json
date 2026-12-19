@@ -1,7 +1,582 @@
 {
-  "generated_at": "2026-12-19T14:08:44.092330+00:00",
-  "total": 2740,
+  "generated_at": "2026-12-19T14:11:32.092614+00:00",
+  "total": 2765,
   "jobs": [
+    {
+      "id": "a98c2a59169520a6",
+      "title": "Senior Test Analyst (Automation, playwright, Appium)",
+      "company": "NEC Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/NECSWS/744000167427969-senior-test-analyst-automation-playwright-appium-",
+      "posted": "2026-12-19T14:11:30.586203+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04f869e7aef0d150",
+      "title": "Executive Analyst - Internal Business Controls",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/executive-analyst-internal-business-controls-mumbai-maharashtra-india-202612111614366",
+      "posted": "2026-12-19T14:11:30.586178+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "99dfde54e25cb9ed",
+      "title": "Assistant Vice President - Strategic Business Intelligence",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612819961",
+      "posted": "2026-12-19T14:11:30.586139+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "583a01318386b7d7",
+      "title": "Fleet Operations Officer - JR401",
+      "company": "Anglo Eastern Ship Management",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/C2D06A74C8",
+      "posted": "2026-12-19T14:11:30.586057+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "632592654c2c21ea",
+      "title": "Risk Reporting 2LOD Senior Analyst, Assistant Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/mumbai/risk-reporting-2lod-senior-analyst-assistant-vice-president/287/104759104128",
+      "posted": "2026-12-19T14:11:30.585990+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "180a422f4fe51a68",
+      "title": "Full Stack Developer \u2013 React.js & Node.js",
+      "company": "HR Placers",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=46be9ac2aad0b996",
+      "posted": "2026-12-19T14:11:28.438631+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d15ac524f07b4d87",
+      "title": "Inside Sales Executive",
+      "company": "Emversity",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f2cd025eff1bf089",
+      "posted": "2026-12-19T14:11:25.539516+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3749d21a0b0cbf9d",
+      "title": "Service Engineer Trainee",
+      "company": "FIVE FINGERS EXPORTS INDIA PRIVATE LIMITED",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ecd618309ee53feb",
+      "posted": "2026-12-19T14:11:25.539019+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "158c9cb9cff86aa9",
+      "title": "Telesales Executive",
+      "company": "Nextgen Business Support Services (P) Ltd.",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f3aaea550984b7f4",
+      "posted": "2026-12-19T14:11:25.538985+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ee8a733ff2dfdfc",
+      "title": "Cisco training Program",
+      "company": "CII - Model Career Centre",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4e5b92495164d803",
+      "posted": "2026-12-19T14:11:25.538946+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "abf5750c5007756f",
+      "title": "Sales Engineer",
+      "company": "MOTM Technologies",
+      "location": "WB, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7243f778af12077f",
+      "posted": "2026-12-19T14:11:25.538905+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7ff4f2b166ca4fbd",
+      "title": "Packing Supervisor",
+      "company": "H.H.KNITFAB PVT LTD",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=02d62d800ae7603b",
+      "posted": "2026-12-19T14:11:25.538857+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d10beb2e4990172c",
+      "title": "Customer Care Executive (3 DAY PAY 4,120)",
+      "company": "Bhavya Infocom Private Limited",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a5a7b95f720813ee",
+      "posted": "2026-12-19T14:11:25.538795+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6e97962edcc73695",
+      "title": "Sr Administrator (Support & Operations)",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206984&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:11:21.445375+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6beda32480cc5cb7",
+      "title": "Databricks Infrastructure Solution Architect 4D",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Databricks-Infrastructure-Solution-Architect-4D_JR10026446",
+      "posted": "2026-12-19T14:11:19.181327+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c801ed5a04f428d",
+      "title": "Cloud Software Developer \u2014 MVC Backup and Data Integration",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1697&BRID=1359279&sbdid=936",
+      "posted": "2026-12-19T14:11:19.181241+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e4892232d3ce8656",
+      "title": "Associate IT Developer - LLM Engineer",
+      "company": "Medtronic",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Nanakramguda-Hyderabad-India/Associate-IT-Developer---LLM-Engineer_R83835-1",
+      "posted": "2026-12-19T14:11:19.181213+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "903228da7b8f71b1",
+      "title": "Python AWS Databricks",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J0626-0794&BRID=1312872&sbdid=936",
+      "posted": "2026-12-19T14:11:19.181173+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ea16348575a2ea8a",
+      "title": "Adv. Eng. II, Invest Tech",
+      "company": "Invesco",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Hyderabad-Telangana/Adv-Eng-II--Invest-Tech_R-15616",
+      "posted": "2026-12-19T14:11:19.181103+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "19e7d777edf09985",
+      "title": "Software Engineer",
+      "company": "Hexagon",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.hchi.hexagon.com/job/Software-Engineer/3172-en_US",
+      "posted": "2026-12-19T14:11:19.181079+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aab38f263b7ae93c",
+      "title": "Senior Support Lead",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=208256&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:11:19.181054+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f86ef4c1f321895b",
+      "title": "Software Engineer II",
+      "company": "Microsoft",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557132289?utm_source=indeed&domain=microsoft.com",
+      "posted": "2026-12-19T14:11:19.181028+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3260cacc49ecdaa8",
+      "title": "Forward Deployed Engineer",
+      "company": "Oracle",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354711",
+      "posted": "2026-12-19T14:11:19.180967+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a18faaad5ba193b2",
+      "title": "Lead Python Developer ( GCP)",
+      "company": "Egen Solutions Inc",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/egen/caac82de-cfba-4018-824c-1ef13dece705",
+      "posted": "2026-12-19T14:11:19.180900+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2c7c53b18b706e7d",
+      "title": "Senior GCP Python Developer",
+      "company": "Persistent Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-2026112710310274",
+      "posted": "2026-12-19T14:11:19.180861+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "96715591ce50d108",
       "title": "Sr. System Administrator 4B",
