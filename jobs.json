@@ -1,7 +1,536 @@
 {
-  "generated_at": "2026-12-19T15:58:38.174665+00:00",
-  "total": 1938,
+  "generated_at": "2026-12-19T16:01:27.841546+00:00",
+  "total": 1961,
   "jobs": [
+    {
+      "id": "5c7a7e59b52105fe",
+      "title": "(C1 English) Cloud Support Engineer (remotely)",
+      "company": "SupportYourApp",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/657FB7BA28",
+      "posted": "2026-12-19T16:01:26.334996+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45d51d26e2ee45cc",
+      "title": "Software Engineer III",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333743&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210814477%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%26utm_term%3D210814477%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210814477&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+      "posted": "2026-12-19T16:01:26.334814+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "48bf343b191f25f0",
+      "title": "Lead Software Engineer - Java",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24238827&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210811087%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DLead%2520Software%2520Engineer%2520-%2520Java%26utm_term%3D210811087%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210811087&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+      "posted": "2026-12-19T16:01:26.334736+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bf2b33c344324173",
+      "title": "Software Engineer II - Java",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333920&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210817306%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520Java%26utm_term%3D210817306%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210817306&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+      "posted": "2026-12-19T16:01:26.334643+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cf0484d73509f9a6",
+      "title": "Consultant | Java Springboot Backend | Mumbai | Engineering | Platform Development & Integration",
+      "company": "Deloitte",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Java-Springboot-Backend-Mumbai-Engineering-Platform-Development-&-Integration/62512044/",
+      "posted": "2026-12-19T16:01:26.334568+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9eb5fdc021c2f494",
+      "title": "Technical Architect 4D",
+      "company": "Genpact",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Technical-Architect-4D_JR10041556",
+      "posted": "2026-12-19T16:01:24.117106+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a51d45c3c5e0acb5",
+      "title": "Sr. Integration Engineer, Product 4B",
+      "company": "Genpact",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Sr-Integration-Engineer--Product-4B_JR10041557",
+      "posted": "2026-12-19T16:01:24.117076+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "87935bab01e818aa",
+      "title": "Senior Technical Architect",
+      "company": "HCLTech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=204359&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T16:01:24.117050+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb4a5b3b30262b20",
+      "title": "Full Stack Technical Lead - AVP",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/full-stack-technical-lead-avp/13015/95536470448",
+      "posted": "2026-12-19T16:01:24.117022+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4e67c4f0821b1d73",
+      "title": "Software Engineer",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/xvuXtsb_NDPveg8oGOsrxLshk6RqOs74xfn8kpI1NPg=",
+      "posted": "2026-12-19T16:01:24.116974+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8cfb0ad7fd7e4039",
+      "title": "Senior Full Stack Python Engineer",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/senior-full-stack-python-engineer/287/104712474336",
+      "posted": "2026-12-19T16:01:24.116921+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c7efe0854c283aad",
+      "title": "Lead Full Stack Software Engineer - Securities Trading / Order Capture",
+      "company": "EPAM Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt7r39qdp38eomwprg_en?city=Pune&state=Maharashtra&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T16:01:24.116821+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4a9300dc9bc1c893",
+      "title": "Senior Talent Acquisition Specialist",
+      "company": "Cogneesol",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cogneesol.keka.com/careers/jobdetails/101029?source=indeed%20job%20posts",
+      "posted": "2026-12-19T16:01:24.116773+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5179926f7790c6f6",
+      "title": "Full Stack Java and React Software Engineer - Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/full-stack-java-and-react-software-engineer-vice-president/287/104755423904",
+      "posted": "2026-12-19T16:01:24.116724+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0fa91ebfd6bf0324",
+      "title": "AI Video Lead",
+      "company": "Globalbees Brand Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://merhakifoods.keka.com/careers/jobdetails/3060?source=indeed%20job%20posts",
+      "posted": "2026-12-19T16:01:24.116669+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "abc57cc3b3bf48e8",
+      "title": "Branch Manager",
+      "company": "Varthana",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app79.workline.hr/Candidate/CanPRFApplyBL.aspx?PRFCode=3567&Flag=C",
+      "posted": "2026-12-19T16:01:21.789180+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "820c3d3e85243b3d",
+      "title": "Assistant Product Sales Manager_BRANCH BANKING_0733__1099447",
+      "company": "Kotak Securities Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281355",
+      "posted": "2026-12-19T16:01:21.789051+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "756d3a5d5437b604",
+      "title": "DEVELOPER L3",
+      "company": "Wipro",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/DEVELOPER-L3/227579-en_US",
+      "posted": "2026-12-19T16:01:19.437901+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7f3f11ee80023a48",
+      "title": "CISNGE - Full Stack Engineer/ServiceNow HRSD",
+      "company": "Infosys",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-257919&sourceId=4010",
+      "posted": "2026-12-19T16:01:19.437766+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3c4c9a1b59ebe3cd",
+      "title": "Full stack Engineer 4A",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Full-stack-Engineer-4A_JR10041835",
+      "posted": "2026-12-19T16:01:19.437621+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9ec210b642757f14",
+      "title": "Software Development Engineer II, Alexa Excellence",
+      "company": "Amazon.com",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632528/software-development-engineer-ii-alexa-excellence?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T16:01:16.773417+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fc4fc4bb3671dc10",
+      "title": "Subject Matter Expert (Tools&Automation)",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207653&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T16:01:12.959344+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c861a9d024625484",
+      "title": "Senior DevOps Engineer",
+      "company": "Lab49",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/ion/a483c080-7be6-4ab4-93b3-16d0bb8a1893",
+      "posted": "2026-12-19T16:01:12.959181+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "0f5c855549b30e78",
       "title": "Associate - Credit Risk Engineer - Risk Tech",
