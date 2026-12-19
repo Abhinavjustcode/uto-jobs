@@ -1,7 +1,1157 @@
 {
-  "generated_at": "2026-12-19T00:23:48.822927+00:00",
-  "total": 2026,
+  "generated_at": "2026-12-19T01:12:54.608427+00:00",
+  "total": 2076,
   "jobs": [
+    {
+      "id": "a13557d69feedf54",
+      "title": "Analyst - Tech Consulting - National - CNS - TC - AI AND DATA - Gurgaon",
+      "company": "EY",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Gurugram-Analyst-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Gurgaon-HR-122003/1466577733/",
+      "posted": "2026-12-19T01:12:53.096572+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c0908dc96cc5a128",
+      "title": "Analyst-Data Science",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017556",
+      "posted": "2026-12-19T01:12:53.096524+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "13343570b9832d7e",
+      "title": "Analyst - Impairment Reporting",
+      "company": "Barclays",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/gurugram/analyst-impairment-reporting/13015/104686568944",
+      "posted": "2026-12-19T01:12:53.096478+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6cd2f003436d9f01",
+      "title": "Business Analyst, VP",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18575347-business-analyst-vp",
+      "posted": "2026-12-19T01:12:53.096432+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1d2cadf5265fe7c9",
+      "title": "Senior Analyst- Project Management",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017919",
+      "posted": "2026-12-19T01:12:53.096400+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d23f8fff97c30fe",
+      "title": "Junior Data Analyst",
+      "company": "Fleetx",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.fleetx.ai/careers#currentOpenings",
+      "posted": "2026-12-19T01:12:53.096368+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "59ca7b955358f476",
+      "title": "Business Analyst-Data Analytics",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017111",
+      "posted": "2026-12-19T01:12:53.096323+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c61e4083824a361",
+      "title": "Associate Business Analyst- Client Insights, CSO",
+      "company": "Gartner",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://gartner.wd5.myworkdayjobs.com/en-US/EXT/job/Gurgaon/Associate-Business-Analyst---Client-Insights--CSO_116567",
+      "posted": "2026-12-19T01:12:53.096278+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91acba00863708c5",
+      "title": "Analyst-Data Analytics",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017962",
+      "posted": "2026-12-19T01:12:53.096247+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd8fa3a0f6a1a4e6",
+      "title": "ServiceNow Business Systems Analyst (BSA)",
+      "company": "Quadrafort Technologies",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.quadrafort.com/pages/careers",
+      "posted": "2026-12-19T01:12:53.096215+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4148a7e45ebe7d0a",
+      "title": "Data Analyst, AVP",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18589070-data-analyst-avp",
+      "posted": "2026-12-19T01:12:53.096187+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "226f6ad0c88300c8",
+      "title": "Senior Business Analyst",
+      "company": "Fidelity International",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fil.wd3.myworkdayjobs.com/en-US/jobs/job/Gurgaon-Office/Senior-Business-Analyst_J72183",
+      "posted": "2026-12-19T01:12:53.096155+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d8367ddaf16a4e25",
+      "title": "Analyst - AO Business Strategy & Insight",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSGGN00002735EXTERNALENUS/Analyst-AO-Business-Strategy-Insight?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T01:12:53.096128+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9cc87f75eec919e7",
+      "title": "Analyst, Intelligent Data Management 5A",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-2-3-FL-22A-STPI-Gurgaon/Analyst--Intelligent-Data-Management-5A_JR10041703",
+      "posted": "2026-12-19T01:12:53.096098+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "74c749e9d93a315b",
+      "title": "Business Analyst",
+      "company": "Team Computers Pvt Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/business-analyst/",
+      "posted": "2026-12-19T01:12:53.096031+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d0354e21c65d831b",
+      "title": "Analyst -Microsoft PowerBI,Data Visualization,Business Analysis",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207852&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T01:12:53.095998+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b12e0339f7fb076b",
+      "title": "Senior Business Analyst",
+      "company": "Ameriprise Financial",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Gurugram-Haryana-India/Senior-Business-Analyst_R26_4871-1",
+      "posted": "2026-12-19T01:12:53.095930+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bf6d386bba80d0f3",
+      "title": "Advanced QA Engineer (Cloud Testing)",
+      "company": "Zebra Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Advanced-QA-Engineer--Cloud-Testing-_JR104316",
+      "posted": "2026-12-19T01:12:51.054986+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f21395d49e89e131",
+      "title": "Advanced QA Engineer (Automation Testing SDET)",
+      "company": "Zebra Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Advanced-QA-Engineer--Automation-Testing-SDET-_JR104314",
+      "posted": "2026-12-19T01:12:51.054956+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f8ab75193531751",
+      "title": "Software Engineer - SDET 3",
+      "company": "Black Duck Software",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/at4epjis8us",
+      "posted": "2026-12-19T01:12:51.054926+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9422255bb3f37c20",
+      "title": "Quality Test Engineer III",
+      "company": "RELX Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Bengaluru/Quality-Test-Engineer-III_R122053-1",
+      "posted": "2026-12-19T01:12:51.054896+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a48c53eb41622010",
+      "title": "Advanced QA Engineer (Device Testing)",
+      "company": "Zebra Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Advanced-QA-Engineer--Device-Testing-_JR104312",
+      "posted": "2026-12-19T01:12:51.054866+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f14c7f74bf9a5fdd",
+      "title": "Advanced QA Engineer (Payment App testing)",
+      "company": "Zebra Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Advanced-QA-Engineer--Payment-App-testing-_JR104315",
+      "posted": "2026-12-19T01:12:51.054836+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "697b386c30dc22bb",
+      "title": "Senior QA Engineer Level 3",
+      "company": "Zebra Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Senior-QA-Engineer-Level-3_JR104319",
+      "posted": "2026-12-19T01:12:51.054807+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c04a922676d05641",
+      "title": "Test Lead - Functional Testing",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201808&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T01:12:51.054759+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "823eb3ea70a97cf2",
+      "title": "Snr. Software QA Engineer(Located in Bangalore, India)",
+      "company": "KnowBe4",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/w369x2az2us",
+      "posted": "2026-12-19T01:12:51.054709+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6465824208c4bcbf",
+      "title": "QA Manager - WWE Champions",
+      "company": "Scopely",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/jksk2fsf8us",
+      "posted": "2026-12-19T01:12:51.054678+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1f85cda4e0ff844a",
+      "title": "Software Test Engineer \u2013 Automation & Performance (QA Test Engineer)",
+      "company": "Avature",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=13301&source=Indeed",
+      "posted": "2026-12-19T01:12:51.054647+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "918cf8275a2154bc",
+      "title": "SDET / QA Engineer (Automation)",
+      "company": "AppsForBharat",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.kula.ai/appsforbharat/71132-sdet-qa-engineer-automation?jobs=true",
+      "posted": "2026-12-19T01:12:51.054517+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04edf65025b1159d",
+      "title": "Senior Verification Engineer",
+      "company": "Ribbon Communications",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://vhr-genband.wd1.myworkdayjobs.com/en-US/ribboncareers/job/India-Karnataka-Varthur-Hobli/Senior-Verification-Engineer_REQ-2026-3084",
+      "posted": "2026-12-19T01:12:51.054486+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f2b14d94a904790c",
+      "title": "QA Automation Engineer (Onsite)",
+      "company": "Netsmart Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ntst.wd1.myworkdayjobs.com/en-US/Careers/job/Bengaluru-India/QA-Automation-Engineer--Onsite---Hebbal-_R016139",
+      "posted": "2026-12-19T01:12:51.054452+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5d9c45e337a6a35d",
+      "title": "Test QA Engineer",
+      "company": "Avature",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12962&source=Indeed",
+      "posted": "2026-12-19T01:12:51.054417+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c51974bb5375d660",
+      "title": "SOFTWARE QA CONSULTANT II",
+      "company": "Lumen",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.lumen.com/careers/job/1133917192362",
+      "posted": "2026-12-19T01:12:51.054345+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0def9939c7b8e721",
+      "title": "Solution Consultant - SAP ABAP (SAP ECC and SAP S/4HANA)",
+      "company": "HEMPEL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hempel.wd3.myworkdayjobs.com/en-US/hempelcareers/job/Mumbai-India/Solution-Consultant---SAP-ABAP--SAP-ECC-and-SAP-S-4HANA-_JR9780-1",
+      "posted": "2026-12-19T01:12:48.480362+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f8ca4ef275590964",
+      "title": "Python Developer - Senior Associate",
+      "company": "State Street",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Mumbai-India/Python-Developer---Senior-Associate_R-801488",
+      "posted": "2026-12-19T01:12:48.480208+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88eccfd62112ba14",
+      "title": "SSE- .Net, C#, Webservices",
+      "company": "NEC Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/NECSWS/744000167654049-sse-net-c-webservices",
+      "posted": "2026-12-19T01:12:48.480154+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d5f93f15fee3486",
+      "title": "Consultant | SAP ABAP | Mumbai | SAP | DSA SAP Accounts",
+      "company": "Deloitte",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-SAP-ABAP-Mumbai-SAP-DSA-SAP-Accounts/62439144/",
+      "posted": "2026-12-19T01:12:48.480041+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "92f44ac00ab5aaa9",
+      "title": "Murex BO Business Analyst",
+      "company": "Luxoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/murex-bo-business-analyst-31004",
+      "posted": "2026-12-19T01:12:48.479922+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7aaf8c35c1b7dcc9",
+      "title": "Talent Acquisition Associate | IT Recruitment | Kolkata",
+      "company": "Inceptial Technologies",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6ec835bf4826a277",
+      "posted": "2026-12-19T01:12:46.288695+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c64cebefa9f0e9d4",
+      "title": "Software Engineer 2",
+      "company": "Microsoft",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557130950?utm_source=indeed&domain=microsoft.com",
+      "posted": "2026-12-19T01:12:44.167393+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa790549c913fd2c",
+      "title": "Java, Angular full stack",
+      "company": "Infosys",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257804&sourceId=4010",
+      "posted": "2026-12-19T01:12:44.167344+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c30fb59690ae55ab",
+      "title": "Developer (Python Full Stack)",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1230&BRID=1358855&sbdid=936",
+      "posted": "2026-12-19T01:12:44.167294+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "29d3926dd55dbae3",
+      "title": "Java Consultant",
+      "company": "Ensono",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/v0fcqr2i5us",
+      "posted": "2026-12-19T01:12:44.167262+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e602cb0eab86e8ee",
+      "title": "Developer (.NET Full stack)",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1179&BRID=1358859&sbdid=936",
+      "posted": "2026-12-19T01:12:44.167231+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4e68b3b32429ec9f",
+      "title": "Senior Software Engineer (Java)",
+      "company": "EPAM Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt7367yxuw64odc8ks_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T01:12:44.167178+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "89a2af9973756eb9",
+      "title": "Senior Associate | Fullstack Java | Hyderabad | Engineering as a Service/ Operate",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Associate-Fullstack-Java-Hyderabad-Engineering-as-a-Service-Operate/62434344/",
+      "posted": "2026-12-19T01:12:44.167145+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5dff2bf6d4b917a2",
+      "title": "Fullstack Engineer - Enterprise Business Apps",
+      "company": "Apple",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200700703-1052-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200700703-1052%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Daca8ecd3-fa16-11f1-ae70-4be0bd6c9db5%26rx_job%3D200700703-1052-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T000416Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-19T01:12:44.167051+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee86976a00b67067",
+      "title": "Oracle PL/SQL Developer",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1189&BRID=1359184&sbdid=936",
+      "posted": "2026-12-19T01:12:44.166956+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ce0f7467f1f2680",
+      "title": "IND Associate/Engineer",
+      "company": "The Hartford",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.jointhehartford.com/job/7915/ind-associate-engineer-information-technology-in-telangana-hyderabad/",
+      "posted": "2026-12-19T01:12:44.166874+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "36c27383c4e60b96",
+      "title": "Python Developer",
+      "company": "EPAM Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blta1ezcglmngw0io0l_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T01:12:44.166722+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "cbe895e3572b2392",
       "title": "Backend Developer",
