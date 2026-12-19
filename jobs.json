@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T14:03:06.936370+00:00",
-  "total": 2733,
+  "generated_at": "2026-12-19T14:05:55.020112+00:00",
+  "total": 2737,
   "jobs": [
+    {
+      "id": "fab47fa24773efc2",
+      "title": "Sr Software Engineer",
+      "company": "PayPal",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paypal.eightfold.ai/careers/job/274923957822",
+      "posted": "2026-12-19T14:05:53.511993+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "977f5cd46cae0200",
+      "title": "Area Sales Manager",
+      "company": "ZEISS Group",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External/job/New-Delhi/Area-Sales-Manager_JR_1055823",
+      "posted": "2026-12-19T14:05:48.554382+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a1b0b83380d9cea",
+      "title": "Senior UI Developer",
+      "company": "Coforge",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/d45137d17us",
+      "posted": "2026-12-19T14:05:46.119274+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1b292a7ae0710a00",
+      "title": "Global Install Base (PTR) Data Steward & Change Analyst",
+      "company": "Aristocrat",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.aristocrat.com/en/jobs/r0023203/global-install-base-ptr-data-steward-change-analyst/",
+      "posted": "2026-12-19T14:05:41.881760+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "d53414469453f455",
       "title": "Senior Manager, Customer Activation & Growth",
