@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-19T18:27:17.173150+00:00",
-  "total": 2441,
+  "generated_at": "2026-12-19T18:30:04.124208+00:00",
+  "total": 2442,
   "jobs": [
+    {
+      "id": "e30267562a912783",
+      "title": "Jr. Production Executive",
+      "company": "Arrow Electricals India Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7ae461f9baf76aa2",
+      "posted": "2026-12-19T18:29:52.095950+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "eb14b69b7588f8c3",
       "title": "Lead Software Engineer",
