@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T14:14:20.015113+00:00",
-  "total": 2789,
+  "generated_at": "2026-12-19T14:17:07.185216+00:00",
+  "total": 2793,
   "jobs": [
+    {
+      "id": "7f889241d85f4fe5",
+      "title": "Process Specialist",
+      "company": "Infosys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=PROGEN-EXTERNAL-257864&sourceId=44014",
+      "posted": "2026-12-19T14:17:03.270960+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7aeaee31b4e54174",
+      "title": "Sr Logistics Supervisor",
+      "company": "Honeywell",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/163818",
+      "posted": "2026-12-19T14:17:03.270692+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "85e5cedc0295299d",
+      "title": "Ocean customer experience specialist",
+      "company": "MAERSK",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/IndiaMaharashtraPune411014/Ocean-customer-experience-specialist_R207313",
+      "posted": "2026-12-19T14:17:03.270645+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7f40c1271d1c8ed7",
+      "title": "Software Engineer II",
+      "company": "FCT",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://firstam.wd1.myworkdayjobs.com/faicareers/job/IND-Karnataka-Bangalore/Software-Engineer-II_R058386",
+      "posted": "2026-12-19T14:17:00.935151+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "ff96dbfc0625b2d5",
       "title": "Lead Software Engineer",
