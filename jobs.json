@@ -1,7 +1,145 @@
 {
-  "generated_at": "2026-12-19T13:57:32.342007+00:00",
-  "total": 2711,
+  "generated_at": "2026-12-19T14:00:19.885083+00:00",
+  "total": 2717,
   "jobs": [
+    {
+      "id": "e6b89080bacd9daf",
+      "title": "Talent Acquisition Executive",
+      "company": "VOY",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/57kgd9g2teu",
+      "posted": "2026-12-19T14:00:18.378194+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "23a936c00114e9ed",
+      "title": "Field Engineer, India",
+      "company": "SpaceX_Global",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/3jjwww4v2us",
+      "posted": "2026-12-19T14:00:18.378101+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6ddf633b4f3dbb90",
+      "title": "Operation Manager",
+      "company": "Jai Ambey Emergency Services",
+      "location": "MP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hr1.to//918610",
+      "posted": "2026-12-19T14:00:14.397770+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8da813e7328835f5",
+      "title": "Web Developer",
+      "company": "MASSIVE IMPACT",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7759fa9c4d703024",
+      "posted": "2026-12-19T14:00:11.928733+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0f1524debdf4874b",
+      "title": "Sr. Software Engineer (PHP & React)",
+      "company": "Entrata",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/entrata/2ba5f6b2-bc88-4d14-a51c-c2b1b08bc281?lever-source=Indeed",
+      "posted": "2026-12-19T14:00:09.856412+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "043349d8b9037978",
+      "title": "Lead/Senior Software Engineering - Camunda & Java",
+      "company": "EPAM Systems",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltezab6hkn2awywpgs_en?city=Gurgaon&state=HAR&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T14:00:07.414359+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "8e74052e15524f30",
       "title": "Performance Tester",
