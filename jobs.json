@@ -1,7 +1,375 @@
 {
-  "generated_at": "2026-12-19T16:09:50.896742+00:00",
-  "total": 2025,
+  "generated_at": "2026-12-19T16:12:38.692282+00:00",
+  "total": 2041,
   "jobs": [
+    {
+      "id": "a7958b4b4bebcd1c",
+      "title": "DLP Analyst",
+      "company": "Ericsson",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ericsson.com/careers/job/563121777805564?domain=ericsson.com",
+      "posted": "2026-12-19T16:12:37.185783+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c10ae08f63ad9413",
+      "title": "Senior Analyst - Insights COE New",
+      "company": "ClearView Healthcare Partners",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://job-boards.greenhouse.io/clearviewhealthcarepartners/jobs/5512404008?gh_src=f89fe4c48us",
+      "posted": "2026-12-19T16:12:37.185729+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1561caa1bddb4145",
+      "title": "Senior Developer",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206360&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T16:12:33.284171+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "47bdbb2e5f5fdcac",
+      "title": "DevOps Engineer (RR-0437235)",
+      "company": "DXC Technology",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/IND---KA---BANGALORE/DevOps-Engineer--RR-0437235-_51593439-1",
+      "posted": "2026-12-19T16:12:26.909844+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d749e59d05e9052b",
+      "title": "Sr. Engineer, DevOps 4B",
+      "company": "Genpact",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Sr-Engineer--DevOps-4B_JR10041638",
+      "posted": "2026-12-19T16:12:26.909821+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fb3f9da1ac93066a",
+      "title": "Senior Cloud Platforms Engineer",
+      "company": "The Scalers",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.thescalers.com/positions/senior-cloud-platforms-engineer-611",
+      "posted": "2026-12-19T16:12:26.909798+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e0df4f2bf5326a2b",
+      "title": "RHEL + Devops",
+      "company": "Cognizant",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000306291/rhel-plus-devops/",
+      "posted": "2026-12-19T16:12:26.909760+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3c9b1d1b1ad0785b",
+      "title": "Senior DevOps Engineer",
+      "company": "Circana India",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiting2.ultipro.com/INF1019IRINC/JobBoard/17a8d008-9efe-4e51-8460-47ee205d5229/OpportunityDetail?opportunityId=cf191473-2a5f-4f31-a689-a56a2d1846e5&postingId=5dfc49aa-abab-4fdf-8902-3eed02d95db0",
+      "posted": "2026-12-19T16:12:26.909737+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d7372295040def2f",
+      "title": "AWS Devops Engineer",
+      "company": "Avature",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16805&source=Indeed",
+      "posted": "2026-12-19T16:12:26.909715+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "98b5a60164c6b732",
+      "title": "SSE DevOPS Engineer",
+      "company": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.societegenerale.com/en/job-offers/sse-devops-engineer-26000FS4-en",
+      "posted": "2026-12-19T16:12:26.909663+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a9bb1eef193b62c8",
+      "title": "Software Engineer",
+      "company": "NetApp",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.netapp.com/job/bengaluru/software-engineer/27600/104754824160",
+      "posted": "2026-12-19T16:12:26.909609+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f19b55113f2296c4",
+      "title": "Senior DevSecOps Platform Engineer",
+      "company": "The Nielsen Company",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017527145-senior-devsecops-platform-engineer",
+      "posted": "2026-12-19T16:12:26.909585+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b5539ca6cf684b56",
+      "title": "Senior Site Reliability Engineer Lead",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=189356&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T16:12:26.909560+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d4725b8c57b8723",
+      "title": "DevOps Engineer",
+      "company": "DataArt",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.dataart.team/vacancies/DOP00360",
+      "posted": "2026-12-19T16:12:26.909534+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "09b6674c94eedfdf",
+      "title": "Senior Devops Engineer",
+      "company": "LSEG (London Stock Exchange Group)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Bangalore-A-RMZ-Infinity/Senior-Devops-Engineer_R0125897-1",
+      "posted": "2026-12-19T16:12:26.909488+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "90119823b1e34433",
+      "title": "Architect-Infrastructure",
+      "company": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.societegenerale.com/en/job-offers/architect-infrastructure-26000FTI-en",
+      "posted": "2026-12-19T16:12:26.909333+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "20873e65750639cd",
       "title": "Flutter Developer Intern",
