@@ -1,4 +1,4 @@
-const CACHE_NAME = "uto-jobs-pwa-v1";
+const CACHE_NAME = "uto-jobs-pwa-v2";
 const SHELL = ["./", "./index.html", "./uto-pro.js", "./manifest.json"];
 
 self.addEventListener("install", (e) => {

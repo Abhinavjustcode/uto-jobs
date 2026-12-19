@@ -1451,7 +1451,7 @@
 
     const badge = document.createElement("div");
     badge.id = "uto-visitor-badge";
-    badge.style.cssText = "position:fixed;bottom:16px;left:16px;z-index:99997;display:flex;align-items:center;gap:8px;background:rgba(15,23,42,0.92);backdrop-filter:blur(8px);color:#f8fafc;border:1px solid #334155;padding:7px 13px;border-radius:999px;font-family:system-ui,-apple-system,sans-serif;font-size:12px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,0.3);";
+    badge.style.cssText = "display:inline-flex;align-items:center;gap:8px;background:rgba(15,23,42,0.92);color:#f8fafc;border:1px solid #334155;padding:5px 12px;border-radius:999px;font-family:system-ui,-apple-system,sans-serif;font-size:12px;font-weight:600;margin-left:10px;";
     badge.innerHTML = `
       <span style="display:inline-flex;align-items:center;gap:5px;color:#34d399;">
         <span style="width:7px;height:7px;border-radius:50%;background:#10b981;"></span>Live
@@ -1459,7 +1459,9 @@
       <span style="color:#475569;">|</span>
       <span style="color:#cbd5e1;">Total Visits: <strong id="uto-total-visits" style="color:#38bdf8;">...</strong></span>
     `;
-    document.body.appendChild(badge);
+    const hdr = document.querySelector("header, nav, .topbar, .header");
+    if (hdr) { hdr.appendChild(badge); }
+    else { badge.style.position = "fixed"; badge.style.top = "54px"; badge.style.right = "16px"; badge.style.zIndex = "99997"; document.body.appendChild(badge); }
 
     const SESSION_FLAG = "uto_visit_counted_v1";
     const CACHE_KEY = "uto_last_known_visits_v1";
