@@ -1,7 +1,145 @@
 {
-  "generated_at": "2026-12-19T16:46:03.506566+00:00",
-  "total": 2195,
+  "generated_at": "2026-12-19T16:48:51.374077+00:00",
+  "total": 2201,
   "jobs": [
+    {
+      "id": "bfd2130fbb6958b5",
+      "title": "Senior Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Gurgaon",
+      "company": "EY",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Gurugram-Senior-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1467384733/",
+      "posted": "2026-12-19T16:48:47.551751+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd8fa3a0f6a1a4e6",
+      "title": "ServiceNow Business Systems Analyst (BSA)",
+      "company": "Quadrafort Technologies",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.quadrafort.com/pages/careers",
+      "posted": "2026-12-19T16:48:47.551670+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3cbed8560fa7f331",
+      "title": "Staff Cloud Engineer",
+      "company": "Pearson",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pearson.jobs/honolulu-hi/staff-cloud-engineer/B940ACD1F7C34763AD808AB58B7F9326/job/",
+      "posted": "2026-12-19T16:48:39.303073+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "95d874294b57ff20",
+      "title": "Application Support Analyst (.NET / .NET Core / AMS / DevOps)",
+      "company": "Avature",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16807&source=Indeed",
+      "posted": "2026-12-19T16:48:39.303047+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1bbe50e9f1b4c7dc",
+      "title": "Staff DevOps Engineer",
+      "company": "GE HealthCare",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051108EXTERNALENGLOBAL/Staff-DevOps-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T16:48:39.303001+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c3f9e8de213ec78b",
+      "title": "Infrastructure Engineer III-Storage & Automation",
+      "company": "JPMorganChase",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333700&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210809585%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DInfrastructure%2520Engineer%2520III-Storage%2520%26%2520Automation%26utm_term%3D210809585%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210809585&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+      "posted": "2026-12-19T16:48:39.302809+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "ad6ac7878525933b",
       "title": "Desktop Support Engineer",
