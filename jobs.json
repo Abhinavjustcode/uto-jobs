@@ -1,7 +1,490 @@
 {
-  "generated_at": "2026-12-19T06:05:59.269387+00:00",
-  "total": 2442,
+  "generated_at": "2026-12-19T06:39:37.145162+00:00",
+  "total": 2463,
   "jobs": [
+    {
+      "id": "e44f038288a3edb1",
+      "title": "Azure DevOps Lead Engineer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/dev-lead-india-pune-2026110310153891",
+      "posted": "2026-12-19T06:39:35.633843+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ec2f4920c2d0096",
+      "title": "CRM SDK, Dynamics CRM, Azure, CI/CD / Senior Consultant Specialist",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612829190",
+      "posted": "2026-12-19T06:39:35.633676+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f38be5eabab96683",
+      "title": "Senior System/Cloud Engineer (Immediate Joiners Preferred)",
+      "company": "Ergomed",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Ergomed/744000167677423-senior-system-cloud-engineer-immediate-joiners-preferred-",
+      "posted": "2026-12-19T06:39:35.633609+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ef410813f3e72ef",
+      "title": "Senior DevSecOps Engineer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/dev-lead-india-pune-2026121011585526",
+      "posted": "2026-12-19T06:39:35.633542+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4fa33f8b9304f225",
+      "title": "Lab Manager",
+      "company": "Qualys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Lab-Manager_R0005474",
+      "posted": "2026-12-19T06:39:35.633455+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e04e770050de981",
+      "title": "Laravel Developer",
+      "company": "ecphasis infotech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.ecphasisinfotech.com/career-detail/27",
+      "posted": "2026-12-19T06:39:31.591896+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b44717da0ad2fdd7",
+      "title": "Software Engineer II Hybrid\u00a0\u2014 Full-time Chennai",
+      "company": "PDI Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7",
+      "posted": "2026-12-19T06:39:31.591757+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ac6b9d7497dda7e",
+      "title": "Sr Software Engineer, Back End",
+      "company": "PayPal",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paypal.eightfold.ai/careers/job/274924051583",
+      "posted": "2026-12-19T06:39:31.591555+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ba21cd364f31a88",
+      "title": "Principal Software Engineer I, Cloud",
+      "company": "cmtai",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/uwo95khw1us",
+      "posted": "2026-12-19T06:39:31.591517+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83ddebec583ce651",
+      "title": "Lead Full stack Engineer, Product 4C",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Lead-Full-stack-Engineer--Product-4C_JR10041341-1",
+      "posted": "2026-12-19T06:39:29.060048+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a3cf653660aef8f5",
+      "title": "Recruitment Analyst",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206295&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T06:39:29.060019+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dbfd8594cf04c252",
+      "title": "Microsoft Full Stack Senior Technical Specialist - Angular",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=194868&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T06:39:29.059857+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e82c9d042748c2f0",
+      "title": "Full Stack Modernization Engineer (.NET, React & Cloud)",
+      "company": "Avature",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16607&source=Indeed",
+      "posted": "2026-12-19T06:39:29.059711+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "01901ca2c778158a",
+      "title": "Field Marketing Executive",
+      "company": "Geonix International",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e3bb227b0ae131e3",
+      "posted": "2026-12-19T06:39:24.743700+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e0183e853caeb5a",
+      "title": "Executive Accounts",
+      "company": "Anand Sales Corporation",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=90e0d319b89fb2fa",
+      "posted": "2026-12-19T06:39:24.743527+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e37691485f711875",
+      "title": "Digital Marketing Executive",
+      "company": "SolarNXT Private Limited",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=55a41d9007498fa5",
+      "posted": "2026-12-19T06:39:24.743453+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dc78fdeca06e97a1",
+      "title": "CRM Executive",
+      "company": "The Rajbari Bawali",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9989fdade0b64be3",
+      "posted": "2026-12-19T06:39:24.743395+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "008362a2a525426a",
+      "title": "Customer Relationship Executive",
+      "company": "SolarNXT Private Limited",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=da9ce7255627a39a",
+      "posted": "2026-12-19T06:39:24.743315+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ddc58e93f93969da",
+      "title": "Business Development Executive Steel Manufacturing _Hybrid (Urgent Hiring )",
+      "company": "Saltbuzz",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c90c24c0772b1a89",
+      "posted": "2026-12-19T06:39:24.743227+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88113b17c92e2480",
+      "title": "Assistant Accountant",
+      "company": "Relax India Surgical Pvt Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8fe4000e2caf35eb",
+      "posted": "2026-12-19T06:39:24.743176+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2634b7b52c34d722",
+      "title": "Sales Executive",
+      "company": "MIPPL",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=79de3b110a3eae97",
+      "posted": "2026-12-19T06:39:24.743108+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "4970e69da7f622b5",
       "title": "IT Trainer \u2013 Programming, AI & Software Applications",
