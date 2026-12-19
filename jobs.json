@@ -1,7 +1,1594 @@
 {
-  "generated_at": "2026-12-19T14:39:41.269758+00:00",
-  "total": 1335,
+  "generated_at": "2026-12-19T14:42:30.029233+00:00",
+  "total": 1404,
   "jobs": [
+    {
+      "id": "c30fb59690ae55ab",
+      "title": "Developer (Python Full Stack)",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1230&BRID=1358855&sbdid=936",
+      "posted": "2026-12-19T14:42:28.523425+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e602cb0eab86e8ee",
+      "title": "Developer (.NET Full stack)",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1179&BRID=1358859&sbdid=936",
+      "posted": "2026-12-19T14:42:28.523394+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0830a0ed05aa7419",
+      "title": "Principal Software Engineer 1",
+      "company": "New Relic",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5506207008",
+      "posted": "2026-12-19T14:42:28.523363+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cf9eef0733c2c000",
+      "title": "Senior Software Engineer III",
+      "company": "Mitratech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/d4jkijgj1us",
+      "posted": "2026-12-19T14:42:28.523332+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f981b301ef9d5195",
+      "title": "Senior Software Engineer",
+      "company": "FCT",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://firstam.wd1.myworkdayjobs.com/faicareers/job/IND-Telangana-Hyderabad/Senior-Software-Engineer_R059191",
+      "posted": "2026-12-19T14:42:28.523301+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7af3e20b4c09ea6a",
+      "title": "Sr Software Engineer",
+      "company": "Candescent (Digital First Holdings LLC)",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://candescent.wd501.myworkdayjobs.com/Hiring/job/IN---Hyderabad---Office/Sr-Software-Engineer_R0002352",
+      "posted": "2026-12-19T14:42:28.523270+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eab16d72f5fae4fd",
+      "title": "Java Application Support Engineer",
+      "company": "Apple",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699830-1052-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200699830-1052%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D72278520-f990-11f1-af70-391bfe98b319%26rx_job%3D200699830-1052-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T140406Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-19T14:42:28.523239+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee86976a00b67067",
+      "title": "Oracle PL/SQL Developer",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1189&BRID=1359184&sbdid=936",
+      "posted": "2026-12-19T14:42:28.523208+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1f0efafb02572a5c",
+      "title": "Full Stack Developer Software Engineer",
+      "company": "Procter & Gamble",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.pgcareers.com/global/en/job/R000164276",
+      "posted": "2026-12-19T14:42:28.523149+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "718d99ee338f1f49",
+      "title": "Software Development Engineer, ESI",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632079/software-development-engineer-esi?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T14:42:28.523098+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4f59dd7839a34dd0",
+      "title": "Software Engineer - Food Ingredients",
+      "company": "IFF",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iff.wd5.myworkdayjobs.com/en-US/IFF_Careers/job/Hyderabad-GBS-India/Software-Engineer---Food-Ingredients_R24080",
+      "posted": "2026-12-19T14:42:28.523067+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5348794dadb4cef5",
+      "title": "Head of Digital M&S Software Engineering",
+      "company": "Sanofi",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.sanofi.com/job/-/-/2649/40421364032",
+      "posted": "2026-12-19T14:42:28.523035+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "969b38a426c3ee73",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Syneos Health",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Senior-Full-Stack-Engineer_25113546",
+      "posted": "2026-12-19T14:42:28.522983+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2652123f9426ca1",
+      "title": "Full Stack Java Developer - React.js",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206562&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:42:28.522931+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "581427cc68fc3b5a",
+      "title": "Front-End Engineer II, Transportation Financial System",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632953/frontend-engineer-ii-transportation-financial-system?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T14:42:28.522899+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3204defbf96dd8c8",
+      "title": "Associate Software Engineer GTMS",
+      "company": "Vistex Asia-Pacific Private Ltd.",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=786b5ac8-0dda-45da-9757-85615e4655e0&postingId=c16032e2-1ddc-42cf-aec5-d7b4bf7c8c32",
+      "posted": "2026-12-19T14:42:28.522864+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c64cebefa9f0e9d4",
+      "title": "Software Engineer 2",
+      "company": "Microsoft",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139575?utm_source=indeed&domain=microsoft.com",
+      "posted": "2026-12-19T14:42:28.522810+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a8e339f54220f5eb",
+      "title": "Software Engineer III - Fullstack Business Banking",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576365",
+      "posted": "2026-12-19T14:42:28.522749+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df33f2d9166d9935",
+      "title": "Software Engineer III - JavaFullStack, React, AWS",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154577011",
+      "posted": "2026-12-19T14:42:28.522695+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d23509fa7cd29d65",
+      "title": "Data Support Analyst",
+      "company": "MUFG",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Data-Support-Analyst_10081377-WD-1",
+      "posted": "2026-12-19T14:42:25.481849+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d572bfe817c4831a",
+      "title": "Business Analyst - Marcom, Sales and Delivery Services",
+      "company": "Siemens",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.siemens.com/externaljobs/JobDetail/532162?source=Indeed",
+      "posted": "2026-12-19T14:42:25.481827+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0d51f0d7774b34d5",
+      "title": "Manager, NEMA Product Competitiveness (flexible location)",
+      "company": "ABB",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Bangalore-Karnataka-India/Manager--NEMA-Product-Competitiveness--flexible-location-_JR00054357",
+      "posted": "2026-12-19T14:42:25.481804+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bce749b4e56ee963",
+      "title": "Analyst-Risk Management",
+      "company": "American Express",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017786",
+      "posted": "2026-12-19T14:42:25.481780+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df40d379826bf880",
+      "title": "Senior Product Manager",
+      "company": "Cargill",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cargill.com/en/job/-/-/23251/104717938304",
+      "posted": "2026-12-19T14:42:25.481718+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d53414469453f455",
+      "title": "Senior Manager, Customer Activation & Growth",
+      "company": "Payoneer",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/up1st0s61us",
+      "posted": "2026-12-19T14:42:25.481696+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da455a6fb24fc979",
+      "title": "Hub Manager",
+      "company": "Standard Chartered Bank",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Hub-Manager/68203-en_GB",
+      "posted": "2026-12-19T14:42:25.481672+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df5709ffcd5b7403",
+      "title": "Technical Product Manager",
+      "company": "Virallens",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/868EC535F1",
+      "posted": "2026-12-19T14:42:25.481644+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fcbb657c4bbe2a4c",
+      "title": "Product Manager - Business Banking & Payment Rails (Money Movement)",
+      "company": "Candescent (Digital First Holdings LLC)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://candescent.wd501.myworkdayjobs.com/Hiring/job/IN---Bengaluru---Office/Product-Manager---Business-Banking---Payment-Rails--Money-Movement-_R0002609",
+      "posted": "2026-12-19T14:42:25.481617+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5b534f9716a9ecac",
+      "title": "Data Product Manager",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206700&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:42:25.481592+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9df969e5708d1b2e",
+      "title": "Manager",
+      "company": "Merck KGaA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.emdgroup.com/us/en/job/MQAEGZUS306740EXTERNALENUS/Manager?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T14:42:25.481569+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28c7708b55e5e210",
+      "title": "Staff Product Manager - Cards(Banking)",
+      "company": "Candescent (Digital First Holdings LLC)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://candescent.wd501.myworkdayjobs.com/Hiring/job/IN---Bengaluru---Office/Staff-Product-Manager_R0002522",
+      "posted": "2026-12-19T14:42:25.481540+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bd7b95e879e6619e",
+      "title": "Program Manager, Product Rollouts",
+      "company": "Uber",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tnl2.jometer.com/v2/job?jz=5wqzscb50b8ace5062e20a98694e17f890484MYAAKAAAAABQ&utm_medium=jobboard&utm_source=joveo_indeed_organic",
+      "posted": "2026-12-19T14:42:25.481517+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "93f70af18a3c7347",
+      "title": "Senior Technical Product Manager - CS & Trust & Safety",
+      "company": "Mercari India",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/5D4CEE9229",
+      "posted": "2026-12-19T14:42:25.481492+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1598ffa1c94f0ebf",
+      "title": "Technical Product Manager - Data & Reporting",
+      "company": "Cybrilla Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cybrilla.com/careers#op-714901-technical-product-manager-data--reporting",
+      "posted": "2026-12-19T14:42:25.481468+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "10ff8ad55d0fa2ff",
+      "title": "Senior Product Manager",
+      "company": "Visa",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W",
+      "posted": "2026-12-19T14:42:25.481428+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7113fd11e4b30cfe",
+      "title": "Staff Product Manager - Continuous Deployment",
+      "company": "GitLab Inc",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002",
+      "posted": "2026-12-19T14:42:25.481403+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2f526b98e98dc18",
+      "title": "Strategic Market Insights Manager - Automotive Domain",
+      "company": "Harman",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Strategic-Market-Insights-Manager-Automotive-Domain/33293",
+      "posted": "2026-12-19T14:42:25.481361+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f2cbd3a1a1fa3713",
+      "title": "Junior Product Line Manager Apparel",
+      "company": "PUMA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://about.puma.com/node/29397",
+      "posted": "2026-12-19T14:42:25.481307+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3d0e86a71c1da85d",
+      "title": "Software Developer Trainee (Kanpur)",
+      "company": "W3villa Technologies Pvt. Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.kivo.ai/hiring/sTBmMeSI1x",
+      "posted": "2026-12-19T14:42:23.015428+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fe3ceb6e7cde1c5b",
+      "title": "DevOps & API Integration",
+      "company": "CGI",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1232&BRID=1358955&sbdid=936",
+      "posted": "2026-12-19T14:42:21.055366+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5999f016d294c769",
+      "title": "Senior Manager, Development",
+      "company": "Standard Chartered Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Senior-Manager%2C-Development/67264-en_GB",
+      "posted": "2026-12-19T14:42:21.055334+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "518cc0f1aadd68f7",
+      "title": "Senior DevOps Engineer",
+      "company": "MUFG",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16530/",
+      "posted": "2026-12-19T14:42:21.055304+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "329fe5cb5f4be573",
+      "title": "Engineer, DevOps",
+      "company": "Norstella",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.norstella.com/jobs/18584035-engineer-devops?tm_job=R-2253&tm_event=view&tm_company=90918",
+      "posted": "2026-12-19T14:42:21.055274+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb4d92d308141c03",
+      "title": "Devops Engineer",
+      "company": "Everpure",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/zdsvl1x91us",
+      "posted": "2026-12-19T14:42:21.055236+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f6052c4f5f6aaf34",
+      "title": "Site Reliability and Observability Engineer",
+      "company": "Infosys",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257872&sourceId=4010",
+      "posted": "2026-12-19T14:42:21.055061+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a21d674413081151",
+      "title": "AI DevOps Engineer",
+      "company": "Circana India",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiting2.ultipro.com/INF1019IRINC/JobBoard/17a8d008-9efe-4e51-8460-47ee205d5229/OpportunityDetail?opportunityId=ed9ca471-ad4a-40e0-83b0-758fed6365a6&postingId=783e262a-37dd-43ed-9f98-8d83e35f0b26",
+      "posted": "2026-12-19T14:42:21.055026+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "96504ade4ba2b157",
+      "title": "Site Reliability Engineer",
+      "company": "LSEG (London Stock Exchange Group)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Site-Reliability-Engineer_R0124230",
+      "posted": "2026-12-19T14:42:21.054997+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab8cb11c1f79e926",
+      "title": "Linux Engineer and AWS Infra Admin",
+      "company": "Infosys",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257875&sourceId=4010",
+      "posted": "2026-12-19T14:42:21.054959+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "acf62e49224b8bae",
+      "title": "DevOps Infrastructure Engineer",
+      "company": "Cisco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cisco.com/global/en/job/2033530",
+      "posted": "2026-12-19T14:42:21.054898+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bcfe046addd75a78",
+      "title": "DevOps Engineer",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSJR2026000453EXTERNALENUS/DevOps-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T14:42:21.054858+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7d5f12edc1ca09c0",
+      "title": "Relationship Manager_CORPORATE REAL ESTATE (CRE)_0412__1051352_HRR",
+      "company": "Kotak Securities Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/280857",
+      "posted": "2026-12-19T14:42:18.794870+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "917239b09ebb3398",
+      "title": "Director of Sales",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/director-of-sales/job/PDX_MI_0A5D8757-B24E-4BEC-96F5-ECCC29F14D71_22322300?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:42:18.794788+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb53d619546e1af6",
+      "title": "Associate Director of Sales - MICE",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/associate-director-of-sales-mice/job/PDX_MI_2BCB7F04-E111-4157-B4AE-B70E7760EE5F_22690763?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:42:18.794737+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c4b19bc7fe691ba6",
+      "title": "Product Manager UC and Collaboration",
+      "company": "BT Group",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.bt.com/job/Product-Manager-UC-and-Collaboration/65495-en_GB",
+      "posted": "2026-12-19T14:42:18.794641+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4c7b5b4ee74a2f0b",
+      "title": "Assistant Manager Sales - Proactive",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/assistant-manager-sales-proactive/job/PDX_MI_84847F9F-6868-46B1-9E61-BB34B577A047_22690763?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:42:18.794496+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c764ce81fbb84b97",
+      "title": "Associate Director of Sales - Travel & Trade",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/associate-director-of-sales-travel-trade/job/PDX_MI_959002F9-6772-478A-B682-5D9E84A89662_22690763?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:42:18.794454+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e6b89080bacd9daf",
+      "title": "Talent Acquisition Executive",
+      "company": "VOY",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/57kgd9g2teu",
+      "posted": "2026-12-19T14:42:16.352988+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "25d8e3b4203fc442",
+      "title": "Full Stack Developer(Senior) - Java & React.JS - Cards & Payments",
+      "company": "Cognizant",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000404488/full-stack-developer-senior-java-reactjs-cards-payments/",
+      "posted": "2026-12-19T14:42:16.352962+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7150779a7e7bbbe8",
+      "title": "Software Engineer, .Net Core, VP",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18579634-software-engineer-net-core-vp",
+      "posted": "2026-12-19T14:42:16.352935+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "23a936c00114e9ed",
+      "title": "Field Engineer, India",
+      "company": "SpaceX_Global",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/3jjwww4v2us",
+      "posted": "2026-12-19T14:42:16.352892+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dbfd8594cf04c252",
+      "title": "Microsoft Full Stack Senior Technical Specialist - Angular",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=194868&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:42:16.352851+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "22ca26b0669d5a0d",
+      "title": "Full Stack Developer",
+      "company": "Scrubsy",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://scrubsy.zohorecruit.in/jobs/Careers/222825000000890852/Full-Stack-Developer?source=Indeed",
+      "posted": "2026-12-19T14:42:16.352777+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e82c9d042748c2f0",
+      "title": "Full Stack Modernization Engineer (.NET, React & Cloud)",
+      "company": "Avature",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16607&source=Indeed",
+      "posted": "2026-12-19T14:42:16.352701+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "391b3980aeeb659f",
+      "title": "Full Stack Developer(Mid) - Java & React.js - Cards & Payments",
+      "company": "Cognizant",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000408444/full-stack-developer-mid-java-reactjs-cards-payments/",
+      "posted": "2026-12-19T14:42:16.352656+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "90f0833b46e80ae8",
+      "title": "Full Stack Engineer - Java and React",
+      "company": "Optum",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2388563&lang=en",
+      "posted": "2026-12-19T14:42:16.352626+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3af9e883cac0db19",
+      "title": "Senior Java Full Stack Developer",
+      "company": "Arting Digital Private Limited",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://artingdigital.zohorecruit.in/jobs/Careers/107457000081355105/Senior-Java-Full-Stack-Developer?source=Indeed",
+      "posted": "2026-12-19T14:42:16.352557+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd5875cd48ac6c89",
+      "title": "Senior Software Engineer (Autofill Coverage)",
+      "company": "Bitwarden",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/n6oksv3j3us",
+      "posted": "2026-12-19T14:42:16.352523+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fe226130ee902909",
+      "title": "Junior Software Engineer - Fullstack",
+      "company": "Flight Centre Travel Group",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.pageuppeople.com/889/cw/en/job/533931/junior-software-engineer-fullstack",
+      "posted": "2026-12-19T14:42:16.352485+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b4948882e834cd10",
+      "title": "Staff Engineer - Node & React",
+      "company": "News Corp",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.newscorp.com/gurgaon-ind/staff-engineer-node-react/EB6BA359E8ED43C7B0E71A34615FD6FF/job/",
+      "posted": "2026-12-19T14:42:16.352399+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "ca72cfd459a9c78d",
       "title": "Sr. Business Analyst",
