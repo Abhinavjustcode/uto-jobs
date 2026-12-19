@@ -1464,7 +1464,7 @@
     const SESSION_FLAG = "uto_visit_counted_v1";
     const CACHE_KEY = "uto_last_known_visits_v1";
     const alreadyCounted = sessionStorage.getItem(SESSION_FLAG) === "1";
-    const base = "https://jasoncameron.dev";
+    const base = "https://abacus.jasoncameron.dev";
     const url = alreadyCounted
       ? `${base}/get/abhinavjustcode-uto-jobs/visits`
       : `${base}/hit/abhinavjustcode-uto-jobs/visits`;
