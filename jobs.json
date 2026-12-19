@@ -1,7 +1,306 @@
 {
-  "generated_at": "2026-12-19T05:04:23.048857+00:00",
-  "total": 2364,
+  "generated_at": "2026-12-19T05:07:09.956745+00:00",
+  "total": 2377,
   "jobs": [
+    {
+      "id": "322d68fbaa33e7cf",
+      "title": "Infrastructure Engineer",
+      "company": "Lloyds Technology Centre",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lbg.wd3.myworkdayjobs.com/en-US/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Infrastructure-Engineer_168217",
+      "posted": "2026-12-19T05:07:08.449915+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e387a33a16cc0ccc",
+      "title": "GCP Devops Engineer",
+      "company": "Infosys",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257803&sourceId=4010",
+      "posted": "2026-12-19T05:07:08.449883+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8bc8fdb1bebddf07",
+      "title": "Systems Engineering Associate",
+      "company": "DTCC",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ebxr.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/215343",
+      "posted": "2026-12-19T05:07:08.449723+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "99c252ccc7991e3a",
+      "title": "Senior Devops Engineer",
+      "company": "Prolifics",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://prolifics.zohorecruit.in/jobs/Careers/191975000004323215/Senior-Devops-Engineer?source=CareerSite",
+      "posted": "2026-12-19T05:07:08.449508+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "068f71b773f770be",
+      "title": "Fulfilment Operations Team Leader - Nagasandra",
+      "company": "IKEA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ikea.avature.net/en_BW/External/JobDetail?jobId=365038",
+      "posted": "2026-12-19T05:07:04.223347+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1ebcaca85cc5acf1",
+      "title": "Trust & Safety Operations Executive",
+      "company": "APNA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/9DC1962D47",
+      "posted": "2026-12-19T05:07:04.223294+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c7b78c406ba164d2",
+      "title": "Senior Operations Support Officer",
+      "company": "ANZ",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.anz.com/job/Bengaluru-Senior-Operations-Support-Officer/1371541566/",
+      "posted": "2026-12-19T05:07:04.223185+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27e0e37a38993aa4",
+      "title": "HR Operations Specialist",
+      "company": "NVIDIA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HR-Operations-Specialist_JR2030718-1",
+      "posted": "2026-12-19T05:07:04.223110+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "47fe8b1ff93e2ffb",
+      "title": "Claims Management Lead \u2013 US Healthcare Payer Operations",
+      "company": "Infosys",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257877&sourceId=4010",
+      "posted": "2026-12-19T05:07:04.222876+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "715c3e8ef7a37be3",
+      "title": "Technical Lead I",
+      "company": "Johnson Controls",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/AZyKz5oSDZLIhaCoOqPLQIwIzGtOAw-1eycgudeIFYc=",
+      "posted": "2026-12-19T05:06:59.822182+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a145b2f7312b0602",
+      "title": "Analyst - Property Insights",
+      "company": "Tesco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.tesco.com/en_GB/careers/JobDetail/220347",
+      "posted": "2026-12-19T05:06:57.783953+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "03db7d8eb694f66f",
+      "title": "BI and Data Visualization Specialist",
+      "company": "EMPLOYEE RELATIONS ASSOCIATES TECHNOLOGY PRIVATE LIMITED",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/A25CEBDECC9AEA5D35A01B3EAE1501A6/jobs/43033?source=Indeed",
+      "posted": "2026-12-19T05:06:57.783813+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "95c755ace34c7a06",
+      "title": "Data Optimization Analyst",
+      "company": "EXL Service",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/23850",
+      "posted": "2026-12-19T05:06:57.783657+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "d144d89e06b43fa0",
       "title": "Deputy Manager | Cloud Security Architect | Pune | Enterprise Security | Cloud Security",
