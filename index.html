@@ -176,7 +176,7 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
   function showTotal(n) { if (totalEl) totalEl.textContent = (OFFSET + n).toLocaleString("en-IN"); }
   if (cachedTotal > 0) showTotal(cachedTotal);
 
-  var VISIT_GAP = 30 * 60 * 1000;    // a "visit" = first open from this browser in 30 min (tabs/reloads don't add more)
+  var VISIT_GAP = 60 * 1000;         // every open counts as a visit, except repeat reloads within 60 seconds
   function loadTotal() {
     var counted = Date.now() - (Number(ls("uto_visit_ts_v2")) || 0) < VISIT_GAP;
     if (!counted) ls("uto_visit_ts_v2", String(Date.now()));     // claim it first so a 2nd tab doesn't double count
