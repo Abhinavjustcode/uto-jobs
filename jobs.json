@@ -1,7 +1,789 @@
 {
-  "generated_at": "2026-12-19T04:43:21.792956+00:00",
-  "total": 2174,
+  "generated_at": "2026-12-19T04:50:02.091456+00:00",
+  "total": 2208,
   "jobs": [
+    {
+      "id": "7af6cfcf67a20b0a",
+      "title": "Business Development Manager",
+      "company": "Ace Rooms Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.employmenthero.com/application_jobs/957c4dcb-8ae1-4d23-86b3-ebd4d868043b/view?source=INDEED",
+      "posted": "2026-12-19T04:49:58.250677+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eda4a1cc4ba23c47",
+      "title": "Senior Executive Operations",
+      "company": "MAERSK",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/INCCU06---Kolkata---Building-No-1-Nabasan-Petrol-Pump/Senior-Executive-Operations_R207611",
+      "posted": "2026-12-19T04:49:58.250596+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f033d10f4c788cae",
+      "title": "Technical Product Manager",
+      "company": "Luxoft",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/technical-product-manager-30914",
+      "posted": "2026-12-19T04:49:55.890636+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "10ff8ad55d0fa2ff",
+      "title": "Senior Product Manager",
+      "company": "Visa",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W",
+      "posted": "2026-12-19T04:49:55.890516+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "635ca9c2331d69e6",
+      "title": "Product Manager",
+      "company": "U.S. Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260036657EXTERNALENGLOBAL/Product-Manager?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T04:49:55.890489+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83474a07c5826195",
+      "title": "Product Manager",
+      "company": "Innovapptive",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://innovapptive.applytojob.com/apply/JbntPzH34z/Product-Manager?source=INDE&~",
+      "posted": "2026-12-19T04:49:55.890378+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bd7b95e879e6619e",
+      "title": "Program Manager, Product Rollouts",
+      "company": "Uber",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tnl2.jometer.com/v2/job?jz=5wqzscb50b8ace5062e20a98694e17f890484MYAAKAAAAABQ&utm_medium=jobboard&utm_source=joveo_indeed_organic",
+      "posted": "2026-12-19T04:49:55.890343+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d2680916fda5180b",
+      "title": "Frontend Engineer 4A",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Frontend-Engineer-4A_JR10036520-1",
+      "posted": "2026-12-19T04:49:51.402457+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d869edd027eed303",
+      "title": "Senior Developer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/senior-developer-2/",
+      "posted": "2026-12-19T04:49:51.402363+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7238bb41df2208c3",
+      "title": "Engineer II (Typescript & Javascript Developer)",
+      "company": "Aristocrat",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.aristocrat.com/en/jobs/r0023184/engineer-ii-typescript-javascript-developer/",
+      "posted": "2026-12-19T04:49:51.402268+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "46b03dbe0296c681",
+      "title": "AI Product UX/UI Engineer",
+      "company": "Virtuos Digital",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://plumjob.com/jobs/ai-product-uxui-engineer",
+      "posted": "2026-12-19T04:49:51.402223+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "931c134e19a52a9e",
+      "title": "Senior Technical Specialist",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205983&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T04:49:51.402152+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1cfc51c23438f3b9",
+      "title": "AEM Senior Technical Lead - JavaScript, HTML/CSS",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207164&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T04:49:51.402106+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4c2b176532f3c01d",
+      "title": "Quality Engineer (API + UI + Python + Robot)",
+      "company": "Mobility Global",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mobility.wd503.myworkdayjobs.com/en-US/Mobility/job/Gurugram-Haryana/Quality-Engineer--API---UI---Python---Robot-_721",
+      "posted": "2026-12-19T04:49:51.402061+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "391b3980aeeb659f",
+      "title": "Full Stack Developer(Mid) - Java & React.js - Cards & Payments",
+      "company": "Cognizant",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000408444/full-stack-developer-mid-java-reactjs-cards-payments/",
+      "posted": "2026-12-19T04:49:51.402001+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f2e37f190bd29c8",
+      "title": "Lead IT Business Analyst",
+      "company": "Eaton",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79767&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T04:49:49.468373+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ca72cfd459a9c78d",
+      "title": "Sr. Business Analyst",
+      "company": "Cognizant",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000348543/sr-business-analyst/",
+      "posted": "2026-12-19T04:49:49.468349+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "733b0f441587fc5f",
+      "title": "Senior Specialist, Data Management & Quantitative Analysis Team Lead",
+      "company": "BNY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/84645",
+      "posted": "2026-12-19T04:49:49.468325+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0b0ddcdb827d28db",
+      "title": "Manager Data Architecture, Analytics and Governance",
+      "company": "D\u00f6hler Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/DohlerGmbH/744000167375938-manager-data-architecture-analytics-and-governance",
+      "posted": "2026-12-19T04:49:49.468300+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c42bba8d4728cf72",
+      "title": "Run & Support - Senior Reporting Analyst \u2022 Operations",
+      "company": "Syngenta Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167361948-run-support-senior-reporting-analyst-operations",
+      "posted": "2026-12-19T04:49:49.468273+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b20c80a69ce5fd2c",
+      "title": "Associate Analyst - Indirect Taxation",
+      "company": "Eaton",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79775&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T04:49:49.468195+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8b704dc4e8311ca2",
+      "title": "Senior Data Analyst (CX)",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Senior-Data-Analyst--CX-_R0078294",
+      "posted": "2026-12-19T04:49:49.468173+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "263c9df45470d956",
+      "title": "Business Analyst",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/business-analyst/13015/97128380528",
+      "posted": "2026-12-19T04:49:49.468149+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "14944b67f0675906",
+      "title": "IT Asset Management Analyst",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/EvzcSJnBoihcEbcJx9zWPZoy3LQJ9vJ2AuC1HgWnxxo=",
+      "posted": "2026-12-19T04:49:49.468124+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "72ba2dcadbc7f251",
+      "title": "Pricing Analyst I",
+      "company": "Hyster-Yale Materials Handling",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hysteryale.wd1.myworkdayjobs.com/en-US/Hyster-YaleCareers/job/HY-India-Pune/Pricing-Analyst-I_R8676",
+      "posted": "2026-12-19T04:49:49.468099+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "17ba2b00cf6f579c",
+      "title": "Data Security Governance Analyst",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/data-security-governance-analyst/13015/104727837328",
+      "posted": "2026-12-19T04:49:49.468075+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f5406ce3efa502ff",
+      "title": "Senior AI & Customer Data Analyst",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Senior-AI---Customer-Data-Analyst_R0078494",
+      "posted": "2026-12-19T04:49:49.468033+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "694a1d46eea01870",
+      "title": "Senior Analyst - Operations ROI",
+      "company": "MRO Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiting.ultipro.com/MRO1000MROC/JobBoard/84de441e-f248-432e-9857-ba2a003c4f55/OpportunityDetail?opportunityId=d8b8a784-4c63-4196-bb37-f34e1004d68a&postingId=d25ec80c-6544-4646-9b4c-eeed268c8727",
+      "posted": "2026-12-19T04:49:49.468007+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "106a2a5c771c18e5",
+      "title": "Market Research Analyst",
+      "company": "Eaton",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=80122&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T04:49:49.467982+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "69a968895b4b0eac",
+      "title": "Analyst, Database Administrator",
+      "company": "Edwards Lifesciences",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://edwards.wd5.myworkdayjobs.com/en-US/EdwardsCareers/job/India-Pune/Analyst--Database-Administrator_Req-52293",
+      "posted": "2026-12-19T04:49:49.467954+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "08aa7eaa8ad98010",
+      "title": "Analyst - Operations ROI",
+      "company": "MRO Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiting.ultipro.com/MRO1000MROC/JobBoard/84de441e-f248-432e-9857-ba2a003c4f55/OpportunityDetail?opportunityId=38491ea0-7087-4a1e-9fba-fc29b60d4a22&postingId=3bd85ce6-2637-4c87-83c7-e6944c3db9b9",
+      "posted": "2026-12-19T04:49:49.467908+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4019b979d54e12e2",
+      "title": "Senior Analyst Sourcing",
+      "company": "Eaton",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79895&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T04:49:49.467877+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bc0cc0a4159f40b4",
+      "title": "Associate Product Analyst",
+      "company": "PTC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Pune-India/Associate-Product-Analyst_JR113264",
+      "posted": "2026-12-19T04:49:49.467843+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7d3d3ef67d51d7a7",
+      "title": "Implementation Business Analyst",
+      "company": "EVERSANA",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/EVERSANA1/744000167815108-implementation-business-analyst",
+      "posted": "2026-12-19T04:49:49.467800+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "798fab9ca7a92ad0",
       "title": "Software Engineer",
