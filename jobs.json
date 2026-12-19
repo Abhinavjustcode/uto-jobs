@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T16:40:29.022977+00:00",
-  "total": 2190,
+  "generated_at": "2026-12-19T16:43:16.264797+00:00",
+  "total": 2194,
   "jobs": [
+    {
+      "id": "722dec00168ad228",
+      "title": "Full-Stack Engineer III",
+      "company": "6sense",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/7y4behwh1us",
+      "posted": "2026-12-19T16:43:14.756527+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9e0189364a10400e",
+      "title": "Intern, Enforcement Specialist",
+      "company": "Monotype",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://monotype.wd1.myworkdayjobs.com/en-US/Monotype/job/Noida/Intern--Enforcement-Specialist_R0004992",
+      "posted": "2026-12-19T16:43:12.610523+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "504106e93e06742f",
+      "title": "Analyst",
+      "company": "EXL Service",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/22744",
+      "posted": "2026-12-19T16:43:03.829776+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c74cba12c5848f15",
+      "title": "Python Development (Memory)",
+      "company": "UST",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=jAU7QH3RKGA6qGP6hm8E&lang=en&source=INDEED&ref=INDEED#detail/job/70093",
+      "posted": "2026-12-19T16:43:03.829712+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "3e1201ce83573262",
       "title": "Technical Lead",
