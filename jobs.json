@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T18:18:53.371460+00:00",
-  "total": 2432,
+  "generated_at": "2026-12-19T18:21:42.326542+00:00",
+  "total": 2434,
   "jobs": [
+    {
+      "id": "6579c9fbe4994c59",
+      "title": "Real Estate Telecaller",
+      "company": "ADANI",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4490030ac0bbd404",
+      "posted": "2026-12-19T18:21:35.710186+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ccaa4ef8764c4fd2",
+      "title": "Lead Business Analyst",
+      "company": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.societegenerale.com/en/job-offers/lead-business-analyst-26000M66-en",
+      "posted": "2026-12-19T18:21:28.627128+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "33265dfc7957787e",
       "title": "Senior Python Software Engineer - Data",
