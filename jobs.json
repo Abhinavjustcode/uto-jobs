@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-19T16:21:00.532894+00:00",
-  "total": 2104,
+  "generated_at": "2026-12-19T16:23:47.517671+00:00",
+  "total": 2105,
   "jobs": [
+    {
+      "id": "87750d9d0d3003ef",
+      "title": "Workday Automation Test Analyst",
+      "company": "Expleo Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/1473",
+      "posted": "2026-12-19T16:23:39.721836+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "5bce20ed762e793a",
       "title": "Senior Specialist, IT (Data Product Owner)",
