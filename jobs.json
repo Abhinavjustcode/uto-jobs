@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-19T18:04:41.753676+00:00",
-  "total": 2425,
+  "generated_at": "2026-12-19T18:07:27.480375+00:00",
+  "total": 2428,
   "jobs": [
+    {
+      "id": "daf1dab1633d6f1e",
+      "title": "Development Engineer 2",
+      "company": "Comcast",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.comcast.com/job/-/-/45483/104807111392?source=ind_orga_at",
+      "posted": "2026-12-19T18:07:25.973457+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "144aef62e50d9ec9",
+      "title": "Digital Marketing Manager",
+      "company": "Webskitters Technology Solutions Private Limited",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=98cbf466c437f4a7",
+      "posted": "2026-12-19T18:07:15.600926+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b45e315b888db4cd",
+      "title": "React & .NET Full Stack Developer",
+      "company": "Infinity Enterprises",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3e0086886f800847",
+      "posted": "2026-12-19T18:07:15.600822+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "f033d10f4c788cae",
       "title": "Technical Product Manager",
