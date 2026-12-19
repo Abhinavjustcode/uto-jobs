@@ -1,7 +1,398 @@
 {
-  "generated_at": "2026-12-19T13:17:30.445926+00:00",
-  "total": 2598,
+  "generated_at": "2026-12-19T13:46:21.211393+00:00",
+  "total": 2615,
   "jobs": [
+    {
+      "id": "6353a31d7d99a036",
+      "title": "Product Delivery Manager - Regulatory",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576864",
+      "posted": "2026-12-19T13:46:19.701931+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bfd2130fbb6958b5",
+      "title": "Senior Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Gurgaon",
+      "company": "EY",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Gurugram-Senior-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1467384733/",
+      "posted": "2026-12-19T13:46:15.367782+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab5cfa8c29ce8b48",
+      "title": "Sr. Analyst, BI, Reporting and Data Visualization 4B",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Sr-Analyst--BI--Reporting-and-Data-Visualization-4B_JR10041946",
+      "posted": "2026-12-19T13:46:15.367487+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a0ddd9ee66b40d10",
+      "title": "Techno-Functional Consultant \u2013 Digital Platforms & Integration",
+      "company": "National Institute for Smart Government",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://saral.nisg.org/job-description?token=db2785aee9ff32a4e1a10834",
+      "posted": "2026-12-19T13:46:13.190968+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd4e9ace9e6759ff",
+      "title": "Founding Member, Cyber Security Engineer (Delhi NCR - Hybrid)",
+      "company": "J.S. Held",
+      "location": "DL, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/JSHeldLLC/744000167934706-founding-member-cyber-security-engineer-delhi-ncr-hybrid-",
+      "posted": "2026-12-19T13:46:13.190849+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "89382d5d4cd24ac8",
+      "title": "Assistant Manager - Production",
+      "company": "Varun Beverages Ltd",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://rjcorphcm-iacbiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/3267",
+      "posted": "2026-12-19T13:46:10.983205+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6b5237fbd16f4d28",
+      "title": "Analyst (Support & Operations)",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207853&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T13:46:10.982994+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b1f7867d38f4b937",
+      "title": "Analyst (Non-Voice)",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=203618&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T13:46:10.982932+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "87e40547d159fe7d",
+      "title": "Assistant Manager | Facility Operations | Hyderabad | DSA Facilities Management",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Assistant-Manager-Facility-Operations-Hyderabad-DSA-Facilities-Management/62477144/",
+      "posted": "2026-12-19T13:46:10.982824+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d98549dc184640e",
+      "title": "Process Associate",
+      "company": "Quadrantech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://quadrantech.keka.com/careers//jobdetails/101122?source=indeed%20job%20posts",
+      "posted": "2026-12-19T13:46:10.982770+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a0ca63c4b650d474",
+      "title": "Associate, Relationship Manager, Credit Program Small, Small Medium Enterprises",
+      "company": "DBS Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Chennai-DBIL/Associate--Relationship-Manager--Credit-Program-Small--Small-Medium-Enterprises_WD91391",
+      "posted": "2026-12-19T13:46:08.659718+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "18a044fb494f376a",
+      "title": "Commercial Banking - BSG-Business Development/Relationship Manager - Vice President",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/commercial-banking-bsg-business-development-relationship-manager-vice-president/287/104712474832",
+      "posted": "2026-12-19T13:46:08.659691+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c040ef7c1509ac45",
+      "title": "Python Development Engineer 3",
+      "company": "Comcast",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.comcast.com/job/-/-/45483/104752310656?source=ind_orga_at",
+      "posted": "2026-12-19T13:46:08.659596+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5512f319ddf1b072",
+      "title": "Product Owner - Data Science/AI",
+      "company": "Capco",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/6ltc5mm61us",
+      "posted": "2026-12-19T13:46:08.659568+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ddce45d4818cd80b",
+      "title": "Data Product Engineer",
+      "company": "U.S. Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260038931EXTERNALENGLOBAL/Data-Product-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T13:46:08.659505+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f08b0c90dfc5cd8",
+      "title": "Inside Sales Manager - Chennai",
+      "company": "Steel On Call Services (India) Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://steeloncall.keka.com/careers/jobdetails/101088?source=indeed%20job%20posts",
+      "posted": "2026-12-19T13:46:08.659425+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "539faa275a79728a",
+      "title": "Manager - RA Unsecured Operations| Chennai",
+      "company": "CSB BANK LTD",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/1138128",
+      "posted": "2026-12-19T13:46:08.659343+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "049b951b100e2642",
       "title": "Senior Finance Functional Consultant",
