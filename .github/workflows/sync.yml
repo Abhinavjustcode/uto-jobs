@@ -1,4 +1,4 @@
-name: Sync Fresh ATS Jobs
+name: Sync & Deploy Live Jobs
 on:
   schedule:
     - cron: "*/30 * * * *"
@@ -8,31 +8,41 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
   issues: read
 
 jobs:
-  sync:
+  sync-and-deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: |
+      - name: Install dependencies & sync live jobs
+        run: |
           pip install -r requirements.txt 2>/dev/null || pip install aiohttp httpx beautifulsoup4
           if [ "${{ github.event_name }}" != "issues" ]; then
             python3 sync_jobs.py --region all
           fi
-          python3 import_github_issues.py
-          python3 update_digest.py
-          python3 build_programmatic_pages.py
+          python3 import_github_issues.py || true
+          python3 update_digest.py || true
+          python3 build_programmatic_pages.py || true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-      - run: |
+      - name: Commit fresh jobs.json
+        run: |
           git config user.name "uto-bot"
           git config user.email "uto-bot@github.com"
           git add jobs.json sitemap.xml README.md jobs/
-          git diff --staged --quiet || (git commit -m "chore: live sync $(date -u +'%Y-%m-%d %H:%M UTC')" && git push)
+          git diff --staged --quiet || (git commit -m "chore: live job sync $(date -u +'%Y-%m-%d %H:%M UTC')" && git push)
+      - name: Trigger GitHub Pages Rebuild
+        uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - uses: actions/deploy-pages@v4

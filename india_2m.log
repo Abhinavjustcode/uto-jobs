@@ -1,0 +1,1914 @@
+Fri Dec 18 20:24:37 IST 2026
+Fetching Indeed India: devops in Kolkata...
+Fetching Indeed India: operations in Delhi...
+Fetching Indeed India: intern in Mumbai...
+Fetching Indeed India: devops in Lucknow...
+Fetching Indeed India: frontend developer in Gurugram...
+Fetching Indeed India: full stack in Pune...
+DONE: +32 new India jobs | Total: 1793
+[main dc364fe] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 738 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   de78d23..dc364fe  main -> main
+Fri Dec 18 20:27:31 IST 2026
+Fetching Indeed India: software engineer in Delhi...
+Fetching Indeed India: business analyst in Hyderabad...
+Fetching Indeed India: devops in Pune...
+Fetching Indeed India: product manager in Mumbai...
+Fetching Indeed India: product manager in Gurugram...
+Fetching Indeed India: qa engineer in India...
+DONE: +62 new India jobs | Total: 1855
+[main 443bc02] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1428 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   dc364fe..443bc02  main -> main
+Fri Dec 18 20:30:31 IST 2026
+Fetching Indeed India: software engineer in India...
+Fetching Indeed India: software engineer in Kolkata...
+Fetching Indeed India: developer in Hyderabad...
+Fetching Indeed India: intern in Lucknow...
+Fetching Indeed India: product manager in Bengaluru...
+Fetching Indeed India: technical support in Noida...
+DONE: +44 new India jobs | Total: 1899
+[main 724af17] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1014 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   443bc02..724af17  main -> main
+Fri Dec 18 20:33:30 IST 2026
+Fetching Indeed India: java developer in Noida...
+Fetching Indeed India: data analyst in Kolkata...
+Fetching Indeed India: python developer in Mumbai...
+Fetching Indeed India: qa engineer in Gurugram...
+Fetching Indeed India: frontend developer in Delhi...
+Fetching Indeed India: data analyst in Chennai...
+DONE: +44 new India jobs | Total: 1943
+[main de2a346] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1014 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   724af17..de2a346  main -> main
+Fri Dec 18 21:11:09 IST 2026
+ERROR:jobspy.indeed:HTTPSConnectionPool(host='apis.indeed.com', port=443): Max retries exceeded with url: /graphql (Caused by NameResolutionError("HTTPSConnection(host='apis.indeed.com', port=443): Failed to resolve 'apis.indeed.com' ([Errno 8] nodename nor servname provided, or not known)"))
+ERROR:jobspy.indeed:HTTPSConnectionPool(host='apis.indeed.com', port=443): Read timed out. (read timeout=15)
+Fetching Indeed India: technical support in Mumbai...
+Fetching Indeed India: python developer in Hyderabad...
+Fetching Indeed India: sales executive in Chennai...
+Fetching Indeed India: developer in Gurugram...
+Fetching Indeed India: java developer in Bengaluru...
+Fetching Indeed India: fresher in Lucknow...
+DONE: +18 new India jobs | Total: 1961
+[main 6a001d1] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 416 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   de2a346..6a001d1  main -> main
+Fri Dec 18 21:20:43 IST 2026
+Fetching Indeed India: developer in Chennai...
+Fetching Indeed India: developer in Lucknow...
+Fetching Indeed India: python developer in Delhi...
+Fetching Indeed India: qa engineer in Hyderabad...
+Fetching Indeed India: sales executive in Bengaluru...
+Fetching Indeed India: intern in Mumbai...
+DONE: +44 new India jobs | Total: 2005
+[main 7b484f9] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1014 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   6a001d1..7b484f9  main -> main
+Fri Dec 18 21:23:30 IST 2026
+Fetching Indeed India: operations in Delhi...
+Fetching Indeed India: software engineer in Chennai...
+Fetching Indeed India: backend developer in Pune...
+Fetching Indeed India: full stack in Kolkata...
+Fetching Indeed India: fresher in Hyderabad...
+Fetching Indeed India: business analyst in India...
+DONE: +49 new India jobs | Total: 2054
+[main e420374] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1129 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   7b484f9..e420374  main -> main
+Fri Dec 18 21:26:18 IST 2026
+Fetching Indeed India: software engineer in Delhi...
+Fetching Indeed India: developer in Lucknow...
+Fetching Indeed India: backend developer in Chennai...
+Fetching Indeed India: frontend developer in Kolkata...
+Fetching Indeed India: qa engineer in Noida...
+Fetching Indeed India: operations in Gurugram...
+DONE: +20 new India jobs | Total: 2074
+[main a6d187a] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 462 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   e420374..a6d187a  main -> main
+Fri Dec 18 21:29:05 IST 2026
+Fetching Indeed India: sales executive in Hyderabad...
+Fetching Indeed India: frontend developer in Delhi...
+Fetching Indeed India: full stack in Noida...
+Fetching Indeed India: developer in Kolkata...
+Fetching Indeed India: frontend developer in Lucknow...
+Fetching Indeed India: data analyst in Bengaluru...
+DONE: +29 new India jobs | Total: 2103
+[main 645d6ca] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 669 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   a6d187a..645d6ca  main -> main
+Fri Dec 18 21:31:52 IST 2026
+Fetching Indeed India: operations in India...
+Fetching Indeed India: data analyst in Gurugram...
+Fetching Indeed India: intern in Chennai...
+Fetching Indeed India: business analyst in Mumbai...
+Fetching Indeed India: software engineer in Kolkata...
+Fetching Indeed India: fresher in Delhi...
+DONE: +83 new India jobs | Total: 2186
+[main b834c89] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1911 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   645d6ca..b834c89  main -> main
+Fri Dec 18 21:34:39 IST 2026
+Fetching Indeed India: technical support in Noida...
+Fetching Indeed India: operations in Chennai...
+Fetching Indeed India: java developer in Pune...
+Fetching Indeed India: backend developer in Mumbai...
+Fetching Indeed India: python developer in Gurugram...
+Fetching Indeed India: data analyst in India...
+DONE: +30 new India jobs | Total: 2216
+[main 9247a1a] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 692 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   b834c89..9247a1a  main -> main
+Fri Dec 18 21:45:11 IST 2026
+Fetching Indeed India: python developer in Hyderabad...
+Fetching Indeed India: developer in Noida...
+Fetching Indeed India: data analyst in Bengaluru...
+Fetching Indeed India: backend developer in Chennai...
+Fetching Indeed India: business analyst in Gurugram...
+Fetching Indeed India: qa engineer in Pune...
+DONE: +23 new India jobs | Total: 2239
+[main 0e55315] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 531 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   9247a1a..0e55315  main -> main
+Fri Dec 18 21:47:59 IST 2026
+Fetching Indeed India: business analyst in Noida...
+Fetching Indeed India: python developer in Hyderabad...
+Fetching Indeed India: frontend developer in Delhi...
+Fetching Indeed India: software engineer in Kolkata...
+Fetching Indeed India: java developer in Bengaluru...
+Fetching Indeed India: product manager in Mumbai...
+DONE: +21 new India jobs | Total: 2260
+[main d1e93c3] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 485 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: d269bc9
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   0e55315..d1e93c3  main -> main
+Fri Dec 18 21:50:47 IST 2026
+Fetching Indeed India: developer in Lucknow...
+Fetching Indeed India: product manager in Mumbai...
+Fetching Indeed India: full stack in Kolkata...
+Fetching Indeed India: frontend developer in India...
+Fetching Indeed India: product manager in Noida...
+Fetching Indeed India: frontend developer in Bengaluru...
+DONE: +16 new India jobs | Total: 2276
+[main 337fb1b] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 370 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 3d1c4ba
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   d1e93c3..337fb1b  main -> main
+Fri Dec 18 21:53:37 IST 2026
+Fetching Indeed India: fresher in Gurugram...
+Fetching Indeed India: frontend developer in Delhi...
+Fetching Indeed India: data analyst in Bengaluru...
+Fetching Indeed India: qa engineer in Noida...
+Fetching Indeed India: data analyst in India...
+Fetching Indeed India: technical support in Chennai...
+DONE: +11 new India jobs | Total: 2287
+[main ecd1cf1] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 255 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 921f8c1
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   337fb1b..ecd1cf1  main -> main
+Fri Dec 18 22:43:05 IST 2026
+Fetching Indeed India: fresher in Delhi...
+Fetching Indeed India: operations in Gurugram...
+Fetching Indeed India: developer in Bengaluru...
+Fetching Indeed India: backend developer in Chennai...
+Fetching Indeed India: devops in Lucknow...
+Fetching Indeed India: software engineer in Noida...
+DONE: +78 new India jobs | Total: 1624
+[main 311c626] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 18708 insertions(+), 33966 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: d1ddc87
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   ecd1cf1..311c626  main -> main
+Fri Dec 18 23:32:10 IST 2026
+Fetching Indeed India: intern in Chennai...
+Fetching Indeed India: backend developer in Noida...
+Fetching Indeed India: product manager in India...
+Fetching Indeed India: python developer in Kolkata...
+Fetching Indeed India: full stack in Lucknow...
+Fetching Indeed India: technical support in Bengaluru...
+DONE: +52 new India jobs | Total: 1676
+[main bfd501e] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1198 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 14bd802
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   311c626..bfd501e  main -> main
+Sat Dec 19 00:28:10 IST 2026
+Fetching Indeed India: frontend developer in Chennai...
+Fetching Indeed India: product manager in Lucknow...
+Fetching Indeed India: sales executive in Kolkata...
+Fetching Indeed India: product manager in Pune...
+Fetching Indeed India: fresher in Mumbai...
+Fetching Indeed India: sales executive in India...
+DONE: +99 new India jobs | Total: 1775
+[main 4007aa6] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2279 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: d6321b4
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   bfd501e..4007aa6  main -> main
+Sat Dec 19 01:13:19 IST 2026
+Fetching Indeed India: python developer in Noida...
+Fetching Indeed India: software engineer in Lucknow...
+Fetching Indeed India: full stack in Pune...
+Fetching Indeed India: sales executive in Gurugram...
+Fetching Indeed India: devops in Hyderabad...
+Fetching Indeed India: full stack in Chennai...
+DONE: +90 new India jobs | Total: 1865
+[main 56ae1a6] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2072 insertions(+), 2 deletions(-)
+fatal: unable to access 'https://github.com/Abhinavjustcode/uto-jobs.git/': Failed to connect to github.com port 443 after 925383 ms: Timeout was reached
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   4007aa6..56ae1a6  main -> main
+Sat Dec 19 02:13:57 IST 2026
+Fetching Indeed India: sales executive in Lucknow...
+Fetching Indeed India: python developer in Pune...
+Fetching Indeed India: java developer in Mumbai...
+Fetching Indeed India: technical support in Hyderabad...
+Fetching Indeed India: frontend developer in Delhi...
+Fetching Indeed India: qa engineer in India...
+DONE: +54 new India jobs | Total: 1919
+[main 3845cb7] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1244 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 949feee
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   56ae1a6..3845cb7  main -> main
+Sat Dec 19 03:06:10 IST 2026
+Fetching Indeed India: devops in India...
+Fetching Indeed India: developer in Mumbai...
+Fetching Indeed India: operations in Gurugram...
+Fetching Indeed India: python developer in Noida...
+Fetching Indeed India: sales executive in Lucknow...
+Fetching Indeed India: backend developer in Delhi...
+DONE: +19 new India jobs | Total: 1938
+[main fe74c97] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 439 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 5a61f74
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   3845cb7..fe74c97  main -> main
+Sat Dec 19 03:55:17 IST 2026
+Fetching Indeed India: backend developer in Kolkata...
+Fetching Indeed India: business analyst in Hyderabad...
+Fetching Indeed India: software engineer in Pune...
+Fetching Indeed India: sales executive in Gurugram...
+Fetching Indeed India: frontend developer in India...
+Fetching Indeed India: software engineer in Chennai...
+DONE: +42 new India jobs | Total: 1980
+[main bcc02bf] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 968 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 7a5460e
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   fe74c97..bcc02bf  main -> main
+Sat Dec 19 04:59:52 IST 2026
+Fetching Indeed India: technical support in Kolkata...
+Fetching Indeed India: frontend developer in Bengaluru...
+Fetching Indeed India: developer in Noida...
+Fetching Indeed India: business analyst in Lucknow...
+Fetching Indeed India: sales executive in Chennai...
+Fetching Indeed India: frontend developer in Hyderabad...
+DONE: +23 new India jobs | Total: 2003
+[main e33636d] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 531 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 6db3930
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   bcc02bf..e33636d  main -> main
+Sat Dec 19 05:53:35 IST 2026
+Fetching Indeed India: devops in Lucknow...
+Fetching Indeed India: business analyst in Chennai...
+Fetching Indeed India: technical support in Kolkata...
+Fetching Indeed India: business analyst in Delhi...
+Fetching Indeed India: software engineer in Pune...
+Fetching Indeed India: backend developer in India...
+DONE: +23 new India jobs | Total: 2026
+[main ad24ece] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 531 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: f418c22
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   e33636d..ad24ece  main -> main
+Sat Dec 19 06:42:40 IST 2026
+Fetching Indeed India: devops in Lucknow...
+Fetching Indeed India: backend developer in Hyderabad...
+Fetching Indeed India: java developer in Kolkata...
+Fetching Indeed India: backend developer in Mumbai...
+Fetching Indeed India: qa engineer in Bengaluru...
+Fetching Indeed India: business analyst in Gurugram...
+DONE: +50 new India jobs | Total: 2076
+[main 36fd87c] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1152 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: f54247a
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   ad24ece..36fd87c  main -> main
+Sat Dec 19 07:31:44 IST 2026
+Fetching Indeed India: python developer in Bengaluru...
+Fetching Indeed India: full stack in Kolkata...
+Fetching Indeed India: backend developer in Noida...
+Fetching Indeed India: devops in Pune...
+Fetching Indeed India: fresher in Gurugram...
+Fetching Indeed India: devops in Lucknow...
+DONE: +40 new India jobs | Total: 2116
+[main 0fb64c1] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 922 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 7d6f880
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   36fd87c..0fb64c1  main -> main
+Sat Dec 19 08:27:21 IST 2026
+Fetching Indeed India: intern in Gurugram...
+Fetching Indeed India: fresher in Kolkata...
+Fetching Indeed India: data analyst in Noida...
+Fetching Indeed India: frontend developer in Hyderabad...
+Fetching Indeed India: python developer in India...
+Fetching Indeed India: data analyst in Delhi...
+DONE: +32 new India jobs | Total: 2148
+[main 46b56b3] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 738 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 1fa6565
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   0fb64c1..46b56b3  main -> main
+Sat Dec 19 09:28:02 IST 2026
+Fetching Indeed India: backend developer in Noida...
+Fetching Indeed India: frontend developer in Delhi...
+Fetching Indeed India: qa engineer in Lucknow...
+Fetching Indeed India: sales executive in Hyderabad...
+Fetching Indeed India: devops in Chennai...
+Fetching Indeed India: developer in India...
+DONE: +18 new India jobs | Total: 2166
+[main 2aae9cb] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 416 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 1091b44
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   46b56b3..2aae9cb  main -> main
+Sat Dec 19 10:13:06 IST 2026
+Fetching Indeed India: python developer in Bengaluru...
+Fetching Indeed India: full stack in Chennai...
+Fetching Indeed India: frontend developer in Hyderabad...
+Fetching Indeed India: operations in Mumbai...
+Fetching Indeed India: qa engineer in Delhi...
+Fetching Indeed India: software engineer in Kolkata...
+DONE: +8 new India jobs | Total: 2174
+[main 36fe8dd] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 186 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 8a08dc6
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   2aae9cb..36fe8dd  main -> main
+Sat Dec 19 10:19:48 IST 2026
+Fetching Indeed India: data analyst in Pune...
+Fetching Indeed India: frontend developer in Noida...
+Fetching Indeed India: business analyst in Chennai...
+Fetching Indeed India: product manager in India...
+Fetching Indeed India: operations in Kolkata...
+Fetching Indeed India: software engineer in Mumbai...
+DONE: +34 new India jobs | Total: 2208
+[main f1fe5b0] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 784 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: d44ff81
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   36fe8dd..f1fe5b0  main -> main
+Sat Dec 19 10:22:35 IST 2026
+Fetching Indeed India: qa engineer in Bengaluru...
+Fetching Indeed India: intern in Chennai...
+Fetching Indeed India: frontend developer in India...
+Fetching Indeed India: technical support in Noida...
+Fetching Indeed India: python developer in Mumbai...
+Fetching Indeed India: intern in Pune...
+DONE: +24 new India jobs | Total: 2232
+[main 9b82702] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 554 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 078edda
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   f1fe5b0..9b82702  main -> main
+Sat Dec 19 10:25:23 IST 2026
+Fetching Indeed India: fresher in Kolkata...
+Fetching Indeed India: operations in Chennai...
+Fetching Indeed India: data analyst in Delhi...
+Fetching Indeed India: developer in Noida...
+Fetching Indeed India: business analyst in Bengaluru...
+Fetching Indeed India: sales executive in Mumbai...
+DONE: +54 new India jobs | Total: 2286
+[main 83b5cb6] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1244 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: cc63125
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   9b82702..83b5cb6  main -> main
+Sat Dec 19 10:28:10 IST 2026
+Fetching Indeed India: developer in Hyderabad...
+Fetching Indeed India: technical support in Gurugram...
+Fetching Indeed India: java developer in Pune...
+Fetching Indeed India: qa engineer in Chennai...
+Fetching Indeed India: intern in Mumbai...
+Fetching Indeed India: devops in India...
+DONE: +37 new India jobs | Total: 2323
+[main 4e6372b] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 853 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 07f5536
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   83b5cb6..4e6372b  main -> main
+Sat Dec 19 10:31:22 IST 2026
+Fetching Indeed India: frontend developer in Hyderabad...
+Fetching Indeed India: qa engineer in Bengaluru...
+Fetching Indeed India: operations in Chennai...
+Fetching Indeed India: data analyst in Kolkata...
+Fetching Indeed India: devops in Gurugram...
+Fetching Indeed India: frontend developer in Noida...
+DONE: +15 new India jobs | Total: 2338
+[main 53a81a6] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 347 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 1affce8
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   4e6372b..53a81a6  main -> main
+Sat Dec 19 10:34:09 IST 2026
+Fetching Indeed India: business analyst in Delhi...
+Fetching Indeed India: java developer in India...
+Fetching Indeed India: business analyst in Bengaluru...
+Fetching Indeed India: business analyst in Hyderabad...
+Fetching Indeed India: sales executive in Noida...
+Fetching Indeed India: devops in Pune...
+DONE: +26 new India jobs | Total: 2364
+[main 0cd419c] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 600 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 8bc95c3
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   53a81a6..0cd419c  main -> main
+Sat Dec 19 10:36:56 IST 2026
+Fetching Indeed India: data analyst in India...
+Fetching Indeed India: backend developer in Gurugram...
+Fetching Indeed India: java developer in Mumbai...
+Fetching Indeed India: operations in Bengaluru...
+Fetching Indeed India: java developer in Kolkata...
+Fetching Indeed India: devops in Hyderabad...
+DONE: +13 new India jobs | Total: 2377
+[main 7dcc281] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 301 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: c6b5437
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   0cd419c..7dcc281  main -> main
+Sat Dec 19 10:39:55 IST 2026
+Fetching Indeed India: fresher in Gurugram...
+Fetching Indeed India: fresher in Delhi...
+Fetching Indeed India: software engineer in Lucknow...
+Fetching Indeed India: java developer in Mumbai...
+Fetching Indeed India: backend developer in Bengaluru...
+Fetching Indeed India: software engineer in India...
+DONE: +33 new India jobs | Total: 2410
+[main 74ddeec] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 761 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 5206c83
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   7dcc281..74ddeec  main -> main
+Sat Dec 19 11:19:45 IST 2026
+ERROR:jobspy.indeed:HTTPSConnectionPool(host='apis.indeed.com', port=443): Read timed out. (read timeout=15)
+Fetching Indeed India: business analyst in Gurugram...
+Fetching Indeed India: fresher in India...
+Fetching Indeed India: full stack in Bengaluru...
+Fetching Indeed India: full stack in Mumbai...
+Fetching Indeed India: java developer in Delhi...
+Fetching Indeed India: full stack in Chennai...
+DONE: +32 new India jobs | Total: 2442
+[main f6c6459] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 738 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 8817de6
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   74ddeec..f6c6459  main -> main
+Sat Dec 19 12:09:23 IST 2026
+Fetching Indeed India: sales executive in Kolkata...
+Fetching Indeed India: backend developer in Gurugram...
+Fetching Indeed India: full stack in Noida...
+Fetching Indeed India: developer in Chennai...
+Fetching Indeed India: java developer in Lucknow...
+Fetching Indeed India: devops in Pune...
+DONE: +21 new India jobs | Total: 2463
+[main d8c9a92] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 485 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: de282ea
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   f6c6459..d8c9a92  main -> main
+Sat Dec 19 13:13:43 IST 2026
+Fetching Indeed India: data analyst in Lucknow...
+Fetching Indeed India: sales executive in Noida...
+Fetching Indeed India: developer in Hyderabad...
+Fetching Indeed India: operations in Chennai...
+Fetching Indeed India: product manager in Bengaluru...
+Fetching Indeed India: java developer in Kolkata...
+DONE: +23 new India jobs | Total: 2486
+[main c5d9652] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 531 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 4081c7f
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   d8c9a92..c5d9652  main -> main
+Sat Dec 19 13:59:00 IST 2026
+ERROR:jobspy.indeed:HTTPSConnectionPool(host='apis.indeed.com', port=443): Read timed out. (read timeout=15)
+Fetching Indeed India: python developer in Kolkata...
+Fetching Indeed India: developer in Hyderabad...
+Fetching Indeed India: technical support in Delhi...
+Fetching Indeed India: full stack in India...
+Fetching Indeed India: software engineer in Bengaluru...
+Fetching Indeed India: business analyst in Pune...
+DONE: +10 new India jobs | Total: 2496
+[main 20a5efd] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 232 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: c71a816
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   c5d9652..20a5efd  main -> main
+Sat Dec 19 14:59:53 IST 2026
+Fetching Indeed India: software engineer in Mumbai...
+Fetching Indeed India: developer in Delhi...
+Fetching Indeed India: product manager in Gurugram...
+Fetching Indeed India: technical support in Bengaluru...
+Fetching Indeed India: business analyst in Kolkata...
+Fetching Indeed India: data analyst in India...
+DONE: +11 new India jobs | Total: 2507
+[main 5578dfa] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 255 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: f735672
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   20a5efd..5578dfa  main -> main
+Sat Dec 19 16:00:31 IST 2026
+Fetching Indeed India: software engineer in Gurugram...
+Fetching Indeed India: java developer in India...
+Fetching Indeed India: sales executive in Lucknow...
+Fetching Indeed India: data analyst in Pune...
+Fetching Indeed India: fresher in Mumbai...
+Fetching Indeed India: full stack in Noida...
+DONE: +46 new India jobs | Total: 2553
+[main db2c971] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1060 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 9bb5e8c
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   5578dfa..db2c971  main -> main
+Sat Dec 19 16:45:53 IST 2026
+Fetching Indeed India: data analyst in Lucknow...
+Fetching Indeed India: intern in Mumbai...
+Fetching Indeed India: software engineer in Bengaluru...
+Fetching Indeed India: fresher in Chennai...
+Fetching Indeed India: technical support in Pune...
+Fetching Indeed India: product manager in India...
+DONE: +16 new India jobs | Total: 2569
+[main 997d54f] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 370 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 451c745
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   db2c971..997d54f  main -> main
+Sat Dec 19 17:46:38 IST 2026
+Fetching Indeed India: technical support in Delhi...
+Fetching Indeed India: technical support in Kolkata...
+Fetching Indeed India: qa engineer in Gurugram...
+Fetching Indeed India: frontend developer in Hyderabad...
+Fetching Indeed India: product manager in Mumbai...
+Fetching Indeed India: technical support in Pune...
+DONE: +19 new India jobs | Total: 2588
+[main 31a486d] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 439 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 98219cf
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   997d54f..31a486d  main -> main
+Sat Dec 19 18:36:01 IST 2026
+Fetching Indeed India: frontend developer in Chennai...
+Fetching Indeed India: software engineer in Noida...
+Fetching Indeed India: devops in Lucknow...
+Fetching Indeed India: operations in Bengaluru...
+Fetching Indeed India: software engineer in Mumbai...
+Fetching Indeed India: full stack in Pune...
+DONE: +10 new India jobs | Total: 2598
+[main 6742fde] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 232 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: ebc576b
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   31a486d..6742fde  main -> main
+Sat Dec 19 19:16:06 IST 2026
+Fetching Indeed India: product manager in Chennai...
+Fetching Indeed India: operations in Hyderabad...
+Fetching Indeed India: devops in Delhi...
+Fetching Indeed India: business analyst in Noida...
+Fetching Indeed India: qa engineer in Lucknow...
+Fetching Indeed India: product manager in Mumbai...
+DONE: +17 new India jobs | Total: 2615
+[main 7f08508] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 393 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 6ee8e40
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   6742fde..7f08508  main -> main
+Sat Dec 19 19:18:55 IST 2026
+Fetching Indeed India: python developer in Delhi...
+Fetching Indeed India: software engineer in India...
+Fetching Indeed India: backend developer in Hyderabad...
+Fetching Indeed India: business analyst in Pune...
+Fetching Indeed India: python developer in Noida...
+Fetching Indeed India: fresher in Bengaluru...
+DONE: +18 new India jobs | Total: 2633
+[main 59dde7b] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 416 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: e85d527
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   7f08508..59dde7b  main -> main
+Sat Dec 19 19:21:43 IST 2026
+Fetching Indeed India: data analyst in Bengaluru...
+Fetching Indeed India: sales executive in Kolkata...
+Fetching Indeed India: fresher in India...
+Fetching Indeed India: software engineer in Noida...
+Fetching Indeed India: data analyst in Hyderabad...
+Fetching Indeed India: data analyst in Mumbai...
+DONE: +49 new India jobs | Total: 2682
+[main 593210f] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1129 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: d70bfe7
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   59dde7b..593210f  main -> main
+Sat Dec 19 19:24:30 IST 2026
+Fetching Indeed India: sales executive in Kolkata...
+Fetching Indeed India: java developer in Gurugram...
+Fetching Indeed India: full stack in Hyderabad...
+Fetching Indeed India: intern in Lucknow...
+Fetching Indeed India: operations in Bengaluru...
+Fetching Indeed India: frontend developer in India...
+DONE: +20 new India jobs | Total: 2702
+[main 570b5d0] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 462 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: e060085
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   593210f..570b5d0  main -> main
+Sat Dec 19 19:27:18 IST 2026
+Fetching Indeed India: backend developer in Noida...
+Fetching Indeed India: operations in Gurugram...
+Fetching Indeed India: developer in India...
+Fetching Indeed India: devops in Pune...
+Fetching Indeed India: fresher in Bengaluru...
+Fetching Indeed India: python developer in Chennai...
+DONE: +9 new India jobs | Total: 2711
+[main 180589f] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 209 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 3ac2072
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   570b5d0..180589f  main -> main
+Sat Dec 19 19:30:06 IST 2026
+Fetching Indeed India: java developer in Gurugram...
+Fetching Indeed India: developer in Pune...
+Fetching Indeed India: python developer in Kolkata...
+Fetching Indeed India: operations in India...
+Fetching Indeed India: full stack in Noida...
+Fetching Indeed India: full stack in Delhi...
+DONE: +6 new India jobs | Total: 2717
+[main 6aebdf3] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 140 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 4b97008
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   180589f..6aebdf3  main -> main
+Sat Dec 19 19:32:53 IST 2026
+Fetching Indeed India: frontend developer in Pune...
+Fetching Indeed India: java developer in Hyderabad...
+Fetching Indeed India: technical support in Kolkata...
+Fetching Indeed India: technical support in Chennai...
+Fetching Indeed India: fresher in India...
+Fetching Indeed India: product manager in Bengaluru...
+DONE: +16 new India jobs | Total: 2733
+[main 2070088] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 370 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 7d299d2
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   6aebdf3..2070088  main -> main
+Sat Dec 19 19:35:40 IST 2026
+Fetching Indeed India: business analyst in Noida...
+Fetching Indeed India: developer in Pune...
+Fetching Indeed India: frontend developer in Bengaluru...
+Fetching Indeed India: sales executive in Delhi...
+Fetching Indeed India: intern in India...
+Fetching Indeed India: developer in Chennai...
+DONE: +4 new India jobs | Total: 2737
+[main 938ed94] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 94 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 54d085b
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   2070088..938ed94  main -> main
+Sat Dec 19 19:38:28 IST 2026
+Fetching Indeed India: technical support in Mumbai...
+Fetching Indeed India: sales executive in Hyderabad...
+Fetching Indeed India: qa engineer in Chennai...
+Fetching Indeed India: full stack in Delhi...
+Fetching Indeed India: technical support in Bengaluru...
+Fetching Indeed India: full stack in India...
+DONE: +3 new India jobs | Total: 2740
+[main 90b54ea] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 71 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 9d3069e
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   938ed94..90b54ea  main -> main
+Sat Dec 19 19:41:17 IST 2026
+Fetching Indeed India: python developer in Hyderabad...
+Fetching Indeed India: operations in Bengaluru...
+Fetching Indeed India: technical support in Chennai...
+Fetching Indeed India: fresher in Kolkata...
+Fetching Indeed India: frontend developer in Delhi...
+Fetching Indeed India: business analyst in Mumbai...
+DONE: +25 new India jobs | Total: 2765
+[main dc10067] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 577 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: e216409
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   a44d5c0..dc10067  main -> main
+Sat Dec 19 19:44:05 IST 2026
+Fetching Indeed India: developer in Delhi...
+Fetching Indeed India: java developer in Chennai...
+Fetching Indeed India: backend developer in Pune...
+Fetching Indeed India: full stack in Gurugram...
+Fetching Indeed India: java developer in Bengaluru...
+Fetching Indeed India: devops in Mumbai...
+DONE: +24 new India jobs | Total: 2789
+[main 750133e] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 554 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   7fee053..750133e  main -> main
+Sat Dec 19 19:46:53 IST 2026
+Fetching Indeed India: data analyst in Delhi...
+Fetching Indeed India: full stack in Lucknow...
+Fetching Indeed India: full stack in Kolkata...
+Fetching Indeed India: software engineer in Bengaluru...
+Fetching Indeed India: operations in Pune...
+Fetching Indeed India: operations in Gurugram...
+DONE: +4 new India jobs | Total: 2793
+[main 7993def] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 94 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   ba62205..7993def  main -> main
+Sat Dec 19 19:49:40 IST 2026
+Fetching Indeed India: java developer in Noida...
+Fetching Indeed India: fresher in Gurugram...
+Fetching Indeed India: operations in Delhi...
+Fetching Indeed India: python developer in Kolkata...
+Fetching Indeed India: full stack in Hyderabad...
+Fetching Indeed India: operations in Chennai...
+DONE: +11 new India jobs | Total: 2804
+[main 11fc39b] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 255 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   36ab732..11fc39b  main -> main
+Sat Dec 19 19:52:28 IST 2026
+Fetching Indeed India: python developer in Delhi...
+Fetching Indeed India: frontend developer in Gurugram...
+Fetching Indeed India: backend developer in Kolkata...
+Fetching Indeed India: backend developer in Chennai...
+Fetching Indeed India: python developer in Mumbai...
+Fetching Indeed India: product manager in Hyderabad...
+DONE: +19 new India jobs | Total: 2823
+[main 253827a] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 439 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   06d3547..253827a  main -> main
+Sat Dec 19 19:55:15 IST 2026
+Fetching Indeed India: business analyst in Delhi...
+Fetching Indeed India: full stack in Gurugram...
+Fetching Indeed India: business analyst in Lucknow...
+Fetching Indeed India: intern in Kolkata...
+Fetching Indeed India: backend developer in Hyderabad...
+Fetching Indeed India: sales executive in India...
+DONE: +5 new India jobs | Total: 2828
+[main 90ffe16] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 117 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   253827a..90ffe16  main -> main
+Sat Dec 19 19:58:02 IST 2026
+Fetching Indeed India: developer in Gurugram...
+Fetching Indeed India: full stack in Mumbai...
+Fetching Indeed India: backend developer in Bengaluru...
+Fetching Indeed India: java developer in Kolkata...
+Fetching Indeed India: devops in Lucknow...
+Fetching Indeed India: product manager in Delhi...
+DONE: +8 new India jobs | Total: 2836
+[main 0eae863] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 186 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   90ffe16..0eae863  main -> main
+Sat Dec 19 20:00:49 IST 2026
+Fetching Indeed India: operations in Pune...
+Fetching Indeed India: python developer in Chennai...
+Fetching Indeed India: product manager in Noida...
+Fetching Indeed India: product manager in Lucknow...
+Fetching Indeed India: technical support in India...
+Fetching Indeed India: fresher in Mumbai...
+DONE: +23 new India jobs | Total: 2859
+[main a49a204] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 531 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 26f0c89
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   0eae863..a49a204  main -> main
+Sat Dec 19 20:03:40 IST 2026
+Fetching Indeed India: backend developer in Mumbai...
+Fetching Indeed India: devops in Pune...
+Fetching Indeed India: qa engineer in Noida...
+Fetching Indeed India: technical support in Lucknow...
+Fetching Indeed India: backend developer in Hyderabad...
+Fetching Indeed India: product manager in Gurugram...
+DONE: +2 new India jobs | Total: 2861
+[main d738723] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 48 insertions(+), 2 deletions(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: 2f2ecb9
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   a49a204..d738723  main -> main
+Sat Dec 19 20:06:37 IST 2026
+Fetching Indeed India: product manager in Bengaluru...
+Fetching Indeed India: operations in Delhi...
+Fetching Indeed India: developer in Hyderabad...
+Fetching Indeed India: java developer in Chennai...
+Fetching Indeed India: backend developer in Lucknow...
+Fetching Indeed India: backend developer in Gurugram...
+DONE: +0 new India jobs | Total: 2861
+[main 5964238] chore: live India jobs update
+ Committer: Abhinav Dwivedi <abhinavdwivedi@Abhinavs-MacBook-Air.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+From https://github.com/Abhinavjustcode/uto-jobs
+ * branch            main       -> FETCH_HEAD
+Created autostash: e0c1e00
+Current branch main is up to date.
+Applied autostash.
+To https://github.com/Abhinavjustcode/uto-jobs.git
+   9a000e2..5964238  main -> main

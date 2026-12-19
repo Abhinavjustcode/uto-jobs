@@ -31,21 +31,21 @@ Set any of these environment variables before running `sync_jobs.py` to pull lis
 - `RAPIDAPI_KEY`
 
 <!-- LIVE_STATS_START -->
-## 📊 Live Hiring Pulse (Updated `2026-12-18 UTC`)
-- **Total Verified Fresh Roles:** `1546`
-- **Active Hiring Companies:** `447`
+## 📊 Live Hiring Pulse (Updated `2026-12-19 UTC`)
+- **Total Verified Fresh Roles:** `1269`
+- **Active Hiring Companies:** `419`
 
 | Hub / Region | Live Open Roles |
 | :--- | :---: |
-| Bengaluru | **31** |
-| Hyderabad | **4** |
-| Noida | **1** |
-| Delhi | **1** |
-| Mumbai | **5** |
-| Pune | **4** |
-| Uttar Pradesh | **1** |
-| Remote | **167** |
-| India | **50** |
+| Bengaluru | **30** |
+| Hyderabad | **0** |
+| Noida | **0** |
+| Delhi | **0** |
+| Mumbai | **0** |
+| Pune | **0** |
+| Uttar Pradesh | **0** |
+| Remote | **329** |
+| India | **40** |
 
-**Top Hiring Companies Right Now:** Pinterest (122), Chime (71), Carta (55), Robinhood (32), Okta India (31), Openai (29), Airbnb (28), Databricks (28), Anthropic (26), Reddit (25)
+**Top Hiring Companies Right Now:** Gitlab (198), Fivetran (95), Dropbox India (45), MY Humancapital (39), Anthropic (29), Airbnb (19), Databricks (18), Roadsurfer (14), The Exploration Company (12), Elastic (12)
 <!-- LIVE_STATS_END -->
