@@ -1,7 +1,467 @@
 {
-  "generated_at": "2026-12-19T13:51:57.216032+00:00",
-  "total": 2682,
+  "generated_at": "2026-12-19T13:54:44.873945+00:00",
+  "total": 2702,
   "jobs": [
+    {
+      "id": "f450659567119f5e",
+      "title": "Executive \u2013 Logistics",
+      "company": "Computer Junction",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.cjpl.in/job/executive-logistics-2/",
+      "posted": "2026-12-19T13:54:40.926538+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15ed2da244531eb3",
+      "title": "Video Editor Intern",
+      "company": "Finowings Training Academy Pvt Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6ccd77d3f8c89dab",
+      "posted": "2026-12-19T13:54:38.421828+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "471a62904a83143a",
+      "title": "Video Editor Intern",
+      "company": "Finowings Training Academy Pvt. Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0fab01445c238a77",
+      "posted": "2026-12-19T13:54:38.421776+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb88d56602c40e16",
+      "title": "Business Development Associate Intern (or Sales Intern).",
+      "company": "Shizi Softwares",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=32b083ac891408f3",
+      "posted": "2026-12-19T13:54:38.421723+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a5ee172772d1a539",
+      "title": "Business Process Intern",
+      "company": "Pinnacleway Biz Solutions Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9bdd4572a3083be0",
+      "posted": "2026-12-19T13:54:38.421668+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "900837fc8a94f8bb",
+      "title": "Influencer Marketing Intern",
+      "company": "AppInventiv Technologies",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=78477b7f0d86bb84",
+      "posted": "2026-12-19T13:54:38.421611+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f9dbfce36e26866e",
+      "title": "Business Development Associate Intern",
+      "company": "Abbycomm Business Solutions",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f0ff4d63783516c2",
+      "posted": "2026-12-19T13:54:38.421532+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6523467f9eebec11",
+      "title": "Digital Marketing Intern",
+      "company": "digital dose media",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c2a9046590bb4451",
+      "posted": "2026-12-19T13:54:38.421462+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b2d4a87f4da12f90",
+      "title": "Sales and Marketing Intern",
+      "company": "Sunplus Power Pvt. Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=dda2a2694011ab8a",
+      "posted": "2026-12-19T13:54:38.421369+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "794b417f8a6059ad",
+      "title": "Senior Full Stack Consultant",
+      "company": "Ensono",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/rh58sv755us",
+      "posted": "2026-12-19T13:54:36.404928+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "168b0b316c5ab833",
+      "title": "Associate Talent Acquisition",
+      "company": "Techolution",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hire.techolution.com/careers/12a7fe5d-b347-4a2b-ab59-440d7a8b417a",
+      "posted": "2026-12-19T13:54:36.404870+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2c30946c433581e1",
+      "title": "Associate Specialist, - AI Engineer Agentic Products-FDE",
+      "company": "MSD",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.msd.com/gb/en/job/R430229",
+      "posted": "2026-12-19T13:54:36.404846+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "968e74d94d58118f",
+      "title": "Product Specialist, Policy gTech Ads Customer Experience",
+      "company": "Google",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.google.com/jobs/results/101538186529776326-product-specialist/",
+      "posted": "2026-12-19T13:54:36.404690+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0c4fe80d0c5964af",
+      "title": "SW Engineer III",
+      "company": "NCR Atleos",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_apacatleos/job/HYDERABAD-IND/SW-Engineer-III_R1155591",
+      "posted": "2026-12-19T13:54:36.404651+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7f3f11ee80023a48",
+      "title": "CISNGE - Full Stack Engineer/ServiceNow HRSD",
+      "company": "Infosys",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-EXTERNAL-257919&sourceId=4010",
+      "posted": "2026-12-19T13:54:36.404588+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e4d6a38922d960be",
+      "title": "Full Stack Modernization Engineer (.NET, React & Cloud)",
+      "company": "Avature",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16600&source=Indeed",
+      "posted": "2026-12-19T13:54:36.404547+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df33f2d9166d9935",
+      "title": "Software Engineer III - JavaFullStack, React, AWS",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154577011",
+      "posted": "2026-12-19T13:54:36.404366+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a8e339f54220f5eb",
+      "title": "Software Engineer III - Fullstack Business Banking",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576365",
+      "posted": "2026-12-19T13:54:36.404304+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4c60bff4ead15ba7",
+      "title": "Software Engineer Lead",
+      "company": "Optum",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2405388&lang=en",
+      "posted": "2026-12-19T13:54:34.209383+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "329b82fb3acf4324",
+      "title": "11.Android Engineer",
+      "company": "PayPay India",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4737020006",
+      "posted": "2026-12-19T13:54:34.209224+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "2daf93c7b3d206fe",
       "title": "Analyst, Insights",
