@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-19T18:16:00.661165+00:00",
-  "total": 2431,
+  "generated_at": "2026-12-19T18:18:53.371460+00:00",
+  "total": 2432,
   "jobs": [
+    {
+      "id": "33265dfc7957787e",
+      "title": "Senior Python Software Engineer - Data",
+      "company": "EPAM Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltpx27tjn6x72xb5b7_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T18:18:43.792173+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "3ae1c2ad8e544bf3",
       "title": "Senior Software Engineer - (SQL / PL-SQL and Unix)",
