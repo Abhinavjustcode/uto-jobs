@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T17:39:31.283858+00:00",
-  "total": 2382,
+  "generated_at": "2026-12-19T17:42:19.989386+00:00",
+  "total": 2386,
   "jobs": [
+    {
+      "id": "e17f75b322d07e95",
+      "title": "Facade Designer",
+      "company": "Arup",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.arup.com/jobs/facade-designer-37947",
+      "posted": "2026-12-19T17:42:16.471355+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d878981c7dfbf769",
+      "title": "Senior UX/UI Designer",
+      "company": "Morningstar",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Senior-UX-UI-Designer_REQ-059555",
+      "posted": "2026-12-19T17:42:16.471244+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d0f8cecbe3241f52",
+      "title": "Principal Technical Consultant, Water Engineer",
+      "company": "Worley",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.worley.com/careers/job/1133917561004",
+      "posted": "2026-12-19T17:42:16.471172+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f53573bfb671a5dd",
+      "title": "Senior Technical Manager",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201472&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T17:42:06.961061+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "1b157c2e735d9f73",
       "title": "Power Platform Developer",
