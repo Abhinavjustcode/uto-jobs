@@ -118,6 +118,21 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
 </style>
 
   <script defer src="/_vercel/speed-insights/script.js"></script>
+
+<style id="uto-highest-rendering">
+  /* Skip off-screen layout & paint work for 2,300+ job cards */
+  .job-card, .card, [class*="job-item"], article {
+    content-visibility: auto;
+    contain-intrinsic-size: 1px 110px;
+    contain: layout style;
+  }
+  /* GPU hardware acceleration for smooth scrolling */
+  main, #jobs-list, #job-list, .jobs-container {
+    transform: translateZ(0);
+    will-change: scroll-position;
+  }
+</style>
+
 </head>
 <body>
 <canvas id="bg"></canvas>

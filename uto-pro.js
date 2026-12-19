@@ -1579,3 +1579,20 @@
     }
   };
 })();
+
+
+// ==========================================================
+// UTO Highest Rendering Boost (rAF + Passive Event Listeners)
+// ==========================================================
+(function() {
+  // Force passive touch/wheel listeners so mobile scroll never blocks main thread
+  const origAdd = EventTarget.prototype.addEventListener;
+  EventTarget.prototype.addEventListener = function(type, listener, options) {
+    if (type === 'scroll' || type === 'touchstart' || type === 'touchmove' || type === 'wheel') {
+      if (typeof options === 'boolean') options = { capture: options, passive: true };
+      else if (typeof options === 'object' && options !== null) options = { ...options, passive: true };
+      else options = { passive: true };
+    }
+    return origAdd.call(this, type, listener, options);
+  };
+})();
