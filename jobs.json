@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-19T17:45:07.511826+00:00",
-  "total": 2402,
+  "generated_at": "2026-12-19T17:47:55.148710+00:00",
+  "total": 2405,
   "jobs": [
+    {
+      "id": "2d21aac99911c327",
+      "title": "Software Engineer",
+      "company": "Cognizant",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000392815/software-engineer/",
+      "posted": "2026-12-19T17:47:51.293885+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a471942eaecf060d",
+      "title": "Software Engineer",
+      "company": "GE Aerospace",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.geaerospace.com/global/en/job/R5044838/Software-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T17:47:51.293280+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5baf7b1a0d3b9c0c",
+      "title": "Software Development Manager, Alexa International",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10633776/software-development-manager-alexa-international?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T17:47:47.014213+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "2a7bee98fd63af4b",
       "title": "Software Network Engineer - TAC Support",
