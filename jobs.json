@@ -1,7 +1,766 @@
 {
-  "generated_at": "2026-12-19T16:12:38.692282+00:00",
-  "total": 2041,
+  "generated_at": "2026-12-19T16:15:26.803073+00:00",
+  "total": 2074,
   "jobs": [
+    {
+      "id": "def4d50d8d844d49",
+      "title": "LGL-Legal Counsel-Intern",
+      "company": "Nomura",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.nomura.com/Nomura/job/Mumbai-LGL-Legal-Counsel-Intern-400018/1459458500/",
+      "posted": "2026-12-19T16:15:25.300440+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0cef4611dac86476",
+      "title": "Investment Intern with Novo Holdings Asia (Based in Mumbai, India)",
+      "company": "Novo Holdings",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/F50145AF7F",
+      "posted": "2026-12-19T16:15:25.300310+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1c237383ba1e2f75",
+      "title": "Social Media / Instagram Handler",
+      "company": "IconicDesign",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=630966b5623836cc",
+      "posted": "2026-12-19T16:15:21.261612+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "990834a54b3b1279",
+      "title": "Digital Marketing Executive / Social Media Executive",
+      "company": "Dashrath Putra Foundation",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fc2329a375027355",
+      "posted": "2026-12-19T16:15:21.261566+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "272e75f8d5827a7b",
+      "title": "sales excutive",
+      "company": "SS Solutions",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=48068f5a1b10e453",
+      "posted": "2026-12-19T16:15:21.261501+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "edd32209d5312bba",
+      "title": "Sales Representative",
+      "company": "EYEKURE",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=525ec72f9b99452e",
+      "posted": "2026-12-19T16:15:21.261409+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f1585f0ddb6b402b",
+      "title": "Operations Executive ( B.com freshers )",
+      "company": "Bizfoc business solutions pvt ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c23fdd1725d0d386",
+      "posted": "2026-12-19T16:15:21.261370+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bb4d71a6e9c9c5c1",
+      "title": "Process Associate | Chat Process | Fresher & Experience | Gurugram",
+      "company": "Asiatic Electrical & switchgear pvt ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=27547452bfd4f099",
+      "posted": "2026-12-19T16:15:21.261330+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "baad83cde6bb9261",
+      "title": "BDE/Voice process",
+      "company": "ON SPOT COVER",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=80dfd3054b9e0c5f",
+      "posted": "2026-12-19T16:15:21.261290+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "667876b43bba2e99",
+      "title": "Personal Assistant to Managing Director : Females Only: On Spot Offer",
+      "company": "Milestone Solution",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b3529931975acc24",
+      "posted": "2026-12-19T16:15:21.261249+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3aa61a11f2d094e7",
+      "title": "Entry level job for fresher",
+      "company": "Space Scipt Services Pvt. Ltd.",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4e973e3f8125eeb5",
+      "posted": "2026-12-19T16:15:21.261202+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c30d5f44312433a",
+      "title": "Entry level job for fresher",
+      "company": "Green Publication Services Pvt Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bbf08307f4b495c4",
+      "posted": "2026-12-19T16:15:21.261151+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0547c32c14095bdc",
+      "title": "Freelance Graphic Designer",
+      "company": "Dfirefit.life",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a9aa796e316d7dac",
+      "posted": "2026-12-19T16:15:21.261076+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "08316d4baa2a7df5",
+      "title": "Front Office Executive",
+      "company": "URBAN PLUS INFRABUILD",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=acc77e04d2f44897",
+      "posted": "2026-12-19T16:15:21.260863+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c52cae83f4fde5a3",
+      "title": "Job for Freshers Only",
+      "company": "Khushnuma sales",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3c8905df329e4a19",
+      "posted": "2026-12-19T16:15:21.260820+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1d8e00bf25fb32e",
+      "title": "Customer Care Executive (Operations) || Fresher & Experience | UG/Graduate",
+      "company": "Asiatic Electrical & switchgear pvt ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bc19dbb16ce34ff5",
+      "posted": "2026-12-19T16:15:21.260773+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "63296b09d41ace09",
+      "title": "SEO Associate",
+      "company": "PRISTYN CARE, GHV ADVANCED CARE PVT. LTD",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7042efcd1462b78f",
+      "posted": "2026-12-19T16:15:21.260701+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "77010f1c24536329",
+      "title": "Personal Assistant",
+      "company": "Insightpro Consulting & Trading Pvt. Ltd.",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8e9305bc6c82184e",
+      "posted": "2026-12-19T16:15:21.260660+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6c840c998af16346",
+      "title": "Real Estate Sales Consultant",
+      "company": "Acres Authority",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e7c69a6ec8291dbc",
+      "posted": "2026-12-19T16:15:21.260616+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4f02292060a00347",
+      "title": "Digital Marketing Intern",
+      "company": "Pilbro",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8c0257ad298f45a5",
+      "posted": "2026-12-19T16:15:21.260570+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e7335d677ce6531e",
+      "title": "Client Servicing/Ad Operations - Fresher",
+      "company": "Make My Address",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=69cfd20b36c864f2",
+      "posted": "2026-12-19T16:15:21.260524+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "404facc3167e4a63",
+      "title": "Digital Marketing Intern",
+      "company": "A & S COMPUTER SERVICES",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cc136c83fe659975",
+      "posted": "2026-12-19T16:15:21.260450+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ae71788e987e087a",
+      "title": "Customer Support Associate",
+      "company": "Hamiast recruitment service",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a4b31ed1813cba5e",
+      "posted": "2026-12-19T16:15:21.260269+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0ded66aff8735ab3",
+      "title": "Python Developer - Senior Associate",
+      "company": "State Street",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Bangalore-India/Python-Developer---Senior-Associate_R-801489-1",
+      "posted": "2026-12-19T16:15:16.060174+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a6f23d8cc7bef9a",
+      "title": "Python AI/ML Engineer",
+      "company": "ExxonMobil",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=exxonmobilP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=110527&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=IQQCv93hHY1PNPXzSg1mL0tQPCwQrDpgbFKK9poHzq0%3d",
+      "posted": "2026-12-19T16:15:16.060151+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e77708d283125104",
+      "title": "Algorithm Developer",
+      "company": "Applied Materials",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.appliedmaterials.com/careers/job/790320072957",
+      "posted": "2026-12-19T16:15:16.060127+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5e81dad742946064",
+      "title": "ServiceNow AI Developer",
+      "company": "Bosch",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167808603-servicenow-ai-developer",
+      "posted": "2026-12-19T16:15:16.060056+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "25c3c02c4e216c27",
+      "title": "Senior Software Engineer II (Flutter Developer)",
+      "company": "GeekyAnts",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://topgeek.io/company/geekyants-india-pvt-ltd/openings/senior-software-engineer-ii-1b87#singleopening",
+      "posted": "2026-12-19T16:15:16.060031+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d29f696ff8ecbb04",
+      "title": "Sr Software Engineer",
+      "company": "Couchbase, Inc.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/8tkuocpe6us",
+      "posted": "2026-12-19T16:15:16.059987+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "09079db63c7b95ee",
+      "title": "Data Scientist Associate",
+      "company": "JPMorganChase",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24334108&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210818232%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DData%2520Scientist%2520Associate%26utm_term%3D210818232%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210818232&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+      "posted": "2026-12-19T16:15:16.059874+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4e4e69a1352d1381",
+      "title": "Software Engineer \u2013 Mainframe BA4",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/software-engineer-mainframe-ba4/13015/104686573952",
+      "posted": "2026-12-19T16:15:13.854599+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0b6ecc5b103e7509",
+      "title": "Specialist - Software Engineering",
+      "company": "LTM Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ltm.ripplehire.com/candidate/?token=6uNP1TJl4MZ3I4JWR3Ly&lang=en&source=INDEED&ref=INDEED#detail/job/878471",
+      "posted": "2026-12-19T16:15:13.854563+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "47426c6208c1e380",
+      "title": "Senior Software Engineer (m/f/d) - Tietoevry Industry",
+      "company": "Tieto",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.tietoevry.com/job/senior-software-engineer-m-f-d-tietoevry-industry-in-pune-india-jid-441",
+      "posted": "2026-12-19T16:15:13.854470+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "a7958b4b4bebcd1c",
       "title": "DLP Analyst",
