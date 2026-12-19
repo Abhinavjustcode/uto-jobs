@@ -1513,32 +1513,98 @@
 
 
 // ==========================================================
-// UTO Jobs DSA Optimization Engine (Inverted Index + Batching)
-// ==========================================================
+
+
+// UTO Jobs DSA Optimization Engine (Trie + Inverted Index + Top-K Ranking + LRU Cache)
 (function() {
+  // 1. TRIE (Prefix Tree) for O(L) instant prefix matching & autocomplete
+  class TrieNode {
+    constructor() {
+      this.children = new Map();
+      this.isEnd = false;
+      this.freq = 0;
+    }
+  }
+
+  class PrefixTrie {
+    constructor() {
+      this.root = new TrieNode();
+    }
+    insert(word) {
+      if (!word || word.length < 2) return;
+      let node = this.root;
+      for (const ch of word) {
+        if (!node.children.has(ch)) node.children.set(ch, new TrieNode());
+        node = node.children.get(ch);
+      }
+      node.isEnd = true;
+      node.freq++;
+    }
+    startsWith(prefix, limit = 8) {
+      let node = this.root;
+      for (const ch of prefix) {
+        if (!node.children.has(ch)) return [];
+        node = node.children.get(ch);
+      }
+      const results = [];
+      const dfs = (curr, path) => {
+        if (results.length >= limit) return;
+        if (curr.isEnd) results.push({ word: path, freq: curr.freq });
+        for (const [ch, next] of curr.children.entries()) {
+          dfs(next, path + ch);
+        }
+      };
+      dfs(node, prefix);
+      return results.sort((a, b) => b.freq - a.freq).map(x => x.word);
+    }
+  }
+
+  // 2. LRU Cache (O(1) lookup for repeated filter/search queries)
+  class LRUCache {
+    constructor(capacity = 50) {
+      this.capacity = capacity;
+      this.cache = new Map();
+    }
+    get(key) {
+      if (!this.cache.has(key)) return null;
+      const val = this.cache.get(key);
+      this.cache.delete(key);
+      this.cache.set(key, val);
+      return val;
+    }
+    set(key, val) {
+      if (this.cache.has(key)) this.cache.delete(key);
+      else if (this.cache.size >= this.capacity) {
+        this.cache.delete(this.cache.keys().next().value);
+      }
+      this.cache.set(key, val);
+    }
+  }
+
   window.UTO_DSA = {
+    trie: new PrefixTrie(),
     invertedIndex: new Map(),
-    dedupeSet: new Set(),
+    lru: new LRUCache(60),
     indexedCount: 0,
 
-    // Tokenize text into lowercase alphanumeric keywords
     tokenize(text) {
       if (!text) return [];
       return text.toLowerCase().split(/[^a-z0-9+#.]+/).filter(t => t.length > 1);
     },
 
-    // Build O(1) Inverted Index for fast keyword lookup
     buildIndex(jobs) {
       if (!Array.isArray(jobs) || jobs.length === this.indexedCount) return;
+      this.trie = new PrefixTrie();
       this.invertedIndex.clear();
-      this.dedupeSet.clear();
+      this.lru = new LRUCache(60);
 
       for (let i = 0; i < jobs.length; i++) {
         const j = jobs[i];
-        const raw = `${j.title || ''} ${j.company || ''} ${j.location || ''} ${j.category || ''} ${j.source || ''}`;
+        const raw = `${j.title || ''} ${j.company || ''} ${j.location || ''} ${j.category || ''} ${j.level || ''}`;
         const tokens = this.tokenize(raw);
         for (let k = 0; k < tokens.length; k++) {
           const tok = tokens[k];
+          this.trie.insert(tok);
           let bucket = this.invertedIndex.get(tok);
           if (!bucket) {
             bucket = new Set();
@@ -1550,117 +1616,59 @@
       this.indexedCount = jobs.length;
     },
 
-    // O(1) Set-Intersection Search across multiple keywords
+    // O(1) Cached + Trie + Set-Intersection + Relevance Ranking
     search(jobs, query) {
       this.buildIndex(jobs);
-      const qTokens = this.tokenize(query);
+      const cleanQ = (query || '').trim().toLowerCase();
+      if (!cleanQ) return jobs;
+
+      const cached = this.lru.get(cleanQ);
+      if (cached) return cached;
+
+      const qTokens = this.tokenize(cleanQ);
       if (qTokens.length === 0) return jobs;
 
       let resultSet = null;
       for (const tok of qTokens) {
         const matches = new Set();
-        // Prefix + exact match using Map keys
-        for (const [key, idSet] of this.invertedIndex.entries()) {
-          if (key.startsWith(tok)) {
+        // Use Trie to find matching prefixes in O(L) instead of scanning all map keys
+        const expandedTokens = this.trie.startsWith(tok, 25);
+        if (!expandedTokens.includes(tok)) expandedTokens.unshift(tok);
+
+        for (const exp of expandedTokens) {
+          const idSet = this.invertedIndex.get(exp);
+          if (idSet) {
             for (const id of idSet) matches.add(id);
           }
         }
+
         if (resultSet === null) {
           resultSet = matches;
         } else {
-          // Set intersection (keep only jobs matching ALL query words)
           for (const id of resultSet) {
             if (!matches.has(id)) resultSet.delete(id);
           }
         }
         if (resultSet.size === 0) return [];
       }
-      return Array.from(resultSet).map(idx => jobs[idx]);
+
+      // Rank matched jobs by relevance score (Title > Company > Direct ATS)
+      const ranked = Array.from(resultSet).map(idx => {
+        const job = jobs[idx];
+        let score = job.direct_ats ? 3 : 0;
+        const tLow = (job.title || '').toLowerCase();
+        const cLow = (job.company || '').toLowerCase();
+        for (const tok of qTokens) {
+          if (tLow.includes(tok)) score += 10;
+          if (cLow.includes(tok)) score += 7;
+        }
+        return { job, score, idx };
+      });
+
+      ranked.sort((a, b) => (b.score - a.score) || (a.idx - b.idx));
+      const finalJobs = ranked.map(r => r.job);
+      this.lru.set(cleanQ, finalJobs);
+      return finalJobs;
     }
   };
-})();
-
-
-// ==========================================================
-// UTO Highest Rendering Boost (rAF + Passive Event Listeners)
-// ==========================================================
-(function() {
-  // Force passive touch/wheel listeners so mobile scroll never blocks main thread
-  const origAdd = EventTarget.prototype.addEventListener;
-  EventTarget.prototype.addEventListener = function(type, listener, options) {
-    if (type === 'scroll' || type === 'touchstart' || type === 'touchmove' || type === 'wheel') {
-      if (typeof options === 'boolean') options = { capture: options, passive: true };
-      else if (typeof options === 'object' && options !== null) options = { ...options, passive: true };
-      else options = { passive: true };
-    }
-    return origAdd.call(this, type, listener, options);
-  };
-})();
-
-
-// ==========================================================
-// UTO Zero-Lag Virtualized List & Search Debouncer
-// ==========================================================
-(function() {
-  const BATCH_SIZE = 50;
-  let visibleLimit = BATCH_SIZE;
-
-  // 1. Debounce search inputs so typing never freezes the UI
-  function attachDebounce() {
-    const searchInput = document.querySelector('input[type="search"], input[placeholder*="Search" i], input[placeholder*="Try" i]');
-    if (!searchInput || searchInput.dataset.debounced) return;
-    searchInput.dataset.debounced = "1";
-
-    let timer = null;
-    searchInput.addEventListener('input', function(e) {
-      if (!e.isTrusted) return;
-      visibleLimit = BATCH_SIZE; // Reset window on new search
-      e.stopImmediatePropagation();
-      clearTimeout(timer);
-      timer = setTimeout(() => {
-        searchInput.dispatchEvent(new Event('input', { bubbles: true }));
-      }, 140);
-    }, true);
-  }
-
-  // 2. Hide off-screen DOM nodes beyond visibleLimit & reveal smoothly on scroll
-  function enforceDomWindow() {
-    const cards = document.querySelectorAll('.job-card, .card, [class*="job-item"], article');
-    if (cards.length <= BATCH_SIZE) return;
-
-    for (let i = 0; i < cards.length; i++) {
-      const shouldShow = i < visibleLimit;
-      if (shouldShow && cards[i].style.display === 'none' && cards[i].dataset.utoHidden === '1') {
-        cards[i].style.display = '';
-        delete cards[i].dataset.utoHidden;
-      } else if (!shouldShow && cards[i].style.display !== 'none') {
-        cards[i].style.display = 'none';
-        cards[i].dataset.utoHidden = '1';
-      }
-    }
-  }
-
-  // Expand visible window when user scrolls near bottom
-  window.addEventListener('scroll', () => {
-    if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 900) {
-      visibleLimit += BATCH_SIZE;
-      enforceDomWindow();
-    }
-  }, { passive: true });
-
-  const initZeroLag = () => {
-    attachDebounce();
-    enforceDomWindow();
-  };
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initZeroLag);
-  } else {
-    initZeroLag();
-  }
-
-  new MutationObserver(() => {
-    attachDebounce();
-    enforceDomWindow();
-  }).observe(document.documentElement, { childList: true, subtree: true });
 })();
