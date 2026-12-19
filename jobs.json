@@ -1,7 +1,513 @@
 {
-  "generated_at": "2026-12-19T14:53:37.448668+00:00",
-  "total": 1574,
+  "generated_at": "2026-12-19T14:56:23.662105+00:00",
+  "total": 1596,
   "jobs": [
+    {
+      "id": "ee302aa483396eb7",
+      "title": "Analyst Programmer",
+      "company": "Fidelity International",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fil.wd3.myworkdayjobs.com/en-US/jobs/job/Gurgaon-Office/Analyst-Programmer_J71469-1",
+      "posted": "2026-12-19T14:56:19.989900+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d0ea6edb22452f9e",
+      "title": "Senior Technical Lead - Java, Spring, Hibernate, MongoDB",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205256&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:56:19.989855+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d430bc8da67484c",
+      "title": "Senior Java Software Engineer",
+      "company": "EPAM Systems",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltnyvexgf22yfsupqj_en?city=Gurgaon&state=HAR&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T14:56:19.989754+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "465e56bd0c854eaf",
+      "title": "ASP. Net Developer(Mid) - Cards & Payments",
+      "company": "Cognizant",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000408209/asp-net-developer-mid-cards-payments/",
+      "posted": "2026-12-19T14:56:19.989617+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "837ff6b9174c3c8b",
+      "title": "ASP. Net Developer(Senior) - Cards & Payments",
+      "company": "Cognizant",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401087/asp-net-developer-senior-cards-payments/",
+      "posted": "2026-12-19T14:56:19.989584+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ec0d5bc83f5f41f",
+      "title": "Engineer - Access/Rights Management Tool, Microsoft Windows",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207643&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:56:17.958616+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "60235a99210fcdc0",
+      "title": "Engineer - Desk Side Services, AMT Asset Management Software",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206987&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:56:16.040860+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ce9ac4e035c5839c",
+      "title": "Software Engineer II",
+      "company": "PDI Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7?lever-source=Indeed",
+      "posted": "2026-12-19T14:56:16.040815+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f476e1241a47c68c",
+      "title": "Software Engineer, Fullstack",
+      "company": "PayPal",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paypal.eightfold.ai/careers/job/274923957912",
+      "posted": "2026-12-19T14:56:16.040788+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c48c1d1cc9716f2",
+      "title": "Full Stack Software Engineer",
+      "company": "VIAVI Solutions",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Chennai-IND/Full-Stack-Software-Engineer_260005466",
+      "posted": "2026-12-19T14:56:16.040761+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8b79b1be1e2637ad",
+      "title": "Developer",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207592&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:56:16.040700+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ec510301f1b49877",
+      "title": "Senior Software Engineer",
+      "company": "NCR Voyix",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Senior-Software-Engineer_R0158711",
+      "posted": "2026-12-19T14:56:16.040674+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "327aeb4465f7033a",
+      "title": "Sr Developer",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401920/sr-developer/",
+      "posted": "2026-12-19T14:56:16.040646+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b1de9250ea6eaffd",
+      "title": "C# Developer",
+      "company": "Applied Materials",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.appliedmaterials.com/careers/job/790320110362",
+      "posted": "2026-12-19T14:56:16.040603+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "65aabda5a3e93977",
+      "title": "Reporting Developer",
+      "company": "Barclays",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/chennai/reporting-developer/13015/104770370272",
+      "posted": "2026-12-19T14:56:16.040575+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ecb7d61854b6a4d2",
+      "title": "Developer",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401903/developer/",
+      "posted": "2026-12-19T14:56:16.040544+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fab47fa24773efc2",
+      "title": "Sr Software Engineer",
+      "company": "PayPal",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paypal.eightfold.ai/careers/job/274923957822",
+      "posted": "2026-12-19T14:56:16.040505+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1decac5c8c62e34",
+      "title": "Sr. Developer - Application Development Microsoft N 4B",
+      "company": "Genpact",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Sr-Developer---Application-Development-Microsoft-N-4B_JR10028243",
+      "posted": "2026-12-19T14:56:13.835721+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "754967da4f3af07f",
+      "title": "Manager | ABAP | Kolkata | SAP | DSA Metals, Mining and Industrial",
+      "company": "Deloitte",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Kolkata-Manager-ABAP-Kolkata-SAP-DSA-Metals%2C-Mining-and-Industrial/62466644/",
+      "posted": "2026-12-19T14:56:13.835691+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d4874cb77f5c4c2",
+      "title": "React.js Technical Specialist - JavaScript, Node.js",
+      "company": "HCLTech",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206402&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:56:13.835644+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "414b5f84c636fc70",
+      "title": "Spring Boot Technical Specialist - JavaScript",
+      "company": "HCLTech",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207746&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:56:13.835588+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a23e321d9757b7cb",
+      "title": "Manager - Tech Consulting - National - CNS - TC - Cyber Security - New Delhi",
+      "company": "EY",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/New-Delhi-Manager-Tech-Consulting-National-CNS-TC-Cyber-Security-New-Delhi-Nati-110037/1466568333/",
+      "posted": "2026-12-19T14:56:11.926486+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "c5a99d05853a5a41",
       "title": "QA/QC - Mechanical Engineers",
