@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-19T17:19:52.501574+00:00",
-  "total": 2327,
+  "generated_at": "2026-12-19T17:22:40.218312+00:00",
+  "total": 2330,
   "jobs": [
+    {
+      "id": "f69e26a86501fdc5",
+      "title": "Software Engineer",
+      "company": "Aptiv",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.aptiv.com/en/jobs/search/open-positions/J000707322",
+      "posted": "2026-12-19T17:22:38.711491+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b44717da0ad2fdd7",
+      "title": "Software Engineer II Hybrid\u00a0\u2014 Full-time Chennai",
+      "company": "PDI Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/pditechnologies/94f1a81f-c50e-4055-80a6-5767d6a303b7",
+      "posted": "2026-12-19T17:22:38.711419+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ccf9e6928e56aa25",
+      "title": "Sr Software Engineer - Fixed Term Employment",
+      "company": "Five9",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/tbp0zmw94us",
+      "posted": "2026-12-19T17:22:38.711186+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "da9dfa82a30b7c3d",
       "title": "SPE-Pharmacovigilance",
