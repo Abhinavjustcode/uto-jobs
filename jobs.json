@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T22:03:10.205829+00:00",
-  "total": 2508,
+  "generated_at": "2026-12-19T22:18:36.250524+00:00",
+  "total": 2512,
   "jobs": [
+    {
+      "id": "1a94543d133e8d0c",
+      "title": "Analyst - Tech Consulting - National - CNS - TC - PLATFORMS - Chennai",
+      "company": "EY",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Chennai-Analyst-Tech-Consulting-National-CNS-TC-PLATFORMS-Chennai-TN-600113/1467093333/",
+      "posted": "2026-12-19T22:18:28.434607+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0619f31b99f59cc7",
+      "title": "QA Architect - Storage",
+      "company": "DDN",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ashbyhq.com/ddn/568ee65c-3f50-4d75-994a-3392ca4d0996?utm_source=56xdpNy2B3",
+      "posted": "2026-12-19T22:18:26.123478+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "322942af3f27712c",
+      "title": "Senior Tools Development Engineer",
+      "company": "NVIDIA",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Tools-Development-Engineer_JR2032004",
+      "posted": "2026-12-19T22:18:26.123257+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bc501e3b1463ac1c",
+      "title": "ASSOCIATE QA ENGINEER , Software",
+      "company": "Light & Wonder",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/ASSOCIATE-QA-ENGINEER---Software_R323341",
+      "posted": "2026-12-19T22:18:26.123137+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e63447e94c2fb188",
       "title": "Full-Stack Web Developer (Freelance)",
