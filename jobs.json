@@ -1,7 +1,467 @@
 {
-  "generated_at": "2026-12-19T16:15:26.803073+00:00",
-  "total": 2074,
+  "generated_at": "2026-12-19T16:18:14.048070+00:00",
+  "total": 2094,
   "jobs": [
+    {
+      "id": "8250cbe2826f3c2c",
+      "title": "Salesforce Agentic Developer (PL4594)",
+      "company": "Paralucent",
+      "location": "TS, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.paralucent.com/l/en/o/salesforce-agentic-developer-pl4594-1?source=Indeed",
+      "posted": "2026-12-19T16:18:08.389486+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "42aafaec1bd9f66a",
+      "title": "Lead ML Platform Engineer",
+      "company": "Amgen",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.amgen.com/en/job/hyderabad/lead-ml-platform-engineer/87/104712787920",
+      "posted": "2026-12-19T16:18:08.389433+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "08bbfd5e968a124b",
+      "title": "Technology Lead, QA",
+      "company": "OTIS",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://otis.wd504.myworkdayjobs.com/en-US/REC_Ext_Gateway/job/Unit-2A--2B-Octave-Block-6th-floor-Parcel---4-Salarpuria-Sattva---Knowledge-City-Madhapur-Hyderabad-Telangana-India-ZipPostal-Code-500081/Technology-Lead--QA_20173042",
+      "posted": "2026-12-19T16:18:08.389365+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "702c399d5612693e",
+      "title": "Senior QA Engineer Hyderabad, India Dec. 17, 2026",
+      "company": "Alter Domus",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.alterdomus.com/en/job/hyderabad/senior-qa-engineer/38735/47856424640",
+      "posted": "2026-12-19T16:18:08.389330+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5a5327728a010c11",
+      "title": "Senior Manager",
+      "company": "Hexagon",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.hchi.hexagon.com/job/Senior-Manager/3186-en_US",
+      "posted": "2026-12-19T16:18:08.389277+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1c06aa1a87888d2",
+      "title": "Engineer - Underground MEP Works",
+      "company": "L&T Technology Services Ltd.",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1962314/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-19T16:18:08.389229+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73b2c63aab6e6964",
+      "title": "Senior QA Automation Engineer \u2013 RPA & Application Testing (PL9149)",
+      "company": "Paralucent",
+      "location": "TS, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.paralucent.com/l/en/o/senior-qa-automation-engineer-rpa-application-testing-pl9149?source=Indeed",
+      "posted": "2026-12-19T16:18:08.389177+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "19e7d777edf09985",
+      "title": "Software Engineer",
+      "company": "Hexagon",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.hchi.hexagon.com/job/Software-Engineer/3172-en_US",
+      "posted": "2026-12-19T16:18:08.389140+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df628cda4b9f146b",
+      "title": "Senior QA",
+      "company": "LiveRamp",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ashbyhq.com/liveramp-inc/11235961-175f-4d15-a243-21c224ce4860",
+      "posted": "2026-12-19T16:18:08.389105+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "85d8e189f07c05a7",
+      "title": "WWCO - Solution Consultant - MAS 173030",
+      "company": "ADP",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/syt6Ug9p1a8Url0XPsW63cmhIqdnpvweldjNKtYZQxY=",
+      "posted": "2026-12-19T16:18:08.389041+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "55f2a9c0cf815e37",
+      "title": "Sr Manager, AI Solutions Engineer",
+      "company": "Pfizer",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Chennai/Sr-Manager--AI-Solutions-Tech-Lead_4966846",
+      "posted": "2026-12-19T16:18:06.385348+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2b22a0d042952d20",
+      "title": "Sr Manager, Data & AI Technical Product Owner",
+      "company": "Pfizer",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Chennai/Sr-Manager--Technical-Product-Owner---AI-Transformation_4966845",
+      "posted": "2026-12-19T16:18:06.385318+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a0ca63c4b650d474",
+      "title": "Associate, Relationship Manager, Credit Program Small, Small Medium Enterprises",
+      "company": "DBS Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Chennai-DBIL/Associate--Relationship-Manager--Credit-Program-Small--Small-Medium-Enterprises_WD91391",
+      "posted": "2026-12-19T16:18:06.385260+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "18a044fb494f376a",
+      "title": "Commercial Banking - BSG-Business Development/Relationship Manager - Vice President",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/commercial-banking-bsg-business-development-relationship-manager-vice-president/287/104712474832",
+      "posted": "2026-12-19T16:18:06.385227+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f08b0c90dfc5cd8",
+      "title": "Inside Sales Manager - Chennai",
+      "company": "Steel On Call Services (India) Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://steeloncall.keka.com/careers/jobdetails/101088?source=indeed%20job%20posts",
+      "posted": "2026-12-19T16:18:06.385078+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5512f319ddf1b072",
+      "title": "Product Owner - Data Science/AI",
+      "company": "Capco",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/6ltc5mm61us",
+      "posted": "2026-12-19T16:18:06.385008+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8904c1f8e2bacaf9",
+      "title": "Snr Manager, Business Analyst - Core Finance",
+      "company": "Standard Chartered Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Snr-Manager%2C-Business-Analyst-Core-Finance/68028-en_GB",
+      "posted": "2026-12-19T16:18:06.384974+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ddce45d4818cd80b",
+      "title": "Data Product Engineer",
+      "company": "U.S. Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260038931EXTERNALENGLOBAL/Data-Product-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T16:18:06.384894+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "635ca9c2331d69e6",
+      "title": "Product Manager",
+      "company": "U.S. Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260036657EXTERNALENGLOBAL/Product-Manager?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T16:18:06.384777+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "091c0e91b3fe4b38",
+      "title": "Account Manager III",
+      "company": "Avnet",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://wd1.myworkdaysite.com/en-US/recruiting/avnet/External/job/New-Delhi-India/Account-Manager-III_JR-025269",
+      "posted": "2026-12-19T16:18:04.355644+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "def4d50d8d844d49",
       "title": "LGL-Legal Counsel-Intern",
