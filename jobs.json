@@ -1,7 +1,237 @@
 {
-  "generated_at": "2026-12-19T16:18:14.048070+00:00",
-  "total": 2094,
+  "generated_at": "2026-12-19T16:21:00.532894+00:00",
+  "total": 2104,
   "jobs": [
+    {
+      "id": "5bce20ed762e793a",
+      "title": "Senior Specialist, IT (Data Product Owner)",
+      "company": "Baxter",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.baxter.com/en/job/bengaluru/senior-specialist-it-data-product-owner/152/104711260112",
+      "posted": "2026-12-19T16:20:59.026804+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "11632e2c0c869773",
+      "title": "AWS System Administrator",
+      "company": "Avature",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16804&source=Indeed",
+      "posted": "2026-12-19T16:20:59.026767+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "39aeb3d382e36149",
+      "title": "Tech Specialist - Service Desk ( SD1 )",
+      "company": "Microland",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.microland.com/microland/jobview/tech-specialist-service-desk-sd1--ind-ka-bengaluru-btpcitrine-ml-2026121719503565",
+      "posted": "2026-12-19T16:20:59.026728+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "05833bd77882600a",
+      "title": "Technical Support Engineer II",
+      "company": "Couchbase, Inc.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/n6x07vot6us",
+      "posted": "2026-12-19T16:20:59.026688+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "464ee4ada9b54188",
+      "title": "Junior Service Desk Analyst",
+      "company": "endava",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Endava/744000167589710-junior-service-desk-analyst",
+      "posted": "2026-12-19T16:20:59.026649+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b338982ff0da92fc",
+      "title": "Technical Support Engineer",
+      "company": "Airbus",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Technical-Support-Engineer_JR10466553",
+      "posted": "2026-12-19T16:20:59.026615+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2cdc5a01bd1a2116",
+      "title": "Mainframe MQ System Administrator",
+      "company": "Infosys",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257876&sourceId=4010",
+      "posted": "2026-12-19T16:20:59.026577+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a673f71863f83953",
+      "title": "D365 Technical Support & Operations Specialist",
+      "company": "CGI",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0529&BRID=1359627&sbdid=936",
+      "posted": "2026-12-19T16:20:59.026514+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f50532196f05d15c",
+      "title": "Desktop Support Engineer",
+      "company": "Computer Junction",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.cjpl.in/job/desktop-support-engineer/",
+      "posted": "2026-12-19T16:20:59.026469+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e90f2f0479110a67",
+      "title": "Desktop Support Engineer",
+      "company": "Conneqt",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/273540",
+      "posted": "2026-12-19T16:20:59.026415+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "8250cbe2826f3c2c",
       "title": "Salesforce Agentic Developer (PL4594)",
