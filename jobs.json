@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T18:01:52.942779+00:00",
-  "total": 2423,
+  "generated_at": "2026-12-19T18:04:41.753676+00:00",
+  "total": 2425,
   "jobs": [
+    {
+      "id": "f033d10f4c788cae",
+      "title": "Technical Product Manager",
+      "company": "Luxoft",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/technical-product-manager-30914",
+      "posted": "2026-12-19T18:04:35.644175+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "02e23e2ae9789b2a",
+      "title": "Senior Manager Business Analysis Product Owner",
+      "company": "Weekday",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/weekdayworks/7c04655c-34ea-4288-9db2-eb3251bd9250?lever-source=Indeed",
+      "posted": "2026-12-19T18:04:35.643939+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "fdbded5adca0c444",
       "title": "Consultant | Golang | Bengaluru | Engineering | Platform Development & Integration",
