@@ -93,10 +93,12 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
   </span>
   <span style="color:#475569;">|</span>
   <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">112</strong></span>
+  <span style="color:#475569;">|</span>
+  <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✓ Copied!';setTimeout(()=>this.textContent='🔗 Share',1500)" style="background:#1e293b;color:#38bdf8;border:none;border-radius:999px;padding:2px 9px;font-size:11.5px;font-weight:700;cursor:pointer;">🔗 Share</button>
 </div>
 <script>
 (function() {
-  var host = "https://jasoncameron.dev";
+  var host = "https://" + "abacus.jasoncameron.dev";
   var ns = "abhinavjustcode-utojobs-v3";
 
   // 1. Total Visits (increments once per session)
@@ -478,5 +480,24 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 });
 </script>
+<!-- UTO_SEO_LINKS -->
+<footer style="max-width:960px;margin:32px auto 80px;padding:18px;border-top:1px solid #1e293b;font-family:system-ui,-apple-system,sans-serif;font-size:12.5px;color:#94a3b8;">
+  <div style="font-weight:700;color:#e2e8f0;margin-bottom:8px;">⚡ Direct-ATS Job Hubs & Role Tracks (Updated Every 30 Mins)</div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;">
+    <a href="./jobs/bengaluru-tech-jobs.html" style="color:#38bdf8;text-decoration:none;">Bengaluru Tech Jobs</a> •
+    <a href="./jobs/hyderabad-tech-jobs.html" style="color:#38bdf8;text-decoration:none;">Hyderabad Tech Jobs</a> •
+    <a href="./jobs/delhi-ncr-noida-gurgaon-jobs.html" style="color:#38bdf8;text-decoration:none;">Delhi NCR / Noida / Gurgaon</a> •
+    <a href="./jobs/mumbai-pune-tech-jobs.html" style="color:#38bdf8;text-decoration:none;">Mumbai & Pune</a> •
+    <a href="./jobs/uttar-pradesh-lucknow-noida-jobs.html" style="color:#38bdf8;text-decoration:none;">Uttar Pradesh (Lucknow / Noida)</a> •
+    <a href="./jobs/india-remote-tech-jobs.html" style="color:#38bdf8;text-decoration:none;">India Remote</a> •
+    <a href="./jobs/ai-ml-engineer-jobs.html" style="color:#38bdf8;text-decoration:none;">AI / ML & LLM Jobs</a> •
+    <a href="./jobs/backend-engineer-jobs.html" style="color:#38bdf8;text-decoration:none;">Backend Systems</a> •
+    <a href="./jobs/frontend-fullstack-jobs.html" style="color:#38bdf8;text-decoration:none;">Frontend & Full-Stack</a> •
+    <a href="./jobs/devops-cloud-sre-jobs.html" style="color:#38bdf8;text-decoration:none;">DevOps & Cloud</a> •
+    <a href="./jobs/software-internships-fresher-jobs.html" style="color:#38bdf8;text-decoration:none;">Internships & 2026 Freshers</a> •
+    <a href="./jobs/worldwide-remote-software-jobs.html" style="color:#38bdf8;text-decoration:none;">Worldwide Remote</a>
+  </div>
+</footer>
+<!-- /UTO_SEO_LINKS -->
 </body>
 </html>
