@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T17:17:05.173361+00:00",
-  "total": 2323,
+  "generated_at": "2026-12-19T17:19:52.501574+00:00",
+  "total": 2327,
   "jobs": [
+    {
+      "id": "da9dfa82a30b7c3d",
+      "title": "SPE-Pharmacovigilance",
+      "company": "Cognizant",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000266490/spe-pharmacovigilance/",
+      "posted": "2026-12-19T17:19:42.973051+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7aeaee31b4e54174",
+      "title": "Sr Logistics Supervisor",
+      "company": "Honeywell",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/163818",
+      "posted": "2026-12-19T17:19:42.972719+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73c5a196e8b5cd3f",
+      "title": "Team Lead",
+      "company": "Amazon.com",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632913/team-lead?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T17:19:40.579627+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c83f8b0222fb0785",
+      "title": "Front Desk cum Admin Executive",
+      "company": "Computer Junction",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.cjpl.in/job/front-desk-cum-admin-executive/",
+      "posted": "2026-12-19T17:19:40.579369+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "85d7314e8e626d7d",
       "title": "Sales executive",
