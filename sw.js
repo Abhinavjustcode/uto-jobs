@@ -1,3 +1,4 @@
+// Cache bust: 1797701752
 const CACHE_NAME = "uto-jobs-pwa-v2";
 const SHELL = ["./", "./index.html", "./uto-pro.js", "./manifest.json"];
 
