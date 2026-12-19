@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T17:05:39.653932+00:00",
-  "total": 2277,
+  "generated_at": "2026-12-19T17:08:29.710525+00:00",
+  "total": 2279,
   "jobs": [
+    {
+      "id": "f0c04804bcdcf117",
+      "title": "Associate Director, Product Manager, Customer IAM",
+      "company": "S&P Global",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/IN---HYDERABAD-VIRTUAL/Associate-Director--Product-Manager--Customer-IAM_333300-1",
+      "posted": "2026-12-19T17:08:24.794212+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ebe7bc4db2bd030a",
+      "title": "Customer Service Agent",
+      "company": "The Emirates Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.emiratesgroupcareers.com/search-and-apply/27077",
+      "posted": "2026-12-19T17:08:17.365846+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "f9b6013b5a12992b",
       "title": "Assistant Manager - CRM",
