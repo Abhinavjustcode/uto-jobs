@@ -1,7 +1,260 @@
 {
-  "generated_at": "2026-12-19T17:33:55.077304+00:00",
-  "total": 2364,
+  "generated_at": "2026-12-19T17:36:42.052801+00:00",
+  "total": 2375,
   "jobs": [
+    {
+      "id": "74176103abfe48aa",
+      "title": "Customer Service Executive",
+      "company": "Wink Lifestyles Private Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=22b6ea9734f45de6",
+      "posted": "2026-12-19T17:36:40.546111+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6681f31783af35fe",
+      "title": "Telesales Executive",
+      "company": "Mykess",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b8b7ab2fd8ff9276",
+      "posted": "2026-12-19T17:36:40.546040+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "861ded05ba9382ab",
+      "title": "Management Trainee",
+      "company": "DhanTarang Fintech Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bc4d348127947651",
+      "posted": "2026-12-19T17:36:40.545999+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27736d547688e585",
+      "title": "HR Assistant",
+      "company": "Retail Detailz India Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8ae42ded9c0964f5",
+      "posted": "2026-12-19T17:36:40.545935+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6875f5b195d29269",
+      "title": "Sales Associate- IDFC Bank",
+      "company": "Medhansh Business Services Pvt. Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c47a04a4ae39e9d7",
+      "posted": "2026-12-19T17:36:40.545807+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91439b8843a7259c",
+      "title": "International Customer Service Advisor",
+      "company": "Pretty Child",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2be7f4cf85fb147f",
+      "posted": "2026-12-19T17:36:40.545732+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e437bb2d1e8ba5f9",
+      "title": "Grade 1 Teacher",
+      "company": "The Green Acres Academy",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f59d2d5fb47d98b1",
+      "posted": "2026-12-19T17:36:40.545690+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bee050777fc3d162",
+      "title": "Makeup Artist",
+      "company": "Mahi Entertainment",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=75298f17142283e6",
+      "posted": "2026-12-19T17:36:40.545529+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba30facd0961ed80",
+      "title": "Customer Service Officer",
+      "company": "Tirumala printworks llp",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=adf4a213f6eb0d6b",
+      "posted": "2026-12-19T17:36:40.545419+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ffc818668bad7e79",
+      "title": "Centre Head / Admission Counsellor",
+      "company": "Euro kids International school",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3d4835a11cd06dce",
+      "posted": "2026-12-19T17:36:40.545365+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f722cfc68cf51926",
+      "title": "Audit & Accounts Assistant",
+      "company": "Kishore G Choudhary & Co",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=abcca99bdc56c025",
+      "posted": "2026-12-19T17:36:40.545295+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "eb7e236111f66e5a",
       "title": "Sr. Data Engineer 4B",
