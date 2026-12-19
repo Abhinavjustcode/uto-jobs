@@ -1,7 +1,605 @@
 {
-  "generated_at": "2026-12-19T05:01:36.113091+00:00",
-  "total": 2338,
+  "generated_at": "2026-12-19T05:04:23.048857+00:00",
+  "total": 2364,
   "jobs": [
+    {
+      "id": "d144d89e06b43fa0",
+      "title": "Deputy Manager | Cloud Security Architect | Pune | Enterprise Security | Cloud Security",
+      "company": "Deloitte",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Pune-Deputy-Manager-Cloud-Security-Architect-Pune-Enterprise-Security-Cloud-Security/62391244/",
+      "posted": "2026-12-19T05:04:21.542773+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c83e581cb0cc3e9b",
+      "title": "Inside Sales Executive",
+      "company": "Mamily",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=117e76fdbaa427f9",
+      "posted": "2026-12-19T05:04:19.124283+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ca02eaebef5d9fe0",
+      "title": "Inside Sales Executive",
+      "company": "Kaara Decor",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=32c387a5691a7cee",
+      "posted": "2026-12-19T05:04:19.124248+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d51769ef48097b81",
+      "title": "Real Estate Sales Executive",
+      "company": "Search Homes India Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c36bd4d3d427ffe3",
+      "posted": "2026-12-19T05:04:19.124212+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "788b30ea9945c706",
+      "title": "Business Development Associate",
+      "company": "First Connect Worldwide LLC",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e518a93897358c64",
+      "posted": "2026-12-19T05:04:19.124175+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e5765a5b8ae6c0db",
+      "title": "Sales Executive",
+      "company": "GREENVALUE INDUSTRIES PVT LTD",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ff3f3b5597a76c53",
+      "posted": "2026-12-19T05:04:19.124139+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "85d7314e8e626d7d",
+      "title": "Sales executive",
+      "company": "Emo Matrix",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=46d1324e80cdcec7",
+      "posted": "2026-12-19T05:04:19.124105+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8c7f520a30d9e2c",
+      "title": "E-Commerce Executive",
+      "company": "Chota Kingdom | Nageen Prakashan",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1476d80dbd03b840",
+      "posted": "2026-12-19T05:04:19.124069+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2e0060ee3df62095",
+      "title": "Wanted Property Sales Manager || Executives || Intern",
+      "company": "Propertyflix India",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=50d2eb412405d73c",
+      "posted": "2026-12-19T05:04:19.124032+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e73240c902379549",
+      "title": "Customer Care Executive \u2013 Support (Non-Sales) - Urgent Hiring - English",
+      "company": "InnoQ India",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=436854b7c44ea005",
+      "posted": "2026-12-19T05:04:19.123996+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f739dc8b0fe2fcfe",
+      "title": "Inside Sales Executive (Cloud Sales)",
+      "company": "Sanrish Technologies",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0c343a4e709d95d3",
+      "posted": "2026-12-19T05:04:19.123953+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a3de39ecbd94d116",
+      "title": "Sales Executive",
+      "company": "Emo Matrix Service Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c68e0957aa720a29",
+      "posted": "2026-12-19T05:04:19.123915+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ed3e42332262f8d4",
+      "title": "Property Sales Executive || Manager || Intern",
+      "company": "Propertyflix India",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b4b2a6d7b5a645c1",
+      "posted": "2026-12-19T05:04:19.123879+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9f6e6656e8c223eb",
+      "title": "Talent Acquisition Executive",
+      "company": "Homez & Own",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=814dadb0641a61d4",
+      "posted": "2026-12-19T05:04:19.123819+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27f97e2fc3d79a08",
+      "title": "Admin Executive",
+      "company": "Wealth Clinic Pvt Ltd-Sector-132 Noida",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=464abc19de37a376",
+      "posted": "2026-12-19T05:04:19.123757+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "18ce2d351edd55bf",
+      "title": "Real Estate Sales Executive",
+      "company": "PROPKARMAA PRIVATE LIMITED",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6c620095a4aa4c9a",
+      "posted": "2026-12-19T05:04:19.123693+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dd427062c7e7415c",
+      "title": "BDE (Business Development Executive) - Day/Night Shift",
+      "company": "SDAD Technology",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2f1f4a9e02d59519",
+      "posted": "2026-12-19T05:04:19.123599+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "93be8cfa28090bfb",
+      "title": "Talent Acquisition Executive",
+      "company": "PIVOTAL ORGANICS PVT. LTD.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=96b3d004154cb040",
+      "posted": "2026-12-19T05:04:19.123555+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "43044bda1f9ae2c8",
+      "title": "Sales Support Executive",
+      "company": "Giftrocx",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bb26c12806f2c202",
+      "posted": "2026-12-19T05:04:19.123505+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "389d20419424ed93",
+      "title": "Guidewire BA",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-AI-E-IS-Guidewire-BA-FTH-RE-engage/378056",
+      "posted": "2026-12-19T05:04:14.928156+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c5ac8d74a9ea826c",
+      "title": "Sr. Data Analyst 4A",
+      "company": "Genpact",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Sr-Data-Analyst-4A_JR10037798",
+      "posted": "2026-12-19T05:04:14.928130+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fca5996e1a662c82",
+      "title": "CRM Business Analyst Specialist",
+      "company": "Birlasoft",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.birlasoft.com/job/Bengaluru-CRM-Business-Analyst-Specialist-INDI/62408344/",
+      "posted": "2026-12-19T05:04:14.928087+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d23509fa7cd29d65",
+      "title": "Data Support Analyst",
+      "company": "MUFG",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Data-Support-Analyst_10081377-WD-1",
+      "posted": "2026-12-19T05:04:14.928041+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1ef8ee27058d10e2",
+      "title": "IT Business Analyst \u2013 Sustainability",
+      "company": "Hitachi Energy",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Bengaluru-Karnataka-India/IT-Business-Analyst---Sustainability_R0153416",
+      "posted": "2026-12-19T05:04:14.927867+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "48dc62b91c6dd3c4",
+      "title": "Engineer Software",
+      "company": "Empower",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dsp.prng.co/hOn7A1b",
+      "posted": "2026-12-19T05:04:12.824492+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bd644bec1d262e31",
+      "title": "Core Java Engineer (SSE) in Trivandrum",
+      "company": "Quest Global",
+      "location": "KL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125632EXTERNALENGLOBAL/Core-Java-Engineer-SSE-in-Trivandrum?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T05:04:12.824406+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "dfb5dd2ea2af8df7",
       "title": "Platform Engineer",
