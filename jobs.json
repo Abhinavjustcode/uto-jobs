@@ -1,7 +1,260 @@
 {
-  "generated_at": "2026-12-19T16:29:20.869877+00:00",
-  "total": 2142,
+  "generated_at": "2026-12-19T16:32:07.975172+00:00",
+  "total": 2153,
   "jobs": [
+    {
+      "id": "04a2627075bf5640",
+      "title": "QUALITY ANALYST",
+      "company": "Wipro",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/QUALITY-ANALYST/227393-en_US",
+      "posted": "2026-12-19T16:32:02.173292+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7f889241d85f4fe5",
+      "title": "Process Specialist",
+      "company": "Infosys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=PROGEN-EXTERNAL-257864&sourceId=44014",
+      "posted": "2026-12-19T16:32:02.173253+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "85e5cedc0295299d",
+      "title": "Ocean customer experience specialist",
+      "company": "MAERSK",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/IndiaMaharashtraPune411014/Ocean-customer-experience-specialist_R207313",
+      "posted": "2026-12-19T16:32:02.173079+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3907c90c401b8e92",
+      "title": "TRAINEE SHIFT SUPERVISOR",
+      "company": "YASH GROUP OF INDUSTRIES",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://yashindustries.keka.com/careers/jobdetails/101166?source=indeed%20job%20posts",
+      "posted": "2026-12-19T16:32:02.172971+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5d1059d287980222",
+      "title": "TRAINEE SHIFT SUPERVISOR \u2013 FOUNDRY OPERATIONS",
+      "company": "YASH GROUP OF INDUSTRIES",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://yashindustries.keka.com/careers/jobdetails/101167?source=indeed%20job%20posts",
+      "posted": "2026-12-19T16:32:02.172937+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "82f7ca0e80fa3f17",
+      "title": "Principal Lead Business Integration Analyst - (SAP IBP)",
+      "company": "Collins Aerospace",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01894591&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01894591%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3D2f164240-f980-11f1-be6f-9322dccbe3b4%26rx_job%3D01894591%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T140405Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-19T16:31:55.838392+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e911f25f8a607f55",
+      "title": "Principal Lead Business Integration Analyst - (SAP Ariba)",
+      "company": "Collins Aerospace",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01894641&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01894641%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3D2eb46125-f980-11f1-8ff9-9322dccbe3b4%26rx_job%3D01894641%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T140405Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-19T16:31:55.838366+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27b67b3673afd3e6",
+      "title": "Quality Analyst",
+      "company": "Construction Specialties",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://efhn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/requisitions/preview/101618",
+      "posted": "2026-12-19T16:31:55.838340+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f8f8549eb7323342",
+      "title": "T&T | EAID | QE | Consultant | Payment - Business Analyst | Hyderabad | Engineering",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-T&T-EAID-QE-Consultant-Payment-Business-Analyst-Hyderabad-Engineering/62456544/",
+      "posted": "2026-12-19T16:31:55.838313+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3d3d2c489be4bd79",
+      "title": "Marketing Data and Insight Analyst",
+      "company": "LEDFLEX",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ledflexgroup.com/careers/position/?id=Marketing+Data+and+Insight+Analyst&lid=Hyderabad%2C+India",
+      "posted": "2026-12-19T16:31:55.838206+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "36629e3e410839f9",
+      "title": "Marketing Analyst Intern",
+      "company": "Startoon Labs Pvt. Ltd",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hris.peoplehum.com/ehire/jobs/1758e600-f8a0-473e-878f-a9a9a89dc51e/5560997c-e23f-4f63-bafb-dd91bc8272ff?source_name=PEOPLEHUM_EXTERNAL&source_type=Direct&locale=en-US",
+      "posted": "2026-12-19T16:31:55.838160+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "dda847b7e913407b",
       "title": "Sales Analyst Intern",
