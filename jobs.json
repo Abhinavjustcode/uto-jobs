@@ -1,7 +1,421 @@
 {
-  "generated_at": "2026-12-19T13:46:21.211393+00:00",
-  "total": 2615,
+  "generated_at": "2026-12-19T13:49:09.601012+00:00",
+  "total": 2633,
   "jobs": [
+    {
+      "id": "621244af1cb44615",
+      "title": "Graduate Engineering Trainee",
+      "company": "Marmon Technologies India Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Karnataka-IN/Graduate-Engineering-Trainee_JR0000047598",
+      "posted": "2026-12-19T13:49:08.094674+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2579aac1bfc05951",
+      "title": "SAP MM/SD trainee",
+      "company": "ERPmenu Inc.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.erpmenu.com/careers/",
+      "posted": "2026-12-19T13:49:08.094564+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2c64870c35126186",
+      "title": "Test Centre Administrator",
+      "company": "Pearson",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pearson.jobs/honolulu-hi/test-centre-administrator/A3BBD97D4DFD435985896113A12976A5/job/",
+      "posted": "2026-12-19T13:49:08.094449+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2574360a40734231",
+      "title": "Intern | Income Tax Laws | Bengaluru | Business Tax",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/62503544/",
+      "posted": "2026-12-19T13:49:08.094179+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c74cba12c5848f15",
+      "title": "Python Development (Memory)",
+      "company": "UST",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=jAU7QH3RKGA6qGP6hm8E&lang=en&source=INDEED&ref=INDEED#detail/job/70093",
+      "posted": "2026-12-19T13:49:05.808435+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f629996b444b0ef",
+      "title": "RPA Business Analyst",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/business-analyst-india-pune-2026120314373040",
+      "posted": "2026-12-19T13:49:03.749733+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9e0df8fa79d95a1f",
+      "title": "Product Owner",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/oTqnGB-g7OyZtSyCXYobYKYU958R7IehQ4NI4s9dCcg=",
+      "posted": "2026-12-19T13:49:03.749624+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0d2058254c0b2d7b",
+      "title": "Senior Analyst, Technical Business Solutions",
+      "company": "Cencora",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cencora.com/us/en/job/R2620937",
+      "posted": "2026-12-19T13:49:03.749599+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "475a193e569f7015",
+      "title": "Director, Business Intelligence, Customer Experience and Marketing",
+      "company": "Danfoss",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.danfoss.com/job/Director%2C-Business-Intelligence%2C-Customer-Experience-and-Marketing/53561-en_GB",
+      "posted": "2026-12-19T13:49:03.749472+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9c82bff089cce151",
+      "title": "Associate Software QA Analyst",
+      "company": "Expleo Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2752",
+      "posted": "2026-12-19T13:49:03.749445+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6e7b5b3020394464",
+      "title": "Business Analyst and Project Management-Manager",
+      "company": "EY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Pune-Business-Analyst-and-Project-Management-Manager-MH-411014/1467813533/",
+      "posted": "2026-12-19T13:49:03.749384+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac91af2eb7795dac",
+      "title": "Business Analyst, FNA",
+      "company": "MAERSK",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/India-Pune-411014/Business-Analyst--FNA_R205261",
+      "posted": "2026-12-19T13:49:03.749355+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1c12f8b218786970",
+      "title": "Officer - Business Analyst",
+      "company": "State Street",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/HINJEWADI-PUNE/Officer---Business-Analyst_R-802522",
+      "posted": "2026-12-19T13:49:03.749323+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba21df078712f049",
+      "title": "Application Engineer - III",
+      "company": "Vanguard",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=vanguard&p=web&se_ca=indeed&se_ac=click&se_la=24323790&u=http%3A%2F%2Fwww.vanguardjobs.com%2Fjob%2F24323790%2Fapplication-engineer-iii-hyderabad-in%2F%3Futm_medium%3Dsymphonytalent-jobads%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DApplication%2520Engineer%2520-%2520III%26utm_term%3D183491%26utm_source%3DIndeed%26source%3DIndeed&se_pr=8f19ecbbec75fd01&se_va=1190&tr_af=organic&ti_id=1938_183491&signature=jF-Jx9OggEWw34mUBiTsGkucdKioAG1qRMZDTT8cC1U",
+      "posted": "2026-12-19T13:49:01.262560+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c3f388f977058de9",
+      "title": "Senior Java Developer",
+      "company": "p99soft",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://p99soft.keka.com/careers/jobdetails/100957?source=indeed%20job%20posts",
+      "posted": "2026-12-19T13:49:01.262470+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bf7e9e888a1c49b1",
+      "title": "Software Engineer III - Java, Spring Framework, AWS, Python, Kafka",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576942",
+      "posted": "2026-12-19T13:49:01.262122+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "accef3cca3d9a484",
+      "title": "Software Engineer III - Python, AWS, Amazon Connect",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576535",
+      "posted": "2026-12-19T13:49:01.262082+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88a649f9a8e09d74",
+      "title": "Software Engineer III - Java Backend, Kafka, Cassandra, Cloud",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576793",
+      "posted": "2026-12-19T13:49:01.262030+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "6353a31d7d99a036",
       "title": "Product Delivery Manager - Regulatory",
