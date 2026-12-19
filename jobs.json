@@ -1,7 +1,904 @@
 {
-  "generated_at": "2026-12-19T15:04:44.878294+00:00",
-  "total": 1687,
+  "generated_at": "2026-12-19T15:07:32.723224+00:00",
+  "total": 1726,
   "jobs": [
+    {
+      "id": "1dd58bdc0807db3d",
+      "title": "Front Office Receptionist",
+      "company": "DENTESTHICA",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=62562eb35f372554",
+      "posted": "2026-12-19T15:07:31.216418+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8dadc1cc39ce12c7",
+      "title": "Associate Manager \u2013 Product & Merchandising",
+      "company": "ActivityBeds",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9fc61734e8e22127",
+      "posted": "2026-12-19T15:07:31.216308+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a7b3f9c6779edaaa",
+      "title": "Hiring: Healthcare Operations & Business Development Executive",
+      "company": "Sasahyog Technologies Pvt. Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f5a3a0e9a9adfeef",
+      "posted": "2026-12-19T15:07:31.216057+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1acb1be78d7f334",
+      "title": "Gnm nurse",
+      "company": "Aruvan LLP",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a4e5a9e26f371361",
+      "posted": "2026-12-19T15:07:31.215916+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8d9762ab7c14c5b0",
+      "title": "Tandoor Chef",
+      "company": "Passcode Hospitality Pvt. Limited",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=946d10a978bc9d7b",
+      "posted": "2026-12-19T15:07:31.215805+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6153bfcd31229d2c",
+      "title": "Japanese Language Trainer",
+      "company": "Mandrian Minds",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=74c7c8d6ca1e806e",
+      "posted": "2026-12-19T15:07:31.215721+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dd06b319adbd974f",
+      "title": "Architect - DevOps 4D",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-DLF-Commercial-Building-3-Phase-V-Gurugram/Architect---DevOps-4D_JR10014396",
+      "posted": "2026-12-19T15:07:29.010326+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "268c137084bc6e59",
+      "title": "Senior DevOps Engineer",
+      "company": "ION Group",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/ion/a483c080-7be6-4ab4-93b3-16d0bb8a1893",
+      "posted": "2026-12-19T15:07:29.010298+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c03c67acf02cb03",
+      "title": "Subject Matter Expert (Support&Ops)",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207588&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.010271+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8dd9031304fe7cb2",
+      "title": "Sr Administrator (Support & Operations)",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207591&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.010244+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7870aabeaf7225b9",
+      "title": "Track Lead (Support & Operations)",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206995&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.010168+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4a14e225d21e6dc8",
+      "title": "Track Lead - Azure DevOps, Terraform",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207679&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.010139+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af24e0c52e5cd1ce",
+      "title": "Devops Manager",
+      "company": "Team Computers Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/devops-manager/",
+      "posted": "2026-12-19T15:07:29.010094+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd4134608aa7b682",
+      "title": "Lead Specialist, DevSecOps",
+      "company": "Pentair",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pentair.wd5.myworkdayjobs.com/Pentair_Careers/job/Noida/Lead-Specialist--DevSecOps_R24643",
+      "posted": "2026-12-19T15:07:29.010066+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c3d1389abc86fc9c",
+      "title": "Platform Engineer III",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207008&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.010038+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee1521db2cd32ba5",
+      "title": "Senior Technical Lead",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=208406&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.009991+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "84b4b2a5acf585b6",
+      "title": "Consultant",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=94465&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.009962+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "320737db77875ce0",
+      "title": "Lead Engineer, EDT Data & Analytics Cloud Engineering",
+      "company": "Stryker",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.stryker.com/lead-engineer-edt-data-analytics-cloud-engineering/job/92256534125213BADE11CDCC9558BC20",
+      "posted": "2026-12-19T15:07:29.009935+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ac2d5a067da1479",
+      "title": "Technical Architect",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206118&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.009889+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0bfb439c4ff639a3",
+      "title": "Python Developer (Devops)",
+      "company": "UST",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=KRTT8coUSHEvE3w37sW7&lang=en&source=INDEED&ref=INDEED#detail/job/70092",
+      "posted": "2026-12-19T15:07:29.009859+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bb2ee9c987d49f8b",
+      "title": "Sr Domain\\Technical Architect",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=208290&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.009828+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f0101958a73af621",
+      "title": "Azure DevOps Lead Technical Consultant",
+      "company": "HCLTech",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205272&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:29.009796+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7ca933820d7759b6",
+      "title": "Senior Engineer \u2013 IT Infrastructure Services",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSJR2026000466EXTERNALENUS/\u200b\u200bSenior-Engineer-IT-Infrastructure-Services\u200b?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T15:07:29.009723+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aaa64c13e19b4b70",
+      "title": "Sports Advisor - Decathlon, Amanora mall",
+      "company": "iTeach Schools",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iteachschools.keka.com/careers/iteachschools/jobdetails/150517?source=indeed%20job%20posts",
+      "posted": "2026-12-19T15:07:26.725062+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5790b1ddb4292c59",
+      "title": "Lead/Senior Software Engineering - Camunda & Java",
+      "company": "EPAM Systems",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltezab6hkn2awywpgs_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T15:07:24.495493+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0e40ba376edc7891",
+      "title": "Software Engineer III - GBS IND",
+      "company": "Bank of America",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26046245/software-engineer-iii-gbs-ind-chennai-india",
+      "posted": "2026-12-19T15:07:24.495392+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6820f07faec44f7c",
+      "title": "Senior Technical Lead - Java, Spring Boot, MongoDB",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206191&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:24.495359+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0c759af8974ffc6e",
+      "title": "Lead Java Software Engineer",
+      "company": "EPAM Systems",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltkdh44y627je3fibu_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T15:07:24.495156+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8a3ddb6ab7e51441",
+      "title": "Java Full Stack Developer \u2013 Spring Boot & Angular",
+      "company": "Citi",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/chennai/java-full-stack-developer-spring-boot-and-angular/287/104755437920",
+      "posted": "2026-12-19T15:07:24.495055+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4380d53ba3298c42",
+      "title": "Operations Manager",
+      "company": "Concentrix",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cnx.wd1.myworkdayjobs.com/external_global/job/IND-Gurugram-SP-Info-City-Towers-A--B/Operations-Manager_R1754313?source=Indeed",
+      "posted": "2026-12-19T15:07:22.394110+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "297dd628e31134b7",
+      "title": "Team Leader - Operations",
+      "company": "MetLife",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Team-Leader-Operations/22188",
+      "posted": "2026-12-19T15:07:22.394075+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "94cabac93dad13b4",
+      "title": "Group Operations Manager - Service Delivery Management",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205895&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:22.394040+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b1c67cfc20f30cc1",
+      "title": "Back Office Executive",
+      "company": "Core Minds Tech Solutions",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.coremindstechsolutions.com/jobs/back-office-executive",
+      "posted": "2026-12-19T15:07:22.393859+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5c61e4083824a361",
+      "title": "Associate Business Analyst- Client Insights, CSO",
+      "company": "Gartner",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://gartner.wd5.myworkdayjobs.com/en-US/EXT/job/Gurgaon/Associate-Business-Analyst---Client-Insights--CSO_116567",
+      "posted": "2026-12-19T15:07:20.064049+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa7d449a3bccaa5a",
+      "title": "Business Analyst",
+      "company": "Etech Global Services",
+      "location": "GJ, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.etechgs.com/job/business-analyst/",
+      "posted": "2026-12-19T15:07:20.063999+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "98a2ab994435e6e2",
+      "title": "Business Analyst - Business Cell, Pulp & Fibre HO",
+      "company": "Aditya Birla Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.adityabirla.com/job-search/job-details/ABG115608",
+      "posted": "2026-12-19T15:07:20.063962+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8e4463426467b61f",
+      "title": "Business Analyst 4A",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Business-Analyst-4A_JR10017604",
+      "posted": "2026-12-19T15:07:20.063910+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "207833ecbe58d538",
+      "title": "Business Analyst",
+      "company": "Persistent Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/business-analyst-india-hyderabad-202612081901332",
+      "posted": "2026-12-19T15:07:20.063869+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d0354e21c65d831b",
+      "title": "Analyst -Microsoft PowerBI,Data Visualization,Business Analysis",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207852&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:07:20.063765+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "950ab154c001da9c",
       "title": "Process Associate",
