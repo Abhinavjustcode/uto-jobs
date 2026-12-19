@@ -109,6 +109,14 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0f172a">
   <link rel="canonical" href="https://abhinavjustcode.github.io/uto-jobs/">
+
+<style id="hide-ollama-ui">
+  button[title*="AI" i], button[title*="Setting" i], button[aria-label*="Setting" i],
+  #ai-settings-btn, #settings-btn, .settings-btn, #ai-modal, #ollama-modal {
+    display: none !important;
+  }
+</style>
+
 </head>
 <body>
 <canvas id="bg"></canvas>
@@ -118,7 +126,7 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
     <div class="right">
       <span class="pill"><i class="dot"></i><span id="live">connecting…</span></span>
       <button class="btn" id="savedBtn">★ Saved <span id="savedN">0</span></button>
-      <button class="btn" id="setBtn" title="LLM settings">⚙</button>
+      
     </div>
   </header>
 
@@ -276,14 +284,7 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
 </div>
 <div class="toast" id="toast"></div>
 
-<dialog id="dlg">
-  <h3>Search AI (optional)</h3>
-  <p style="color:var(--mu);font-size:13px;margin-top:6px">Search works with built-in smart parsing. For deeper natural-language understanding, point it at a free local model via Ollama (nothing leaves your machine).</p>
-  <label><input type="checkbox" id="llmOn"> Use local LLM to parse queries</label>
-  <label>Ollama URL</label><input type="text" id="llmUrl" value="http://localhost:11434">
-  <label>Model</label><input type="text" id="llmModel" value="llama3.2">
-  <p style="margin-top:16px;text-align:right"><button class="btn on" id="dlgClose">Done</button></p>
-</dialog>
+
 
 <script>
 /* ---------- Star-Drift Sphere background ---------- */

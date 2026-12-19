@@ -1491,3 +1491,22 @@
       });
   } catch (_) {}
 })();
+
+
+// Disable Ollama Search AI modal & gear button
+(function() {
+  const hideOllama = () => {
+    document.querySelectorAll('button, div, dialog').forEach(el => {
+      if (el.textContent && (el.textContent.includes('Search AI (optional)') || el.textContent.trim() === '⚙')) {
+        const box = el.closest('dialog, .modal, .overlay') || el;
+        box.remove();
+      }
+    });
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', hideOllama);
+  } else {
+    hideOllama();
+  }
+  new MutationObserver(hideOllama).observe(document.documentElement, { childList: true, subtree: true });
+})();
