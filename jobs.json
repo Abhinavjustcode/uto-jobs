@@ -1,7 +1,375 @@
 {
-  "generated_at": "2026-12-19T10:30:45.377442+00:00",
-  "total": 2553,
+  "generated_at": "2026-12-19T11:31:33.095324+00:00",
+  "total": 2569,
   "jobs": [
+    {
+      "id": "e9d717aaf62ff76f",
+      "title": "Senior Staff Technical Support Engineer",
+      "company": "DDN",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ashbyhq.com/ddn/ba1b253f-526a-42af-b0ba-69a431da99ba?utm_source=56xdpNy2B3",
+      "posted": "2026-12-19T11:31:29.172727+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "add772ec546e53b3",
+      "title": "Technical Support Engineer L3",
+      "company": "DDN",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ashbyhq.com/ddn/af25692e-3dae-43d7-bba7-afd2560e7deb?utm_source=56xdpNy2B3",
+      "posted": "2026-12-19T11:31:29.172694+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2213e0c14d102dbc",
+      "title": "Linux and Cloud System Administrator",
+      "company": "Leapswitch Networks Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careerspage.io/leapswitch-networks-pvt-ltd/linux-system-administrator-internship-le164?src=17",
+      "posted": "2026-12-19T11:31:29.172660+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0bea78508886ed1e",
+      "title": "IT Security Systems Administrator",
+      "company": "ACA Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.acaglobal.com/job/Pune-IT-Security-Systems-Administrator/1459542200/",
+      "posted": "2026-12-19T11:31:29.172607+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "46acfa1f73ae690d",
+      "title": "Senior System Administrator",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/system-administrator-india-pune-2026112611143830",
+      "posted": "2026-12-19T11:31:29.172572+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f7d7ac2ace5edebc",
+      "title": "Sharepoint Analyst - IT Product Support",
+      "company": "Marsh",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marsh.com/global/en/job/R_374782/sharepointanalystitproductsupport",
+      "posted": "2026-12-19T11:31:29.172538+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "766a6d75c15156ad",
+      "title": "Technical Support Engineer",
+      "company": "ConnectWise",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/0zt9brtp5us",
+      "posted": "2026-12-19T11:31:29.172483+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73f7feee4afdfeaa",
+      "title": "Help Desk Analyst I",
+      "company": "Bentley Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://bentleysystems.wd5.myworkdayjobs.com/bentley/job/Pune-Maharashtra-India/Help-Desk-Analyst-I_R320",
+      "posted": "2026-12-19T11:31:29.172448+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "345370fb92b78735",
+      "title": "senior specialist, it development",
+      "company": "Randstad",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.randstadenterprise.com/careers/join-our-team/senior-specialist-it-development_pune_47919500/",
+      "posted": "2026-12-19T11:31:29.172415+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6f822a3ab3a12f37",
+      "title": "System Administrator \u2013 Software Applications",
+      "company": "Siemens",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.siemens.com/externaljobs/JobDetail/533492?source=Indeed",
+      "posted": "2026-12-19T11:31:29.172378+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "56f92f1e028ef5a1",
+      "title": "Product Technical Support Analyst Senior",
+      "company": "FIS",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.fisglobal.com/us/en/job/FIGLUSJR0311822EXTERNAL/Product-Technical-Support-Analyst-Senior?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T11:31:29.172337+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1ceaaafb06d67666",
+      "title": "Engineer Technical Support",
+      "company": "Eaton",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79869&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T11:31:29.172299+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d4d8a6ddd6f00dce",
+      "title": "IT Support Engineer (IN)",
+      "company": "NAVITAS SEMICONDUCTOR USA, INC.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/3C27575BD9BA1C74B2DFFCCAC98E3F6D/jobs/370961?source=Indeed",
+      "posted": "2026-12-19T11:31:29.172229+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1174df5ec2b90ca5",
+      "title": "Process Associate-Voice",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201188&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T11:16:01.243117+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d29f696ff8ecbb04",
+      "title": "Sr Software Engineer",
+      "company": "Couchbase, Inc.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/8tkuocpe6us",
+      "posted": "2026-12-19T11:15:59.085993+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7de42e703f06e116",
+      "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
+      "company": "Harman",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
+      "posted": "2026-12-19T11:15:59.085958+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "8177a24320b1469f",
       "title": "Sr. Full stack Tech Lead 4D",
