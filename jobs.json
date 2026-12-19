@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-19T16:57:13.793668+00:00",
-  "total": 2242,
+  "generated_at": "2026-12-19T17:00:01.376914+00:00",
+  "total": 2243,
   "jobs": [
+    {
+      "id": "560524590ef11ef0",
+      "title": "Collection Executive",
+      "company": "Shiprocket",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4547f2f3c51d7277",
+      "posted": "2026-12-19T16:59:49.105726+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "f581be16c07669f9",
       "title": "Software Engineer - Data, AI/ML & Analytics",
