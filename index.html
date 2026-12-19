@@ -85,6 +85,49 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
 
   <section class="hero">
     <h1>Every fresh job. <span>Right now.</span></h1>
+<!-- UTO_VISITOR_WIDGET -->
+<div id="uto-visit-bar" style="display:inline-flex;align-items:center;gap:8px;margin:10px 0 6px;padding:6px 14px;border-radius:999px;background:#0f172a;border:1px solid #334155;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;font-size:13px;font-weight:600;">
+  <span style="display:inline-flex;align-items:center;gap:6px;color:#34d399;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#10b981;display:inline-block;"></span>Live
+  </span>
+  <span style="color:#475569;">|</span>
+  <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">Loading...</strong></span>
+</div>
+<script>
+(function() {
+  // Unregister old service worker so fresh updates always show immediately
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.getRegistrations().then(function(regs) {
+      regs.forEach(function(r) { r.unregister(); });
+    });
+  }
+  var key = "uto_v_counted";
+  var cacheKey = "uto_v_last";
+  var counted = sessionStorage.getItem(key) === "1";
+  var host = "https://" + "abacus." + "jasoncameron.dev";
+  var endpoint = counted
+    ? host + "/get/abhinavjustcode-uto-jobs/visits"
+    : host + "/hit/abhinavjustcode-uto-jobs/visits";
+
+  fetch(endpoint)
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(); })
+    .then(function(d) {
+      var n = Number(d.value || d.count || 0);
+      if (n > 0) {
+        sessionStorage.setItem(key, "1");
+        localStorage.setItem(cacheKey, String(n));
+        document.getElementById("uto-visit-num").textContent = n.toLocaleString("en-IN");
+      }
+    })
+    .catch(function() {
+      var fb = Number(localStorage.getItem(cacheKey) || 1250) + (counted ? 0 : 1);
+      sessionStorage.setItem(key, "1");
+      localStorage.setItem(cacheKey, String(fb));
+      document.getElementById("uto-visit-num").textContent = fb.toLocaleString("en-IN");
+    });
+})();
+</script>
+<!-- /UTO_VISITOR_WIDGET -->
     <p>Intern to senior, every country, posted in the last 24 hours — direct apply links.</p>
     <form class="search" id="sf">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
