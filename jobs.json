@@ -1,7 +1,858 @@
 {
-  "generated_at": "2026-12-19T14:42:30.029233+00:00",
-  "total": 1404,
+  "generated_at": "2026-12-19T14:45:17.301523+00:00",
+  "total": 1441,
   "jobs": [
+    {
+      "id": "403f4e236422573a",
+      "title": "Senior Java Full Stack Developer",
+      "company": "Persistent Systems",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-hyderabad-2026120914333212",
+      "posted": "2026-12-19T14:45:15.797485+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab769a11f56aa8fe",
+      "title": "Full Stack Developer (React + Java)",
+      "company": "Zensar Technologies",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/153584",
+      "posted": "2026-12-19T14:45:15.797428+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fd5970a80788cb3c",
+      "title": "Frontend Engineer, BPR",
+      "company": "Apple",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699506-1052-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200699506-1052%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D72275d66-f990-11f1-935b-391bfe98b319%26rx_job%3D200699506-1052-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T140406Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-19T14:45:15.797258+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c56b5e5e54cdaa6c",
+      "title": "Senior Technical Lead",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=208271&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:45:15.797007+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c4b437e2469170e9",
+      "title": "Distinguished Business Analyst",
+      "company": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.societegenerale.com/en/job-offers/distinguished-business-analyst-26000MJW-en",
+      "posted": "2026-12-19T14:45:13.706218+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0422b0db3f68f708",
+      "title": "Lead Business Analyst - Product Management",
+      "company": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.societegenerale.com/en/job-offers/lead-business-analyst-product-management-1749-en",
+      "posted": "2026-12-19T14:45:13.706195+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fca5996e1a662c82",
+      "title": "CRM Business Analyst Specialist",
+      "company": "Birlasoft",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.birlasoft.com/job/Bengaluru-CRM-Business-Analyst-Specialist-INDI/62408244/",
+      "posted": "2026-12-19T14:45:13.706171+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1bb61bcbc08dcfe3",
+      "title": "Senior Analyst-GPP Business Analyst",
+      "company": "MUFG",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Senior-Analyst-GPP-Business-Analyst_10081611-WD-1",
+      "posted": "2026-12-19T14:45:13.706117+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d129a39d5c401eed",
+      "title": "Business Analyst, Delivery CX, CFX DeX",
+      "company": "Amazon.com",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10631687/business-analyst-delivery-cx-cfx-dex?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T14:45:13.706080+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "44f74176e3791f8d",
+      "title": "Manager - MIS Business Analyst",
+      "company": "MUFG",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/MUFG-Global-Service-Private-Ltd---Bengaluru-BCIT/Manager---MIS-Business-Analyst_10081490-WD",
+      "posted": "2026-12-19T14:45:13.706057+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "534bc05d6f93caa3",
+      "title": "Senior Business Analyst \u2013 Airline Tech",
+      "company": "Sabre",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://sabre.wd1.myworkdayjobs.com/en-US/SabreJobs/job/Bengaluru-Karnataka-India/Senior-Business-Analyst---Airline-Tech_JR109122",
+      "posted": "2026-12-19T14:45:13.706034+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa2903fd872184c3",
+      "title": "Lead : Business Analyst",
+      "company": "Indegene",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.indegene.com/job/Bangalore-Lead-Business-Analyst/62453144",
+      "posted": "2026-12-19T14:45:13.706009+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1ef8ee27058d10e2",
+      "title": "IT Business Analyst \u2013 Sustainability",
+      "company": "Hitachi Energy",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Bengaluru-Karnataka-India/IT-Business-Analyst---Sustainability_R0153416",
+      "posted": "2026-12-19T14:45:13.705986+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d69c15e200c5165",
+      "title": "Operations Services Consultant/Business Operations Analyst",
+      "company": "Entertainment Project Services",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://epack.rec.pro.ukg.net/EPS1500EPSP/JobBoard/99876882-5314-40ba-9044-904ae76a629c/OpportunityDetail?opportunityId=7f1d97ac-a59d-4751-b903-589b743f0187&postingId=2af1927b-2336-4ac6-b1c6-40d4d5ba2f60",
+      "posted": "2026-12-19T14:45:13.705961+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b9e0868dc4153ee2",
+      "title": "Automotive Business Analyst",
+      "company": "Quest Global",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125650EXTERNALENGLOBAL/Automotive-Business-Analyst?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T14:45:13.705937+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c225a2eacfcd447b",
+      "title": "Business Analyst",
+      "company": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.societegenerale.com/en/job-offers/business-analyst-260006PT-en",
+      "posted": "2026-12-19T14:45:13.705914+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8071a38a10c9342b",
+      "title": "Temenos Business Analyst - Payments",
+      "company": "Luxoft",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/temenos-business-analyst-payments-30953",
+      "posted": "2026-12-19T14:45:13.705890+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "858fde6067c5d097",
+      "title": "Lead Business Analyst",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205980&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:45:13.705866+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a1d8140b4adf720e",
+      "title": "Business Analyst Associate",
+      "company": "Hitachi Energy",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Bengaluru-Karnataka-India/Business-Analyst-Associate_R0152637",
+      "posted": "2026-12-19T14:45:13.705843+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9aaaf973ea6404a3",
+      "title": "Lead Business Systems Analyst",
+      "company": "JLL",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bengaluru-KA/Lead-Business-Systems-Analyst_REQ550456-1",
+      "posted": "2026-12-19T14:45:13.705820+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b736b6e8681ea40",
+      "title": "Business Analyst, HR Digital Experience",
+      "company": "Alcon",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Bangalore-India/Business-Analyst--HR-Digital-Experience_R-2026-51663-1",
+      "posted": "2026-12-19T14:45:13.705796+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6dabefacea5b94e5",
+      "title": "Business Intelligence Analyst",
+      "company": "Caterpillar",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.caterpillar.com/en/jobs/r0000409675/business-intelligence-analyst/",
+      "posted": "2026-12-19T14:45:13.705770+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8f704b8c79c8ed6e",
+      "title": "Business Analyst, Growth initiatives",
+      "company": "Apple",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200698678-0321-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200698678-0321%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D3fbeb2af-fa38-11f1-8923-d99fb2e8cccf%26rx_job%3D200698678-0321-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T140406Z%26rx_vp%3Dcpc",
+      "posted": "2026-12-19T14:45:13.705704+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "32c8718280368645",
+      "title": "Reference Data Analyst",
+      "company": "JPMorganChase",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154577043",
+      "posted": "2026-12-19T14:45:13.705662+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "798fab9ca7a92ad0",
+      "title": "Software Engineer",
+      "company": "Cognizant",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000393871/software-engineer/",
+      "posted": "2026-12-19T14:45:11.515223+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d7f5ca0e26b044a",
+      "title": "Software Engineer III",
+      "company": "Insight",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://insight.eightfold.ai/careers/job/171844512371?domain=insight.com",
+      "posted": "2026-12-19T14:45:09.575130+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7238bb41df2208c3",
+      "title": "Engineer II (Typescript & Javascript Developer)",
+      "company": "Aristocrat",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.aristocrat.com/en/jobs/r0023184/engineer-ii-typescript-javascript-developer/",
+      "posted": "2026-12-19T14:45:09.575099+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "907bcbd97bbec66d",
+      "title": "Cloud Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/cloud-engineer/",
+      "posted": "2026-12-19T14:45:09.575029+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1816a2b2ddac8097",
+      "title": "Engineer, Application Development 4A",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPLAssotech-Business-CresterraPlot-22Sec-135-Noida/Engineer--Application-Development-4A_JR10036665",
+      "posted": "2026-12-19T14:45:09.574979+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f3171220a73666e1",
+      "title": "Developer",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=198461&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:45:09.574886+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7eed23f56ee6a276",
+      "title": "Mobile Deployment Engineer \u2013 Software Engineering",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSJR2026000461EXTERNALENUS/Mobile-Deployment-Engineer-Software-Engineering?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T14:45:09.574831+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d924675c59febd0",
+      "title": "Frontend Developer",
+      "company": "EXL Service",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/19552",
+      "posted": "2026-12-19T14:45:09.574663+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "56127e7ecbce8fe4",
+      "title": "Full stack Engineer 4A",
+      "company": "Genpact",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Full-stack-Engineer-4A_JR10041816",
+      "posted": "2026-12-19T14:45:07.368988+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c9ac89e3ae749ce4",
+      "title": "Full Stack Developer",
+      "company": "Applied Materials",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.appliedmaterials.com/careers/job/790320170166",
+      "posted": "2026-12-19T14:45:07.368920+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7f40c1271d1c8ed7",
+      "title": "Software Engineer II",
+      "company": "FCT",
+      "location": "KA, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://firstam.wd1.myworkdayjobs.com/faicareers/job/IND-Karnataka-Bangalore/Software-Engineer-II_R058386",
+      "posted": "2026-12-19T14:45:07.368771+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af17c9bd51260705",
+      "title": "Associate Area Business Manager - Agency - Business Partner",
+      "company": "Hdfc Life Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.hdfclife.com/hdfc-careers/find-your-fit.html?jobRole=%20&location=&reqId=27500",
+      "posted": "2026-12-19T14:45:04.846205+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "37ae2dc45c8bb708",
+      "title": "4266- Senior Product Manager-Risk and Quality",
+      "company": "Innovaccer",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/B74A688BF2",
+      "posted": "2026-12-19T14:45:04.846102+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "c30fb59690ae55ab",
       "title": "Developer (Python Full Stack)",
