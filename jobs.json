@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T16:54:26.103553+00:00",
-  "total": 2240,
+  "generated_at": "2026-12-19T16:57:13.793668+00:00",
+  "total": 2242,
   "jobs": [
+    {
+      "id": "f581be16c07669f9",
+      "title": "Software Engineer - Data, AI/ML & Analytics",
+      "company": "Kerliv AI Innovation Lab",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3b11c96f349211c8",
+      "posted": "2026-12-19T16:57:12.290348+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6ddf633b4f3dbb90",
+      "title": "Operation Manager",
+      "company": "Jai Ambey Emergency Services",
+      "location": "MP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hr1.to//918610",
+      "posted": "2026-12-19T16:57:07.668924+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "75c7ae9a818d3ae1",
       "title": "Test Engineer",
