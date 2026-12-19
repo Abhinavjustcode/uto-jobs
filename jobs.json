@@ -1,7 +1,375 @@
 {
-  "generated_at": "2026-12-19T17:42:19.989386+00:00",
-  "total": 2386,
+  "generated_at": "2026-12-19T17:45:07.511826+00:00",
+  "total": 2402,
   "jobs": [
+    {
+      "id": "2a7bee98fd63af4b",
+      "title": "Software Network Engineer - TAC Support",
+      "company": "Hewlett Packard Enterprise | HPE",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.hpe.com/us/en/job/HPE1US1211898EXTERNALENUS/Software-Network-Engineer-TAC-Support?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T17:45:06.002829+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c39f0949d2d26610",
+      "title": "Business Development Executive (BDE)",
+      "company": "HK_TK",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b007a0ea23c56f4c",
+      "posted": "2026-12-19T17:44:59.101448+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a41c4ea347b6c89d",
+      "title": "Junior Sales Executive",
+      "company": "EzeeTask Global Pvt. Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5de47e8e009c1783",
+      "posted": "2026-12-19T17:44:59.101412+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "64a7f44a9e5b29eb",
+      "title": "Business Development Associate",
+      "company": "Registerkaro",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=72181f1192395b38",
+      "posted": "2026-12-19T17:44:59.101357+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cb735baa2ff6048a",
+      "title": "E-Commerce Executive",
+      "company": "Career Bloc",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=db8b153cc6bffc51",
+      "posted": "2026-12-19T17:44:59.101294+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "53662b58650360aa",
+      "title": "Inside Sales Specialist",
+      "company": "FuelBuddy",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d007df6dc0b4a2eb",
+      "posted": "2026-12-19T17:44:59.101256+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "98c0b10e481414c4",
+      "title": "Corporate Sales Executive",
+      "company": "The OmniJobs",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=977733c64e4638e4",
+      "posted": "2026-12-19T17:44:59.101169+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3c28c6159a26e472",
+      "title": "International Sales and Research Executive",
+      "company": "Sabato Exports",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2020834f518b3d63",
+      "posted": "2026-12-19T17:44:59.101106+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "96215399520af36a",
+      "title": "Sales & Marketing Executive (Building Material Industry Only)",
+      "company": "Krishna electricals",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ebe1980bf93d6a53",
+      "posted": "2026-12-19T17:44:59.101071+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "131f421f2434ff44",
+      "title": "Real Estate Sales Executive",
+      "company": "Buy Buzz Infra",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=da53d3345feb2d69",
+      "posted": "2026-12-19T17:44:59.101032+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a936fda21e03b808",
+      "title": "Sales & Operation Executive",
+      "company": "UR PRODUCTS INDIA",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c7835fcbb1fb3f2b",
+      "posted": "2026-12-19T17:44:59.100994+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4d656bfdcfc00a91",
+      "title": "Car Sales Executive",
+      "company": "Himgiri Automobiles Pvt. Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cd3ded3b3b3baac9",
+      "posted": "2026-12-19T17:44:59.100955+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fb3c64aaca366e6c",
+      "title": "Sales Executive (Sales & Marketing)",
+      "company": "Honeyman Foods Pvt Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6b75b53f64abb672",
+      "posted": "2026-12-19T17:44:59.100915+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e6b263ad854cf2f8",
+      "title": "Warehouse Executive | Upto 6 LPA | Delhi",
+      "company": "Wisecor Services Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=09662ffd3d206890",
+      "posted": "2026-12-19T17:44:59.100786+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b270e3fca5d73807",
+      "title": "Sales Executive",
+      "company": "sanyadhingra4",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2ebd6129f190d37c",
+      "posted": "2026-12-19T17:44:59.100672+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45a06b4510ac7a78",
+      "title": "Real Estate Salesperson",
+      "company": "Discovery Homes India",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=475b8b8f86328073",
+      "posted": "2026-12-19T17:44:59.100607+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e17f75b322d07e95",
       "title": "Facade Designer",
