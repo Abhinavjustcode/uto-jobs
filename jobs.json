@@ -1,7 +1,168 @@
 {
-  "generated_at": "2026-12-19T17:36:42.052801+00:00",
-  "total": 2375,
+  "generated_at": "2026-12-19T17:39:31.283858+00:00",
+  "total": 2382,
   "jobs": [
+    {
+      "id": "1b157c2e735d9f73",
+      "title": "Power Platform Developer",
+      "company": "Lloyds Technology Centre",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lbg.wd3.myworkdayjobs.com/en-US/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Power-Platform-Developer_167442-1",
+      "posted": "2026-12-19T17:39:26.946221+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e4d6a38922d960be",
+      "title": "Full Stack Modernization Engineer (.NET, React & Cloud)",
+      "company": "Avature",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16600&source=Indeed",
+      "posted": "2026-12-19T17:39:26.946021+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d45d5c3fec9f3a59",
+      "title": "Telecalling Intern",
+      "company": "Austra Energy India Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bad15a44df043fdf",
+      "posted": "2026-12-19T17:39:19.333320+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e199a87e93248fcf",
+      "title": "Field Engineer, India",
+      "company": "SpaceX_Global",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/h95cspub2us",
+      "posted": "2026-12-19T17:39:17.284438+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "005eeb14f2a51cd9",
+      "title": "Associate Forward Deployed Engineer - India",
+      "company": "Trafigura",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Mumbai---Traf-One-BKC-Office/Associate-Forward-Deployed-Engineer---India_R-019220",
+      "posted": "2026-12-19T17:39:17.284309+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "84ff4287faecf3ef",
+      "title": "Executive - Quality\u00a0Analyst",
+      "company": "Credility",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ixltech.keka.com/careers/jobdetails/174753",
+      "posted": "2026-12-19T17:39:17.284278+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "293a7bc4bf12fa70",
+      "title": "Lead Software Engineer- Python, Perl/Shell Scripting, AWS",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24269466&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210806226%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DLead%2520Software%2520Engineer-%2520%2520Python%2C%2520Perl%2FShell%2520Scripting%2C%2520AWS%26utm_term%3D210806226%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210806226&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+      "posted": "2026-12-19T17:39:17.284178+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "74176103abfe48aa",
       "title": "Customer Service Executive",
