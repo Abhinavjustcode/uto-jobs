@@ -1,7 +1,214 @@
 {
-  "generated_at": "2026-12-19T13:54:44.873945+00:00",
-  "total": 2702,
+  "generated_at": "2026-12-19T13:57:32.342007+00:00",
+  "total": 2711,
   "jobs": [
+    {
+      "id": "8e74052e15524f30",
+      "title": "Performance Tester",
+      "company": "Infoya",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://infoya.zohorecruit.com/jobs/Careers/799240000006710097/Performance-Tester?source=CareerSite",
+      "posted": "2026-12-19T13:57:30.835789+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ceb35da44783dea3",
+      "title": "Agentic AI Engineer \u2013 Mainframe Modernization",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12725&source=Indeed",
+      "posted": "2026-12-19T13:57:30.835728+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d8680eaa7aa99d60",
+      "title": "Pluggable Developer",
+      "company": "Capgemini Engineering",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.capgemini.com/jobs/596190-en_GB_SAPBTP/",
+      "posted": "2026-12-19T13:57:30.835631+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c2b8f49f3cb08ea4",
+      "title": "Engineer 2 - Software Development & Engineering",
+      "company": "Comcast",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.comcast.com/job/-/-/45483/104761469152?source=ind_orga_at",
+      "posted": "2026-12-19T13:57:30.835586+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f961b6abb9401791",
+      "title": "GCP Senior Data Engineer",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206729&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T13:57:30.835540+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "327aeb4465f7033a",
+      "title": "Sr Developer",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401920/sr-developer/",
+      "posted": "2026-12-19T13:57:30.835513+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fb77ecf2a51d4490",
+      "title": "Platform Engineer I",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=208299&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T13:57:30.835411+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "389d4cb1019d224c",
+      "title": "AI and DevOps Platform Support Lead - Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/ai-and-devops-platform-support-lead-vice-president/287/104712471008",
+      "posted": "2026-12-19T13:57:26.620833+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7cca0ea4cc9e0d8f",
+      "title": "AI and DevOps Site Reliability Engineer - Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/ai-and-devops-site-reliability-engineer-vice-president/287/104712471040",
+      "posted": "2026-12-19T13:57:26.620780+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "f450659567119f5e",
       "title": "Executive \u2013 Logistics",
