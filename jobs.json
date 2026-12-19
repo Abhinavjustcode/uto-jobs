@@ -1,7 +1,352 @@
 {
-  "generated_at": "2026-12-19T04:58:24.280648+00:00",
-  "total": 2323,
+  "generated_at": "2026-12-19T05:01:36.113091+00:00",
+  "total": 2338,
   "jobs": [
+    {
+      "id": "dfb5dd2ea2af8df7",
+      "title": "Platform Engineer",
+      "company": "Avature",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12913&source=Indeed",
+      "posted": "2026-12-19T05:01:32.402431+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1fda067aa3be82cb",
+      "title": "Full Stack Java Technical Specialist - React.js",
+      "company": "HCLTech",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=202924&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T05:01:32.402404+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1ca35bb73d75c5d5",
+      "title": "Devops Engineer - Wintel Automation",
+      "company": "Avature",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12841&source=Indeed",
+      "posted": "2026-12-19T05:01:32.402358+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c861a9d024625484",
+      "title": "Senior DevOps Engineer",
+      "company": "Lab49",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/ion/a483c080-7be6-4ab4-93b3-16d0bb8a1893",
+      "posted": "2026-12-19T05:01:32.402288+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bcf0b5a9da99eff9",
+      "title": "[C]-Sr. Tech Lead - Cloud Technologies Level 2",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Ph-V--STPI-Gurgaon/XMLNAME--C--Sr-Tech-Lead---Cloud-Technologies-Level-2_JR10041512",
+      "posted": "2026-12-19T05:01:32.402260+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4a14e225d21e6dc8",
+      "title": "Track Lead - Azure DevOps, Terraform",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207679&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T05:01:32.402208+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ac2d5a067da1479",
+      "title": "Technical Architect",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206118&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T05:01:32.402123+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "84b4b2a5acf585b6",
+      "title": "Consultant",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=94465&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T05:01:32.402095+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c3d1389abc86fc9c",
+      "title": "Platform Engineer III",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207008&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T05:01:32.402064+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0bfb439c4ff639a3",
+      "title": "Python Developer (Devops)",
+      "company": "UST",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=KRTT8coUSHEvE3w37sW7&lang=en&source=INDEED&ref=INDEED#detail/job/70092",
+      "posted": "2026-12-19T05:01:32.402012+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "320737db77875ce0",
+      "title": "Lead Engineer, EDT Data & Analytics Cloud Engineering",
+      "company": "Stryker",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.stryker.com/lead-engineer-edt-data-analytics-cloud-engineering/job/92256534125213BADE11CDCC9558BC20",
+      "posted": "2026-12-19T05:01:32.401982+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af24e0c52e5cd1ce",
+      "title": "Devops Manager",
+      "company": "Team Computers Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/devops-manager/",
+      "posted": "2026-12-19T05:01:32.401952+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f0101958a73af621",
+      "title": "Azure DevOps Lead Technical Consultant",
+      "company": "HCLTech",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205272&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T05:01:32.401919+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7ca933820d7759b6",
+      "title": "Senior Engineer \u2013 IT Infrastructure Services",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSJR2026000466EXTERNALENUS/\u200b\u200bSenior-Engineer-IT-Infrastructure-Services\u200b?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T05:01:32.401821+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15485ef1880b9f3d",
+      "title": "Sr. Business Analyst",
+      "company": "Cognizant",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000339792/sr-business-analyst/",
+      "posted": "2026-12-19T05:01:30.185718+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "403bdd372d70854f",
       "title": "Linux DevOps Engineer",
