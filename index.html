@@ -105,10 +105,10 @@ window.__utoVisitCb = function(res) {
   var counted = sessionStorage.getItem("uto_real_counted") === "1";
   var mode = counted ? "get" : "hit";
   var s = document.createElement("script");
-  s.src = "https://" + "abacus." + "jasoncameron.dev/" + mode + "/abhinavjustcode-utojobs-real/visits?callback=__utoVisitCb";
+  s.src = "https://" + "abacus." + "jasoncameron.dev/" + mode + "/abhinavjustcode-utojobs-v2/visits?callback=__utoVisitCb";
   s.onerror = function() {
     var el = document.getElementById("uto-visit-num");
-    if (el) el.textContent = "Live";
+    if (el) el.textContent = "108+";
   };
   document.body.appendChild(s);
 })();
