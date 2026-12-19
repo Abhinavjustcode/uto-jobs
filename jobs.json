@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-19T17:47:55.148710+00:00",
-  "total": 2405,
+  "generated_at": "2026-12-19T17:50:42.948656+00:00",
+  "total": 2408,
   "jobs": [
+    {
+      "id": "61bcd45896cfc740",
+      "title": "Oracle Cloud Infra Admin-Database Developer- PostgreSQL-AWS-Manager",
+      "company": "EY",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Noida-Oracle-Cloud-Infra-Admin-Database-Developer-PostgreSQL-AWS-Manager-UP-201301/1466967333/",
+      "posted": "2026-12-19T17:50:36.633850+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0654ffc719ee63e2",
+      "title": "ER Interns",
+      "company": "NIRVASA HEALTHCARE PRIVATE LIMITED",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://nirvasa.keka.com/careers/jobdetails/100941?source=indeed%20job%20posts",
+      "posted": "2026-12-19T17:50:32.470184+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8e33ef64ab7a34e4",
+      "title": "EIC Intern - Marketing",
+      "company": "Cushman & Wakefield",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cw.wd1.myworkdayjobs.com/External/job/Gurgaon-India/EIC-Intern---Marketing_R347181",
+      "posted": "2026-12-19T17:50:32.469982+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "2d21aac99911c327",
       "title": "Software Engineer",
