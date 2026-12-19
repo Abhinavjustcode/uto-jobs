@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T21:08:09.419451+00:00",
-  "total": 2503,
+  "generated_at": "2026-12-19T21:47:58.735923+00:00",
+  "total": 2507,
   "jobs": [
+    {
+      "id": "9762c58770590a08",
+      "title": "Senior System Administrator-Network",
+      "company": "Programmers.io",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://programmers.io/job-opening-detail/?jobId=704",
+      "posted": "2026-12-19T21:47:57.224011+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aeddccda2e6d73d6",
+      "title": "Mainframe Storage System Administrator",
+      "company": "Programmers.io",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://programmers.io/job-opening-detail/?jobId=703",
+      "posted": "2026-12-19T21:47:57.223953+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "13596b3ce62443c3",
+      "title": "EXECUTIVE N - SMARTCARE",
+      "company": "ASIAN Paints",
+      "location": "KL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.asianpaints.com/job/Trivandrum-EXECUTIVE-N-SMARTCARE-KL/1459446000/",
+      "posted": "2026-12-19T21:32:27.329482+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "741170d4f5d9296d",
+      "title": "Automotive Business Analyst",
+      "company": "Quest Global",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125650EXTERNALENGLOBAL/Automotive-Business-Analyst?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T21:32:20.771164+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "1433a8193889223a",
       "title": "Senior Quality Assurance Engineer",
