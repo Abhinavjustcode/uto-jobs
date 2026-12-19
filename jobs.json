@@ -1,7 +1,237 @@
 {
-  "generated_at": "2026-12-19T07:43:59.443493+00:00",
-  "total": 2486,
+  "generated_at": "2026-12-19T08:44:53.120011+00:00",
+  "total": 2496,
   "jobs": [
+    {
+      "id": "a7cf3c20465eeb80",
+      "title": "Software Engineer",
+      "company": "ABB",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Bangalore-Karnataka-India/Software-Engineer_JR00054593",
+      "posted": "2026-12-19T08:29:10.083457+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "70e567632ec52c67",
+      "title": "Software Engineer",
+      "company": "GE Vernova",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.gevernova.com/fr/software-engineer/job/R5061653",
+      "posted": "2026-12-19T08:29:10.083396+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d21aac99911c327",
+      "title": "Software Engineer",
+      "company": "Cognizant",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000392815/software-engineer/",
+      "posted": "2026-12-19T08:29:10.083248+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "753fe4ff297e8ec9",
+      "title": "Intern (Software Engineer)",
+      "company": "Curriculum Associates",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://curriculumassociates.wd5.myworkdayjobs.com/en-US/External/job/Bangalore-India/Intern--Software-Engineer-_JR05884-1",
+      "posted": "2026-12-19T08:29:10.083161+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2cb9a71ef56cda92",
+      "title": "Lead Full stack Engineer, Product 4C",
+      "company": "Genpact",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Lead-Full-stack-Engineer--Product-4C_JR10041281",
+      "posted": "2026-12-19T08:29:07.781084+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c290e59bb0ac1750",
+      "title": "Full Stack Web Architect",
+      "company": "Wipro",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/Full-Stack-Web-Architect/228879-en_US",
+      "posted": "2026-12-19T08:29:07.780769+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "497ac0ae718ca224",
+      "title": "Technical Support Engineer",
+      "company": "Etap",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://aveva.wd3.myworkdayjobs.com/en-US/ETAP_Careers/job/Delhi-India/Technical-Support-Engineer_R016237",
+      "posted": "2026-12-19T08:29:05.452539+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad6ac7878525933b",
+      "title": "Desktop Support Engineer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/desktop-support-engineer-8/",
+      "posted": "2026-12-19T08:29:05.452299+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1129f042e61f14e4",
+      "title": "Software Engineer",
+      "company": "Recruise",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiterflow.com/db_ca0d9b9e8fb1eabad524495291339a4a/jobs/6089?source=indeed&utm_channel=recruiterflow-posting&location=2",
+      "posted": "2026-12-19T08:29:03.497578+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5baf7b1a0d3b9c0c",
+      "title": "Software Development Manager, Alexa International",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10633776/software-development-manager-alexa-international?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T08:29:03.497230+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "9828e02e49cb75bb",
       "title": "Principal Product Manager - Virtualisation",
