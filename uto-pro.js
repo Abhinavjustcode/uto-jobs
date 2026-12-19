@@ -1672,3 +1672,50 @@
     }
   };
 })();
+
+
+// Passive Scroll & DOM Windowing Boost
+(function() {
+  const orig = EventTarget.prototype.addEventListener;
+  EventTarget.prototype.addEventListener = function(t, fn, opts) {
+    if (['scroll', 'touchstart', 'touchmove', 'wheel'].includes(t)) {
+      opts = typeof opts === 'object' ? Object.assign({}, opts, { passive: true }) : { capture: !!opts, passive: true };
+    }
+    return orig.call(this, t, fn, opts);
+  };
+
+  let limit = 50;
+  const trimCards = () => {
+    const items = document.querySelectorAll('.job-card, .card, [class*="job-item"], article');
+    items.forEach((el, idx) => {
+      if (idx < limit) {
+        if (el.dataset.hid) { el.style.display = ''; delete el.dataset.hid; }
+      } else if (el.style.display !== 'none') {
+        el.style.display = 'none'; el.dataset.hid = '1';
+      }
+    });
+  };
+
+  window.addEventListener('scroll', () => {
+    if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 900) {
+      limit += 50;
+      trimCards();
+    }
+  }, { passive: true });
+
+  const hookInput = () => {
+    const box = document.querySelector('input[type="search"], input[placeholder*="Search" i]');
+    if (!box || box.dataset.db) return;
+    box.dataset.db = '1';
+    let t;
+    box.addEventListener('input', e => {
+      if (!e.isTrusted) return;
+      limit = 50;
+      e.stopImmediatePropagation();
+      clearTimeout(t);
+      t = setTimeout(() => box.dispatchEvent(new Event('input', { bubbles: true })), 140);
+    }, true);
+  };
+
+  new MutationObserver(() => { hookInput(); trimCards(); }).observe(document.documentElement, { childList: true, subtree: true });
+})();
