@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-19T14:25:28.997461+00:00",
-  "total": 2828,
+  "generated_at": "2026-12-19T14:28:16.531177+00:00",
+  "total": 2836,
   "jobs": [
+    {
+      "id": "7d5f12edc1ca09c0",
+      "title": "Relationship Manager_CORPORATE REAL ESTATE (CRE)_0412__1051352_HRR",
+      "company": "Kotak Securities Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/280857",
+      "posted": "2026-12-19T14:28:15.024379+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "917239b09ebb3398",
+      "title": "Director of Sales",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/director-of-sales/job/PDX_MI_0A5D8757-B24E-4BEC-96F5-ECCC29F14D71_22322300?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:28:15.024274+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb53d619546e1af6",
+      "title": "Associate Director of Sales - MICE",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/associate-director-of-sales-mice/job/PDX_MI_2BCB7F04-E111-4157-B4AE-B70E7760EE5F_22690763?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:28:15.024207+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4c7b5b4ee74a2f0b",
+      "title": "Assistant Manager Sales - Proactive",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/assistant-manager-sales-proactive/job/PDX_MI_84847F9F-6868-46B1-9E61-BB34B577A047_22690763?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:28:15.024009+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c764ce81fbb84b97",
+      "title": "Associate Director of Sales - Travel & Trade",
+      "company": "Marriott International",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/associate-director-of-sales-travel-trade/job/PDX_MI_959002F9-6772-478A-B682-5D9E84A89662_22690763?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:28:15.023967+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "293a7bc4bf12fa70",
+      "title": "Lead Software Engineer- Python, Perl/Shell Scripting, AWS",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576394",
+      "posted": "2026-12-19T14:28:06.180101+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "924ca36993fd2a9d",
+      "title": "Lead Software Engineer- Java/Python and Agentic AI",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576627",
+      "posted": "2026-12-19T14:28:06.180036+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9b091d006e637b85",
+      "title": "Service Now - Developer",
+      "company": "dunnhumby",
+      "location": "HR, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/t746kxlt3us",
+      "posted": "2026-12-19T14:28:04.119696+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "803347f45f6a647f",
       "title": "Production Officer/ Executive - Moga Factory",
