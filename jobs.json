@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-19T19:17:27.978794+00:00",
-  "total": 2480,
+  "generated_at": "2026-12-19T19:47:39.101660+00:00",
+  "total": 2485,
   "jobs": [
+    {
+      "id": "ea16348575a2ea8a",
+      "title": "Adv. Eng. II, Invest Tech",
+      "company": "Invesco",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Hyderabad-Telangana/Adv-Eng-II--Invest-Tech_R-15616",
+      "posted": "2026-12-19T19:47:37.587323+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d1967304749da44",
+      "title": "6047_Software Engineer - Applied AI",
+      "company": "Recruise",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://recruiterflow.com/db_ca0d9b9e8fb1eabad524495291339a4a/jobs/6094?source=indeed&utm_channel=recruiterflow-posting&location=2",
+      "posted": "2026-12-19T19:47:37.587154+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7989210931d030ac",
+      "title": "Admission Counsellor(Overseas Education)",
+      "company": "Leverage Edu",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d2589e48b3b711bc",
+      "posted": "2026-12-19T19:47:32.992000+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2b91f7ea1762fb37",
+      "title": "Carpenter",
+      "company": "Bablu Sharma",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=109fa0b1ae783bfd",
+      "posted": "2026-12-19T19:47:32.991443+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5721d3ca5692659d",
+      "title": "Sr. Analyst - Process Analytics - S&M 4A",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Sr-Analyst---Process-Analytics---S-M-4A_JR10034115",
+      "posted": "2026-12-19T19:32:22.952398+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "89b64b60c59a143a",
       "title": "Sr. Analyst - Enterprise Risk Advisory 5B",
