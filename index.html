@@ -42,7 +42,7 @@
 <!-- /UTO_LIVE_FETCH -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>UTO Jobs (UTOJOBS) — Fresh Direct-ATS Jobs & Internships</title>
+<title>UTO Jobs — Official Real-Time Direct-ATS Job Search Engine (UTOJOBS)</title>
 <style>
 :root{--bg:#06070c;--sf:rgba(255,255,255,.045);--sf2:rgba(255,255,255,.08);--bd:rgba(255,255,255,.1);--tx:#eef1f8;--mu:#8e97ad;--ac:#7c9cff;--ac2:#5eead4;--ok:#4ade80;--r:16px}
 *{box-sizing:border-box;margin:0}
@@ -261,7 +261,59 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
 }
 </script>
 
-  </head>
+  
+<script id="uto-brand-schema" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://vercel.app",
+      "url": "https://vercel.app",
+      "name": "UTO Jobs",
+      "alternateName": ["UTOJOBS", "UTO Job", "UTO Jobs India"],
+      "description": "UTO Jobs is a real-time direct-ATS job search engine tracking fresh openings from the last 24 hours across India and worldwide remote.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://vercel.app{search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://vercel.app",
+      "name": "UTO Jobs",
+      "alternateName": "UTOJOBS",
+      "url": "https://vercel.app",
+      "logo": "https://vercel.app",
+      "founder": {
+        "@type": "Person",
+        "name": "Abhinav Dwivedi",
+        "url": "https://linkedin.com"
+      },
+      "sameAs": [
+        "https://github.com",
+        "https://linkedin.com"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is UTO Jobs (UTOJOBS)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UTO Jobs (utojobs.vercel.app) is a real-time job aggregator built by Abhinav Dwivedi that pulls verified direct-ATS job openings and internships posted in the last 24 hours across India and worldwide remote."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</head>
 <body>
 <canvas id="bg"></canvas>
 <div class="wrap">
