@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-19T18:38:26.038758+00:00",
-  "total": 2472,
+  "generated_at": "2026-12-19T19:17:27.978794+00:00",
+  "total": 2480,
   "jobs": [
+    {
+      "id": "89b64b60c59a143a",
+      "title": "Sr. Analyst - Enterprise Risk Advisory 5B",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ERC-Uppal-Habsiguda-Hyderabad-Telangana/Sr-Analyst---Enterprise-Risk-Advisory-5B_JR10040455",
+      "posted": "2026-12-19T19:17:24.158145+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9151baa5e8e2f389",
+      "title": "Senior ERP Analyst - Concur Finance - Technical Consultant",
+      "company": "Optum",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2404138&lang=en",
+      "posted": "2026-12-19T19:17:24.158088+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ce2d9c06c7bed679",
+      "title": "Data Engineering Lead Analyst - HIH - Evernorth",
+      "company": "The Cigna Group",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.thecignagroup.com/us/en/job/CIGNUS26015088EXTERNALENUS/Data-Engineering-Lead-Analyst-HIH-Evernorth?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T19:17:24.158063+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3071032a21165fe7",
+      "title": "QA Analyst - Contract",
+      "company": "WPP Production",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/z1naede44us",
+      "posted": "2026-12-19T19:17:24.158037+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f6da083b2b0dd9e0",
+      "title": "Analyst, Domain Analytics, Supply Chain, Procurement 5A",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Analyst--Domain-Analytics--Supply-Chain--Procurement-5A_JR10041520-1",
+      "posted": "2026-12-19T19:17:24.157994+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bdc0530bdeaf6a46",
+      "title": "Senior Analyst, Cyber Security Operations",
+      "company": "LPL Financial",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Senior-Analyst--Cyber-Security-Operations_R-051181",
+      "posted": "2026-12-19T19:17:24.157949+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0155bc58c524abd7",
+      "title": "Competitive Intelligence Analyst",
+      "company": "Teradata",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3264&rx_jobId=221186&rx_url=https%3A%2F%2Fcareers.teradata.com%2Fjobs%2F221186%2Fcompetitive-intelligence-analyst%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116278%26rx_id%3D6accac6c-faac-11f1-b809-b56751ec9b82%26rx_job%3D221186%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T180401Z%26rx_vp%3Dcpc%26sid%3D602",
+      "posted": "2026-12-19T19:17:24.157915+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e7895aec43537d90",
+      "title": "Python Software Engineer - Web",
+      "company": "EPAM Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltmzn6dr8ah8wv73li_en?city=Bangalore&state=Karnataka&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T19:11:52.839923+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "d0ccc7db1dcf8224",
       "title": "Principal Engineer \u2013 Software Architecture and Modernization",
