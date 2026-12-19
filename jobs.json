@@ -1,7 +1,812 @@
 {
-  "generated_at": "2026-12-19T16:04:16.318928+00:00",
-  "total": 1969,
+  "generated_at": "2026-12-19T16:07:03.380838+00:00",
+  "total": 2004,
   "jobs": [
+    {
+      "id": "c0908dc96cc5a128",
+      "title": "Analyst-Data Science",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017556",
+      "posted": "2026-12-19T16:07:01.874681+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91acba00863708c5",
+      "title": "Analyst-Data Analytics",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017962",
+      "posted": "2026-12-19T16:07:01.874552+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c969868a3c45f9ee",
+      "title": "Data Analyst I - Operations",
+      "company": "Signant Health",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.dayforcehcm.com/en-US/signanthealth/CANDIDATEPORTAL/jobs/13179",
+      "posted": "2026-12-19T16:07:01.874419+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "95c755ace34c7a06",
+      "title": "Data Optimization Analyst",
+      "company": "EXL Service",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/23850",
+      "posted": "2026-12-19T16:07:01.874361+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3b770b890905067",
+      "title": "Public Health Internship \u2013 On-site with Stipend",
+      "company": "Foundation of Healthcare Technologies Society",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.fhts.ac.in/jobs/public-health-internship-on-site-with-stipend-70230/",
+      "posted": "2026-12-19T16:06:59.374057+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a98c2a59169520a6",
+      "title": "Senior Test Analyst (Automation, playwright, Appium)",
+      "company": "NEC Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/NECSWS/744000167427969-senior-test-analyst-automation-playwright-appium-",
+      "posted": "2026-12-19T16:06:57.287101+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "583a01318386b7d7",
+      "title": "Fleet Operations Officer - JR401",
+      "company": "Anglo Eastern Ship Management",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/C2D06A74C8",
+      "posted": "2026-12-19T16:06:57.287001+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "99dfde54e25cb9ed",
+      "title": "Assistant Vice President - Strategic Business Intelligence",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612819961",
+      "posted": "2026-12-19T16:06:57.286913+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "632592654c2c21ea",
+      "title": "Risk Reporting 2LOD Senior Analyst, Assistant Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/mumbai/risk-reporting-2lod-senior-analyst-assistant-vice-president/287/104759104128",
+      "posted": "2026-12-19T16:06:57.286776+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8617bdab297b5bcf",
+      "title": "Senior MERN Stack Developer",
+      "company": "Kushagra Infotech Services",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e102b6b2ebe06e45",
+      "posted": "2026-12-19T16:06:53.038512+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e165621dd97db5cd",
+      "title": "Data Science Intern",
+      "company": "Moyo Innovations",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=90f457ef6b6b5230",
+      "posted": "2026-12-19T16:06:50.868057+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad55ee1e09dca578",
+      "title": "Fitness Coach Trainee",
+      "company": "GoFam",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c44850c574c617bd",
+      "posted": "2026-12-19T16:06:50.868028+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aea91f88d4e071e5",
+      "title": "Business Development Executive (Internship)",
+      "company": "Rayy Software",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bdf633c46b94f5e6",
+      "posted": "2026-12-19T16:06:50.867998+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fc117dcbe1888f88",
+      "title": "UAV Intern",
+      "company": "Daloft Aerospace Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fbb8fedc5e269d6b",
+      "posted": "2026-12-19T16:06:50.867966+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "691bf1a42f5a16d7",
+      "title": "HR Intern",
+      "company": "Technexo Solutions",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=51627a065cbc6c92",
+      "posted": "2026-12-19T16:06:50.867935+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1d4e9cea5deb00cb",
+      "title": "Procurement Intern",
+      "company": "IEPCC SOLUTIONS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c9b585aed60e329a",
+      "posted": "2026-12-19T16:06:50.867905+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6df8a2541ffecbd9",
+      "title": "HR Intern",
+      "company": "IEPCC SOLUTIONS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ca6cb1bc385c9ef8",
+      "posted": "2026-12-19T16:06:50.867874+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "382a3e1e6bdeb1e6",
+      "title": "Human Resource Intern",
+      "company": "Global Consultings",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a5cde637e830b40c",
+      "posted": "2026-12-19T16:06:50.867843+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a1b5dd1a8a4308cd",
+      "title": "Intern Student",
+      "company": "Uniscans & Labs Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=66eb1b60228461c0",
+      "posted": "2026-12-19T16:06:50.867812+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b133c281c56b2d0",
+      "title": "Graphic Designer Intern",
+      "company": "CXD Consulting",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7d6cb84e065e4064",
+      "posted": "2026-12-19T16:06:50.867781+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fbfbbe7d90708aea",
+      "title": "HR Intern",
+      "company": "Manvian",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b4892ade6cd7de3a",
+      "posted": "2026-12-19T16:06:50.867750+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9e8aaeab2addf040",
+      "title": "Junior Accountant Intern \u2013 Fresher",
+      "company": "keykoders",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a42bb27b4b8e8dab",
+      "posted": "2026-12-19T16:06:50.867719+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c77b9488c65d6403",
+      "title": "Mechanical Intern",
+      "company": "integrated service point",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8d2da7cbcd64a93e",
+      "posted": "2026-12-19T16:06:50.867683+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "44049d7984c5ab72",
+      "title": "DATA ENTRY OPERATOR INTERN",
+      "company": "Yencode Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=40a9a0abcafaafb2",
+      "posted": "2026-12-19T16:06:50.867652+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "287d986d6f04ff8e",
+      "title": "Digital Marketing Intern",
+      "company": "VR Food eneterprises llp",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4b73b79e13af9451",
+      "posted": "2026-12-19T16:06:50.867621+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cc354fa5d1f45e86",
+      "title": "Social Media Intern",
+      "company": "Rainbow Children's Hospital, Guindy",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3a7d7b8e01451236",
+      "posted": "2026-12-19T16:06:50.867588+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a03e91b07a0fff6c",
+      "title": "Management Intern \u2013 AI Business Consulting & Strategy",
+      "company": "Belsterns Technologies",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7b837080ca7e8d62",
+      "posted": "2026-12-19T16:06:50.867554+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "08bda8610336296b",
+      "title": "HR Intern",
+      "company": "SAVERA HOTEL",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a77a61b47514399c",
+      "posted": "2026-12-19T16:06:50.867517+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "28ef9be5a39b53da",
+      "title": "Student Placement",
+      "company": "SkillMary Learning Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f326fbe14d24ee82",
+      "posted": "2026-12-19T16:06:50.867462+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "006fb32239a271f2",
+      "title": "Sales and Marketing Intern",
+      "company": "Austra Energy India Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fea5ba68f3c47f87",
+      "posted": "2026-12-19T16:06:50.867422+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2bd7b27aa9528e19",
+      "title": "HR Intern",
+      "company": "DR. KAMARAJ HOSPITAL PVT LTD.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=eaa3bb1e50d16344",
+      "posted": "2026-12-19T16:06:50.867386+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88e60977c58473b0",
+      "title": "HR Intern",
+      "company": "Sooriya Hospital",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8c8c9e59798eaccc",
+      "posted": "2026-12-19T16:06:50.867349+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "969de0c07be998f0",
+      "title": "Data entry operater Intern",
+      "company": "SITS Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0808258c12c565d4",
+      "posted": "2026-12-19T16:06:50.867307+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "91bfdc5416608386",
+      "title": "Supply Chain Intern (Freshers)",
+      "company": "Medisequence Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6dc68c8afafb8c97",
+      "posted": "2026-12-19T16:06:50.867259+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e669b55a47e2a799",
+      "title": "Supply Chain - Intern",
+      "company": "Micro Genomics India Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e6c02bf4822b0fa9",
+      "posted": "2026-12-19T16:06:50.867192+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "dda16edab8a4d55d",
       "title": "Analyst - Operations",
