@@ -1,7 +1,237 @@
 {
-  "generated_at": "2026-12-19T12:16:51.769384+00:00",
-  "total": 2588,
+  "generated_at": "2026-12-19T13:17:30.445926+00:00",
+  "total": 2598,
   "jobs": [
+    {
+      "id": "049b951b100e2642",
+      "title": "Senior Finance Functional Consultant",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-2026121110460430",
+      "posted": "2026-12-19T13:17:28.940506+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c5dee27e19f3f109",
+      "title": "ETL Lead Developer\u00a0(6-10 Years) \u2013 Pune",
+      "company": "FIS",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.fisglobal.com/us/en/job/FIGLUSJR0311412EXTERNAL/ETL-Lead-Developer-6-10-Years-Pune?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T13:17:28.940277+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0fa91ebfd6bf0324",
+      "title": "AI Video Lead",
+      "company": "Globalbees Brand Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://merhakifoods.keka.com/careers/jobdetails/3060?source=indeed%20job%20posts",
+      "posted": "2026-12-19T13:17:28.940219+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "48bf343b191f25f0",
+      "title": "Lead Software Engineer - Java",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154575613",
+      "posted": "2026-12-19T13:17:26.799333+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bf2b33c344324173",
+      "title": "Software Engineer II - Java",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154577422",
+      "posted": "2026-12-19T13:17:26.799260+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cf0484d73509f9a6",
+      "title": "Consultant | Java Springboot Backend | Mumbai | Engineering | Platform Development & Integration",
+      "company": "Deloitte",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Java-Springboot-Backend-Mumbai-Engineering-Platform-Development-&-Integration/62512044/",
+      "posted": "2026-12-19T13:17:26.799224+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45d51d26e2ee45cc",
+      "title": "Software Engineer III",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576726",
+      "posted": "2026-12-19T13:17:26.799153+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ebe7bc4db2bd030a",
+      "title": "Customer Service Agent",
+      "company": "The Emirates Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.emiratesgroupcareers.com/search-and-apply/27077",
+      "posted": "2026-12-19T13:17:24.589865+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b4948882e834cd10",
+      "title": "Staff Engineer - Node & React",
+      "company": "News Corp",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.newscorp.com/gurgaon-ind/staff-engineer-node-react/EB6BA359E8ED43C7B0E71A34615FD6FF/job/",
+      "posted": "2026-12-19T13:17:20.370788+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "76bb73c2a02a4375",
+      "title": "Manager of Software Engineering-Java/ Python, AWS",
+      "company": "JPMorganChase",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576995",
+      "posted": "2026-12-19T13:17:20.370734+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "2efb70bc3b9eb656",
       "title": "Senior Manager, Business Development, Emerging Fund Managers",
