@@ -1,7 +1,582 @@
 {
-  "generated_at": "2026-12-19T17:14:15.634541+00:00",
-  "total": 2298,
+  "generated_at": "2026-12-19T17:17:05.173361+00:00",
+  "total": 2323,
   "jobs": [
+    {
+      "id": "85d7314e8e626d7d",
+      "title": "Sales executive",
+      "company": "Emo Matrix",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=46d1324e80cdcec7",
+      "posted": "2026-12-19T17:16:59.451710+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "54491d60e07787ef",
+      "title": "E-Commerce Executive",
+      "company": "CHUPPS",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7a681c51fffe2600",
+      "posted": "2026-12-19T17:16:59.451680+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f739dc8b0fe2fcfe",
+      "title": "Inside Sales Executive (Cloud Sales)",
+      "company": "Sanrish Technologies",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0c343a4e709d95d3",
+      "posted": "2026-12-19T17:16:59.451650+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2e0060ee3df62095",
+      "title": "Wanted Property Sales Manager || Executives || Intern",
+      "company": "Propertyflix India",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=50d2eb412405d73c",
+      "posted": "2026-12-19T17:16:59.451618+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ed3e42332262f8d4",
+      "title": "Property Sales Executive || Manager || Intern",
+      "company": "Propertyflix India",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b4b2a6d7b5a645c1",
+      "posted": "2026-12-19T17:16:59.451590+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8c7f520a30d9e2c",
+      "title": "E-Commerce Executive",
+      "company": "Chota Kingdom | Nageen Prakashan",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1476d80dbd03b840",
+      "posted": "2026-12-19T17:16:59.451561+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a3de39ecbd94d116",
+      "title": "Sales Executive",
+      "company": "Emo Matrix Service Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c68e0957aa720a29",
+      "posted": "2026-12-19T17:16:59.451529+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9f6e6656e8c223eb",
+      "title": "Talent Acquisition Executive",
+      "company": "Homez & Own",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=814dadb0641a61d4",
+      "posted": "2026-12-19T17:16:59.451499+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b52616daf61019c",
+      "title": "Sales Executive",
+      "company": "QHT Aesthetics OPC Pvt. Ltd.",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a11dfc4f2cce5f5f",
+      "posted": "2026-12-19T17:16:59.451468+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3781882ec017c097",
+      "title": "Team Manager",
+      "company": "fineoteric consulting pvt ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9b598b09a2138ee2",
+      "posted": "2026-12-19T17:16:59.451438+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b74a084bf4c5d3ed",
+      "title": "Property Sales Executive",
+      "company": "Propertyflix India",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6953946078d9a62f",
+      "posted": "2026-12-19T17:16:59.451406+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "76c659e719d30bfc",
+      "title": "Assistant Manager \u2013 Fundraising & Donor Relations",
+      "company": "Dashrath Putra Foundation",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0b7e5e4811bf234d",
+      "posted": "2026-12-19T17:16:59.451373+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "532d999214e53404",
+      "title": "Inside Sales Executive",
+      "company": "HUVO AI",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5676a8d151b83c8f",
+      "posted": "2026-12-19T17:16:59.451337+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "18ce2d351edd55bf",
+      "title": "Real Estate Sales Executive",
+      "company": "PROPKARMAA PRIVATE LIMITED",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6c620095a4aa4c9a",
+      "posted": "2026-12-19T17:16:59.451306+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "93be8cfa28090bfb",
+      "title": "Talent Acquisition Executive",
+      "company": "PIVOTAL ORGANICS PVT. LTD.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=96b3d004154cb040",
+      "posted": "2026-12-19T17:16:59.451275+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "43044bda1f9ae2c8",
+      "title": "Sales Support Executive",
+      "company": "Giftrocx",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bb26c12806f2c202",
+      "posted": "2026-12-19T17:16:59.451244+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7ccc326662868f8f",
+      "title": "Business Development Executive (BDE)",
+      "company": "Hubhawks India Pvt. Ltd.",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=aeaae9b9d9c00e60",
+      "posted": "2026-12-19T17:16:59.451212+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f29ef43b2eed926",
+      "title": "Area Sales Manager",
+      "company": "akira foods international pvt ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=74b05c19909c2082",
+      "posted": "2026-12-19T17:16:59.451179+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dee799131c65cf0c",
+      "title": "Sales Executive",
+      "company": "VINWORLD ENTERPRISES",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4f6f75db46a85c8c",
+      "posted": "2026-12-19T17:16:59.451145+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eaecfe1553206993",
+      "title": "Collection Executive",
+      "company": "Edunext Technologies Pvt. Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7bd0f0b9bfa17b13",
+      "posted": "2026-12-19T17:16:59.451109+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a95b3cefb77f5227",
+      "title": "interior sales specialist",
+      "company": "Archventory",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=edb87c2c8ea9a6a8",
+      "posted": "2026-12-19T17:16:59.451073+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5bb7007cc7a72d92",
+      "title": "Senior Sales Officer",
+      "company": "Find My Property Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=98e73bd9bdf3be59",
+      "posted": "2026-12-19T17:16:59.451037+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3e7f8054b0a36fea",
+      "title": "Sales Executive",
+      "company": "HQTS Group Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f722ecbc8e91e8ab",
+      "posted": "2026-12-19T17:16:59.451000+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da8510828bf3d278",
+      "title": "Team Lead",
+      "company": "Urban Money pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9c17e7418feedbb1",
+      "posted": "2026-12-19T17:16:59.450956+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "35453adda23ad62f",
+      "title": "Sales Manager",
+      "company": "LKB Engineering",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2f40c49c5ac121c2",
+      "posted": "2026-12-19T17:16:59.450897+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "de1160cd98a3fa3e",
       "title": "Technical Lead (Support & Operations)",
