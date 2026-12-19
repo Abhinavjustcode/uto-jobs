@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-19T19:47:39.101660+00:00",
-  "total": 2485,
+  "generated_at": "2026-12-19T20:20:24.087518+00:00",
+  "total": 2490,
   "jobs": [
+    {
+      "id": "88eccfd62112ba14",
+      "title": "SSE- .Net, C#, Webservices",
+      "company": "NEC Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/NECSWS/744000167652809-sse-net-c-webservices",
+      "posted": "2026-12-19T20:20:18.676504+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d5f93f15fee3486",
+      "title": "Consultant | SAP ABAP | Mumbai | SAP | DSA SAP Accounts",
+      "company": "Deloitte",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-SAP-ABAP-Mumbai-SAP-DSA-SAP-Accounts/62439144/",
+      "posted": "2026-12-19T20:20:18.676463+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b76065a9339ae9fb",
+      "title": "Lead Analyst, BI, Reporting and Data Visualization 4C",
+      "company": "Genpact",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1st-floor-Nyati-tech-park-Pune/Lead-Analyst--BI--Reporting-and-Data-Visualization-4C_JR10041521-1",
+      "posted": "2026-12-19T20:20:16.669622+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d4b5e267e28d4769",
+      "title": "AMS SAP Data Management Analyst",
+      "company": "MAHLE",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.mahle.com/job/Pune-AMS-SAP-Data-Management-Analyst/1467077233/",
+      "posted": "2026-12-19T20:20:16.669591+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "72ba2dcadbc7f251",
+      "title": "Pricing Analyst I",
+      "company": "Hyster-Yale Materials Handling",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hysteryale.wd1.myworkdayjobs.com/en-US/Hyster-YaleCareers/job/HY-India-Pune/Pricing-Analyst-I_R8676",
+      "posted": "2026-12-19T20:20:16.669451+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "ea16348575a2ea8a",
       "title": "Adv. Eng. II, Invest Tech",
