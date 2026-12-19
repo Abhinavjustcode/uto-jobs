@@ -1,7 +1,743 @@
 {
-  "generated_at": "2026-12-19T05:10:09.145105+00:00",
-  "total": 2410,
+  "generated_at": "2026-12-19T06:05:59.269387+00:00",
+  "total": 2442,
   "jobs": [
+    {
+      "id": "4970e69da7f622b5",
+      "title": "IT Trainer \u2013 Programming, AI & Software Applications",
+      "company": "Emax",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=78c706c1e4624e43",
+      "posted": "2026-12-19T06:05:55.619690+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d5e6ce6a211bdba3",
+      "title": "Java Full Stack Developer",
+      "company": "Integgral Corporate Services",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e65c9bd002900ad6",
+      "posted": "2026-12-19T06:05:55.619470+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "59cc7c69c3131e03",
+      "title": "Lead Engineer, Agent Platform & Architecture",
+      "company": "MASTER MIND CONSULTANCY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mmcindia.oorwin.ai/#/careers/index.html/job/details/f3bb4890521765a3f756c0174c06cafde3bfbdbf?source=indeed&postedby=109",
+      "posted": "2026-12-19T06:05:53.734537+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2c6b6111fa48f475",
+      "title": "Senior Search Lead",
+      "company": "Monks",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/86z9hxsh4us",
+      "posted": "2026-12-19T06:05:53.734485+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6adf5c83623c8c2f",
+      "title": "Lead QA Automation Engineer",
+      "company": "Morningstar",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Mumbai/Lead-QA-Automation-Engineer_REQ-059554",
+      "posted": "2026-12-19T06:05:53.734451+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e199a87e93248fcf",
+      "title": "Field Engineer, India",
+      "company": "SpaceX_Global",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/h95cspub2us",
+      "posted": "2026-12-19T06:05:53.734291+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cec6410fb0e217be",
+      "title": "Manager - Tech Consulting - FS - CNS - TC - TECHNOLOGY STRATEGY & TRANSFORMATION - Mumbai",
+      "company": "EY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Mumbai-Manager-Tech-Consulting-FS-CNS-TC-TECHNOLOGY-STRATEGY-&-TRANSFORMATION-Mumbai-MH-400028/1467563033/",
+      "posted": "2026-12-19T06:05:53.734193+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "16e73ae4306a1a55",
+      "title": "Consultant - Tech Consulting - FS - CNS - TC - TECHNOLOGY STRATEGY & TRANSFORMATION - Mumbai",
+      "company": "EY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-TECHNOLOGY-STRATEGY-&-TRANSFORMATION-Mumbai-MH-400028/1467557833/",
+      "posted": "2026-12-19T06:05:53.734137+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "005eeb14f2a51cd9",
+      "title": "Associate Forward Deployed Engineer - India",
+      "company": "Trafigura",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Mumbai---Traf-One-BKC-Office/Associate-Forward-Deployed-Engineer---India_R-019220",
+      "posted": "2026-12-19T06:05:53.734098+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "84ff4287faecf3ef",
+      "title": "Executive - Quality\u00a0Analyst",
+      "company": "Credility",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ixltech.keka.com/careers/jobdetails/174753",
+      "posted": "2026-12-19T06:05:53.734051+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "26cd19646aecc5e0",
+      "title": "HR Manager",
+      "company": "Topworker",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b459d92d7d1b2edd",
+      "posted": "2026-12-19T05:49:49.041747+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a5d8077affa0bb19",
+      "title": "Accountant- fresher",
+      "company": "Praship Carrier",
+      "location": "GJ, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=56478bf6cbe6ece6",
+      "posted": "2026-12-19T05:49:49.041706+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ba36119b45f8978",
+      "title": "Data Entry Operator/Computer Operator",
+      "company": "DS Solutions",
+      "location": "CH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b1e0ce1d3829d42a",
+      "posted": "2026-12-19T05:49:49.041638+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "372cebf13e9a89c6",
+      "title": "Human Resource",
+      "company": "CosmoOps Private Limited",
+      "location": "PY, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f4500f80cd6ecc1d",
+      "posted": "2026-12-19T05:49:49.041599+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1f51dbe5447d7791",
+      "title": "Dispatch & Logistics Executive",
+      "company": "Bharat LifeStyle Furniture",
+      "location": "MP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c6527cc0ffc859f2",
+      "posted": "2026-12-19T05:49:49.041552+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "851911c06b06dacf",
+      "title": "Customer Care Executive",
+      "company": "Teachify",
+      "location": "JH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=772db6118e852425",
+      "posted": "2026-12-19T05:49:49.041504+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ee51171caf82867",
+      "title": "Branch Relationship Manager",
+      "company": "Eureka Learnings",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a235774fe708f91b",
+      "posted": "2026-12-19T05:49:49.041456+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "972f3f263ea0c097",
+      "title": "B2B Sales Executive",
+      "company": "Devesh Web Solutions",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=647a3a0f1c6ef0c1",
+      "posted": "2026-12-19T05:49:49.041406+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8c99d29965b6b40f",
+      "title": "Social Media Manager",
+      "company": "RizeX",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3edadcd9da5c265b",
+      "posted": "2026-12-19T05:49:49.041296+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7900af2591dff81e",
+      "title": "Plant Operator",
+      "company": "Arjuna Natural Pvt Ltd",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a5a8fdc66efce568",
+      "posted": "2026-12-19T05:49:49.041249+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6b3834f762dc4224",
+      "title": "Digital Marketing Assistant",
+      "company": "X Social Media",
+      "location": "RJ, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=71842bc91928522e",
+      "posted": "2026-12-19T05:49:49.041202+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1589238c0128b001",
+      "title": "Data Entry Operator/Computer Operator",
+      "company": "som mani",
+      "location": "JH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8ac2bcebe2d1d87c",
+      "posted": "2026-12-19T05:49:49.041153+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa54e1142e2e776d",
+      "title": "Office Executive",
+      "company": "Horizon India Mart",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c19380f622d105ae",
+      "posted": "2026-12-19T05:49:49.041109+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "96dbe57d2cd33a4e",
+      "title": "Computer Data Entry Operator",
+      "company": "Sankalp Manpower Services",
+      "location": "GJ, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a080b65675768eaa",
+      "posted": "2026-12-19T05:49:49.041062+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b35909d61210cdd5",
+      "title": "Tele Caller Executive",
+      "company": "Scriptlet Solutions",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f53009f236f2e29d",
+      "posted": "2026-12-19T05:49:49.041016+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "61a56119ffed6c49",
+      "title": "HR Manager",
+      "company": "Rich vision tredex company",
+      "location": "PB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fcd603ee77640bd0",
+      "posted": "2026-12-19T05:49:49.040933+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "11dda5b18a1411bf",
+      "title": "Urgent Hiring - Multiple Opening",
+      "company": "Dr Sleep Qure Pvt ltd",
+      "location": "PY, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b090e1f404e37089",
+      "posted": "2026-12-19T05:49:49.040846+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fef3e75316046838",
+      "title": "Lead Generation Executive",
+      "company": "Fulcrum Resources pvt ltd",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=91a0480a69e7af45",
+      "posted": "2026-12-19T05:49:49.040793+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f562a76b5b1df29e",
+      "title": "non voice process",
+      "company": "ITC Infotech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=30b947fedea1b9b4",
+      "posted": "2026-12-19T05:49:49.040738+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6e1a790b94b70b55",
+      "title": "Part-Time Field Sales Executive \u2013 Notebook Sales",
+      "company": "TapasiNotebook",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ccdcca7559297331",
+      "posted": "2026-12-19T05:49:49.040664+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c3889f1ac252a3bf",
+      "title": "Social Care Worker",
+      "company": "First Reach Digital Private Limited",
+      "location": "HP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=939bdb4aed93e9c6",
+      "posted": "2026-12-19T05:49:49.040583+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3b015553b18a4f2",
+      "title": "Analyst - Business Consulting Risk - CHS - CNS - Risk - Process & Controls - Gurgaon",
+      "company": "EY",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Gurugram-Analyst-Business-Consulting-Risk-CHS-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1467166933/",
+      "posted": "2026-12-19T05:49:46.848956+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "6e0bdf594a9ae1fa",
       "title": "Software Engineer (Fullstack)",
