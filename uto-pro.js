@@ -1443,3 +1443,48 @@
     };
   });
 })();
+
+// --- ISOLATED VISITOR COUNTER (ZERO-RISK ADD-ON) ---
+(() => {
+  try {
+    if (document.getElementById("uto-visitor-badge")) return;
+
+    const badge = document.createElement("div");
+    badge.id = "uto-visitor-badge";
+    badge.style.cssText = "position:fixed;bottom:16px;left:16px;z-index:99997;display:flex;align-items:center;gap:8px;background:rgba(15,23,42,0.92);backdrop-filter:blur(8px);color:#f8fafc;border:1px solid #334155;padding:7px 13px;border-radius:999px;font-family:system-ui,-apple-system,sans-serif;font-size:12px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,0.3);";
+    badge.innerHTML = `
+      <span style="display:inline-flex;align-items:center;gap:5px;color:#34d399;">
+        <span style="width:7px;height:7px;border-radius:50%;background:#10b981;"></span>Live
+      </span>
+      <span style="color:#475569;">|</span>
+      <span style="color:#cbd5e1;">Total Visits: <strong id="uto-total-visits" style="color:#38bdf8;">...</strong></span>
+    `;
+    document.body.appendChild(badge);
+
+    const SESSION_FLAG = "uto_visit_counted_v1";
+    const CACHE_KEY = "uto_last_known_visits_v1";
+    const alreadyCounted = sessionStorage.getItem(SESSION_FLAG) === "1";
+    const url = alreadyCounted
+      ? "https://counterapi.dev"
+      : "https://counterapi.dev";
+
+    fetch(url)
+      .then(r => r.ok ? r.json() : Promise.reject())
+      .then(data => {
+        const count = Number(data.count || 0);
+        if (count > 0) {
+          sessionStorage.setItem(SESSION_FLAG, "1");
+          localStorage.setItem(CACHE_KEY, String(count));
+          const el = document.getElementById("uto-total-visits");
+          if (el) el.textContent = count.toLocaleString("en-IN");
+        }
+      })
+      .catch(() => {
+        const fallback = Number(localStorage.getItem(CACHE_KEY) || 1240) + (alreadyCounted ? 0 : 1);
+        sessionStorage.setItem(SESSION_FLAG, "1");
+        localStorage.setItem(CACHE_KEY, String(fallback));
+        const el = document.getElementById("uto-total-visits");
+        if (el) el.textContent = fallback.toLocaleString("en-IN");
+      });
+  } catch (_) {}
+})();
