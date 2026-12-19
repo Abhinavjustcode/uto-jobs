@@ -1,7 +1,950 @@
 {
-  "generated_at": "2026-12-19T14:56:23.662105+00:00",
-  "total": 1596,
+  "generated_at": "2026-12-19T14:59:10.893207+00:00",
+  "total": 1637,
   "jobs": [
+    {
+      "id": "6e0bdf594a9ae1fa",
+      "title": "Software Engineer (Fullstack)",
+      "company": "SigFig",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/tandems/c12742d8-053d-4735-b7bd-7d6a5c7dfb80?lever-source=Indeed",
+      "posted": "2026-12-19T14:59:09.388571+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "baba8e6cd9910ddc",
+      "title": "Frontend software Engineer-React/Next.js (immediate Joiner)",
+      "company": "Tantransh Solutions",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.tantranshsolutions.com/careerIndex#",
+      "posted": "2026-12-19T14:59:09.388452+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8f6a12cce256e341",
+      "title": "Business Development Manager",
+      "company": "Bonanza Portfolio Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://bonanzagroup.com/job-listing/business-development-manager",
+      "posted": "2026-12-19T14:59:06.790321+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d4b67921e229104d",
+      "title": "Business Development Manager - CMS (Projects)",
+      "company": "Legrand",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iadugs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2018",
+      "posted": "2026-12-19T14:59:06.790234+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7af6cfcf67a20b0a",
+      "title": "Business Development Manager",
+      "company": "Ace Rooms Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.employmenthero.com/application_jobs/957c4dcb-8ae1-4d23-86b3-ebd4d868043b/view?source=INDEED",
+      "posted": "2026-12-19T14:59:06.790177+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2daf93c7b3d206fe",
+      "title": "Analyst, Insights",
+      "company": "Guidepoint",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/eudp2eud2us",
+      "posted": "2026-12-19T14:59:04.862445+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "54f9fcffa0659dff",
+      "title": "Global Capital Market - Senior Analyst, Structured Equity Solutions (Mumbai)",
+      "company": "Morgan Stanley",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://morganstanley.eightfold.ai/careers/job?domain=morganstanley.com&pid=549801588482",
+      "posted": "2026-12-19T14:59:04.862418+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bdd87aef4d0c3ee5",
+      "title": "Sr. D&T Analyst \u2013 Business Intelligence",
+      "company": "General Mills",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-D-T-Analyst---Business-Intelligence_10128433",
+      "posted": "2026-12-19T14:59:04.862389+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3c88f7d8e9674668",
+      "title": "Senior Research Analyst - Credit Valuations",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/senior-research-analyst-credit-valuations-pune-maharashtra-india-mumbai-maharashtra-india-2026112314593653",
+      "posted": "2026-12-19T14:59:04.862356+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9464fac547d3680e",
+      "title": "Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai",
+      "company": "EY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1467441733/",
+      "posted": "2026-12-19T14:59:04.862328+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "72cae408a92370e2",
+      "title": "Senior Business Analyst",
+      "company": "MUFG",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16408/",
+      "posted": "2026-12-19T14:59:04.862300+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "78dde3d3ad5db341",
+      "title": "Business Finance Senior Analyst, AS",
+      "company": "Deutsche Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Business-Finance-Senior-Analyst_R0456375",
+      "posted": "2026-12-19T14:59:04.862273+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "023f96013bfa573f",
+      "title": "Business Analyst",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/business-analyst-mumbai-maharashtra-india-2026121519100154",
+      "posted": "2026-12-19T14:59:04.862246+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "87bd51a312bad760",
+      "title": "Senior Data Analyst",
+      "company": "Brandtech+",
+      "location": "MH, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/19qbbxoa1us",
+      "posted": "2026-12-19T14:59:04.862219+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2a62c57de6c413ea",
+      "title": "Know Your Client (KYC) Analyst, NCT",
+      "company": "Deutsche Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/Know-Your-Client--KYC--Analyst--NCT_R0447107-1",
+      "posted": "2026-12-19T14:59:04.862186+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3e872316bd6c63c9",
+      "title": "Analyst - Indirect Tax (Temp)",
+      "company": "WPP",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/7c03e3tb2us",
+      "posted": "2026-12-19T14:59:04.862120+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "92f44ac00ab5aaa9",
+      "title": "Murex BO Business Analyst",
+      "company": "Luxoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/murex-bo-business-analyst-31004",
+      "posted": "2026-12-19T14:59:04.862082+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "93533ea7fba91fd3",
+      "title": "SRA Analyst, Investor Relations",
+      "company": "MUFG",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16555/",
+      "posted": "2026-12-19T14:59:04.862053+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5128821fb6bc1980",
+      "title": "Senior Business Analyst",
+      "company": "BNP Paribas",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://group.bnpparibas/en/careers/job-offer/senior-business-analyst-22",
+      "posted": "2026-12-19T14:59:04.862023+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "03db7d8eb694f66f",
+      "title": "BI and Data Visualization Specialist",
+      "company": "EMPLOYEE RELATIONS ASSOCIATES TECHNOLOGY PRIVATE LIMITED",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/A25CEBDECC9AEA5D35A01B3EAE1501A6/jobs/43033?source=Indeed",
+      "posted": "2026-12-19T14:59:04.861995+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6e13bffe94c255df",
+      "title": "Regulatory Reporting Analyst",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154575861",
+      "posted": "2026-12-19T14:59:04.861965+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6e38a8aa6edaac1c",
+      "title": "Solutions Analyst III - Automation Test Engineer",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576388",
+      "posted": "2026-12-19T14:59:04.861935+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "79ac5a7f475d4596",
+      "title": "Payment Lifecycle Analyst",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154577430",
+      "posted": "2026-12-19T14:59:04.861902+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8abed98a5c9c9988",
+      "title": "Research Analyst",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154575551",
+      "posted": "2026-12-19T14:59:04.861846+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac95089c69c30da7",
+      "title": "Credit Documentation Specialist - Analyst/Associate",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154577856",
+      "posted": "2026-12-19T14:59:04.861762+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "22184540b768b6c1",
+      "title": "Agentic AI Developer",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-202612071124436",
+      "posted": "2026-12-19T14:59:02.741663+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f52c10c542f20ea7",
+      "title": "Software Engineer - AI",
+      "company": "Barclays",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104686566128",
+      "posted": "2026-12-19T14:59:02.741635+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b5a523f331c45d4e",
+      "title": "Software Engineer",
+      "company": "Qualys",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Pune/Software-Engineer_R0005382",
+      "posted": "2026-12-19T14:59:02.741609+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "caa3033ea0f697ac",
+      "title": "Senior Associate Software Engineer",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Senior-Associate-Software-Engineer_R0078774",
+      "posted": "2026-12-19T14:59:02.741580+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f31e706173490385",
+      "title": "AI Full Stack Engineer ? Agentic AI",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/project-manager-india-pune-2026110311151087",
+      "posted": "2026-12-19T14:59:02.741534+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "71e9adfe1af7b265",
+      "title": "Software Engineer II",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/6VAHC4uTbBvrF5PB_Y2dWaN2ftZXidJnac9cju-B5_A=",
+      "posted": "2026-12-19T14:59:02.741506+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3692a03340b018f9",
+      "title": "Software Engineer - Embedded C MATLAB",
+      "company": "Harman",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-Embedded-C-MATLAB/33502",
+      "posted": "2026-12-19T14:59:02.741475+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "62fbe21a39af0661",
+      "title": "Java App Developer",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/java-app-developer/287/104716267568",
+      "posted": "2026-12-19T14:59:02.741441+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "753509716c1f370e",
+      "title": "Software Engineer - Python",
+      "company": "PTC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Pune-India/Software-Engineer---Python_JR113284",
+      "posted": "2026-12-19T14:59:02.741393+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0f1524debdf4874b",
+      "title": "Sr. Software Engineer (PHP & React)",
+      "company": "Entrata",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/entrata/2ba5f6b2-bc88-4d14-a51c-c2b1b08bc281?lever-source=Indeed",
+      "posted": "2026-12-19T14:59:02.741362+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e077d7bcc1c26b47",
+      "title": "Associate Software Engineer",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0078567-1",
+      "posted": "2026-12-19T14:59:02.741328+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "682e9625896f78b4",
+      "title": "AI Engineer",
+      "company": "Cummins",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cummins.jobs/EA3D4C6274024936B3263EA802E6B7E9/job/",
+      "posted": "2026-12-19T14:59:02.741260+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "30559c9349a0e9c4",
+      "title": "Application Developer",
+      "company": "Plug Power Inc",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://plugpower.wd5.myworkdayjobs.com/temptoperm/job/India-Office/Application-Developer_R7272",
+      "posted": "2026-12-19T14:59:02.741128+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "983062d46b9ff852",
+      "title": "Marketing Executive",
+      "company": "Marriott International",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/marketing-executive/job/PDX_MI_AA2EE048-949E-49A2-B562-531ADB9016E6_22320917?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T14:59:00.564158+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a7625daed0a65087",
+      "title": "EXECUTIVE N - WOOD FINISHES",
+      "company": "ASIAN Paints",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.asianpaints.com/job/Bangalore-EXECUTIVE-N-WOOD-FINISHES-KA/1459470300/",
+      "posted": "2026-12-19T14:59:00.564115+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9cfb1bcc248e2ca2",
+      "title": "AGM- Sales Capability Manager",
+      "company": "VodafoneZiggo",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.vodafoneidea.com/job/Delhi-AGM-Sales-Capability-Manager-Delh/1467081533/",
+      "posted": "2026-12-19T14:58:58.346873+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "ee302aa483396eb7",
       "title": "Analyst Programmer",
