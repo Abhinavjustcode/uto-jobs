@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-19T16:01:27.841546+00:00",
-  "total": 1961,
+  "generated_at": "2026-12-19T16:04:16.318928+00:00",
+  "total": 1969,
   "jobs": [
+    {
+      "id": "dda16edab8a4d55d",
+      "title": "Analyst - Operations",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017268",
+      "posted": "2026-12-19T16:04:10.699482+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d20dbbe37c46bce",
+      "title": "Customer Service Support Advisor",
+      "company": "BT Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.bt.com/job/Customer-Service-Support-Advisor/65622-en_GB",
+      "posted": "2026-12-19T16:04:10.699433+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4ddaff3565746690",
+      "title": "Operations Support",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26017865",
+      "posted": "2026-12-19T16:04:10.699360+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "89e90cbdbe68e387",
+      "title": "Collateral Operations Associate",
+      "company": "NatWest Group",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18556920-collateral-operations-associate",
+      "posted": "2026-12-19T16:04:10.699328+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "331f85387e9d7fc2",
+      "title": "Executive-Operations",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26016751",
+      "posted": "2026-12-19T16:04:10.699296+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "61b631866d73c065",
+      "title": "Assistant Manager - Domestic Rail Operations - Rail & Inland Terminals",
+      "company": "DP World",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ehpv.fa.em2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/28706",
+      "posted": "2026-12-19T16:04:10.699223+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7db8b37b38def426",
+      "title": "Customer and Logistics Coordinator",
+      "company": "Accuray",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://accuray.wd5.myworkdayjobs.com/External/job/Remote---India/Global-Logistics-Operations-Lead_2929",
+      "posted": "2026-12-19T16:04:10.699001+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0bc973a277bd9eee",
+      "title": "Expert Systems Engineer",
+      "company": "Harris Computer",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://harriscomputer.wd3.myworkdayjobs.com/en-US/1/job/Remote-Pune-Baroda-India/Expert-Systems-Engineer_R0475355",
+      "posted": "2026-12-19T16:04:08.502525+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "5c7a7e59b52105fe",
       "title": "(C1 English) Cloud Support Engineer (remotely)",
