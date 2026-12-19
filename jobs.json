@@ -1,7 +1,743 @@
 {
-  "generated_at": "2026-12-19T02:17:23.467208+00:00",
-  "total": 2116,
+  "generated_at": "2026-12-19T02:57:35.762674+00:00",
+  "total": 2148,
   "jobs": [
+    {
+      "id": "e3045f8acd5e685a",
+      "title": "Data Engineer I",
+      "company": "American Express",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26018335",
+      "posted": "2026-12-19T02:57:32.372090+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "94039950f2ed04cb",
+      "title": "P1 Analyst - Merchant Monitoring",
+      "company": "PayU",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.payu.in/PayU/job/Gurgaon-P1-Analyst-Merchant-Monitoring/54603380/",
+      "posted": "2026-12-19T02:57:28.203631+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e6d87b4a7a4817e9",
+      "title": "Research Analyst \u2013 Low-Carbon M&A",
+      "company": "S&P Global",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Gurugram-Haryana/Research-Analyst---Low-Carbon-M-A_332890-2",
+      "posted": "2026-12-19T02:57:28.203585+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f9d3e38def85c03e",
+      "title": "Sr. Analyst, BI, Reporting and Data Visualization 4B",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-D-4-Sec-59-Noida/Sr-Analyst--BI--Reporting-and-Data-Visualization-4B_JR10041236",
+      "posted": "2026-12-19T02:57:28.203463+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "32563b61c8c5055b",
+      "title": "Oracle BI Lead Technical Consultant",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207564&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T02:57:28.203377+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "146b1cd392d7cdce",
+      "title": "Lead Analyst",
+      "company": "American Express",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26018308",
+      "posted": "2026-12-19T02:57:28.203250+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "68f46107e385520b",
+      "title": "Quality Analyst",
+      "company": "Roblox",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.roblox.com/jobs/8443993",
+      "posted": "2026-12-19T02:57:28.203213+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9b4145f269c080b5",
+      "title": "Social Media & content creator executive",
+      "company": "Search Route Vacations",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7a6b1439d06edaa4",
+      "posted": "2026-12-19T02:57:26.065906+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9892b4f5ade4d119",
+      "title": "Dietician",
+      "company": "Dr Mohan's Diabetes Specialties Centre - Madurai",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cc0e7071c6106635",
+      "posted": "2026-12-19T02:57:26.065831+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0460798d1c0e3d90",
+      "title": "Receptionist cum Dental Assistant",
+      "company": "Whitestone Dentistry",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bce836bea09d6c04",
+      "posted": "2026-12-19T02:57:26.065791+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "62f017e747827d14",
+      "title": "ITI Trainee",
+      "company": "Evoltik international",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cfc6c25e62dc4d36",
+      "posted": "2026-12-19T02:57:26.065749+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "00f614868674e877",
+      "title": "Junior Accountant",
+      "company": "PUSHPA JEWELLERS PVT LTD",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=21562dc2348eb486",
+      "posted": "2026-12-19T02:57:26.065713+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "951e1dbd21d6d553",
+      "title": "Civil Engineer office job",
+      "company": "dmitraasso",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a8aeddcc4e96c47e",
+      "posted": "2026-12-19T02:57:26.065675+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d26d93184b1d000",
+      "title": "Tele-Phone - Admission Staff",
+      "company": "MIS-Counselors Education",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=dfb6105a65264f3c",
+      "posted": "2026-12-19T02:57:26.065633+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "70022e5dfc645694",
+      "title": "Talent Scouting & Marketing Intern",
+      "company": "Glamaxia",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=15b5b4139cd6a213",
+      "posted": "2026-12-19T02:57:26.065593+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9f12bba39c5530d6",
+      "title": "AutoCAD Designer- Fresher/ Newtown, Kolkata",
+      "company": "smart solution",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=57dd9ac9bd614f1f",
+      "posted": "2026-12-19T02:57:26.065551+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ef14f0a1e83f3c58",
+      "title": "Video Editor (Immediate Joiner | Freshers Welcome)",
+      "company": "IIM Marketers",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=37282680270dcbbb",
+      "posted": "2026-12-19T02:57:26.065507+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "02c82baf6eb16b88",
+      "title": "Full Time Registered Staff Nurse",
+      "company": "COMMUNITY PHARMACY",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=21cb8ddcb3d389cf",
+      "posted": "2026-12-19T02:57:26.065460+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bc3526b553f1d8eb",
+      "title": "Data Entry - Dhulagarh",
+      "company": "Ashish Proteins & Food Pvt.Ltd.",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b30a236da60d3cb4",
+      "posted": "2026-12-19T02:57:26.065412+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7bb2b3be81a4afbf",
+      "title": "tellecaller",
+      "company": "BRITAIN MERCANTILE LIMITED",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=db84e8400f73cd3d",
+      "posted": "2026-12-19T02:57:26.065367+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5bb9f46d5b71472c",
+      "title": "Pharmacist",
+      "company": "COMMUNITY PHARMACY",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ab5e4be6f9668625",
+      "posted": "2026-12-19T02:57:26.065317+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c0da1dad4b9c0bea",
+      "title": "Food and Beverage Assistant",
+      "company": "COMMUNITY PHARMACY",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d57a7cf80ffdb15e",
+      "posted": "2026-12-19T02:57:26.065268+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "18c38185207e4598",
+      "title": "Fresher Digital Marketing Specialist- Train to HIRE",
+      "company": "AV Pivate Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ccc21339b6c32637",
+      "posted": "2026-12-19T02:57:26.065200+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad4400466e6a4cca",
+      "title": "Receptionist",
+      "company": "COMMUNITY PHARMACY",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=42b3aa31bffecf03",
+      "posted": "2026-12-19T02:57:26.065152+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "78371a43cfb43391",
+      "title": "Security Guard",
+      "company": "NextGen Faclilities",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bed1747e76a3b446",
+      "posted": "2026-12-19T02:57:26.065102+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eaa9649ea7a1dd29",
+      "title": "Charity Fundraiser",
+      "company": "NEXT GENCARE FOUNDATION",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ecc16d54c604469e",
+      "posted": "2026-12-19T02:57:26.064980+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bfeddd7311120b75",
+      "title": "Financial Research Associate",
+      "company": "SDSR Consultancy services LLP",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cf5770d0bf3dfcd9",
+      "posted": "2026-12-19T02:57:26.064927+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1dbadb8612f9a06c",
+      "title": "Personal Assistant",
+      "company": "Shivila Technologies pvt ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=caf6be3b688e1715",
+      "posted": "2026-12-19T02:57:26.064866+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c1eb5d5ea1d8c8a7",
+      "title": "Business Executive",
+      "company": "BIOSTIGE HEALTHCARE",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=96aded4341c8fe3d",
+      "posted": "2026-12-19T02:57:26.064779+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0654ffc719ee63e2",
+      "title": "ER Interns",
+      "company": "NIRVASA HEALTHCARE PRIVATE LIMITED",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://nirvasa.keka.com/careers/jobdetails/100941?source=indeed%20job%20posts",
+      "posted": "2026-12-19T02:57:24.017073+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6f4b9a33d483675c",
+      "title": "Intern - Air Quality",
+      "company": "World Resources Institute",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://wri.wd501.myworkdayjobs.com/WRI_India/job/New-Delhi-India/Intern---Air-Quality_2026-JR100646",
+      "posted": "2026-12-19T02:57:24.016998+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "20de77ecfbdf3ed9",
+      "title": "Intern - Data Analytics",
+      "company": "United Airlines",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.united.com/us/en/job/UAIUADUSGGN00002711EXTERNALENUS/Intern-Data-Analytics?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T02:57:24.015808+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "950ab154c001da9c",
       "title": "Process Associate",
