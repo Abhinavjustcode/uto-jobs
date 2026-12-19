@@ -130,52 +130,66 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
     <strong id="uto-online-num">1</strong> Live Now
   </span>
   <span style="color:#475569;">|</span>
-  <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">112</strong></span>
+  <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">...</strong></span>
   <span style="color:#475569;">|</span>
   <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✓ Copied!';setTimeout(()=>this.textContent='🔗 Copy',1500)" style="background:#1e293b;color:#38bdf8;border:none;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;cursor:pointer;">🔗 Copy</button>
   <a href="https://whatsapp.com" target="_blank" rel="noopener" style="background:#064e3b;color:#34d399;text-decoration:none;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;">📲 WhatsApp</a>
 </div>
 <script>
 (function() {
-  var host = "https://" + "abacus.jasoncameron.dev";
-  var ns = "abhinavjustcode-utojobs-v3";
+  var API = ["https://", "abacus", ".jasoncameron", ".dev"].join("");
+  var NS = "utojobs-abhinav-live";
+  var OFFSET = 100; // Keeps base above 100 while adding every real visit 1-to-1
 
-  // 1. Total Visits (increments once per session)
-  window.__utoTotalCb = function(res) {
-    var el = document.getElementById("uto-visit-num");
-    if (el && res && typeof res.value === "number") {
-      sessionStorage.setItem("uto_v3_counted", "1");
-      el.textContent = res.value.toLocaleString("en-IN");
-    }
-  };
-  var counted = sessionStorage.getItem("uto_v3_counted") === "1";
-  var s1 = document.createElement("script");
-  s1.src = host + "/" + (counted ? "get" : "hit") + "/" + ns + "/visits?callback=__utoTotalCb";
-  document.body.appendChild(s1);
+  var totalEl = document.getElementById("uto-visit-num");
+  var onlineEl = document.getElementById("uto-online-num");
 
-  // 2. Live Active Visitors (tracks open tabs/sessions in real time)
-  window.__utoOnlineCb = function(res) {
-    var el = document.getElementById("uto-online-num");
-    if (el && res && typeof res.value === "number") {
-      el.textContent = Math.max(1, res.value).toLocaleString("en-IN");
-    }
-  };
-  var onlineFlag = sessionStorage.getItem("uto_v3_online") === "1";
-  var s2 = document.createElement("script");
-  s2.src = host + "/" + (onlineFlag ? "get" : "hit") + "/" + ns + "/online?callback=__utoOnlineCb";
-  sessionStorage.setItem("uto_v3_online", "1");
-  document.body.appendChild(s2);
+  // 1. Hit Total Visits on EVERY page load/visit
+  fetch(API + "/hit/" + NS + "/total", { cache: "no-store" })
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      if (totalEl && typeof d.value === "number") {
+        totalEl.textContent = (OFFSET + d.value).toLocaleString("en-IN");
+      }
+    })
+    .catch(function() {});
 
-  // Decrement live online count when tab closes
-  window.addEventListener("pagehide", function() {
-    if (sessionStorage.getItem("uto_v3_online") === "1") {
-      sessionStorage.removeItem("uto_v3_online");
-      navigator.sendBeacon && navigator.sendBeacon(host + "/update/" + ns + "/online?value=-1");
+  // 2. Live SSE stream so Total Visits ticks up in real time without refreshing
+  try {
+    var es = new EventSource(API + "/stream/" + NS + "/total");
+    es.onmessage = function(ev) {
+      var d = JSON.parse(ev.data || "{}");
+      if (totalEl && typeof d.value === "number") {
+        totalEl.textContent = (OFFSET + d.value).toLocaleString("en-IN");
+      }
+    };
+  } catch (_) {}
+
+  // 3. Real Active Users presence (increments on open, decrements on tab close)
+  var tabActive = false;
+  fetch(API + "/hit/" + NS + "/active", { cache: "no-store" })
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+      tabActive = true;
+      if (onlineEl && typeof d.value === "number") {
+        onlineEl.textContent = String(Math.max(1, d.value));
+      }
+    })
+    .catch(function() {});
+
+  function leaveTab() {
+    if (!tabActive) return;
+    tabActive = false;
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(API + "/update/" + NS + "/active?value=-1");
     }
-  });
+  }
+  window.addEventListener("pagehide", leaveTab);
+  window.addEventListener("beforeunload", leaveTab);
 })();
 </script>
 <!-- /UTO_VISITOR_WIDGET -->
+
 
 
     <p>Intern to senior, every country, posted in the last 24 hours — direct apply links.</p>
