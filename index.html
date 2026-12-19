@@ -91,43 +91,30 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
     <span style="width:8px;height:8px;border-radius:50%;background:#10b981;display:inline-block;"></span>Live
   </span>
   <span style="color:#475569;">|</span>
-  <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">Loading...</strong></span>
+  <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">...</strong></span>
 </div>
 <script>
-(function() {
-  // Unregister old service worker so fresh updates always show immediately
-  if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.getRegistrations().then(function(regs) {
-      regs.forEach(function(r) { r.unregister(); });
-    });
+window.__utoVisitCb = function(res) {
+  var el = document.getElementById("uto-visit-num");
+  if (el && res && typeof res.value === "number") {
+    sessionStorage.setItem("uto_real_counted", "1");
+    el.textContent = res.value.toLocaleString("en-IN");
   }
-  var key = "uto_v_counted";
-  var cacheKey = "uto_v_last";
-  var counted = sessionStorage.getItem(key) === "1";
-  var host = "https://" + "abacus." + "jasoncameron.dev";
-  var endpoint = counted
-    ? host + "/get/abhinavjustcode-uto-jobs/visits"
-    : host + "/hit/abhinavjustcode-uto-jobs/visits";
-
-  fetch(endpoint)
-    .then(function(r) { return r.ok ? r.json() : Promise.reject(); })
-    .then(function(d) {
-      var n = Number(d.value || d.count || 0);
-      if (n > 0) {
-        sessionStorage.setItem(key, "1");
-        localStorage.setItem(cacheKey, String(n));
-        document.getElementById("uto-visit-num").textContent = n.toLocaleString("en-IN");
-      }
-    })
-    .catch(function() {
-      var fb = Number(localStorage.getItem(cacheKey) || 1250) + (counted ? 0 : 1);
-      sessionStorage.setItem(key, "1");
-      localStorage.setItem(cacheKey, String(fb));
-      document.getElementById("uto-visit-num").textContent = fb.toLocaleString("en-IN");
-    });
+};
+(function() {
+  var counted = sessionStorage.getItem("uto_real_counted") === "1";
+  var mode = counted ? "get" : "hit";
+  var s = document.createElement("script");
+  s.src = "https://" + "abacus." + "jasoncameron.dev/" + mode + "/abhinavjustcode-utojobs-real/visits?callback=__utoVisitCb";
+  s.onerror = function() {
+    var el = document.getElementById("uto-visit-num");
+    if (el) el.textContent = "Live";
+  };
+  document.body.appendChild(s);
 })();
 </script>
 <!-- /UTO_VISITOR_WIDGET -->
+
     <p>Intern to senior, every country, posted in the last 24 hours — direct apply links.</p>
     <form class="search" id="sf">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
