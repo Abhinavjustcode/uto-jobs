@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-19T16:48:51.374077+00:00",
-  "total": 2201,
+  "generated_at": "2026-12-19T16:51:38.715621+00:00",
+  "total": 2209,
   "jobs": [
+    {
+      "id": "6edea1b0db868306",
+      "title": "HC-IIO-Recruitment-Operations Junior Associate",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-HC-IIO-Recruitment-Operations-Junior-Associate/370128",
+      "posted": "2026-12-19T16:51:30.952015+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6b5237fbd16f4d28",
+      "title": "Analyst (Support & Operations)",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207853&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T16:51:30.951843+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b1f7867d38f4b937",
+      "title": "Analyst (Non-Voice)",
+      "company": "HCLTech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=203618&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T16:51:30.951788+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "87e40547d159fe7d",
+      "title": "Assistant Manager | Facility Operations | Hyderabad | DSA Facilities Management",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Assistant-Manager-Facility-Operations-Hyderabad-DSA-Facilities-Management/62477144/",
+      "posted": "2026-12-19T16:51:30.951691+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d98549dc184640e",
+      "title": "Process Associate",
+      "company": "Quadrantech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://quadrantech.keka.com/careers//jobdetails/101122?source=indeed%20job%20posts",
+      "posted": "2026-12-19T16:51:30.951643+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b4a30bbc49597dc2",
+      "title": "Business Analyst",
+      "company": "Classic Technologies and Business Solutions",
+      "location": "KL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://classic.keka.com/careers/jobdetails/100862?source=indeed%20job%20posts",
+      "posted": "2026-12-19T16:51:28.724026+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "34eda89c64765545",
+      "title": "-Forward Deployed Engineer -Software Engineer II",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-C-M-AM-C-Forward-Deployed-Engineer-Software-Engineer-II/371980",
+      "posted": "2026-12-19T16:51:26.495819+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "55dc739d8e3313bc",
+      "title": "Senior Software Engineer",
+      "company": "EarnIn",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/h6q5hl9x1us",
+      "posted": "2026-12-19T16:51:26.495660+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "bfd2130fbb6958b5",
       "title": "Senior Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Gurgaon",
