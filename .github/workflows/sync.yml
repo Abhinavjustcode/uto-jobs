@@ -28,8 +28,7 @@ jobs:
         run: |
           pip install -r requirements.txt 2>/dev/null || pip install aiohttp httpx beautifulsoup4
           if [ "${{ github.event_name }}" != "issues" ]; then
-            python3 sync_jobs.py
-          python3 generate_seo_pages.py --region all
+            python3 sync_jobs.py --region all
           fi
           python3 import_github_issues.py || true
           python3 update_digest.py || true
@@ -43,6 +42,7 @@ jobs:
         run: |
           git config user.name "uto-bot"
           git config user.email "uto-bot@github.com"
+          python3 generate_seo_pages.py
           git add jobs.json sitemap.xml README.md jobs/
           if git diff --staged --quiet; then
             echo "No changes to commit."
