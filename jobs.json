@@ -1,7 +1,168 @@
 {
-  "generated_at": "2026-12-19T17:59:04.915388+00:00",
-  "total": 2416,
+  "generated_at": "2026-12-19T18:01:52.942779+00:00",
+  "total": 2423,
   "jobs": [
+    {
+      "id": "fdbded5adca0c444",
+      "title": "Consultant | Golang | Bengaluru | Engineering | Platform Development & Integration",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-Golang-Bengaluru-Engineering-Platform-Development-&-Integration/62422044/",
+      "posted": "2026-12-19T18:01:45.421527+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0b8c3c93ea2f2812",
+      "title": "Senior Backend Developer - Commerce",
+      "company": "Avnet",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://wd1.myworkdaysite.com/en-US/recruiting/avnet/External/job/Bangalore-India/Senior-Backend-Developer---Commerce_JR-025212",
+      "posted": "2026-12-19T18:01:45.421494+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6262ee263250b63f",
+      "title": "Senior Software Engineer, Backend",
+      "company": "Truecaller",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/gof0br4g1us",
+      "posted": "2026-12-19T18:01:45.421425+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c99767ad47423ed5",
+      "title": "Backend Engineer - Payments",
+      "company": "Smallest",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c?utm_source=8ya5nnNk30",
+      "posted": "2026-12-19T18:01:45.421393+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bf6b5537481419c1",
+      "title": "SAP Software Developer - Associate",
+      "company": "ExxonMobil",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=exxonmobilP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=110714&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=IQQCv93hHY1PNPXzSg1mL0tQPCwQrDpgbFKK9poHzq0%3d",
+      "posted": "2026-12-19T18:01:45.421352+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4940694276239355",
+      "title": "Software Engineer II - Java Automation Engineer (AI/ML)",
+      "company": "JPMorganChase",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333727&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210813496%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520Java%2520Automation%2520Engineer%2520(AI%2FML)%26utm_term%3D210813496%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210813496&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+      "posted": "2026-12-19T18:01:45.421078+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f78d7c481b33b6da",
+      "title": "Bodyguard",
+      "company": "BOOK MY SECURITY",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e33789ddcf4ff086",
+      "posted": "2026-12-19T18:01:42.591621+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "a52ee2d839ea1611",
       "title": "SDE-II, Alexa Subscriptions Growth",
