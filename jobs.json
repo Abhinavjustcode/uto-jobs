@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-19T18:21:42.326542+00:00",
-  "total": 2434,
+  "generated_at": "2026-12-19T18:24:29.923076+00:00",
+  "total": 2439,
   "jobs": [
+    {
+      "id": "66dc0f566e1ded4f",
+      "title": "Technical Delivery Manager (Client Delivery, Agile & Production Operations)",
+      "company": "Aspire Lifestyles",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://opportunities.internationalsos.com/careers/job/563980771286825?utm_source=indeed&domain=internationalsos.com",
+      "posted": "2026-12-19T18:24:28.417123+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "afca5a6176e29989",
+      "title": "Cashier | Restaurant",
+      "company": "Binge Consulting",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5f4dc0d45de16fa1",
+      "posted": "2026-12-19T18:24:24.444006+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1c17e6769fe8c6d3",
+      "title": "Inside Sales Specialist",
+      "company": "Cent AI Healthcare",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=74e5608d413c9be6",
+      "posted": "2026-12-19T18:24:24.443970+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "adb065689d1f65c8",
+      "title": "Inventory Executive",
+      "company": "MSI SERVICES PVT LTD",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8542fde1ba053f69",
+      "posted": "2026-12-19T18:24:24.443842+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "52fa94195f605684",
+      "title": "Business Development Executive - Field Sales",
+      "company": "Codetantra",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=62aa641fa5cbba72",
+      "posted": "2026-12-19T18:24:24.443621+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "6579c9fbe4994c59",
       "title": "Real Estate Telecaller",
