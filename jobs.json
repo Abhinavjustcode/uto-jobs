@@ -1,7 +1,582 @@
 {
-  "generated_at": "2026-12-19T17:02:49.997907+00:00",
-  "total": 2252,
+  "generated_at": "2026-12-19T17:05:39.653932+00:00",
+  "total": 2277,
   "jobs": [
+    {
+      "id": "f9b6013b5a12992b",
+      "title": "Assistant Manager - CRM",
+      "company": "SHRI PLASTO PACKERS PVT.LTD.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=629ba0436673ad1b",
+      "posted": "2026-12-19T17:05:38.147701+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ecd5e64f3bad18cc",
+      "title": "Business Development Executive - Education Sales",
+      "company": "Codetantra",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=eb47347be37929a9",
+      "posted": "2026-12-19T17:05:38.147664+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b4ac291ec5150c19",
+      "title": "Executive Assistant to CEO",
+      "company": "Amar Polymers",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fcbf8122e413dce4",
+      "posted": "2026-12-19T17:05:38.147627+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "168ebe77cb367339",
+      "title": "Sales Executive",
+      "company": "Raunaq Steels Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6a52b38d4882e9c7",
+      "posted": "2026-12-19T17:05:38.147591+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab4c762229d680e1",
+      "title": "Branch Head",
+      "company": "Enterprise IT Solutions",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cb07721b8f584ed4",
+      "posted": "2026-12-19T17:05:38.147554+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c5f841e6dfcaf4a",
+      "title": "B2B SAAS Sales Manager",
+      "company": "Mobicule Technologies Pvt. Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b674e4db62044339",
+      "posted": "2026-12-19T17:05:38.147517+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8cf70c7744b2487e",
+      "title": "Inventory Controller",
+      "company": "Australian Foods India Private Limited (Cookie Man)",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=47864e7cd80e377e",
+      "posted": "2026-12-19T17:05:38.147482+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "97eb879ab4e2ba77",
+      "title": "B2B Sales Executive",
+      "company": "Oceanus Maritime",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=74cffa13580f177e",
+      "posted": "2026-12-19T17:05:38.147442+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5658ad83b9090d8e",
+      "title": "Regional Sales Manager",
+      "company": "TRAX DIAGNOSTICS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=122769ac7f29f2c1",
+      "posted": "2026-12-19T17:05:38.147403+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d84dc2d5cd52c831",
+      "title": "Business Development Executive",
+      "company": "CTARS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e4b841f79e5ff906",
+      "posted": "2026-12-19T17:05:38.147367+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9a03a45105e4fad4",
+      "title": "Assistant Manager - Logistics",
+      "company": "Australian Foods India Private Limited (Cookie Man)",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5e2c11bad15bcf64",
+      "posted": "2026-12-19T17:05:38.147328+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0f37cc81b350d933",
+      "title": "Sales and Business Development Executive",
+      "company": "GoFam",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ec3bdbf9876a8457",
+      "posted": "2026-12-19T17:05:38.147285+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "446f0a3d60f1be2a",
+      "title": "Car Loan sales Executive | Chennai",
+      "company": "O3Hire",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7ca2273c7b6631b4",
+      "posted": "2026-12-19T17:05:38.147246+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "48416504c3fc951e",
+      "title": "Sales Executive",
+      "company": "Chillz Engineering Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c5f0335eb10ea3a4",
+      "posted": "2026-12-19T17:05:38.147210+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1739d505a078da2",
+      "title": "Accounts Executive - Finance & Accounts",
+      "company": "Saran Associates Atelier",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=67be1db0acfa26c3",
+      "posted": "2026-12-19T17:05:38.147174+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "30e8d222c5b2bde1",
+      "title": "Store Manager",
+      "company": "Dial2go",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cd742c3fc4488902",
+      "posted": "2026-12-19T17:05:38.147127+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ecca567632e3b91c",
+      "title": "SALES EXECUTIVE",
+      "company": "SVAP TEXTILES.LLP",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c2a66c50d5f589b3",
+      "posted": "2026-12-19T17:05:38.147086+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4e36299ea965793d",
+      "title": "Sales Executive",
+      "company": "Popular Vehicles and Services Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=eec04a5e923fe93a",
+      "posted": "2026-12-19T17:05:38.147015+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "afb85e83c694996a",
+      "title": "Sales & Marketing Executive",
+      "company": "Agno Talents",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2cbed6bde98824dd",
+      "posted": "2026-12-19T17:05:38.146977+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6321f7d54f73d9d5",
+      "title": "Sales Manager",
+      "company": "Royal land and Developers",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=023eb2c5e2ad023c",
+      "posted": "2026-12-19T17:05:38.146932+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "40e6cdbed10c4363",
+      "title": "Sales Executive",
+      "company": "PEARLS IT HUB PVT.LTD",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cb377ef39a4a812d",
+      "posted": "2026-12-19T17:05:38.146892+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "95063c26191c0f21",
+      "title": "SALES EXECUTIVE",
+      "company": "Gogizmo",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bc882bb71c48f32e",
+      "posted": "2026-12-19T17:05:38.146849+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "10e6b9153cc5f858",
+      "title": "Sales Executive",
+      "company": "HETA INSTITUTE OF TECHNOLOGY",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=89ea8b9fb6c7569d",
+      "posted": "2026-12-19T17:05:38.146799+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "219477440a741f65",
+      "title": "Car Sales Executive",
+      "company": "Maruti Suzuki cresco",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9198abc18a48e0f9",
+      "posted": "2026-12-19T17:05:38.146735+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8ab177bb65a971d9",
+      "title": "Sales & Business Development Intern",
+      "company": "Sigmen Technologies Solutions",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://sigmentech.com/career/#",
+      "posted": "2026-12-19T17:05:29.480859+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "d2dd203691ac27b5",
       "title": "Senior Test Engineer",
