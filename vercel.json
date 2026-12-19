@@ -1,5 +1,18 @@
 {
   "$schema": "https://vercel.sh",
   "buildCommand": "",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "uto-jobs.vercel.app"
+        }
+      ],
+      "destination": "https://vercel.app/:path*",
+      "permanent": true
+    }
+  ]
 }
