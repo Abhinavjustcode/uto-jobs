@@ -1,5 +1,4 @@
 import json
-import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -13,7 +12,6 @@ def fetch_extra_jobs():
     out = []
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    # 1. Working Nomads (Clean public JSON API)
     try:
         data = json.loads(_get("https://workingnomads.com"))
         for item in data[:250]:
@@ -36,17 +34,15 @@ def fetch_extra_jobs():
     except Exception as e:
         print("WorkingNomads warning:", e)
 
-    # 2. We Work Remotely (Public RSS feeds across Programming, DevOps, Data/AI, Design)
     wwr_feeds = [
         "https://weworkremotely.com",
         "https://weworkremotely.com",
         "https://weworkremotely.com",
-        "https://weworkremotely.com",
+        "https://weworkremotely.com"
     ]
     for feed_url in wwr_feeds:
         try:
-            xml_txt = _get(feed_url)
-            root = ET.fromstring(xml_txt)
+            root = ET.fromstring(_get(feed_url))
             for item in root.findall(".//item")[:80]:
                 raw_title = (item.findtext("title") or "").strip()
                 link = (item.findtext("link") or "").strip()
@@ -71,7 +67,3 @@ def fetch_extra_jobs():
             print("WWR warning:", e)
 
     return out
-
-if __name__ == "__main__":
-    jobs = fetch_extra_jobs()
-    print(f"Fetched {len(jobs)} extra direct-apply remote & tech jobs.")

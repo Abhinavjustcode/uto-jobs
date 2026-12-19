@@ -1464,14 +1464,15 @@
     const SESSION_FLAG = "uto_visit_counted_v1";
     const CACHE_KEY = "uto_last_known_visits_v1";
     const alreadyCounted = sessionStorage.getItem(SESSION_FLAG) === "1";
+    const base = "https://jasoncameron.dev";
     const url = alreadyCounted
-      ? "https://counterapi.dev"
-      : "https://counterapi.dev";
+      ? `${base}/get/abhinavjustcode-uto-jobs/visits`
+      : `${base}/hit/abhinavjustcode-uto-jobs/visits`;
 
     fetch(url)
       .then(r => r.ok ? r.json() : Promise.reject())
       .then(data => {
-        const count = Number(data.count || 0);
+        const count = Number(data.value ?? data.count ?? 0);
         if (count > 0) {
           sessionStorage.setItem(SESSION_FLAG, "1");
           localStorage.setItem(CACHE_KEY, String(count));

@@ -32,20 +32,20 @@ Set any of these environment variables before running `sync_jobs.py` to pull lis
 
 <!-- LIVE_STATS_START -->
 ## 📊 Live Hiring Pulse (Updated `2026-12-18 UTC`)
-- **Total Verified Fresh Roles:** `1302`
-- **Active Hiring Companies:** `490`
+- **Total Verified Fresh Roles:** `1546`
+- **Active Hiring Companies:** `447`
 
 | Hub / Region | Live Open Roles |
 | :--- | :---: |
-| Bengaluru | **18** |
-| Hyderabad | **2** |
-| Noida | **2** |
-| Delhi | **2** |
-| Mumbai | **4** |
+| Bengaluru | **31** |
+| Hyderabad | **4** |
+| Noida | **1** |
+| Delhi | **1** |
+| Mumbai | **5** |
 | Pune | **4** |
-| Uttar Pradesh | **2** |
-| Remote | **120** |
-| India | **40** |
+| Uttar Pradesh | **1** |
+| Remote | **167** |
+| India | **50** |
 
-**Top Hiring Companies Right Now:** Chime (72), Carta (55), Twilio (34), Airbnb (31), Hubspotjobs (23), Stripe (22), Cloudflare (21), Gitlab (19), Continental (18), Anthropic (18)
+**Top Hiring Companies Right Now:** Pinterest (122), Chime (71), Carta (55), Robinhood (32), Okta India (31), Openai (29), Airbnb (28), Databricks (28), Anthropic (26), Reddit (25)
 <!-- LIVE_STATS_END -->
