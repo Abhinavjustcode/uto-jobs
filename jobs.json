@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-19T18:10:15.171634+00:00",
-  "total": 2430,
+  "generated_at": "2026-12-19T18:13:02.938040+00:00",
+  "total": 2431,
   "jobs": [
+    {
+      "id": "3ae1c2ad8e544bf3",
+      "title": "Senior Software Engineer - (SQL / PL-SQL and Unix)",
+      "company": "NiCE",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/s2iyfz02teu",
+      "posted": "2026-12-19T18:12:57.461398+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "8e68e2b9801106b7",
       "title": "Business Analyst",
