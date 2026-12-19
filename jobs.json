@@ -1,7 +1,904 @@
 {
-  "generated_at": "2026-12-19T15:15:55.532231+00:00",
-  "total": 1824,
+  "generated_at": "2026-12-19T15:18:43.303699+00:00",
+  "total": 1863,
   "jobs": [
+    {
+      "id": "48dc62b91c6dd3c4",
+      "title": "Engineer Software",
+      "company": "Empower",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dsp.prng.co/hOn7A1b",
+      "posted": "2026-12-19T15:18:41.799052+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4e0280e16dd6739d",
+      "title": "AVP, Treasures Relationship Manager, Consumer Banking Group",
+      "company": "DBS Bank",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Banjara-Hills-Hyderabad/AVP--Treasures-Relationship-Manager--Consumer-Banking-Group_WD91826",
+      "posted": "2026-12-19T15:18:39.546407+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa6d23cf52cee923",
+      "title": "Assistant Director of Sales",
+      "company": "Marriott International",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/assistant-director-of-sales/job/PDX_MI_99D73237-3048-4D03-841A-928F1C150E7D_22633964?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T15:18:39.546380+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "63a60fc3c7d76bcb",
+      "title": "Sales Manager / Sr Sales Manager",
+      "company": "Marriott International",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/sales-manager-sr-sales-manager/job/PDX_MI_82F47049-55D0-42C9-9827-671C1A158AAE_22633964?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T15:18:39.546355+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e9ae777cb4f49d9d",
+      "title": "Assistant Manager - Sales",
+      "company": "Marriott International",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/assistant-manager-sales/job/PDX_MI_3918D882-0206-463A-831F-5C1670C130F1_22633964?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T15:18:39.546326+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f5bbfb068379df3d",
+      "title": "Sr. Manager - Brand 4D",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Sr-Manager---Brand-4D_JR10041698",
+      "posted": "2026-12-19T15:18:39.546294+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f0d078339deef14e",
+      "title": "Senior Product Manager",
+      "company": "Microsoft",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138472?utm_source=indeed&domain=microsoft.com",
+      "posted": "2026-12-19T15:18:39.546269+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4123b410bc085f05",
+      "title": "Officer, Branch Relationship Manager, Growth, Consumer Banking Group",
+      "company": "DBS Bank",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Alwal-Secunderabad/Officer--Branch-Relationship-Manager--Growth--Consumer-Banking-Group_WD91873",
+      "posted": "2026-12-19T15:18:39.546245+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "26746ebeeea14f59",
+      "title": "Sr. Product Owner",
+      "company": "UST",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=0PnKbwqMW1cZ1aFNM8R0&lang=en&source=INDEED&ref=INDEED#detail/job/69780",
+      "posted": "2026-12-19T15:18:39.546201+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cdf538e124542717",
+      "title": "Relationship Manager",
+      "company": "Standard Chartered Bank",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Relationship-Manager/68389-en_GB",
+      "posted": "2026-12-19T15:18:39.546176+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8ba39f9a93f8c6a0",
+      "title": "Associate Technical Product Manager",
+      "company": "Optum",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2395532&lang=en",
+      "posted": "2026-12-19T15:18:39.546130+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7684411eeb13e333",
+      "title": "Staff Product Manager, AI Control Plane",
+      "company": "Fanatics",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/l94gq6fk9us",
+      "posted": "2026-12-19T15:18:39.546103+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "641850944f6585be",
+      "title": "Senior Product Manager - Tech, Verification Services",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10629187/senior-product-manager--tech-verification-services?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T15:18:39.546046+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "16c2179f4a300dbb",
+      "title": "Staff Inbound Product Manager",
+      "company": "ServiceNow",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://servicenow.avature.net/careersmarketplace/ApplicationMethods?jobId=7742&source=Indeed",
+      "posted": "2026-12-19T15:18:39.546019+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0ce482a5a3cb138e",
+      "title": "Technical Product Manager",
+      "company": "Optum",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2399877&lang=en",
+      "posted": "2026-12-19T15:18:39.545973+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "30ac340059e029d7",
+      "title": "Deputy General Manager-IOA",
+      "company": "Cognizant",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000398626/deputy-general-manager-ioa/",
+      "posted": "2026-12-19T15:18:39.545945+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b585da435d8cc780",
+      "title": "Sales Manager",
+      "company": "Marriott International",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/sales-manager/job/PDX_MI_32875C13-4DC8-44A6-A89D-6B7867FF44EC_22326492?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T15:18:39.545898+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f34ae568dfd43614",
+      "title": "Product Owner",
+      "company": "DAZN",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.dazn.com/postings/0c4f71cb-8049-493b-9542-cd9e6af761f8?utm_medium=job_board&utm_source=indeed",
+      "posted": "2026-12-19T15:18:39.545828+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83474a07c5826195",
+      "title": "Product Manager",
+      "company": "Innovapptive",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://innovapptive.applytojob.com/apply/JbntPzH34z/Product-Manager?source=INDE&~",
+      "posted": "2026-12-19T15:18:39.545781+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d2680916fda5180b",
+      "title": "Frontend Engineer 4A",
+      "company": "Genpact",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Frontend-Engineer-4A_JR10036520-1",
+      "posted": "2026-12-19T15:18:37.430881+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d869edd027eed303",
+      "title": "Senior Developer",
+      "company": "Team Computers Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/senior-developer-2/",
+      "posted": "2026-12-19T15:18:37.430838+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "931c134e19a52a9e",
+      "title": "Senior Technical Specialist",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205983&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:18:37.430794+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "46b03dbe0296c681",
+      "title": "AI Product UX/UI Engineer",
+      "company": "Virtuos Digital",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://plumjob.com/jobs/ai-product-uxui-engineer",
+      "posted": "2026-12-19T15:18:37.430706+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1cfc51c23438f3b9",
+      "title": "AEM Senior Technical Lead - JavaScript, HTML/CSS",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207164&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:18:37.430620+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "068f71b773f770be",
+      "title": "Fulfilment Operations Team Leader - Nagasandra",
+      "company": "IKEA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ikea.avature.net/en_BW/External/JobDetail?jobId=365038",
+      "posted": "2026-12-19T15:18:33.071282+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ecdf4c92ff5b66d5",
+      "title": "Associate - Workplace Investing Operations",
+      "company": "Fidelity International",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fil.wd3.myworkdayjobs.com/en-US/jobs/job/FIL-Bengaluru-Office/Associate---Workplace-Investing-Operations_J72058-1",
+      "posted": "2026-12-19T15:18:33.071226+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6e97962edcc73695",
+      "title": "Sr Administrator (Support & Operations)",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=206984&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:18:33.071165+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27e0e37a38993aa4",
+      "title": "HR Operations Specialist",
+      "company": "NVIDIA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HR-Operations-Specialist_JR2030718-1",
+      "posted": "2026-12-19T15:18:33.071110+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "47fe8b1ff93e2ffb",
+      "title": "Claims Management Lead \u2013 US Healthcare Payer Operations",
+      "company": "Infosys",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257877&sourceId=4010",
+      "posted": "2026-12-19T15:18:33.070871+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f629996b444b0ef",
+      "title": "RPA Business Analyst",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/business-analyst-india-pune-2026120314373040",
+      "posted": "2026-12-19T15:18:30.483839+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5f2e37f190bd29c8",
+      "title": "Lead IT Business Analyst",
+      "company": "Eaton",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79767&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:18:30.483817+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9e0df8fa79d95a1f",
+      "title": "Product Owner",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/oTqnGB-g7OyZtSyCXYobYKYU958R7IehQ4NI4s9dCcg=",
+      "posted": "2026-12-19T15:18:30.483734+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0d2058254c0b2d7b",
+      "title": "Senior Analyst, Technical Business Solutions",
+      "company": "Cencora",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cencora.com/us/en/job/R2620937",
+      "posted": "2026-12-19T15:18:30.483711+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "48522ab3ffce1977",
+      "title": "Telecom Analyst/Business Analyst - Genesys Cloud CX",
+      "company": "Global Payments",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Telecom-Analyst-Business-Analyst---Genesys-Cloud-CX_R0075635",
+      "posted": "2026-12-19T15:18:30.483688+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "475a193e569f7015",
+      "title": "Director, Business Intelligence, Customer Experience and Marketing",
+      "company": "Danfoss",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.danfoss.com/job/Director%2C-Business-Intelligence%2C-Customer-Experience-and-Marketing/53561-en_GB",
+      "posted": "2026-12-19T15:18:30.483588+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9c82bff089cce151",
+      "title": "Associate Software QA Analyst",
+      "company": "Expleo Group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2752",
+      "posted": "2026-12-19T15:18:30.483562+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6e7b5b3020394464",
+      "title": "Business Analyst and Project Management-Manager",
+      "company": "EY",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Pune-Business-Analyst-and-Project-Management-Manager-MH-411014/1467813533/",
+      "posted": "2026-12-19T15:18:30.483502+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac91af2eb7795dac",
+      "title": "Business Analyst, FNA",
+      "company": "MAERSK",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/India-Pune-411014/Business-Analyst--FNA_R205261",
+      "posted": "2026-12-19T15:18:30.483472+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7d3d3ef67d51d7a7",
+      "title": "Implementation Business Analyst",
+      "company": "EVERSANA",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/EVERSANA1/744000167815108-implementation-business-analyst",
+      "posted": "2026-12-19T15:18:30.483408+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "46f1e3df75cfdb33",
       "title": "SEO Intern",
