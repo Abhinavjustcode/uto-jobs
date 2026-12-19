@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T18:07:27.480375+00:00",
-  "total": 2428,
+  "generated_at": "2026-12-19T18:10:15.171634+00:00",
+  "total": 2430,
   "jobs": [
+    {
+      "id": "8e68e2b9801106b7",
+      "title": "Business Analyst",
+      "company": "EY",
+      "location": "KL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Kochi-Business-Analyst-KL-682303/1468010433/",
+      "posted": "2026-12-19T18:10:13.663621+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "620c5c75012de9a2",
+      "title": "Sales Executive",
+      "company": "Suntory Global Spirits",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.suntoryglobalspirits.com/job/Pune-Sales-Executive-MH/1459449400/",
+      "posted": "2026-12-19T18:10:05.386340+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "daf1dab1633d6f1e",
       "title": "Development Engineer 2",
