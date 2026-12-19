@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T17:08:29.710525+00:00",
-  "total": 2279,
+  "generated_at": "2026-12-19T17:11:24.228393+00:00",
+  "total": 2281,
   "jobs": [
+    {
+      "id": "8292c2f428845fc9",
+      "title": "DLP Analyst",
+      "company": "Ericsson",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ericsson.com/careers/job/563121777805564?domain=ericsson.com",
+      "posted": "2026-12-19T17:11:16.521144+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3bb659dda41f7fb2",
+      "title": "Technical Support Engineer",
+      "company": "Ovation Law Firm",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ovationlawfirm.bamboohr.com/careers/171?source=indeed&src=indeed&postedDate=2026-12-18",
+      "posted": "2026-12-19T17:11:13.949109+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "f0c04804bcdcf117",
       "title": "Associate Director, Product Manager, Customer IAM",
