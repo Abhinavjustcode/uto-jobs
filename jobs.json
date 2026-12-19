@@ -1,7 +1,375 @@
 {
-  "generated_at": "2026-12-19T14:00:19.885083+00:00",
-  "total": 2717,
+  "generated_at": "2026-12-19T14:03:06.936370+00:00",
+  "total": 2733,
   "jobs": [
+    {
+      "id": "d53414469453f455",
+      "title": "Senior Manager, Customer Activation & Growth",
+      "company": "Payoneer",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/up1st0s61us",
+      "posted": "2026-12-19T14:03:05.427451+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da455a6fb24fc979",
+      "title": "Hub Manager",
+      "company": "Standard Chartered Bank",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Hub-Manager/68203-en_GB",
+      "posted": "2026-12-19T14:03:05.427397+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9df969e5708d1b2e",
+      "title": "Manager",
+      "company": "Merck KGaA",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.emdgroup.com/us/en/job/MQAEGZUS306740EXTERNALENUS/Manager?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T14:03:05.427073+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "93f70af18a3c7347",
+      "title": "Senior Technical Product Manager - CS & Trust & Safety",
+      "company": "Mercari India",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.workable.com/j/5D4CEE9229",
+      "posted": "2026-12-19T14:03:05.427007+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7113fd11e4b30cfe",
+      "title": "Staff Product Manager - Continuous Deployment",
+      "company": "GitLab Inc",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002",
+      "posted": "2026-12-19T14:03:05.426935+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1598ffa1c94f0ebf",
+      "title": "Technical Product Manager - Data & Reporting",
+      "company": "Cybrilla Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cybrilla.com/careers#op-714901-technical-product-manager-data--reporting",
+      "posted": "2026-12-19T14:03:05.426873+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2f526b98e98dc18",
+      "title": "Strategic Market Insights Manager - Automotive Domain",
+      "company": "Harman",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Strategic-Market-Insights-Manager-Automotive-Domain/33293",
+      "posted": "2026-12-19T14:03:05.426838+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a1f5e9a0dd91655a",
+      "title": "Junior Service Desk Engineer",
+      "company": "Guidehouse",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Chennai/Junior-Service-Desk-Engineer_45709",
+      "posted": "2026-12-19T14:03:00.754619+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a28baa8a317728fa",
+      "title": "SPE-CX-Multi Channel Helpdesk",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000401560/spe-cx-multi-channel-helpdesk/",
+      "posted": "2026-12-19T14:03:00.754577+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d59e5a8cf719628",
+      "title": "Senior Specialist, IT Risk and Compliance",
+      "company": "Celestica",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.celestica.com/job/Guindy%2C-Chennai-Senior-Specialist%2C-IT-Risk-and-Compliance-TN/1467523733/",
+      "posted": "2026-12-19T14:03:00.754491+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9d54492f505a5549",
+      "title": "Network Administrator",
+      "company": "Span Technology Services Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.spantechnologyservices.com/jobs/6b2510926bac8c368e1788a8/network-administrator-?dpt=null&spc=null&loc=null",
+      "posted": "2026-12-19T14:03:00.754441+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "73370558eb30c6e8",
+      "title": "Senior Tech Support spec - IT Operations",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207807&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T14:03:00.754375+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b64be3618f857cd7",
+      "title": "Technical Support Admin-Electrical",
+      "company": "Nordex Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.nordex-online.com/job/Chennai-Technical-Support-Admin-Electrical-TN-600119/1467567633/",
+      "posted": "2026-12-19T14:03:00.754334+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ec639ac628a3856",
+      "title": "Technical Support Engineer - CSC",
+      "company": "Radware",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=54815",
+      "posted": "2026-12-19T14:03:00.754277+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ffaf60a2a262acb5",
+      "title": "Software Dev Engineer II, UTR Tech",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10630743/software-dev-engineer-ii-utr-tech?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T14:02:56.857592+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "61770c0d6d23fd01",
+      "title": "Software Engineer III - Java , AWS, Automation Testing",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154576746",
+      "posted": "2026-12-19T14:02:56.857068+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e6b89080bacd9daf",
       "title": "Talent Acquisition Executive",
