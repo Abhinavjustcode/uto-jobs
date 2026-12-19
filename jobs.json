@@ -1,7 +1,536 @@
 {
-  "generated_at": "2026-12-19T15:01:57.927225+00:00",
-  "total": 1664,
+  "generated_at": "2026-12-19T15:04:44.878294+00:00",
+  "total": 1687,
   "jobs": [
+    {
+      "id": "950ab154c001da9c",
+      "title": "Process Associate",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=203614&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:04:41.379605+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88058125927ce26b",
+      "title": "Development Engineer - Java / Spring Boot / Microservices",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=10515&source=Indeed",
+      "posted": "2026-12-19T15:04:37.195065+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7b5928f341825ce8",
+      "title": "Senior Software Engineer",
+      "company": "Ford Motor Company",
+      "location": "TN, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.careers.ford.com/en/job/chennai/senior-software-engineer/48560/104709437520",
+      "posted": "2026-12-19T15:04:37.195033+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "311de66e606eb95a",
+      "title": "Java Fullstack Developer (Java + ReactJS)",
+      "company": "Capgemini",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.capgemini.com/jobs/596991-en_GB_SAPBTP/",
+      "posted": "2026-12-19T15:04:37.194946+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "57a6e1f574486e6e",
+      "title": "QA Manual Tester (Payments Domain)",
+      "company": "Expleo Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2977",
+      "posted": "2026-12-19T15:04:37.194801+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac5bf4b28a4356d4",
+      "title": "Platform Developer",
+      "company": "Capgemini Engineering",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.capgemini.com/jobs/592231-en_GB_SAPBTP/",
+      "posted": "2026-12-19T15:04:37.194654+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ac6b9d7497dda7e",
+      "title": "Sr Software Engineer, Back End",
+      "company": "PayPal",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paypal.eightfold.ai/careers/job/274924051583",
+      "posted": "2026-12-19T15:04:37.194614+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0c4b1ec73c5c981f",
+      "title": "Contact Centre Executive",
+      "company": "DHL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV396714ENGLOBALEXTERNAL/Contact-Centre-Executive?utm_source=indeed&utm_medium=phenom-feeds&utm_campaign=organic_indeed",
+      "posted": "2026-12-19T15:04:35.142944+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8f272114a14c23c9",
+      "title": "Executive Assistant to GM",
+      "company": "Marriott International",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/executive-assistant-to-gm/job/PDX_MI_5E2FA9C9-35C8-488D-BF0C-0513B707C2E6_22326616?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-19T15:04:35.142750+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ffa3d2c824cc71d9",
+      "title": "Sales & Marketing Management",
+      "company": "Bureau Veritas",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career012.successfactors.eu/career?company=BVPROD&career_ns=job_listing&career_job_req_id=216225&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-19T15:04:35.142666+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb52ad6f22483b38",
+      "title": "Full Stack Engineer",
+      "company": "Adobe",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.adobe.com/us/en/job/ADOBUSR174197EXTERNALENUS/Full-Stack-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-19T15:04:32.983502+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7389b7211106f77f",
+      "title": "Full Stack Developer (IT)",
+      "company": "Motorola Solutions",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Full-Stack-Developer--IT-_R71772",
+      "posted": "2026-12-19T15:04:32.983475+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "171e3faeaf5a8af0",
+      "title": "Senior Consultant | Frontend Angular Developer | Bengaluru | Engineering | Platform Development & In",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Senior-Consultant-Frontend-Angular-Developer-Bengaluru-Engineering-Platform-Development-&-In/62424544/",
+      "posted": "2026-12-19T15:04:32.983448+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ab664f311e601ba6",
+      "title": "IT - Full Stack Developer",
+      "company": "Motorola Solutions",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/IT---Full-Stack-Developer_R71769",
+      "posted": "2026-12-19T15:04:32.983418+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "284b73dd8c668ca3",
+      "title": "HC-Re Engage",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Services-Human-Capital-Re-Engage/378595",
+      "posted": "2026-12-19T15:04:32.983373+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "05d0c2e95639aac1",
+      "title": "Web Solutions Engineer, YouTube Business Technology",
+      "company": "Youtube",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.google.com/jobs/results/140316243654517446-web-solutions-engineer/",
+      "posted": "2026-12-19T15:04:32.983346+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7aaa0ec88b0a6923",
+      "title": "Embedded and Firmware, Alexa Excellence",
+      "company": "Amazon.com",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632563/embedded-and-firmware-alexa-excellence?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T15:04:32.983316+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0756e128f9200e5d",
+      "title": "Software Engineer - Full-stack",
+      "company": "Relevance Lab",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://relevancelab.hiresome.ai/apply_form/software-engineer-full-stack-6b238f937881ef9b562fbba4",
+      "posted": "2026-12-19T15:04:32.983285+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2575e9ca871790e",
+      "title": "Senior Software Engineer - Backend Leaning FullStack",
+      "company": "Rippling",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ats.rippling.com/rippling/jobs/ad1b0ae1-fa55-4308-83c7-75f3c51073ae?jobSite=Indeed",
+      "posted": "2026-12-19T15:04:32.983253+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "de1327e9f26b0eaa",
+      "title": "WoW - Software Engineer",
+      "company": "NatWest Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18502854-wow-software-engineer",
+      "posted": "2026-12-19T15:04:32.983158+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c290e59bb0ac1750",
+      "title": "Full Stack Web Architect",
+      "company": "Wipro",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/Full-Stack-Web-Architect/228879-en_US",
+      "posted": "2026-12-19T15:04:32.983114+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ebdaf75532b0b8e",
+      "title": "Software Engineer",
+      "company": "Cisco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cisco.com/global/en/job/2032557",
+      "posted": "2026-12-19T15:04:32.983082+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a74d33a761d6fe6a",
+      "title": "Software Development Engineer - Full Stack",
+      "company": "Amadeus",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://amadeus.wd502.myworkdayjobs.com/en-US/jobs/job/Bangalore/Software-Development-Engineer---Full-Stack_R39284",
+      "posted": "2026-12-19T15:04:32.983037+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "2c7b835783274f3c",
       "title": "Senior Security Systems Engineer - SailPoint + Java",
