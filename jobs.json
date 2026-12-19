@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T16:34:54.988545+00:00",
-  "total": 2182,
+  "generated_at": "2026-12-19T16:37:42.234295+00:00",
+  "total": 2186,
   "jobs": [
+    {
+      "id": "ccc36818c9b214b8",
+      "title": "Senior Front-End Developer (Python, Streamlit)",
+      "company": "EPAM Systems",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltgaq0gweogj4kzrlt_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-19T16:37:36.761637+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "611ba278af93983b",
+      "title": "Software Engineer Level 2",
+      "company": "Zebra Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Software-Engineer-Level-2_JR104311-1",
+      "posted": "2026-12-19T16:37:32.486160+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "511146de389695fd",
+      "title": "Software Engineer",
+      "company": "MAERSK",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/India-Bengaluru-560064/Software-Engineer_R204588-1",
+      "posted": "2026-12-19T16:37:32.486005+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7de42e703f06e116",
+      "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
+      "company": "Harman",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
+      "posted": "2026-12-19T16:37:32.485863+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e2699d4ef3454ea8",
       "title": "HR & Admin Associate \u2013 Freshers Welcome",
