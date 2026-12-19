@@ -133,59 +133,94 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
   <span>Total Visits: <strong id="uto-visit-num" style="color:#38bdf8;">...</strong></span>
   <span style="color:#475569;">|</span>
   <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✓ Copied!';setTimeout(()=>this.textContent='🔗 Copy',1500)" style="background:#1e293b;color:#38bdf8;border:none;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;cursor:pointer;">🔗 Copy</button>
-  <a href="https://whatsapp.com" target="_blank" rel="noopener" style="background:#064e3b;color:#34d399;text-decoration:none;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;">📲 WhatsApp</a>
+  <a id="uto-wa" href="https://wa.me/" target="_blank" rel="noopener" style="background:#064e3b;color:#34d399;text-decoration:none;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;">📲 WhatsApp</a>
 </div>
 <script>
-(function() {
+(function () {
+  "use strict";
   var API = ["https://", "abacus", ".jasoncameron", ".dev"].join("");
-  var NS = "utojobs-abhinav-live";
-  var OFFSET = 100; // Keeps base above 100 while adding every real visit 1-to-1
+  var NS = "utojobs-abhinav-live";   // same namespace as before, so your total keeps counting
+  var OFFSET = 100;                  // same as before; set to 0 to show the exact real count
+  var BUCKET = 120;                  // seconds. "Live Now" = visitors seen in the last 2-4 minutes
+  var TICK = 45000;
 
   var totalEl = document.getElementById("uto-visit-num");
   var onlineEl = document.getElementById("uto-online-num");
+  var wa = document.getElementById("uto-wa");
+  if (wa) wa.href = "https://wa.me/?text=" + encodeURIComponent("Fresh jobs across India, updated every 30 min: " + location.href.split("#")[0]);
 
-  // 1. Hit Total Visits on EVERY page load/visit
-  fetch(API + "/hit/" + NS + "/total", { cache: "no-store" })
-    .then(function(r) { return r.json(); })
-    .then(function(d) {
-      if (totalEl && typeof d.value === "number") {
-        totalEl.textContent = (OFFSET + d.value).toLocaleString("en-IN");
-      }
-    })
-    .catch(function() {});
+  function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {} return null; }
+  function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) {} return null; }
 
-  // 2. Live SSE stream so Total Visits ticks up in real time without refreshing
-  try {
-    var es = new EventSource(API + "/stream/" + NS + "/total");
-    es.onmessage = function(ev) {
-      var d = JSON.parse(ev.data || "{}");
-      if (totalEl && typeof d.value === "number") {
-        totalEl.textContent = (OFFSET + d.value).toLocaleString("en-IN");
-      }
-    };
-  } catch (_) {}
-
-  // 3. Real Active Users presence (increments on open, decrements on tab close)
-  var tabActive = false;
-  fetch(API + "/hit/" + NS + "/active", { cache: "no-store" })
-    .then(function(r) { return r.json(); })
-    .then(function(d) {
-      tabActive = true;
-      if (onlineEl && typeof d.value === "number") {
-        onlineEl.textContent = String(Math.max(1, d.value));
-      }
-    })
-    .catch(function() {});
-
-  function leaveTab() {
-    if (!tabActive) return;
-    tabActive = false;
-    if (navigator.sendBeacon) {
-      navigator.sendBeacon(API + "/update/" + NS + "/active?value=-1");
-    }
+  // one request: resolves to a number, rejects on any failure. soft404 = a missing key counts as 0
+  function call(path, soft404) {
+    var ctrl = typeof AbortController === "function" ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 8000) : null;
+    return fetch(API + path, { cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) {
+        if (timer) clearTimeout(timer);
+        if (r.status === 404 && soft404) return { value: 0 };
+        if (!r.ok) throw new Error("http " + r.status);
+        return r.json();
+      })
+      .then(function (d) {
+        var n = Number(d && (d.value !== undefined ? d.value : d.count));
+        if (!isFinite(n)) throw new Error("bad response");
+        return n;
+      });
   }
-  window.addEventListener("pagehide", leaveTab);
-  window.addEventListener("beforeunload", leaveTab);
+
+  /* ---------- Total Visits: one count per browser per 30 min, shows last known value if the API is down ---------- */
+  var cachedTotal = Number(ls("uto_total_v2"));
+  function showTotal(n) { if (totalEl) totalEl.textContent = (OFFSET + n).toLocaleString("en-IN"); }
+  if (cachedTotal > 0) showTotal(cachedTotal);
+
+  var VISIT_GAP = 30 * 60 * 1000;    // a "visit" = first open from this browser in 30 min (tabs/reloads don't add more)
+  function loadTotal() {
+    var counted = Date.now() - (Number(ls("uto_visit_ts_v2")) || 0) < VISIT_GAP;
+    if (!counted) ls("uto_visit_ts_v2", String(Date.now()));     // claim it first so a 2nd tab doesn't double count
+    call((counted ? "/get/" : "/hit/") + NS + "/total", counted).then(function (n) {
+      ls("uto_total_v2", String(n));
+      cachedTotal = n;
+      showTotal(n);
+    }).catch(function () {
+      if (!counted) ls("uto_visit_ts_v2", "0");                 // hit failed: allow a retry on next load
+      if (!(cachedTotal > 0) && totalEl) totalEl.textContent = "\u2014";
+    });
+  }
+
+  /* ---------- Live Now: heartbeat buckets (hit + get only, nothing ever has to be decremented) ---------- */
+  var hitBucket = null, prevCache = null;
+  function bucketNow() { return Math.floor(Date.now() / (BUCKET * 1000)); }
+
+  function tickLive() {
+    if (document.hidden) return;
+    var b = bucketNow();
+    var already = hitBucket === b || ls("uto_live_b2") === String(b);   // other tabs of this browser count once
+    var cur;
+    if (already) {
+      cur = call("/get/" + NS + "/live-" + b, true);
+    } else {
+      hitBucket = b; ls("uto_live_b2", String(b));
+      cur = call("/hit/" + NS + "/live-" + b).catch(function (e) {
+        hitBucket = null; ls("uto_live_b2", "0"); throw e;
+      });
+    }
+    var prev = (prevCache && prevCache.b === b - 1)
+      ? Promise.resolve(prevCache.n)
+      : call("/get/" + NS + "/live-" + (b - 1), true).then(function (n) { prevCache = { b: b - 1, n: n }; return n; })
+          .catch(function () { return 0; });
+    Promise.all([cur.catch(function () { return 0; }), prev]).then(function (r) {
+      if (onlineEl) onlineEl.textContent = String(Math.max(1, r[0], r[1]));
+    });
+  }
+
+  var ticks = 0;
+  function tick() { tickLive(); ticks++; if (ticks % 2 === 0) loadTotal(); }   // total refreshes every ~90s
+  loadTotal();
+  tickLive();
+  setInterval(tick, TICK);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) tickLive(); });
 })();
 </script>
 <!-- /UTO_VISITOR_WIDGET -->
