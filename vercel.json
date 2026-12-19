@@ -1,0 +1,5 @@
+{
+  "$schema": "https://vercel.sh",
+  "buildCommand": "",
+  "outputDirectory": "."
+}
