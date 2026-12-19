@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-19T17:25:29.582991+00:00",
-  "total": 2333,
+  "generated_at": "2026-12-19T17:28:16.868662+00:00",
+  "total": 2336,
   "jobs": [
+    {
+      "id": "ec78ab066ad4cdab",
+      "title": "Medical equipment Sales Executive",
+      "company": "RECOVIX INDIA PRIVATE LIMITED",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=05faaee4426437c6",
+      "posted": "2026-12-19T17:28:15.360503+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "17a6c082cda0b960",
+      "title": "Import Export Executive",
+      "company": "KMS PLAST WORLD PVT LTD",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=783f005a6e2236c4",
+      "posted": "2026-12-19T17:28:15.360233+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c79512bb2e5d0367",
+      "title": "Business Development Executive (BDE)",
+      "company": "Cybele Electra Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2eb38d9747cffb42",
+      "posted": "2026-12-19T17:28:15.360072+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "1de3ad31889154f6",
       "title": "Trainee Security Analyst",
