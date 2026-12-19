@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-19T21:47:58.735923+00:00",
-  "total": 2507,
+  "generated_at": "2026-12-19T22:03:10.205829+00:00",
+  "total": 2508,
   "jobs": [
+    {
+      "id": "e63447e94c2fb188",
+      "title": "Full-Stack Web Developer (Freelance)",
+      "company": "ANUBHANT GROUP OF COMPANIES",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9df824aae576e86c",
+      "posted": "2026-12-19T22:02:57.406681+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "9762c58770590a08",
       "title": "Senior System Administrator-Network",
