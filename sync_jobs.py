@@ -697,9 +697,9 @@ try:
                 _added += 1
         if isinstance(_raw, dict) and "jobs" in _raw:
             _raw["jobs"] = _list
-            Path("jobs.json").write_text(json.dumps(_raw, indent=2), encoding="utf-8")
+            Path("jobs.json").write_text(json.dumps(_raw, separators=(',', ':')), encoding="utf-8")
         else:
-            Path("jobs.json").write_text(json.dumps(_list, indent=2), encoding="utf-8")
+            Path("jobs.json").write_text(json.dumps(_list, separators=(',', ':')), encoding="utf-8")
         print(f"Merged {_added} extra jobs from WeWorkRemotely & WorkingNomads (Total: {len(_list)})")
 except Exception as _e:
     print("extra_feeds hook warning:", _e)
