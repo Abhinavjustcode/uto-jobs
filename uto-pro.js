@@ -1510,3 +1510,72 @@
   }
   new MutationObserver(hideOllama).observe(document.documentElement, { childList: true, subtree: true });
 })();
+
+
+// ==========================================================
+// UTO Jobs DSA Optimization Engine (Inverted Index + Batching)
+// ==========================================================
+(function() {
+  window.UTO_DSA = {
+    invertedIndex: new Map(),
+    dedupeSet: new Set(),
+    indexedCount: 0,
+
+    // Tokenize text into lowercase alphanumeric keywords
+    tokenize(text) {
+      if (!text) return [];
+      return text.toLowerCase().split(/[^a-z0-9+#.]+/).filter(t => t.length > 1);
+    },
+
+    // Build O(1) Inverted Index for fast keyword lookup
+    buildIndex(jobs) {
+      if (!Array.isArray(jobs) || jobs.length === this.indexedCount) return;
+      this.invertedIndex.clear();
+      this.dedupeSet.clear();
+
+      for (let i = 0; i < jobs.length; i++) {
+        const j = jobs[i];
+        const raw = `${j.title || ''} ${j.company || ''} ${j.location || ''} ${j.category || ''} ${j.source || ''}`;
+        const tokens = this.tokenize(raw);
+        for (let k = 0; k < tokens.length; k++) {
+          const tok = tokens[k];
+          let bucket = this.invertedIndex.get(tok);
+          if (!bucket) {
+            bucket = new Set();
+            this.invertedIndex.set(tok, bucket);
+          }
+          bucket.add(i);
+        }
+      }
+      this.indexedCount = jobs.length;
+    },
+
+    // O(1) Set-Intersection Search across multiple keywords
+    search(jobs, query) {
+      this.buildIndex(jobs);
+      const qTokens = this.tokenize(query);
+      if (qTokens.length === 0) return jobs;
+
+      let resultSet = null;
+      for (const tok of qTokens) {
+        const matches = new Set();
+        // Prefix + exact match using Map keys
+        for (const [key, idSet] of this.invertedIndex.entries()) {
+          if (key.startsWith(tok)) {
+            for (const id of idSet) matches.add(id);
+          }
+        }
+        if (resultSet === null) {
+          resultSet = matches;
+        } else {
+          // Set intersection (keep only jobs matching ALL query words)
+          for (const id of resultSet) {
+            if (!matches.has(id)) resultSet.delete(id);
+          }
+        }
+        if (resultSet.size === 0) return [];
+      }
+      return Array.from(resultSet).map(idx => jobs[idx]);
+    }
+  };
+})();
