@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T16:26:34.281254+00:00",
-  "total": 2138,
+  "generated_at": "2026-12-19T16:29:20.869877+00:00",
+  "total": 2142,
   "jobs": [
+    {
+      "id": "dda847b7e913407b",
+      "title": "Sales Analyst Intern",
+      "company": "Startoon Labs Pvt. Ltd",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hris.peoplehum.com/ehire/jobs/1758e600-f8a0-473e-878f-a9a9a89dc51e/a174870d-ba36-40ef-a79a-df36c402dda0?source_name=PEOPLEHUM_EXTERNAL&source_type=Direct&locale=en-US",
+      "posted": "2026-12-19T16:29:13.449605+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0ac761fd969bb301",
+      "title": "Application Support Intermediate Analyst",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/application-support-intermediate-analyst/287/104798890032",
+      "posted": "2026-12-19T16:29:11.403929+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "31ea73cb73d5b835",
+      "title": "Embedded Intern",
+      "company": "Analog Devices",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore-Nova/Embedded-Intern_R269117",
+      "posted": "2026-12-19T16:29:09.241096+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "945f166a735b3165",
+      "title": "Interns",
+      "company": "Genpact",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/campussite/job/1415-GERC-Prestige-Technology-Park-IV-Bangalore/Interns_JR10037655",
+      "posted": "2026-12-19T16:29:09.241000+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "5c15f2a2d7386fca",
       "title": "Azure Data Engineer (PySpark) \u2013 Mumbai | 5\u201310 yrs | Full-time",
