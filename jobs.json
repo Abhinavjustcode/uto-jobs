@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-19T14:31:06.529816+00:00",
-  "total": 2859,
+  "generated_at": "2026-12-19T14:34:03.107139+00:00",
+  "total": 2861,
   "jobs": [
+    {
+      "id": "da7223449709e96f",
+      "title": "Senior Engineer - Facade",
+      "company": "WSP",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101352",
+      "posted": "2026-12-19T14:33:54.790123+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "891bd916fbf1d184",
+      "title": "Software Engineer II - AWS",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154577403",
+      "posted": "2026-12-19T14:33:41.684046+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e2699d4ef3454ea8",
       "title": "HR & Admin Associate \u2013 Freshers Welcome",
