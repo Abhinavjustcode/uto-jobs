@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T15:31:10.422240+00:00",
-  "total": 1934,
+  "generated_at": "2026-12-19T15:58:38.174665+00:00",
+  "total": 1938,
   "jobs": [
+    {
+      "id": "0f5c855549b30e78",
+      "title": "Associate - Credit Risk Engineer - Risk Tech",
+      "company": "Jefferies LLC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5224",
+      "posted": "2026-12-19T15:58:34.544176+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ec7d2a1726a51c06",
+      "title": "DevOps Engineer and Software Developer",
+      "company": "EBIW INFO ANALYTICS PVT LTD",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=77dbd995d06cb0fe",
+      "posted": "2026-12-19T15:58:30.443137+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8da813e7328835f5",
+      "title": "Web Developer",
+      "company": "MASSIVE IMPACT",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7759fa9c4d703024",
+      "posted": "2026-12-19T15:58:30.443034+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c037b6470d83d7af",
+      "title": "DE-Cloud API Integration Engineer-GDSN02",
+      "company": "EY",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Chennai-DE-Cloud-API-Integration-Engineer-GDSN02-TN-600032/1467302333/",
+      "posted": "2026-12-19T15:58:26.717794+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "eec7d437cc105f7c",
       "title": "DE-Cloud Infra Release Management Engineer-GDSN02",
