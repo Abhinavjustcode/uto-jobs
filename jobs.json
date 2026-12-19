@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-19T18:32:51.849492+00:00",
-  "total": 2442,
+  "generated_at": "2026-12-19T18:35:38.902728+00:00",
+  "total": 2446,
   "jobs": [
+    {
+      "id": "89596da32fa4eee5",
+      "title": "Sr. Product Manager - Tech, Global Payroll Product",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10630714/sr-product-manager--tech-global-payroll-product?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T18:35:37.394966+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "52f5905a5a131fcd",
+      "title": "Senior Product Manager",
+      "company": "Oracle",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353682",
+      "posted": "2026-12-19T18:35:37.394885+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "21767a9c36a2fdfc",
+      "title": "Principal Product Manager",
+      "company": "Oracle",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354469",
+      "posted": "2026-12-19T18:35:37.394563+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "793bfac498286d78",
+      "title": "SCS N8 Product Management 172933",
+      "company": "ADP",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/QySLKofZUptd-4053b-cmRW8Cb8dcdi_N5-qF5i1JvQ=",
+      "posted": "2026-12-19T18:35:37.394464+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e30267562a912783",
       "title": "Jr. Production Executive",
