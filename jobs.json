@@ -1,7 +1,766 @@
 {
-  "generated_at": "2026-12-19T16:23:47.517671+00:00",
-  "total": 2105,
+  "generated_at": "2026-12-19T16:26:34.281254+00:00",
+  "total": 2138,
   "jobs": [
+    {
+      "id": "5c15f2a2d7386fca",
+      "title": "Azure Data Engineer (PySpark) \u2013 Mumbai | 5\u201310 yrs | Full-time",
+      "company": "Techila Global Services",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://techilaservices.com/careers/azure-data-engineer-pyspark-mumbai-5-10-yrs-mumbai-jb002322",
+      "posted": "2026-12-19T16:26:32.774502+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "785d6d6e59a87cfe",
+      "title": "Senior Full Stack Engineer",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.crisil.com/crisil/jobview/senior-full-stack-engineer-mumbai-maharashtra-india-pune-maharashtra-india-2026062613100482",
+      "posted": "2026-12-19T16:26:32.774460+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8c099754ac12ae1",
+      "title": "Manager, Data Engineering",
+      "company": "Pfizer",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Mumbai/Manager--Data-Engineering_4969289",
+      "posted": "2026-12-19T16:26:32.774404+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f8ca4ef275590964",
+      "title": "Python Developer - Senior Associate",
+      "company": "State Street",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Mumbai-India/Python-Developer---Senior-Associate_R-801488",
+      "posted": "2026-12-19T16:26:32.774345+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e7daa2fa6ecb362d",
+      "title": "Technical Architect",
+      "company": "Team Computers Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://teamcomputers.com/jobs/technical-architect/",
+      "posted": "2026-12-19T16:26:32.774282+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "337882a86cd8e6cd",
+      "title": "AM-Asset Management",
+      "company": "Nomura",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.nomura.com/Nomura/job/Mumbai-AM-Asset-Management/1459847500/",
+      "posted": "2026-12-19T16:26:32.774217+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "09eb87704728281d",
+      "title": "Lead Architect - Vice President - Mumbai",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333826&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210816537%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DLead%2520Architect%2520%2520-%2520Vice%2520President%2520-%2520Mumbai%26utm_term%3D210816537%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210816537&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+      "posted": "2026-12-19T16:26:32.774125+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8b875f936d30fc40",
+      "title": "Python Developer Intern",
+      "company": "ARCITECH",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://haire.ai/Arcitech%20AI/833708#",
+      "posted": "2026-12-19T16:26:32.774029+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "86a905ec7565487b",
+      "title": "Student Trainer \u2013 Fresher",
+      "company": "ARDENS BUSINESS SOLUTIONS PRIVATE LIMITED",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f7cf47fee0066ea0",
+      "posted": "2026-12-19T16:26:28.846625+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "280652fa76ed7aa9",
+      "title": "digital Marketing Executive",
+      "company": "Workfreaks Corporate Services Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d7df366bb770b348",
+      "posted": "2026-12-19T16:26:28.846586+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "52456dc9c49a0139",
+      "title": "Store Executive(freshers)",
+      "company": "Yennesinfoteclimited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0aaacb86714cfea6",
+      "posted": "2026-12-19T16:26:28.846542+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "926aa313e932db6b",
+      "title": "Customer Service Representative",
+      "company": "sara infotech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9202129c5157483f",
+      "posted": "2026-12-19T16:26:28.846501+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a79db7f821c9e146",
+      "title": "Logistics Executive - Redhills",
+      "company": "Navata Road Transport",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ed5fa7e4b85492d0",
+      "posted": "2026-12-19T16:26:28.846457+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8197b44cb211a536",
+      "title": "Finance & Accounts Executive",
+      "company": "Acid India",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4ec027be7b9a5903",
+      "posted": "2026-12-19T16:26:28.846415+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "904330433c8e58e9",
+      "title": "Billing Executive",
+      "company": "Dr Mehtas Hospitals Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0de97c5352c589ed",
+      "posted": "2026-12-19T16:26:28.846372+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a040a09588ca1894",
+      "title": "Games Host/Hostess (Part time)",
+      "company": "The Boardroom India",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0216d182674d4828",
+      "posted": "2026-12-19T16:26:28.846332+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b19cc7877fb1c0e6",
+      "title": "Office Assistant",
+      "company": "Velammal Educational Trust",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e6b4513eee55a94c",
+      "posted": "2026-12-19T16:26:28.846288+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c470a0da08b47db",
+      "title": "Process associate",
+      "company": "Flender drives pvt ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=72448f608eb49e57",
+      "posted": "2026-12-19T16:26:28.846246+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "29b801502d27ef31",
+      "title": "Supply Chain Executive",
+      "company": "Zenelec Power Systems Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=43900f5eafaa35f2",
+      "posted": "2026-12-19T16:26:28.846207+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "99c4ff4194f2c469",
+      "title": "Back Office Executive \u2013 Freshers and Experienced",
+      "company": "Tender Diary Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fc5cc29c4a8dc364",
+      "posted": "2026-12-19T16:26:28.846165+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "59f1a0655ca20b6f",
+      "title": "Back Office Executive - Urgent Vacancy",
+      "company": "Excellent Engineering Enterprises",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0bc0be0cfb62fe84",
+      "posted": "2026-12-19T16:26:28.846119+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "518ff1e98c7e62f2",
+      "title": "Jr. Accounts Executive (Fresher)",
+      "company": "R Krishnamurthy Construction Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2bfd9a4c48b6e52f",
+      "posted": "2026-12-19T16:26:28.846075+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c16abd20844ff981",
+      "title": "Warehouse Assistant",
+      "company": "Nilpeter India Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ff091c0e597191c9",
+      "posted": "2026-12-19T16:26:28.846033+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "409d40504f821b81",
+      "title": "Quality Analyst",
+      "company": "Savitsa global solutions private limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=565246af81fb9e38",
+      "posted": "2026-12-19T16:26:28.845991+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "31803a37acce594e",
+      "title": "Web Developer fresher",
+      "company": "Daesung Electric India",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f577841130f5c5cf",
+      "posted": "2026-12-19T16:26:28.845949+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c81e0e26494e5ce0",
+      "title": "Production Supervisor",
+      "company": "JV Enterprises",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=25042b6c2bc6c86c",
+      "posted": "2026-12-19T16:26:28.845908+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f562a76b5b1df29e",
+      "title": "non voice process",
+      "company": "ITC Infotech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=90e2ef1d2568a44b",
+      "posted": "2026-12-19T16:26:28.845864+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a6426450a4fdaa09",
+      "title": "ACCOUNTS EXECUTIVE (FRESHERS / EXPERIENCED)",
+      "company": "FT LOGISTICS PRIVATE LIMITED",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=533afd8edf03cbc9",
+      "posted": "2026-12-19T16:26:28.845818+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "70af681b2631d897",
+      "title": "Immediate Wanted Fresher - Domestic Voice Process",
+      "company": "Aeon management inc",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=eccf41e5878c30b8",
+      "posted": "2026-12-19T16:26:28.845771+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d749a7b7b390997",
+      "title": "Receptionist Front Office - Eye Hospital in Chennai",
+      "company": "JAYA EYE CARE CENTRE",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0dbf7356529364d1",
+      "posted": "2026-12-19T16:26:28.845725+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d7455150f61f2417",
+      "title": "Pharmacy Assistant",
+      "company": "Medplus Pharmacy",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=25d651edbd53eb65",
+      "posted": "2026-12-19T16:26:28.845674+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6ba6f118db91894c",
+      "title": "Customer Support Executive \u2013 Tamil Voice Process | Freshers Welcome",
+      "company": "Ruuraa Holidays Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=816e8a9eb7a7d04e",
+      "posted": "2026-12-19T16:26:28.845603+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "47b9866baa9053f1",
+      "title": "Sr Associate, Software Development Engineering",
+      "company": "Fiserv",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.fiserv.com/us/en/job/R-10408573",
+      "posted": "2026-12-19T16:26:22.243001+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "87750d9d0d3003ef",
       "title": "Workday Automation Test Analyst",
