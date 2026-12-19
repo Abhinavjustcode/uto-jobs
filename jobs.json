@@ -1,7 +1,306 @@
 {
-  "generated_at": "2026-12-19T20:20:24.087518+00:00",
-  "total": 2490,
+  "generated_at": "2026-12-19T21:08:09.419451+00:00",
+  "total": 2503,
   "jobs": [
+    {
+      "id": "1433a8193889223a",
+      "title": "Senior Quality Assurance Engineer",
+      "company": "Pearson",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://pearson.jobs/honolulu-hi/senior-quality-assurance-engineer/C5EA1D07BF1E4F03A511225087D38A7C/job/",
+      "posted": "2026-12-19T21:08:07.908442+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "105a369fdb19fcac",
+      "title": "Senior Technical Specialist",
+      "company": "ASSA ABLOY Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://assaabloy.jobs2web.com/job/Chennai-Senior-Technical-Specialist-600-032/1467218133/",
+      "posted": "2026-12-19T21:08:07.908365+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d52c8da16f06d1c5",
+      "title": "Quality Assurance Engineer, Echo Performance Team",
+      "company": "Amazon.com",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10632566/quality-assurance-engineer-echo-performance-team?cmpid=DA_INAD200785B",
+      "posted": "2026-12-19T21:08:07.908222+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eb68115aa2b6e5d2",
+      "title": "Functional Testing - Payments",
+      "company": "KUMARAN SYSTEMS",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.kumaran.com/jobs/Careers/31840000022554055/Functional-Testing---Payments?source=CareerSite",
+      "posted": "2026-12-19T21:08:07.908142+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "24d35c92f532b266",
+      "title": "Engineer - Precast, Pontoons",
+      "company": "L&T Technology Services Ltd.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1962948/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-19T21:08:07.908085+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3260a962f70b7624",
+      "title": "Test Automation Delivery Lead",
+      "company": "Avature",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16596&source=Indeed",
+      "posted": "2026-12-19T21:08:07.908046+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d3848267c8f99815",
+      "title": "Lead II - Software Testing (TDM / Test Data Management)",
+      "company": "UST",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=dzwvHLdUOzUidUwr2dTG&lang=en&source=INDEED&ref=INDEED#detail/job/69693",
+      "posted": "2026-12-19T21:08:07.907962+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ad7cc0dc534641cd",
+      "title": "Associate Software Engineer - Data Analytics",
+      "company": "Boeing",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.boeing.com/job/bengaluru/associate-software-engineer-data-analytics/185/104718586256",
+      "posted": "2026-12-19T21:08:05.613023+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7da521653f2af9a3",
+      "title": "RISK COMP AND GOVERNANCE ANALYST L2",
+      "company": "Wipro",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/RISK-COMP-AND-GOVERNANCE-ANALYST-L2/228079-en_US",
+      "posted": "2026-12-19T21:08:05.612994+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "731e64d82688d327",
+      "title": "Labor Planning and Optimization Analyst",
+      "company": "Target",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://corporate.target.com/job/id/R0000483939",
+      "posted": "2026-12-19T21:08:05.612812+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d1f8ba4d2c132a40",
+      "title": "Senior, Data Warehousing & Business Intelligence Management",
+      "company": "Forterro",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://forterro.pinpointhq.com/postings/e5a85211-05fe-4d65-be26-5caf356337fa?utm_medium=job_board&utm_source=indeed",
+      "posted": "2026-12-19T21:08:05.612739+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d2e69a920e097da",
+      "title": "Operations Analyst, OTC Derivative Settlements & Investigations",
+      "company": "Delta Capita",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careersdeltacapita.recruitee.com/o/operations-analyst-otc-derivative-settlements-investigations?source=Indeed",
+      "posted": "2026-12-19T21:08:05.612681+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "437d1f10294e468a",
+      "title": "SDE IV - Engineering",
+      "company": "InMobi",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/guf2d2861us",
+      "posted": "2026-12-19T21:07:58.120398+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "88eccfd62112ba14",
       "title": "SSE- .Net, C#, Webservices",
