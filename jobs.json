@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T15:04:42.048918+00:00",
-  "total": 2946,
+  "generated_at": "2026-12-20T15:07:29.165530+00:00",
+  "total": 2947,
   "jobs": [
+    {
+      "id": "e6cf5bbee9542eb7",
+      "title": "Growth and Marketing Intern",
+      "company": "AFFORIS HEALTH TECHNOLOGIES",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://platinumrx.keka.com/careers/jobdetails/100987?source=indeed%20job%20posts",
+      "posted": "2026-12-20T15:07:19.303321+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "4de1441013d58a80",
       "title": "Social Worker",
