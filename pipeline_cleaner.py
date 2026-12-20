@@ -151,6 +151,42 @@ def fingerprint_job(company: str, title: str, url: str) -> str:
     domain = urlparse(url).netloc.lower()
     return hashlib.sha256(f"{norm_comp}|{norm_title}|{domain}".encode()).hexdigest()[:16]
 
+
+SCAM_TITLE_RX = re.compile(
+    r"\b(registration fee|pay to apply|whatsapp only|earn daily|telegram group|telecaller|security guard|bodyguard|data entry work from home|part time typing)\b",
+    re.I,
+)
+
+STATE_CITY_MAP = {
+    "ka, india": ("Bengaluru", "bengaluru"),
+    "ts, india": ("Hyderabad", "hyderabad"),
+    "tg, india": ("Hyderabad", "hyderabad"),
+    "hr, india": ("Gurugram / Delhi NCR", "noida"),
+    "dl, india": ("Delhi NCR", "noida"),
+    "up, india": ("Noida / Uttar Pradesh", "uttar pradesh"),
+    "mh, india": ("Mumbai / Pune", "mumbai"),
+    "tn, india": ("Chennai", "india"),
+    "wb, india": ("Kolkata", "india"),
+}
+
+HUB_PATTERNS = [
+    ("bengaluru", re.compile(r"\b(bengaluru|bangalore|karnataka)\b", re.I)),
+    ("hyderabad", re.compile(r"\b(hyderabad|telangana|secunderabad)\b", re.I)),
+    ("uttar pradesh", re.compile(r"\b(uttar pradesh|noida|lucknow|kanpur|varanasi|agra|ghaziabad|greater noida)\b", re.I)),
+    ("noida", re.compile(r"\b(noida|delhi|ncr|gurugram|gurgaon|faridabad)\b", re.I)),
+    ("mumbai", re.compile(r"\b(mumbai|pune|maharashtra|navi mumbai|thane)\b", re.I)),
+]
+
+def resolve_city_and_hub(location: str, country: str, tags: list) -> tuple[str, str]:
+    loc_low = location.strip().lower()
+    if loc_low in STATE_CITY_MAP:
+        return STATE_CITY_MAP[loc_low]
+    blob = f"{location} {' '.join(str(t) for t in (tags or []))}"
+    for hub, rx in HUB_PATTERNS:
+        if rx.search(blob):
+            return location, hub
+    return location, ("india" if country == "India" else "")
+
 def clean_and_dedupe(jobs: list[dict], region: str = "india") -> list[dict]:
     now_dt = datetime.now(timezone.utc)
     now_iso = now_dt.isoformat()
@@ -166,7 +202,9 @@ def clean_and_dedupe(jobs: list[dict], region: str = "india") -> list[dict]:
     for j in jobs:
         title = re.sub(r"\s+", " ", (j.get("title") or "")).strip()
         url = canonicalize_url(j.get("url") or "")
-        if not title or not url:
+        if not title or not url or not url.startswith("https://"):
+            continue
+        if SCAM_TITLE_RX.search(f"{title} {j.get('company') or ''}"):
             continue
 
         company = normalize_company(j.get("company") or "")
@@ -197,11 +235,16 @@ def clean_and_dedupe(jobs: list[dict], region: str = "india") -> list[dict]:
         sources = sorted(set(prev.get("sources", []) + [j.get("source", "ATS")]))
         tags = list(dict.fromkeys((j.get("tags") or []) + (["Direct ATS"] if direct_ats else []) + (["21d+ Open"] if age_days > 21 else [])))
 
+        if age_days > 7.0:
+            continue
+        clean_loc, norm_hub = resolve_city_and_hub(location, country, tags)
         record = {
             "id": fp,
             "title": title,
             "company": company,
-            "location": location,
+            "location": clean_loc,
+            "norm_city": clean_loc,
+            "norm_hub": norm_hub,
             "country": country,
             "remote": is_remote,
             "level": level,
