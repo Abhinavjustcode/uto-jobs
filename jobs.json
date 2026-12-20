@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T10:43:27.802110+00:00",
-  "total": 2825,
+  "generated_at": "2026-12-20T11:33:00.758164+00:00",
+  "total": 2826,
   "jobs": [
+    {
+      "id": "1c128d3b041b9059",
+      "title": "Support Operations",
+      "company": "Aditya Birla Group",
+      "location": "JH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.adityabirla.com/job-search/job-details/ABG118197",
+      "posted": "2026-12-20T11:32:59.246057+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "01a523d1b589b769",
       "title": "Software Development Engineer, Alexa Endpoint Experiences",
