@@ -14,8 +14,8 @@ CUTOFF = NOW - timedelta(hours=24)
 def _u(b64):
     return base64.b64decode(b64).decode("utf-8")
 
-def _fetch_json(url, timeout=3.2):
-    req = urllib.request.Request(url, headers={"User-Agent": "UTOJobs-Turbo/5.0", "Accept": "application/json"})
+def _fetch_json(url, timeout=4.0):
+    req = urllib.request.Request(url, headers={"User-Agent": "UTOJobs-Turbo/6.0", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8", "ignore"))
 
@@ -123,7 +123,7 @@ def main():
         f_extra = ex.submit(extra_feeds.fetch_extra_jobs)
         f_boards = [ex.submit(_probe_board, b) for b in boards]
         try:
-            for f in concurrent.futures.as_completed(f_boards, timeout=3.5):
+            for f in concurrent.futures.as_completed(f_boards, timeout=5.0):
                 try:
                     jobs.extend(f.result())
                 except Exception:
@@ -131,7 +131,7 @@ def main():
         except concurrent.futures.TimeoutError:
             pass
         try:
-            for j in f_extra.result(timeout=4.5):
+            for j in f_extra.result(timeout=8.0):
                 if _parse_dt(j.get("posted")) >= CUTOFF:
                     jobs.append(j)
         except Exception:
