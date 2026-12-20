@@ -68,9 +68,16 @@ def _load_active_boards():
         ("greenhouse", "browserstack"), ("greenhouse", "groww"), ("greenhouse", "phonepe"),
         ("greenhouse", "swiggy"), ("greenhouse", "meesho"), ("greenhouse", "rubrik"),
         ("greenhouse", "scaleai"), ("greenhouse", "discord"), ("greenhouse", "vercel"),
+        ("greenhouse", "chargebee"), ("greenhouse", "druva"), ("greenhouse", "icertis"),
+        ("greenhouse", "clevertap"), ("greenhouse", "moengage"), ("greenhouse", "hasura"),
+        ("greenhouse", "inmobi"), ("greenhouse", "cloudflare"), ("greenhouse", "mongodb"),
+        ("greenhouse", "elastic"), ("greenhouse", "datadog"), ("greenhouse", "twilio"),
+        ("greenhouse", "zscaler"), ("greenhouse", "crowdstrike"), ("greenhouse", "paloaltonetworks"),
         ("lever", "spotify"), ("lever", "netflix"), ("lever", "plaid"), ("lever", "palantir"),
+        ("lever", "cred"), ("lever", "zepto"), ("lever", "darwinbox"), ("lever", "sprinklr"),
         ("ashby", "openai"), ("ashby", "linear"), ("ashby", "ramp"), ("ashby", "notion"),
         ("ashby", "vanta"), ("ashby", "replit"), ("ashby", "perplexity"), ("ashby", "zapier"),
+        ("ashby", "deel"), ("ashby", "remote"), ("ashby", "supabase"), ("ashby", "posthog"),
     ]
     return list(dict.fromkeys(boards + seed))
 
