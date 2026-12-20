@@ -1,7 +1,352 @@
 {
-  "generated_at": "2026-12-20T07:38:48.405400+00:00",
-  "total": 2650,
+  "generated_at": "2026-12-20T07:41:35.552554+00:00",
+  "total": 2665,
   "jobs": [
+    {
+      "id": "34b91760f940b22c",
+      "title": "Principal Specialist - SAP MDG",
+      "company": "Harman",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Principal-Specialist-SAP-MDG/32306",
+      "posted": "2026-12-20T07:41:34.045908+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d8bbd38cfbeac60",
+      "title": "Test Lead - Embedded Device Testing",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207460&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-20T07:41:34.045873+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d55121504ccf08dc",
+      "title": "Salesforce Sr QA Automation Analyst - V T",
+      "company": "Cigres Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.aristosys.com/careers",
+      "posted": "2026-12-20T07:41:34.045813+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "df361f251b91f728",
+      "title": "Senior Test Automation Engineer",
+      "company": "Capgemini Engineering",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.capgemini.com/jobs/601109-en_GB_SAPBTP/",
+      "posted": "2026-12-20T07:41:34.045779+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "823eb3ea70a97cf2",
+      "title": "Snr. Software QA Engineer(Located in Bangalore, India)",
+      "company": "KnowBe4",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/w369x2az2us",
+      "posted": "2026-12-20T07:41:34.045721+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1f85cda4e0ff844a",
+      "title": "Software Test Engineer \u2013 Automation & Performance (QA Test Engineer)",
+      "company": "Avature",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=13301&source=Indeed",
+      "posted": "2026-12-20T07:41:34.045681+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b21b1f1219b058a0",
+      "title": "Engineer Associate, Quality",
+      "company": "Giant Eagle",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/qdOI6-oC5whEqaSkqPHtQ8LTYsI8UJNcgrS86koRY7U=",
+      "posted": "2026-12-20T07:41:34.045637+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "67832b1610e57b16",
+      "title": "Data Operations Engineer",
+      "company": "Mobility Global",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mobility.wd503.myworkdayjobs.com/en-US/Mobility/job/Bengaluru-Karnataka/Data-Operations-Engineer_326340-1",
+      "posted": "2026-12-20T07:41:34.045556+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04edf65025b1159d",
+      "title": "Senior Verification Engineer",
+      "company": "Ribbon Communications",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://vhr-genband.wd1.myworkdayjobs.com/en-US/ribboncareers/job/India-Karnataka-Varthur-Hobli/Senior-Verification-Engineer_REQ-2026-3084",
+      "posted": "2026-12-20T07:41:34.045521+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d7d2422003c66c55",
+      "title": "Automation Test Engineer",
+      "company": "AlgoShack",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://algoshack.keka.com/careers/jobdetails/150493?source=indeed%20job%20posts",
+      "posted": "2026-12-20T07:41:34.045483+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "01be4ffe8b48ebf9",
+      "title": "Sr. Test Engineer - API Testing",
+      "company": "YASH Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.yash.com/job/Sr_-Test-Engineer-API-Testing-Job/1371861866/",
+      "posted": "2026-12-20T07:41:34.045440+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9c96fdc3278d440a",
+      "title": "Sr. Test Engineer - Selenium",
+      "company": "YASH Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.yash.com/job/Sr_-Test-Engineer-Selenium-Job/1371862366/",
+      "posted": "2026-12-20T07:41:34.045393+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "918cf8275a2154bc",
+      "title": "SDET / QA Engineer (Automation)",
+      "company": "AppsForBharat",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.kula.ai/appsforbharat/71132-sdet-qa-engineer-automation?jobs=true",
+      "posted": "2026-12-20T07:41:34.045306+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f2b14d94a904790c",
+      "title": "QA Automation Engineer (Onsite)",
+      "company": "Netsmart Technologies",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ntst.wd1.myworkdayjobs.com/en-US/Careers/job/Bengaluru-India/QA-Automation-Engineer--Onsite---Hebbal-_R016139",
+      "posted": "2026-12-20T07:41:34.045257+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c51974bb5375d660",
+      "title": "SOFTWARE QA CONSULTANT II",
+      "company": "Lumen",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.lumen.com/careers/job/1133917192362",
+      "posted": "2026-12-20T07:41:34.045177+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "c28c460ba8ef51d7",
       "title": "Sr. Specialist Digital Product Integrations",
