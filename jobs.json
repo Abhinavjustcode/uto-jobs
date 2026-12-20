@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T14:33:52.447784+00:00",
-  "total": 2862,
+  "generated_at": "2026-12-20T14:36:39.388315+00:00",
+  "total": 2865,
   "jobs": [
+    {
+      "id": "61829eb46075c4a1",
+      "title": "Financial Analyst Consolidation and Reporting",
+      "company": "Weatherford",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/108700",
+      "posted": "2026-12-20T14:36:31.756707+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5fece6e7e6e2ed82",
+      "title": "Should Cost Analyst - Mechanical",
+      "company": "MKS",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersEMEA/job/India-Bangalore/Should-Cost-Analyst---Mechanical_R23824",
+      "posted": "2026-12-20T14:36:31.756615+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af72cd602b8046b2",
+      "title": "Financial Analyst-India Controllership",
+      "company": "HP",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Financial-Analyst-India-Controllership_3171688-1",
+      "posted": "2026-12-20T14:36:31.756580+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "19254e942ae42ea1",
       "title": "Azure DevOps Architect",
