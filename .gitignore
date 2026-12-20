@@ -10,3 +10,4 @@ startup_dirs_cache.json
 .env
 .vercel
 .env*
+.backup/
