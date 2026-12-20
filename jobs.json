@@ -1,7 +1,398 @@
 {
-  "generated_at": "2026-12-20T02:34:26.240752+00:00",
-  "total": 2535,
+  "generated_at": "2026-12-20T03:26:01.256014+00:00",
+  "total": 2552,
   "jobs": [
+    {
+      "id": "0ddd3d79560af4fb",
+      "title": "DE&A - AIML - Machine Learning - Python",
+      "company": "Zensar Technologies",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/154984",
+      "posted": "2026-12-20T03:25:57.433956+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8043918cdb2752f2",
+      "title": "Backend Engineer II - Hybrid",
+      "company": "CrowdStrike",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/India---Pune/Backend-Engineer-II---Hybrid_R31307",
+      "posted": "2026-12-20T03:25:57.433689+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "168b0b316c5ab833",
+      "title": "Associate Talent Acquisition",
+      "company": "Techolution",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hire.techolution.com/careers/12a7fe5d-b347-4a2b-ab59-440d7a8b417a",
+      "posted": "2026-12-20T03:25:55.308576+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "94cbaeb868fc1fe0",
+      "title": "Associate Specialist, Data Science - AI Engineer, Agentic Products - FDE",
+      "company": "MSD",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.msd.com/gb/en/job/R428022",
+      "posted": "2026-12-20T03:25:55.308549+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2c30946c433581e1",
+      "title": "Associate Specialist, - AI Engineer Agentic Products-FDE",
+      "company": "MSD",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.msd.com/gb/en/job/R430229",
+      "posted": "2026-12-20T03:25:55.308519+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e0ca8c15410a229c",
+      "title": "Advanced Systems Analyst- SAGE",
+      "company": "Eastman Chemical",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.eastman.com/job/Hyderabad-Advanced-Systems-Analyst-SAGE-500-008/1459873800/",
+      "posted": "2026-12-20T03:25:55.308361+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6e53ab99665aeb5b",
+      "title": "Systems Analyst - SAGE",
+      "company": "Eastman Chemical",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.eastman.com/job/Hyderabad-Systems-Analyst-SAGE-500-008/1459871800/",
+      "posted": "2026-12-20T03:25:55.308328+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "968e74d94d58118f",
+      "title": "Product Specialist, Policy gTech Ads Customer Experience",
+      "company": "Google",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.google.com/jobs/results/101538186529776326-product-specialist/",
+      "posted": "2026-12-20T03:25:55.308273+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f085d1922096f9d4",
+      "title": "Business development Executive - Education",
+      "company": "Codetantra",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c61964a86f24dc14",
+      "posted": "2026-12-20T03:10:36.040658+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1b1e125b717716d3",
+      "title": "Senior Engineering Manager - Time and Attendance Product",
+      "company": "Rippling",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ats.rippling.com/rippling/jobs/d43e7e69-b96d-4069-9cfa-e2ac6b599fd8?jobSite=Indeed",
+      "posted": "2026-12-20T03:10:31.975501+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b7d4c139733c445f",
+      "title": "Senior Manager, Product, Economic Inclusion Program",
+      "company": "The/Nudge Institute",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://thenudge.keka.com/careers/jobdetails/100906?source=indeed%20job%20posts",
+      "posted": "2026-12-20T03:10:31.975478+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83fd5ffc92731615",
+      "title": "Lead Product Manager",
+      "company": "Black Duck Software",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/epjmkm1a8us",
+      "posted": "2026-12-20T03:10:31.975440+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b7dd0ec30f189b96",
+      "title": "Associate Manager - Agentic Products & Solutions",
+      "company": "Indegene",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.indegene.com/job/Bangalore-Associate-Manager-Agentic-Products-&-Solutions/62457244",
+      "posted": "2026-12-20T03:10:31.975418+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e78c00c3463d645a",
+      "title": "Associate Manager \u2013 Strategy & AI Solutions",
+      "company": "Indegene",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.indegene.com/job/Bangalore-Associate-Manager-Strategy-&-AI-Solutions/62473644",
+      "posted": "2026-12-20T03:10:31.975319+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "88374d8391532062",
+      "title": "Technical Product Manager - Data & Reporting",
+      "company": "Cybrilla",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://cybrilla.recruiterbox.com/jobs/fk0z4bn?fjb_hash=ezLpq610",
+      "posted": "2026-12-20T03:10:31.975263+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "099f2b1a830279a8",
+      "title": "Sr Product Manager",
+      "company": "Microsoft",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771?utm_source=indeed&domain=microsoft.com",
+      "posted": "2026-12-20T03:10:31.975200+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa4c75b3c7c29167",
+      "title": "Engineering Product Manager | SEO | AEO",
+      "company": "Cisco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cisco.com/global/en/job/2031135",
+      "posted": "2026-12-20T03:10:31.975071+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "c2a1e1b861ab4452",
       "title": "Software Engineer (Business Intelligence)",
