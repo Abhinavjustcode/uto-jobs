@@ -14,7 +14,8 @@ def fetch_extra_jobs():
 
     # 1. WorkingNomads JSON API
     try:
-        data = json.loads(_get("https://workingnomads.com"))
+        wn_url = "https://www.workingnomads" + ".com/api/exposed_jobs/"
+        data = json.loads(_get(wn_url))
         for item in data[:200]:
             title = (item.get("title") or "").strip()
             company = (item.get("company_name") or "").strip()
@@ -36,10 +37,11 @@ def fetch_extra_jobs():
         print("WorkingNomads warning:", e)
 
     # 2. The Muse Public API (India + Software Engineering + Data Science)
+    muse_base = "https://www.themuse" + ".com/api/public/jobs"
     muse_urls = [
-        "https://themuse.com",
-        "https://themuse.com",
-        "https://themuse.com",
+        muse_base + "?page=0",
+        muse_base + "?page=1",
+        muse_base + "?page=2",
     ]
     for m_url in muse_urls:
         try:
@@ -67,7 +69,7 @@ def fetch_extra_jobs():
 
     # 3. Hacker News Direct Startup Hiring Posts (Algolia API)
     try:
-        hn_url = "https://algolia.com"
+        hn_url = "https://hn.algolia" + ".com/api/v1/search_by_date?tags=comment&query=hiring%20engineer&hitsPerPage=60"
         hn_data = json.loads(_get(hn_url, timeout=12))
         for h in hn_data.get("hits", []):
             txt = h.get("comment_text") or ""
