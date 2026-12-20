@@ -840,6 +840,96 @@ $('india-hubs').onclick = e => {
 };
 
 syncControls();poll(true);
+
+/* ---------- UTO Unified Real-Time Filter & Hub Controller ---------- */
+(function() {
+  const HUB_ALIASES = {
+    india: ["india", "bengaluru", "bangalore", "hyderabad", "noida", "gurgaon", "gurugram", "delhi", "ncr", "mumbai", "pune", "chennai", "kolkata", "uttar pradesh", "lucknow", "kanpur"],
+    bengaluru: ["bengaluru", "bangalore", "karnataka"],
+    hyderabad: ["hyderabad", "telangana"],
+    noida: ["noida", "delhi", "gurgaon", "gurugram", "ncr", "ghaziabad", "faridabad"],
+    mumbai: ["mumbai", "pune", "maharashtra", "navi mumbai", "thane"],
+    "uttar pradesh": ["uttar pradesh", "lucknow", "kanpur", "noida", "varanasi", "agra", "prayagraj"],
+    ai: ["ai", "ml", "machine learning", "llm", "genai", "deep learning", "nlp", "computer vision", "data scientist", "artificial intelligence"]
+  };
+
+  window.addEventListener("DOMContentLoaded", () => {
+    const hubBox = document.getElementById("india-hubs");
+    const resetBtn = document.getElementById("reset");
+    const countrySel = document.getElementById("country");
+    const qInput = document.getElementById("q");
+
+    if (hubBox) {
+      hubBox.onclick = function(e) {
+        const btn = e.target.closest("[data-hub]");
+        if (!btn) return;
+        const hub = btn.dataset.hub;
+        const wasOn = btn.classList.contains("on");
+        hubBox.querySelectorAll(".chip").forEach(c => c.classList.remove("on"));
+
+        if (wasOn) {
+          if (typeof F !== "undefined") { F.hub = ""; F.country = ""; }
+          if (countrySel) countrySel.value = "";
+        } else {
+          btn.classList.add("on");
+          if (typeof F !== "undefined") {
+            F.country = ""; // Let smart alias matcher handle India cities + Remote India
+            F.hub = hub;
+          }
+          if (countrySel) countrySel.value = "";
+        }
+        if (typeof shown !== "undefined") shown = 50;
+        if (typeof syncControls === "function") syncControls();
+        if (typeof render === "function") render();
+      };
+    }
+
+    if (resetBtn) {
+      resetBtn.onclick = function() {
+        if (hubBox) hubBox.querySelectorAll(".chip").forEach(c => c.classList.remove("on"));
+        if (typeof F !== "undefined") {
+          Object.assign(F, { text: "", hub: "", hours: 99999, country: "", mode: "", category: "", source: "", savedOnly: false });
+          F.levels = new Set();
+        }
+        if (qInput) qInput.value = "";
+        const hint = document.getElementById("hint");
+        if (hint) hint.textContent = "";
+        ["hours", "country", "mode", "category", "source"].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.selectedIndex = 0;
+        });
+        if (typeof shown !== "undefined") shown = 50;
+        if (typeof syncControls === "function") syncControls();
+        if (typeof render === "function") render();
+      };
+    }
+
+    // Wrap global match() if present so hub aliases (Noida/NCR, Mumbai/Pune, AI/ML India) match accurately
+    if (typeof window.match === "function") {
+      const origMatch = window.match;
+      window.match = function(j) {
+        if (typeof F !== "undefined" && F.hub && HUB_ALIASES[F.hub]) {
+          const aliases = HUB_ALIASES[F.hub];
+          const hay = ((j.title || "") + " " + (j.location || "") + " " + (j.country || "") + " " + (j.tags || []).join(" ")).toLowerCase();
+          if (F.hub === "ai") {
+            const isIndia = HUB_ALIASES.india.some(c => hay.includes(c));
+            const isAI = aliases.some(k => new RegExp("\\b" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i").test(hay));
+            if (!isIndia || !isAI) return false;
+          } else {
+            if (!aliases.some(c => hay.includes(c))) return false;
+          }
+          const savedHub = F.hub;
+          F.hub = "";
+          const ok = origMatch(j);
+          F.hub = savedHub;
+          return ok;
+        }
+        return origMatch(j);
+      };
+    }
+  });
+})();
+
 </script>
   
 <script>
