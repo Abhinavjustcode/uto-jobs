@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T06:51:26.857852+00:00",
-  "total": 2614,
+  "generated_at": "2026-12-20T06:54:13.917340+00:00",
+  "total": 2617,
   "jobs": [
+    {
+      "id": "fd59caf3aed1ba70",
+      "title": "GCP Developer",
+      "company": "Lister Digital",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.bounteous.com/careers/job/t__f990a1a8-f90b-46ae-b800-bd48ffa703b5",
+      "posted": "2026-12-20T06:54:12.410594+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "060ffd3f8e0cc8ad",
+      "title": "Lead Assistant Manager",
+      "company": "EXL Service",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/23847",
+      "posted": "2026-12-20T06:54:12.410319+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "05a8f4c32d24bca8",
+      "title": "Geoscience Analyst",
+      "company": "ExxonMobil",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=exxonmobilP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=109998&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=7ThjX8yZHQ5OcFOWVvpREda6px20IolydpwufT6pXXk%3d",
+      "posted": "2026-12-20T06:54:04.113620+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "adb6d345340594df",
       "title": "Lead Agile Business Analyst",
