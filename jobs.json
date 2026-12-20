@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T07:16:31.252960+00:00",
-  "total": 2626,
+  "generated_at": "2026-12-20T07:19:18.172242+00:00",
+  "total": 2628,
   "jobs": [
+    {
+      "id": "0b36c6237a6936a8",
+      "title": "Manager - Administration",
+      "company": "SMEC",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://surbanajurong.wd3.myworkdayjobs.com/en-US/careersatsmec/job/Gurugram/Manager---Administration_JR118291",
+      "posted": "2026-12-20T07:19:16.665849+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bd644bec1d262e31",
+      "title": "Core Java Engineer (SSE) in Trivandrum",
+      "company": "Quest Global",
+      "location": "KL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125632EXTERNALENGLOBAL/Core-Java-Engineer-SSE-in-Trivandrum?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-20T07:19:14.388304+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "50768141a76f4987",
       "title": "Sales Representative",
