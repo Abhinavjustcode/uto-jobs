@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-20T14:47:52.722029+00:00",
-  "total": 2899,
+  "generated_at": "2026-12-20T14:50:40.989435+00:00",
+  "total": 2907,
   "jobs": [
+    {
+      "id": "af50a38906d01ab2",
+      "title": "Logistics Coordinator",
+      "company": "HP",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Logistics-Coordinator_3171972-1",
+      "posted": "2026-12-20T14:50:37.580664+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f450659567119f5e",
+      "title": "Executive \u2013 Logistics",
+      "company": "Computer Junction",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.cjpl.in/job/executive-logistics-2/",
+      "posted": "2026-12-20T14:50:37.580355+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "67cbcadc2686a912",
+      "title": "Trainee - Sales and Marketing",
+      "company": "Pregna International Limited",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a89b824033323d54",
+      "posted": "2026-12-20T14:50:35.296704+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c032e6ff237ec8a",
+      "title": "Junior Physiotherapist",
+      "company": "Soukhyam - Physiotherapy And Fitness Studio",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bda6c98863d27454",
+      "posted": "2026-12-20T14:50:35.296529+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0acc742232d2919a",
+      "title": "Student Internship",
+      "company": "BTW Visa Services India Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b937a8a40892cd97",
+      "posted": "2026-12-20T14:50:35.296471+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "071344f0a6e63da3",
+      "title": "Hiring for Personal Assistant-Freshers (Females Only)",
+      "company": "ML Prasad & Associates",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f0a5e9e895666555",
+      "posted": "2026-12-20T14:50:35.296321+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f244a68b306bf148",
+      "title": "Sales Executive",
+      "company": "Spectrum Optiks Borivali West",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0ef28b212739af33",
+      "posted": "2026-12-20T14:50:35.296289+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6bc157728608c7c4",
+      "title": "Admin Assistant",
+      "company": "Spectrum Optiks Borivali West",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b546f97a60b70b30",
+      "posted": "2026-12-20T14:50:35.296216+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "6556759e9f528383",
       "title": "Product Owner - Data Science/AI",
