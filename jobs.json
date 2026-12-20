@@ -1,7 +1,398 @@
 {
-  "generated_at": "2026-12-20T14:36:39.388315+00:00",
-  "total": 2865,
+  "generated_at": "2026-12-20T14:39:26.771386+00:00",
+  "total": 2882,
   "jobs": [
+    {
+      "id": "e9a7cd4e7166ace1",
+      "title": "AVP - Credit Risk Engineer - Risk Tech",
+      "company": "Jefferies LLC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5225",
+      "posted": "2026-12-20T14:39:25.265249+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bdd8d0fa46bdc465",
+      "title": "System Security Software Engineer",
+      "company": "NVIDIA",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2032130",
+      "posted": "2026-12-20T14:39:25.265079+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0fdd0149f8f9a955",
+      "title": "Senior Cloud Infrastructure & Network Architect",
+      "company": "Torm",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=351&ProjectId=183251&DepartmentId=21761&MediaId=5&SkipAdvertisement=False&uiculture=en",
+      "posted": "2026-12-20T14:39:23.158333+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6f331e808490713b",
+      "title": "Sr Software Engineer - QA Automation",
+      "company": "MoneyGram",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.dayforcehcm.com/en-US/moneygram/CANDIDATEPORTAL/jobs/804",
+      "posted": "2026-12-20T14:39:16.763390+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "11a69c34dac0dd09",
+      "title": "Dispatch Executive",
+      "company": "ICeil systems Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3acbbc1771b5d643",
+      "posted": "2026-12-20T14:39:14.577980+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d5c36900cf89b3ee",
+      "title": "Presales Executive",
+      "company": "TOPROCK Global Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=372bc99c7c8ef23e",
+      "posted": "2026-12-20T14:39:14.577955+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "56fbd695218d544a",
+      "title": "Vice President- Real estate",
+      "company": "Your's Efficiently",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4e416f671501cc1d",
+      "posted": "2026-12-20T14:39:14.577929+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8adaba10b5fd2a6",
+      "title": "Sales Executice",
+      "company": "TOPROCK Global Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c32263fc9e68db40",
+      "posted": "2026-12-20T14:39:14.577903+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "348dc74030c11acc",
+      "title": "Pre-Sales Executive \u2013 HRMS Software",
+      "company": "Vizza Fintech Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=63cf8b48bf3e13d3",
+      "posted": "2026-12-20T14:39:14.577861+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bb316f5c186f7b36",
+      "title": "Technical Sales Executive | Cosmetic Raw Materials",
+      "company": "Ceyenar Chemicals Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e7dc3076f8694d30",
+      "posted": "2026-12-20T14:39:14.577810+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e8aed62c6038bf47",
+      "title": "Sales Executive in freight forwarding",
+      "company": "FT LOGISTICS PRIVATE LIMITED",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=29d223d7a7f34200",
+      "posted": "2026-12-20T14:39:14.577729+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ed6d17290eba3b06",
+      "title": "Admin & Accounts Executive",
+      "company": "saraogi uniform",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=757aff62d10123ba",
+      "posted": "2026-12-20T14:39:14.577685+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3d24529f2c5a60cf",
+      "title": "Presales Executive",
+      "company": "HOMZINTERIO",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=efc55b90b0856231",
+      "posted": "2026-12-20T14:39:14.577617+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f69cc8dbbfc10c31",
+      "title": "Warehouse Executive - Sriperumbudur",
+      "company": "ASCENT E-DIGIT SOLUTIONS PVT LTD",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c6812e6c24437300",
+      "posted": "2026-12-20T14:39:14.577591+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1fbd6877b352c983",
+      "title": "Field Executive",
+      "company": "MARIAMMAN STEELS",
+      "location": "AP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ee5eb7a0c9ed879c",
+      "posted": "2026-12-20T14:39:14.577524+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "093530725ef75eaf",
+      "title": "Digital Marketing Executive",
+      "company": "REZOV TECHNOLOGIES PVT LTD",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=01de300035c8a3e0",
+      "posted": "2026-12-20T14:39:14.577492+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e35dbfc4b4dd8c5f",
+      "title": "Sales Administrator",
+      "company": "HAISHENG MACHINERY PVT LTD",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6ef93bb2cb3e9364",
+      "posted": "2026-12-20T14:39:14.577385+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "61829eb46075c4a1",
       "title": "Financial Analyst Consolidation and Reporting",
