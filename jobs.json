@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T08:12:18.142450+00:00",
-  "total": 2743,
+  "generated_at": "2026-12-20T08:15:05.709678+00:00",
+  "total": 2745,
   "jobs": [
+    {
+      "id": "2c3957e62fe89181",
+      "title": "Field Sales Executive \u2013 Itanagar",
+      "company": "Subhag",
+      "location": "AR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://subhag.in/careers",
+      "posted": "2026-12-20T08:15:01.991561+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fbf08fe6dabc8c8b",
+      "title": "Senior Salesforce AI Developer",
+      "company": "NVIDIA",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Salesforce-AI-Developer_JR2030059",
+      "posted": "2026-12-20T08:14:57.605911+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "844c5546094f007e",
       "title": "Customer Care Associate",
