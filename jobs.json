@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T06:45:53.983180+00:00",
-  "total": 2605,
+  "generated_at": "2026-12-20T06:48:40.742725+00:00",
+  "total": 2608,
   "jobs": [
+    {
+      "id": "cda7614609cf585d",
+      "title": "Principal Software Engineer (Prisma Access, Cloud Services) - NetSec",
+      "company": "Palo Alto Networks",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Pune/Principal-Software-Engineer--Prisma-Access--Cloud-Services----NetSec_JR-025712",
+      "posted": "2026-12-20T06:48:36.851564+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ff4d5550b50406d3",
+      "title": "Technical Project Manager / Proxy PO",
+      "company": "BMW TechWorks India",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-bmwtechworks.peoplestrong.com/api/cp/rest/altone/cp/job/1951983/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-20T06:48:36.851526+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "180a422f4fe51a68",
+      "title": "Full Stack Developer \u2013 React.js & Node.js",
+      "company": "HR Placers",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=46be9ac2aad0b996",
+      "posted": "2026-12-20T06:48:34.720562+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "47ea190b6f8bd17f",
       "title": "Sales executive",
