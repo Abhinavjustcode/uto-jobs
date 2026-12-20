@@ -1,7 +1,260 @@
 {
-  "generated_at": "2026-12-20T07:19:18.172242+00:00",
-  "total": 2628,
+  "generated_at": "2026-12-20T07:22:06.035109+00:00",
+  "total": 2639,
   "jobs": [
+    {
+      "id": "9482f99326608071",
+      "title": "Senior Technical Consultant, Water Engineer",
+      "company": "Worley",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.worley.com/careers/job/1133917561001",
+      "posted": "2026-12-20T07:22:02.433445+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d9ca29373bc312b9",
+      "title": "Business Development Executive(Freshers)",
+      "company": "Dyneton",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3f50a3e47e355b70",
+      "posted": "2026-12-20T07:21:55.847372+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bbe44cdc025bf38e",
+      "title": "Telecaller",
+      "company": "fineoteric consulting pvt ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=277d775aacf3168d",
+      "posted": "2026-12-20T07:21:55.847317+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "34b5087c73c86fa0",
+      "title": "Sales Executive (Sales & Marketing)",
+      "company": "Effisense Consulting",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4f6969384ecae308",
+      "posted": "2026-12-20T07:21:55.847261+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ce5be90da5cc2db0",
+      "title": "F&B Controller",
+      "company": "Ramada By Wyndham Ghaziabad Vasundhara",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3feac46badbe9cef",
+      "posted": "2026-12-20T07:21:55.847155+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d57c05ccafbc655c",
+      "title": "Business Development Executive (BDE)",
+      "company": "Codfty",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6d6f42d611198170",
+      "posted": "2026-12-20T07:21:55.847120+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "be2131d0b5455a32",
+      "title": "Account Executive",
+      "company": "SMART TALENT SOLUTION",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bee3d3082cdc44ff",
+      "posted": "2026-12-20T07:21:55.847037+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3f1dc62546b5d60e",
+      "title": "Field Executive",
+      "company": "JV FINANCIAL AND INVESTMENT CONSULTANT PVT. LTD.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1b6979eb1be370b6",
+      "posted": "2026-12-20T07:21:55.846907+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7d51bbc0534f240f",
+      "title": "Client Relationship Executive",
+      "company": "Acadient Private Limited",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f63a2670473e1616",
+      "posted": "2026-12-20T07:21:55.846869+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a74d6c2044931441",
+      "title": "Performance Marketing Executive",
+      "company": "Techqware Technologies",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c9bd73328d2248b2",
+      "posted": "2026-12-20T07:21:55.846827+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e2a691aff99c6537",
+      "title": "Business Development Associate",
+      "company": "Acadient Private Limited",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5ec3eba0a8d83800",
+      "posted": "2026-12-20T07:21:55.846751+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "0b36c6237a6936a8",
       "title": "Manager - Administration",
