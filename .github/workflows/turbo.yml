@@ -1,0 +1,36 @@
+name: Turbo 5-Min Live Pulse
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: turbo-pulse
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  turbo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run Turbo Feeds + Fast Sync
+        run: |
+          python3 turbo_feeds.py
+          python3 fast_sync.py || true
+      - name: Push Live Jobs
+        run: |
+          git config user.name "uto-turbo-bot"
+          git config user.email "uto-turbo@github.com"
+          git add jobs.json
+          for i in 1 2 3; do
+            git diff --staged --quiet && exit 0
+            git commit -m "chore: turbo 5m live pulse [skip ci]" || true
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep 3
+          done
