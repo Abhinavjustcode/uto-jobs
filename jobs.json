@@ -1,7 +1,421 @@
 {
-  "generated_at": "2026-12-20T08:01:06.006793+00:00",
-  "total": 2714,
+  "generated_at": "2026-12-20T08:03:53.158684+00:00",
+  "total": 2732,
   "jobs": [
+    {
+      "id": "f2c1e0c682ea47ea",
+      "title": "Data Entry Operator",
+      "company": "DATAMARK BPO SERVICE",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e2c0b97cc133e7e1",
+      "posted": "2026-12-20T08:03:49.166934+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "76da0d1cd81a7abc",
+      "title": "Sales Manager",
+      "company": "ITCG Solutions Pvt. Ltd",
+      "location": "GJ, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=34c74e57a16e2293",
+      "posted": "2026-12-20T08:03:46.985813+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a089663be0133140",
+      "title": "Sales Executive",
+      "company": "StudyMore",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=02ccae6b39e58725",
+      "posted": "2026-12-20T08:03:46.985713+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "291d4327be8804b3",
+      "title": "Territory Sales Executive",
+      "company": "Harvas management solutions",
+      "location": "AS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f195e265ccfc92c5",
+      "posted": "2026-12-20T08:03:46.985674+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1d06b9e842f5721b",
+      "title": "Sales Executive",
+      "company": "Viva Composite Panel Pvt. Ltd",
+      "location": "AS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cf35c51cc59c5875",
+      "posted": "2026-12-20T08:03:46.985592+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a00b65a7bb34f9f6",
+      "title": "Sales Executive (Target-Based)",
+      "company": "Sense Sharemarket",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8403e916d248298b",
+      "posted": "2026-12-20T08:03:46.985494+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "aa8dfafaac04f1d7",
+      "title": "Accounts Executive - Finance & Accounts",
+      "company": "Satkarika Enterprises pvt ltd",
+      "location": "AP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ebc76c7a819fdcde",
+      "posted": "2026-12-20T08:03:46.985454+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e6f8440d54b672c2",
+      "title": "Sales Director",
+      "company": "Bugmania",
+      "location": "BR, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3f9c161b9d89afa2",
+      "posted": "2026-12-20T08:03:46.985382+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "da2023b893398399",
+      "title": "Channel partner Sales Executive",
+      "company": "Zybra Private Limited",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cf6517eeda566094",
+      "posted": "2026-12-20T08:03:46.985342+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "83e9e342b55d7f78",
+      "title": "International Sales Executive \u2013 UK Education",
+      "company": "Radiant Minds Education",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=af151d9df2fde12b",
+      "posted": "2026-12-20T08:03:46.985271+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5fa82fe944acb628",
+      "title": "Hospitality Freelance Recruiter",
+      "company": "Reputed Hotels PAN India",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=260d1ad103677b18",
+      "posted": "2026-12-20T08:03:46.985229+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "066ad7e5af94dc85",
+      "title": "Marketing Sales : TMT Bars",
+      "company": "QTONET PRIVATE LIMITED",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fded74f285edbb8f",
+      "posted": "2026-12-20T08:03:46.985170+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a481a60c7ae5368e",
+      "title": "Sales Executive | Hisar | New Car Loan Sales",
+      "company": "O3Hire",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=448262b996831e30",
+      "posted": "2026-12-20T08:03:46.985142+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4fdda861509e0d70",
+      "title": "SALES EXECUTIVES (FMCG)",
+      "company": "Veda Dairy Pvt Ltd",
+      "location": "PY, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=285063d3fad948af",
+      "posted": "2026-12-20T08:03:46.985092+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ff24dac5fec4a8aa",
+      "title": "Area Sales Executive",
+      "company": "Ecommex elite logistic private limited",
+      "location": "JH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=46cefceebd46bf16",
+      "posted": "2026-12-20T08:03:46.985060+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba0ee00723c8c924",
+      "title": "Inside Sales Executive \u2013 Hindi Speaking \u2013 Health & Fitness (Work From Home)",
+      "company": "KD vs KG",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7636816d3f076805",
+      "posted": "2026-12-20T08:03:46.985023+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b6dd6a87e3b8946a",
+      "title": "Sales Executive",
+      "company": "Am2pm Support Private Limited",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=336387192de4e6a6",
+      "posted": "2026-12-20T08:03:46.984969+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4925dc1a5bdf3f51",
+      "title": "GCP AI / Backend Engineer",
+      "company": "Newvision Softcom & Consultancy Pvt. Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-newvision.peoplestrong.com/api/cp/rest/altone/cp/job/NVS_GA-BE_1960531/v2?part=basic,organisational,descriprion&isReqId=false",
+      "posted": "2026-12-20T08:03:42.702456+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "080b1af3aba42887",
       "title": "Customer Operations Specialist",
