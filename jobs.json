@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-20T01:45:42.445652+00:00",
-  "total": 2530,
+  "generated_at": "2026-12-20T02:34:26.240752+00:00",
+  "total": 2535,
   "jobs": [
+    {
+      "id": "c2a1e1b861ab4452",
+      "title": "Software Engineer (Business Intelligence)",
+      "company": "NiCE",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/svfnr0h2teu",
+      "posted": "2026-12-20T02:34:24.729336+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b20c80a69ce5fd2c",
+      "title": "Associate Analyst - Indirect Taxation",
+      "company": "Eaton",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79775&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-20T02:34:24.729217+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "31f05f4fd1cfcef4",
+      "title": "Software Engineer II - Full Stack",
+      "company": "NIKE",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.nike.com/software-engineer-ii-full-stack/job/R-99031",
+      "posted": "2026-12-20T02:34:17.489666+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "268c15568f6762a4",
+      "title": "Backend Engineer",
+      "company": "FloData Analytics",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e338b75d7fd5d7fa",
+      "posted": "2026-12-20T02:34:13.392663+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d5e6ce6a211bdba3",
+      "title": "Java Full Stack Developer",
+      "company": "Integgral Corporate Services",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e65c9bd002900ad6",
+      "posted": "2026-12-20T02:34:13.392552+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "1bd7f368d876bbed",
       "title": "QA/QC Engineer",
