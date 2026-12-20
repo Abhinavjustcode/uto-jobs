@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-20T14:28:16.697466+00:00",
-  "total": 2858,
+  "generated_at": "2026-12-20T14:31:05.295373+00:00",
+  "total": 2862,
   "jobs": [
+    {
+      "id": "19254e942ae42ea1",
+      "title": "Azure DevOps Architect",
+      "company": "Eurofins GSC IT DC",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000167736448-azure-devops-architect",
+      "posted": "2026-12-20T14:30:59.740031+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "711e9c2d79f7dd29",
+      "title": "Platform Engineer III On-site\u00a0\u2014 Full time Bangalore, India",
+      "company": "Hevo Data",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/hevodata/3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+      "posted": "2026-12-20T14:30:59.739997+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "989e903ceb0d6652",
+      "title": "Senior AWS Engineer",
+      "company": "10decoders",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://10decoders.keka.com/careers/jobdetails/150434?source=indeed%20job%20posts",
+      "posted": "2026-12-20T14:30:59.739940+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e660fea6f67d1a28",
+      "title": "Technical Architect - Cloud - Devops Azure,AKS,Terraform,Helm Charts",
+      "company": "Blue Yonder",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jda.wd5.myworkdayjobs.com/en-US/JDA_Careers/job/Bangalore/Technical-Architect---Cloud---Devops-Azure-AKS-Terraform-Helm-Charts_263615",
+      "posted": "2026-12-20T14:30:59.739534+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "82b8e1d9b95df959",
       "title": "QA Engineer - In-House & Vendor Quality",
