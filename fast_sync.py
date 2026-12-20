@@ -144,6 +144,17 @@ def main():
         except Exception:
             pass
 
+    try:
+        import linkedin_safe
+        jobs.extend(linkedin_safe.fetch_linkedin_public())
+    except Exception:
+        pass
+    try:
+        import x_hiring
+        jobs.extend(x_hiring.fetch_x_hiring())
+    except Exception:
+        pass
+
     seen = set()
     unique = []
     for j in jobs:
