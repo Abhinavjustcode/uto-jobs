@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-20T12:27:31.685737+00:00",
-  "total": 2836,
+  "generated_at": "2026-12-20T12:30:19.535871+00:00",
+  "total": 2840,
   "jobs": [
+    {
+      "id": "a65d2bbfc3694079",
+      "title": "Operations Manager",
+      "company": "U.S. Bank",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260034778EXTERNALENGLOBAL/Operations-Manager?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-20T12:30:13.939004+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "81252df751f4be4c",
+      "title": "Senior Process Associate",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=205088&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-20T12:30:13.938734+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "695f0f4133f8b627",
+      "title": "Shift Incharge",
+      "company": "JSW Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://myjsw.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b24f5e6c5254",
+      "posted": "2026-12-20T12:30:13.938703+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "66b258f891b09002",
+      "title": "KBS Process Associate \u2013 Payments",
+      "company": "KONE",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kone.wd3.myworkdayjobs.com/en-US/Careers/job/Chennai-KTECKBS/KBS-Process-Associate---Payments_R0667589-1",
+      "posted": "2026-12-20T12:30:13.938655+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "fa6b127c706a4ca6",
       "title": "CP Mechanical Design engineer",
