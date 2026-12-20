@@ -1,7 +1,145 @@
 {
-  "generated_at": "2026-12-20T06:48:40.742725+00:00",
-  "total": 2608,
+  "generated_at": "2026-12-20T06:51:26.857852+00:00",
+  "total": 2614,
   "jobs": [
+    {
+      "id": "adb6d345340594df",
+      "title": "Lead Agile Business Analyst",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=204989&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-20T06:51:25.350463+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "99390ce09a543c81",
+      "title": "Associate Software QA Analyst",
+      "company": "Expleo Group",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://iacfgs.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/2752",
+      "posted": "2026-12-20T06:51:25.350326+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f557879c6e0f0ea4",
+      "title": "WAM-BA-Senior",
+      "company": "EY",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Chennai-WAM-BA-Senior-TN-600032/1467452033/",
+      "posted": "2026-12-20T06:51:25.350297+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1e6a8cf527a05eef",
+      "title": "Senior Business Developer",
+      "company": "Aimlay Pvt. Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=66ef44548b8a4918",
+      "posted": "2026-12-20T06:51:23.365315+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fa0fe53d189504cf",
+      "title": "App Developer Trainer",
+      "company": "UNNAT",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=54ef28e29c16e0e9",
+      "posted": "2026-12-20T06:51:23.365047+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "141ef1ffe30c4782",
+      "title": "Microsoft Dynamics 365 CRM Developer",
+      "company": "Avasvi Technologies",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=046816a959820bee",
+      "posted": "2026-12-20T06:51:23.364852+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "cda7614609cf585d",
       "title": "Principal Software Engineer (Prisma Access, Cloud Services) - NetSec",
