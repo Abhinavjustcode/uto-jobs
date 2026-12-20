@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T12:41:30.728160+00:00",
-  "total": 2851,
+  "generated_at": "2026-12-20T12:59:43.668432+00:00",
+  "total": 2852,
   "jobs": [
+    {
+      "id": "69a79b7cc733a139",
+      "title": "Senior Analyst Investment Reporting",
+      "company": "Empower",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.empower.com/job/bengaluru/senior-analyst-investment-reporting/42743/104756431472",
+      "posted": "2026-12-20T12:59:38.378787+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "c6d79685d3bfdb7b",
       "title": "Guest Relation Executive",
