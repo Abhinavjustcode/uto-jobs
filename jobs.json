@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T01:00:56.364279+00:00",
-  "total": 2527,
+  "generated_at": "2026-12-20T01:45:42.445652+00:00",
+  "total": 2530,
   "jobs": [
+    {
+      "id": "1bd7f368d876bbed",
+      "title": "QA/QC Engineer",
+      "company": "eNexaHire",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8bd39f328d6c6885",
+      "posted": "2026-12-20T01:45:40.935795+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bec68f1f25a29b18",
+      "title": "Sales Executive",
+      "company": "W3villa Technologies Pvt. Ltd.",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.kivo.ai/hiring/BrAuXpI6hf",
+      "posted": "2026-12-20T01:45:36.948266+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e4008cdd4c217302",
+      "title": "Field Sales Executive \u2013 Lucknow",
+      "company": "Subhag",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://subhag.in/careers",
+      "posted": "2026-12-20T01:45:36.948078+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "d90aacf86e252463",
       "title": "Senior Software Engineer, AVP",
