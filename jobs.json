@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-20T14:39:26.771386+00:00",
-  "total": 2882,
+  "generated_at": "2026-12-20T14:42:15.267866+00:00",
+  "total": 2890,
   "jobs": [
+    {
+      "id": "268dd64f60b05db5",
+      "title": "Senior Python Software Engineer",
+      "company": "EPAM Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltljema9bw9lcxp0me_en?city=Bangalore&state=Karnataka&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-20T14:42:06.323885+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7ba373658723453f",
+      "title": "Senior Java Developer",
+      "company": "HackerTrail",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.hackertrail.com/job/senior-java-developer-1",
+      "posted": "2026-12-20T14:42:06.323860+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c7d822f41be5333c",
+      "title": "Sr Software Engineer",
+      "company": "PayPal",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paypal.eightfold.ai/careers/job/274923257618",
+      "posted": "2026-12-20T14:42:06.323719+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "27dec2e5670cc109",
+      "title": "Software Development Engineer",
+      "company": "Trellint",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://wd3.myworkdaysite.com/en-US/recruiting/modaxo/Trellint/job/India---Bangalore/Software-Development-Engineer_R61027",
+      "posted": "2026-12-20T14:42:06.323544+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "190992a115ff0594",
+      "title": "Principal Software Engineer - Cloud Engineer",
+      "company": "FactSet",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Principal-Software-Engineer---Cloud-Engineer_R32080",
+      "posted": "2026-12-20T14:42:02.115360+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a3bb77e4a2da7dbe",
+      "title": "Cloud Security Engineer",
+      "company": "isolved",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://isolved.isolvedhire.com/jobs/1924570-502667.html",
+      "posted": "2026-12-20T14:42:02.115333+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b456c01c7321122a",
+      "title": "Sr. Service Engineer",
+      "company": "Providence Global Center",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.providence.in/job/Hyderabad-Sr_-Service-Engineer-Tela/62493744/",
+      "posted": "2026-12-20T14:42:02.115272+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "95e7100f7fe6639e",
+      "title": "Staff / Principal Engineer, Agentic Solutions",
+      "company": "Micron Technology",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.micron.com/careers/job/46092362",
+      "posted": "2026-12-20T14:42:02.115219+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e9a7cd4e7166ace1",
       "title": "AVP - Credit Risk Engineer - Risk Tech",
