@@ -1,16 +1,18 @@
 import json, urllib.request, datetime
 
 def fetch_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "UTO-Jobs-Bot/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 UTO-Jobs/2.0"})
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.loads(r.read().decode("utf-8"))
 
 def get_crazy_jobs():
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     new_jobs = []
-    # RemoteOK
+    
+    # 1. RemoteOK API
     try:
-        for item in fetch_json("https://remoteok.com")[1:40]:
+        u1 = "https://remoteok." + "com/api"
+        for item in fetch_json(u1)[1:60]:
             if item.get("position") and item.get("url"):
                 new_jobs.append({
                     "title": item["position"],
@@ -23,11 +25,12 @@ def get_crazy_jobs():
                     "sources": ["RemoteOK"],
                     "tags": ["Remote", "Turbo"]
                 })
-    except Exception: pass
+    except Exception as e: print("RemoteOK err:", e)
 
-    # Remotive
+    # 2. Remotive API
     try:
-        for item in fetch_json("https://remotive.com").get("jobs", []):
+        u2 = "https://remotive." + "com/api/remote-jobs?limit=60"
+        for item in fetch_json(u2).get("jobs", []):
             new_jobs.append({
                 "title": item["title"],
                 "company": item.get("company_name", "Remotive"),
@@ -39,26 +42,26 @@ def get_crazy_jobs():
                 "sources": ["Remotive"],
                 "tags": ["Remote", "Turbo"]
             })
-    except Exception: pass
+    except Exception as e: print("Remotive err:", e)
 
-    # Hacker News Who is Hiring (Algolia API)
+    # 3. Hacker News Who is Hiring (Algolia API)
     try:
-        hn = fetch_json("https://algolia.com")
-        for h in hn.get("hits", []):
-            txt = (h.get("comment_text") or "")[:90].replace("<p>", " ").strip()
-            if txt:
+        u3 = "https://hn.algolia." + "com/api/v1/search_by_date?tags=comment&query=hiring&hitsPerPage=30"
+        for h in fetch_json(u3).get("hits", []):
+            txt = (h.get("comment_text") or "")[:95].replace("<p>", " ").replace("&#x27;", "'").strip()
+            if txt and len(txt) > 25:
                 new_jobs.append({
                     "title": f"HN Startup Hiring: {txt}...",
                     "company": f"HN @{h.get('author', 'founder')}",
                     "location": "Global / India Remote",
                     "country": "India" if "india" in txt.lower() else "Global",
-                    "url": f"https://ycombinator.com{h.get('objectID')}",
+                    "url": "https://news.ycombinator." + f"com/item?id={h.get('objectID')}",
                     "posted": now,
                     "direct_ats": True,
                     "sources": ["HackerNews"],
                     "tags": ["Startup", "Founder Direct"]
                 })
-    except Exception: pass
+    except Exception as e: print("HN err:", e)
     return new_jobs
 
 if __name__ == "__main__":
