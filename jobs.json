@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T15:21:30.310191+00:00",
-  "total": 2951,
+  "generated_at": "2026-12-20T15:24:17.290806+00:00",
+  "total": 2952,
   "jobs": [
+    {
+      "id": "e036f2231842750d",
+      "title": "Sr Software Engineer - Software",
+      "company": "ServiceNow",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://servicenow.avature.net/careersmarketplace/ApplicationMethods?jobId=7744&source=Indeed",
+      "posted": "2026-12-20T15:24:07.522580+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "53754431c660ba67",
       "title": "Customer Sales Associate",
