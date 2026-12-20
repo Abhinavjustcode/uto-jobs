@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T07:55:31.245028+00:00",
-  "total": 2710,
+  "generated_at": "2026-12-20T07:58:18.303194+00:00",
+  "total": 2712,
   "jobs": [
+    {
+      "id": "e9d7034138e1ff4a",
+      "title": "Business Development Executive, LE/GE, GTS",
+      "company": "Gartner",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://gartner.wd5.myworkdayjobs.com/en-US/EXT/job/Mumbai/Business-Development-Executive--LE-GE--GTS_116829",
+      "posted": "2026-12-20T07:58:14.559771+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "92326916a048cccd",
+      "title": "Senior Global Master Data AI & Automation Developer",
+      "company": "Lonza",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.lonza.com/jobs/R81677",
+      "posted": "2026-12-20T07:58:12.370229+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "39333758f1967c5c",
       "title": "Sales & Business Development Executive",
