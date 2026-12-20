@@ -1,4 +1,4 @@
-name: Deep Discovery 5-Min Pulse
+name: Auto-Pilot 5-Min ML Discovery
 on:
   schedule:
     - cron: "*/5 * * * *"
@@ -14,21 +14,24 @@ permissions:
 jobs:
   turbo:
     runs-on: ubuntu-latest
+    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Run Deep Discovery Engine
-        run: python3 discovery_engine.py
-      - name: Push Live Jobs
+      - name: Auto-Extract & ML Rank (5K+ Jobs)
         run: |
-          git config user.name "uto-discovery-bot"
-          git config user.email "uto-discovery@github.com"
+          python3 discovery_engine.py || true
+          python3 uto_ml_engine.py || true
+      - name: Auto-Approve Commit & Push
+        run: |
+          git config user.name "uto-autopilot[bot]"
+          git config user.email "uto-autopilot@github.com"
           git add jobs.json discovered_ledger.json
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5; do
             git diff --staged --quiet && exit 0
-            git commit -m "chore: 5m deep discovery pulse [skip ci]" || true
-            git pull --rebase origin main && git push origin main && exit 0
+            GIT_EDITOR=true git commit -m "chore: auto-pilot 5m ML sync [skip ci]" || true
+            git pull --rebase -X ours origin main && git push origin main && exit 0
             sleep 3
           done

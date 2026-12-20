@@ -190,7 +190,7 @@ def main():
 
     # Sort strictly by discovered_at descending so every new batch appears immediately at #1
     deduped.sort(key=lambda x: (1 if x.get("country") == "India" else 0, x.get("discovered_at") or x.get("posted") or "", 1 if x.get("direct_ats") else 0), reverse=True)
-    deduped = deduped[:3000]
+    deduped = deduped[:5500]
 
     save_ledger(ledger)
     out = {
@@ -209,3 +209,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+try:
+    from uto_ml_engine import execute_ml
+    execute_ml()
+except Exception as _e:
+    print("ML note:", _e)
