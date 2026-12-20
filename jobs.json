@@ -1,7 +1,168 @@
 {
-  "generated_at": "2026-12-19T23:12:00.805998+00:00",
-  "total": 2514,
+  "generated_at": "2026-12-20T00:01:03.538281+00:00",
+  "total": 2521,
   "jobs": [
+    {
+      "id": "32a7c342b3ca4802",
+      "title": "Dynamics 365 Finance Technical Consultant",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-2026121110463912",
+      "posted": "2026-12-20T00:00:57.636960+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2ec2f4920c2d0096",
+      "title": "CRM SDK, Dynamics CRM, Azure, CI/CD / Senior Consultant Specialist",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612829190",
+      "posted": "2026-12-20T00:00:57.636839+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c1b5e226e8423129",
+      "title": "AI Security Architect - DevSecOps AI",
+      "company": "Cognizant",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/00071123001/ai-security-architect-devsecops-ai/",
+      "posted": "2026-12-20T00:00:57.636635+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8efb6ecad859abcb",
+      "title": "Servicemax Support Tech Analyst",
+      "company": "Johnson Controls",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://click.appcast.io/t/qaXYEn1_1gdJp8CwzHSiKir85V3Jhim-15e9BgUbxrg=",
+      "posted": "2026-12-20T00:00:57.636525+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bd4ad595af21e76c",
+      "title": "HR Intern",
+      "company": "RV Interior Decorators",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=701c99856f327584",
+      "posted": "2026-12-20T00:00:54.951392+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f46caa46223554f8",
+      "title": "Marine biologist internship",
+      "company": "Skiez Technologies India Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f1db227f784fa68c",
+      "posted": "2026-12-20T00:00:54.951090+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8d207c174d6b0930",
+      "title": "Senior Manager, Software Engineering",
+      "company": "Crunchyroll",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/ca4owtza1us",
+      "posted": "2026-12-20T00:00:52.947914+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "137279bcb17dcd44",
       "title": "Senior SailPoint Developer",
