@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T15:13:04.165112+00:00",
-  "total": 2948,
+  "generated_at": "2026-12-20T15:15:52.436806+00:00",
+  "total": 2950,
   "jobs": [
+    {
+      "id": "18ee3ef5e764f47e",
+      "title": "SAP PP(PPDS) Analyst",
+      "company": "Koch",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ars2.equest.com/?response_id=25ba5903397d0e58e79e77c89ba87fea",
+      "posted": "2026-12-20T15:15:42.123925+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bdf9636d8be10d27",
+      "title": "ServiceNow Developer \u2013 IT Operations Management (ITOM)",
+      "company": "Bosch",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807629-servicenow-developer-it-operations-management-itom-",
+      "posted": "2026-12-20T15:15:42.123855+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "a651adde8f25c03d",
       "title": "Assistant Manager \u2013 OFR Export Operations",
