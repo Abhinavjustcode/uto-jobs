@@ -1,7 +1,145 @@
 {
-  "generated_at": "2026-12-20T00:01:03.538281+00:00",
-  "total": 2521,
+  "generated_at": "2026-12-20T01:00:56.364279+00:00",
+  "total": 2527,
   "jobs": [
+    {
+      "id": "d90aacf86e252463",
+      "title": "Senior Software Engineer, AVP",
+      "company": "NatWest Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18588634-senior-software-engineer-avp",
+      "posted": "2026-12-20T01:00:52.820997+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8506581349e1b6aa",
+      "title": "Staff Product Software Engineer",
+      "company": "Disney (India) Private Limited",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://join.disneycareers.com/global/en/job/TWNTWDUS10152203EXTERNALENGLOBAL/Staff-Product-Software-Engineer?utm_source=INDEED_FEED&utm_medium=phenom-feeds",
+      "posted": "2026-12-20T01:00:52.820930+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d22989dc54219854",
+      "title": "Software Engineer",
+      "company": "GE HealthCare",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050989EXTERNALENGLOBAL/Software-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-20T01:00:52.820880+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c8ea72d7ed05d126",
+      "title": "Senior Software Engineer",
+      "company": "PayPal",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://paypal.eightfold.ai/careers/job/274923513434",
+      "posted": "2026-12-20T01:00:52.820754+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1933e06c58739309",
+      "title": "Senior Software Engineer I",
+      "company": "American Express",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26018214",
+      "posted": "2026-12-20T01:00:52.820661+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "11b140cede3f8760",
+      "title": "Software Engineer",
+      "company": "Radware",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=55816",
+      "posted": "2026-12-20T01:00:52.820618+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "32a7c342b3ca4802",
       "title": "Dynamics 365 Finance Technical Consultant",
