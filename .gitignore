@@ -8,3 +8,5 @@ api_state.json
 nse_listed.csv
 startup_dirs_cache.json
 .env
+.vercel
+.env*
