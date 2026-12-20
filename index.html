@@ -526,7 +526,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 
 let JOBS=[],BYID=new Map(),generated=0,lastCheck=0;
 let saved=store.get('uto_saved',{});
-const F={text:'',levels:new Set(),hours:99999,country:'',mode:'',category:'',source:'',savedOnly:false};
+const F={text:'',hub:'',levels:new Set(),hours:99999,country:'',mode:'',category:'',source:'',savedOnly:false};
 let shown=50,freshIds=new Set();
 
 /* ---------- classification (used for browser-fetched live APIs) ---------- */
@@ -649,24 +649,38 @@ const HUB_ALIASES={
   mumbai:['mumbai','pune','maharashtra'],
   pune:['pune','mumbai','maharashtra'],
   hyderabad:['hyderabad','telangana'],
+  ai:['ai','ml','machine learning','artificial intelligence','llm','genai','deep learning'],
   india:['india','bengaluru','bangalore','hyderabad','mumbai','pune','delhi','noida','gurugram','chennai','kolkata']
 };
+function getHay(j){
+  if(!j._hay){
+    j._hay=(' '+(j.title||'')+' '+(j.company||'')+' '+(j.location||'')+' '+(j.country||'')+' '+(j.category||'')+' '+(j.tags||[]).join(' ')+' ').toLowerCase().replace(/[^a-z0-9+#.]+/g,' ');
+  }
+  return j._hay;
+}
+function matchHub(j,hubKey){
+  if(!hubKey)return true;
+  const k=hubKey.toLowerCase().trim();
+  const hay=getHay(j);
+  const al=HUB_ALIASES[k]||[k];
+  return al.some(a=>hay.includes(' '+a.toLowerCase()+' '));
+}
 function matches(j,toks){
-  const hay=(j.title+' '+j.company+' '+j.location+' '+j.country+' '+j.category+' '+(j.tags||[]).join(' ')).toLowerCase();
+  const hay=getHay(j);
   return toks.every(t=>{
     const al=HUB_ALIASES[t];
-    return al?al.some(a=>hay.includes(a)):hay.includes(t);
+    if(al)return al.some(a=>hay.includes(' '+a.toLowerCase()+' '));
+    return t.length<=3 ? hay.includes(' '+t+' ') : hay.includes(t);
   });
 }
 function compute(){
-  const cutoff=Date.now()-F.hours*3600e3;
   const pool=F.savedOnly?Object.values(saved):JOBS;
   const base=pool.filter(j=>{
-    
+    if(F.hub&&!matchHub(j,F.hub))return false;
     if(F.levels.size&&!F.levels.has(j.level))return false;
     if(F.country){
       const jc=(j.country||'').toLowerCase(), fc=F.country.toLowerCase();
-      if(jc!==fc && !(fc==='india' && matches(j,['india'])) && !(jc==='worldwide' && j.remote))return false;
+      if(jc!==fc && !(fc==='india' && matchHub(j,'india')) && !(jc==='worldwide' && j.remote))return false;
     }
     if(F.mode==='remote'&&!j.remote)return false;
     if(F.mode==='onsite'&&j.remote)return false;
@@ -674,7 +688,7 @@ function compute(){
     if(F.source&&j.source!==F.source)return false;
     return true;
   });
-  let text=F.text,toks=text?text.split(' '):[],res=toks.length?base.filter(j=>matches(j,toks)):base;
+  let text=F.text.trim().toLowerCase(),toks=text?text.split(/\s+/):[],res=toks.length?base.filter(j=>matches(j,toks)):base;
   if(toks.length&&!res.length){const fx=fuzzyFix(text);if(fx!==text){toks=fx.split(' ');res=base.filter(j=>matches(j,toks));}}
   if(toks.length){
     const sc=j=>{const c=j.company.toLowerCase(),t=j.title.toLowerCase();let s=0;for(const k of toks){if(c===k)s+=100;else if(c.startsWith(k))s+=60;if(t.includes(k))s+=25}return s};
@@ -738,18 +752,15 @@ $('india-hubs').onclick = e => {
   const b = e.target.closest('[data-hub]');
   if (!b) return;
   const hub = b.dataset.hub;
+  const wasOn = b.classList.contains('on');
   document.querySelectorAll('#india-hubs .chip').forEach(c => c.classList.remove('on'));
-  b.classList.add('on');
-  if (hub === 'india') {
-    F.country = 'India'; F.text = ''; $('q').value = '';
-  } else if (hub === 'noida') {
-    F.country = 'India'; F.text = 'noida'; $('q').value = 'noida';
-  } else if (hub === 'mumbai') {
-    F.country = 'India'; F.text = 'mumbai'; $('q').value = 'mumbai';
-  } else if (hub === 'ai') {
-    F.country = 'India'; F.text = 'ai'; $('q').value = 'ai';
+  if (wasOn) {
+    F.hub = '';
+    if (F.country === 'India') F.country = '';
   } else {
-    F.country = 'India'; F.text = hub; $('q').value = hub;
+    b.classList.add('on');
+    F.country = 'India';
+    F.hub = (hub === 'india') ? '' : hub;
   }
   shown = 50; syncControls(); render();
 };
