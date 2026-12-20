@@ -1,7 +1,145 @@
 {
-  "generated_at": "2026-12-20T09:37:12.949147+00:00",
-  "total": 2773,
+  "generated_at": "2026-12-20T09:40:00.296103+00:00",
+  "total": 2779,
   "jobs": [
+    {
+      "id": "385ba7292b3d9e03",
+      "title": "TIS Developer (Java, Kubernetes) \u2013 Chennai | 5\u20138 yrs | Full-time",
+      "company": "Techila Global Services",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://techilaservices.com/careers/tis-developer-java-kubernetes-chennai-5-8-yrs-chennai-jb002210",
+      "posted": "2026-12-20T09:39:58.784520+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0011253c665a3acb",
+      "title": "Buyer Relationship Manager",
+      "company": "L&T Technology Services Ltd.",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1961703/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-20T09:39:54.771061+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5bc76acc9c77659a",
+      "title": "Relationship Manager_Tractors and Farm Equipments (TFE)-Retail Sales_Tembhurni",
+      "company": "Kotak Securities Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281217",
+      "posted": "2026-12-20T09:39:54.770946+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2545d5fe8c270acc",
+      "title": "Branch Manager_BRANCH BANKING_0125__1015225",
+      "company": "Kotak Securities Ltd",
+      "location": "HP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281627",
+      "posted": "2026-12-20T09:39:54.770700+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f301dd96a1816c6f",
+      "title": "Sales Manager",
+      "company": "Aditya Birla Group",
+      "location": "GJ, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.adityabirla.com/job-search/job-details/ABG118182",
+      "posted": "2026-12-20T09:39:54.770568+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c639b4187245de3",
+      "title": "Executive Director",
+      "company": "Hexagon",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.hchi.hexagon.com/job/Executive-Director/3149-en_US",
+      "posted": "2026-12-20T09:39:50.544309+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "5ab8c6d7ce6161d1",
       "title": "Firmware + Python Automation",
