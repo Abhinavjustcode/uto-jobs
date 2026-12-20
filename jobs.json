@@ -1,7 +1,582 @@
 {
-  "generated_at": "2026-12-20T09:40:00.296103+00:00",
-  "total": 2779,
+  "generated_at": "2026-12-20T09:42:48.075340+00:00",
+  "total": 2804,
   "jobs": [
+    {
+      "id": "a01a63b08d9a70f7",
+      "title": "Business Development Representative",
+      "company": "Unbound IA",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=dab4c3ff1adaaf48",
+      "posted": "2026-12-20T09:42:46.563783+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0a9305dafc14fc80",
+      "title": "International Inside Sales Executive (US Market)",
+      "company": "Bluebenz Digitalization Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6de33feaf0f41a5b",
+      "posted": "2026-12-20T09:42:46.563751+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ae1b214c75f22090",
+      "title": "Sales Executive",
+      "company": "The Wyth Corporation",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f09b7744c7ca3196",
+      "posted": "2026-12-20T09:42:46.563723+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5392059ca2a11129",
+      "title": "Receptionist",
+      "company": "Skyline construction and engineering pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ad0944216668e29d",
+      "posted": "2026-12-20T09:42:46.563693+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ba80559a6a0648a",
+      "title": "Presales Executive",
+      "company": "Esbee Realty",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=eb82cb5251497187",
+      "posted": "2026-12-20T09:42:46.563661+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "01151d275bc44d61",
+      "title": "Guest Relation Executive",
+      "company": "Esbee Realty",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b416c3ad70d73be4",
+      "posted": "2026-12-20T09:42:46.563630+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4598ea0f9ad86b3a",
+      "title": "B2B Sales Executive",
+      "company": "Smartware Technologies",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b11a0ed975a6bab2",
+      "posted": "2026-12-20T09:42:46.563598+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c28c8d5102a7e38b",
+      "title": "Senior Sales Executive",
+      "company": "Property Pilot Venture Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a91ccc2abf6cbcae",
+      "posted": "2026-12-20T09:42:46.563567+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "afaef8c8193e1ee7",
+      "title": "Buisness Development Executive",
+      "company": "KOLORS HEALTHCARE INDIA PRIVATE LIMITED",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7cfe0c4517a01efb",
+      "posted": "2026-12-20T09:42:46.563536+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3e3072edfff8e8b1",
+      "title": "Account Executive - Real Estate",
+      "company": "NOW Realty Promoters and Builders",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b53d1f26b2462d5d",
+      "posted": "2026-12-20T09:42:46.563504+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cbbfa595cd0183f5",
+      "title": "Office Assistant",
+      "company": "Automech Nashik",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ee11132b58b7bbc6",
+      "posted": "2026-12-20T09:42:46.563472+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "159336fd2d7e1651",
+      "title": "Outlet Sales Executive",
+      "company": "NASEEM PERFUME",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=837bf3acc54ae72f",
+      "posted": "2026-12-20T09:42:46.563441+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3bb53950619e311",
+      "title": "Store Executive",
+      "company": "The Sleep Company",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c7295ccc5343118b",
+      "posted": "2026-12-20T09:42:46.563410+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d4890f7c33472da8",
+      "title": "Sales Executive",
+      "company": "Property Pilot Venture Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b026ce2c361c558f",
+      "posted": "2026-12-20T09:42:46.563380+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f3e62415dc15cf05",
+      "title": "Luxury Store Executive || Pune",
+      "company": "O3Hire",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f4cc83758eecfd06",
+      "posted": "2026-12-20T09:42:46.563349+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a677815eb68258fb",
+      "title": "Sales Executive (Real Estate)",
+      "company": "Pinaaka group",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d357cf0550bf00c8",
+      "posted": "2026-12-20T09:42:46.563318+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "982d04bb8e6d9c95",
+      "title": "Billing and Inventory Executive ( Ware House - Fursungi )",
+      "company": "biopharmacieaa Pvt Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=be79e195bb969d75",
+      "posted": "2026-12-20T09:42:46.563285+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd0fe7c8a28ba1a0",
+      "title": "Team lead field sales",
+      "company": "Shiprocket",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f70d6a8e132b44d5",
+      "posted": "2026-12-20T09:42:46.563248+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7ce012368849cd05",
+      "title": "Sales Executive",
+      "company": "decorpot",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=52f7f35f2653291d",
+      "posted": "2026-12-20T09:42:46.563213+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7ef1a1894ffa7649",
+      "title": "Product Executive",
+      "company": "energize pharmaceutical Ltd.",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5f3dc267d105ca22",
+      "posted": "2026-12-20T09:42:46.563178+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d0746d97c48ac122",
+      "title": "Back Office Executive \u2013 Sales Operations",
+      "company": "Ashwini Kamble",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a1e85489f616d4e7",
+      "posted": "2026-12-20T09:42:46.563142+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b5fe31a53e042bb0",
+      "title": "E-Commerce Executive",
+      "company": "YEHMERAINDIA",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1286d0800f414523",
+      "posted": "2026-12-20T09:42:46.563101+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a73acae224e56682",
+      "title": "Assistant Store Manager",
+      "company": "Unisol India Pvt. Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3656c7bfbae99a01",
+      "posted": "2026-12-20T09:42:46.563060+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "71133c35b1288168",
+      "title": "Store Manager",
+      "company": "Unisol India Pvt. Ltd",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a0fe59d3346d9e07",
+      "posted": "2026-12-20T09:42:46.563013+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b455206acb6521a3",
+      "title": "Trade Marketing - Executive / Senior Executive",
+      "company": "FJ Direct",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d6c74e21730ba9a1",
+      "posted": "2026-12-20T09:42:46.562956+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "385ba7292b3d9e03",
       "title": "TIS Developer (Java, Kubernetes) \u2013 Chennai | 5\u20138 yrs | Full-time",
