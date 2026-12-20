@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T05:03:57.219650+00:00",
-  "total": 2583,
+  "generated_at": "2026-12-20T06:04:58.980348+00:00",
+  "total": 2586,
   "jobs": [
+    {
+      "id": "bff5f83e3a8b77c2",
+      "title": "Founding Creative Lead",
+      "company": "Appy Pie",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.appypie.com/careers/founding-creative-lead",
+      "posted": "2026-12-20T05:49:12.010201+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "72a4fe63dc3b6608",
+      "title": "Principal Engineer GTS",
+      "company": "HSBC",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612834168",
+      "posted": "2026-12-20T05:49:09.942240+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0968f968b87ed082",
+      "title": "Lead Agentic AI Engineer",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/lead-agentic-ai-engineer/287/104759106272",
+      "posted": "2026-12-20T05:49:09.942072+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "1cbaf970e2a647c2",
       "title": "Accounts Executive - Finance & Accounts",
