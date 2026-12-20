@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-20T09:34:25.841716+00:00",
-  "total": 2768,
+  "generated_at": "2026-12-20T09:37:12.949147+00:00",
+  "total": 2773,
   "jobs": [
+    {
+      "id": "5ab8c6d7ce6161d1",
+      "title": "Firmware + Python Automation",
+      "company": "UST",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=oy4d2ZOA8FyLrHx09HMT&lang=en&source=INDEED&ref=INDEED#detail/job/70021",
+      "posted": "2026-12-20T09:37:04.942994+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac99b10f7ae223dc",
+      "title": "Data Migration Technical Lead",
+      "company": "Avature",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16287&source=Indeed",
+      "posted": "2026-12-20T09:37:04.942951+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ffede92c967b6115",
+      "title": "Staff Engineer",
+      "company": "Postman",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Staff-Engineer_JR1000195",
+      "posted": "2026-12-20T09:37:04.942819+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d76f52c9645797b3",
+      "title": "IS Technology Specialist",
+      "company": "ABB",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/IS-Technology-Specialist_JR00057041",
+      "posted": "2026-12-20T09:37:04.942790+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d94a77a71ca422f2",
+      "title": "ServiceNow Developer \u2013 Hardware Asset Management (HAM)",
+      "company": "Bosch",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807828-servicenow-developer-hardware-asset-management-ham-",
+      "posted": "2026-12-20T09:37:04.942754+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "2996ded6e8261c70",
       "title": "Support Associate (Gurgaon)",
