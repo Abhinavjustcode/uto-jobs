@@ -2,43 +2,7 @@
 <html lang="en">
 <head>
   <meta name="google-site-verification" content="BR4Ezm3vqno0T2zr-1QVpxq_FrCypgwQX66PmgLOmKg" />
-<!-- UTO_LIVE_FETCH -->
-<script>
-(function() {
-  // Force fresh jobs.json on every fetch (bypasses CDN/browser cache)
-  var origFetch = window.fetch;
-  window.fetch = function(input, init) {
-    if (typeof input === "string" && input.indexOf("jobs.json") !== -1) {
-      var sep = input.indexOf("?") === -1 ? "?" : "&";
-      input = input + sep + "_live=" + Date.now();
-    }
-    return origFetch.call(this, input, init);
-  };
 
-  // Show exact live job count & freshness timestamp in the status bar
-  function refreshLiveBadge() {
-    origFetch("./jobs.json?_live=" + Date.now())
-      .then(function(r) { return r.json(); })
-      .then(function(d) {
-        var list = Array.isArray(d) ? d : (d.jobs || []);
-        var latest = list[0] && list[0].posted ? new Date(list[0].posted) : new Date();
-        var minsAgo = Math.max(1, Math.round((Date.now() - latest.getTime()) / 60000));
-        var label = minsAgo < 60 ? (minsAgo + "m ago") : (Math.round(minsAgo / 60) + "h ago");
-        document.querySelectorAll("*").forEach(function(el) {
-          var t = el.textContent.trim();
-          if (el.children.length === 0 && (t === "connecting…" || t === "● Live ATS Feed" || t.startsWith("● Live:"))) {
-            el.textContent = "● Live: " + list.length.toLocaleString("en-IN") + " jobs (updated " + label + ")";
-            el.style.color = "#34d399";
-          }
-        });
-      })
-      .catch(function() {});
-  }
-
-  window.addEventListener("DOMContentLoaded", refreshLiveBadge);
-  setInterval(refreshLiveBadge, 120000);
-})();
-</script>
 <!-- /UTO_LIVE_FETCH -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
