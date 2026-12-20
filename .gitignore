@@ -3,7 +3,6 @@ __pycache__/
 .DS_Store
 jobs.db
 discovered.json
-slug_report.json
 api_state.json
 nse_listed.csv
 startup_dirs_cache.json

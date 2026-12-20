@@ -28,7 +28,7 @@ jobs:
         run: |
           pip install -r requirements.txt 2>/dev/null || pip install aiohttp httpx beautifulsoup4
           if [ "${{ github.event_name }}" != "issues" ]; then
-            python3 sync_jobs.py --region all
+            python3 sync_jobs.py --hours 24 --region all --hours 24
           fi
           python3 import_github_issues.py || true
           python3 update_digest.py || true

@@ -524,7 +524,7 @@ async def sync_once(args):
     SEM = asyncio.Semaphore(args.concurrency)
     cfg = load_companies()
     started = time.time()
-    async with httpx.AsyncClient(timeout=15, headers={"User-Agent": UA}, follow_redirects=True) as client:
+    async with httpx.AsyncClient(timeout=5, headers={"User-Agent": UA}, follow_redirects=True) as client:
         extra = []
         if not args.no_india:
             try:
@@ -660,14 +660,14 @@ def _send_webhook_alerts(jobs):
                 data=json.dumps({"chat_id": tg_chat, "text": msg}).encode(),
                 headers={"Content-Type": "application/json"}
             )
-            urllib.request.urlopen(req, timeout=10)
+            urllib.request.urlopen(req, timeout=5)
         if discord_url:
             req = urllib.request.Request(
                 discord_url,
                 data=json.dumps({"content": msg[:1900]}).encode(),
                 headers={"Content-Type": "application/json"}
             )
-            urllib.request.urlopen(req, timeout=10)
+            urllib.request.urlopen(req, timeout=5)
     except Exception as e:
         print("Webhook alert warning:", e)
 

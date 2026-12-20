@@ -6,7 +6,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-def _get(url, timeout=12):
+def _get(url, timeout=6):
     req = urllib.request.Request(
         url,
         headers={
