@@ -1,7 +1,536 @@
 {
-  "generated_at": "2026-12-20T04:28:15.219001+00:00",
-  "total": 2560,
+  "generated_at": "2026-12-20T05:03:57.219650+00:00",
+  "total": 2583,
   "jobs": [
+    {
+      "id": "1cbaf970e2a647c2",
+      "title": "Accounts Executive - Finance & Accounts",
+      "company": "Valeur Fabtex Pvt. Ltd.",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=47f93ea027fbfe53",
+      "posted": "2026-12-20T05:03:55.707715+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fdddcadf55fefd71",
+      "title": "IT Sales & Business Development Executive (SaaS & Software Sales)",
+      "company": "mqbit technologies",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=90a962e430cb27dd",
+      "posted": "2026-12-20T05:03:55.707684+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6430c38e60d65cef",
+      "title": "Inside Sales Executive",
+      "company": "Value Smart Trading Limited",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b1acdbd22f6697d1",
+      "posted": "2026-12-20T05:03:55.707653+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5bad4f8251d89d5e",
+      "title": "Corporate Sales Executive \u2013 Airline Passenger Sales",
+      "company": "The OmniJobs",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=29678cd65aa3a153",
+      "posted": "2026-12-20T05:03:55.707623+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "87562c664cdca345",
+      "title": "E-Commerce Executive",
+      "company": "Softron India",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7f94e55b53deb14c",
+      "posted": "2026-12-20T05:03:55.707590+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd7700f8e4a28426",
+      "title": "Sales & Marketing Head",
+      "company": "wine park",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c533f94486eee568",
+      "posted": "2026-12-20T05:03:55.707558+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f19e0e35f1278982",
+      "title": "Area Sales Manager",
+      "company": "Unidus India Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=58d95b67872af7dd",
+      "posted": "2026-12-20T05:03:55.707527+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fad4d860026572ae",
+      "title": "Sales Manager",
+      "company": "LUXURY KAPOOR HILLS",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a05391afe2c88370",
+      "posted": "2026-12-20T05:03:55.707475+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "31920ec3a05b5e46",
+      "title": "Territory Sales Officer",
+      "company": "NKonsulting",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a06dd493bb0c391f",
+      "posted": "2026-12-20T05:03:55.707444+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "44818eb1c315d229",
+      "title": "Credit Control Executive",
+      "company": "MBD Group",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c5fed7b394befcb6",
+      "posted": "2026-12-20T05:03:55.707413+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "19ca0f60c6faf24d",
+      "title": "Credit Control Executive",
+      "company": "Harvel Agua India Private Limited",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2a314e524636b446",
+      "posted": "2026-12-20T05:03:55.707381+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d502384ff63b4d02",
+      "title": "Institutional Outreach Business Development Manager",
+      "company": "Kathputlee Arts and Films Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7c5057fd4abb2269",
+      "posted": "2026-12-20T05:03:55.707346+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a1a33e40af586908",
+      "title": "Sales Executive",
+      "company": "Pnthaan Technologies",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1ab55948d7d07ea5",
+      "posted": "2026-12-20T05:03:55.707311+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4c13b378c9bd9c52",
+      "title": "Dealer Sales Manager",
+      "company": "NKonsulting",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=76e68d0a9d5ee5ea",
+      "posted": "2026-12-20T05:03:55.707279+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "669cd42cde0d5127",
+      "title": "Founder's Office - Startups",
+      "company": "MediagraphicsPR",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6a0142053b77e876",
+      "posted": "2026-12-20T05:03:55.707247+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fe09eaf74bd102c7",
+      "title": "Hospitality AGM - Sales",
+      "company": "Reputed Hotels PAN India",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4ea848871ff0d229",
+      "posted": "2026-12-20T05:03:55.707214+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7cd85cf5e8e092b2",
+      "title": "Sales Executive/Manager",
+      "company": "Legal Raasta Technologies Pvt. Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9f998ed2e1219a59",
+      "posted": "2026-12-20T05:03:55.707135+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "116c5cb9a6788ac1",
+      "title": "Inside Sales Executive",
+      "company": "Vin Industries",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e0ae4d9634e15323",
+      "posted": "2026-12-20T05:03:55.707102+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0d721f38d7da06cf",
+      "title": "Back Office Sales / Inside Sales Executive",
+      "company": "Gvi italy",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=29661fdcf108cb98",
+      "posted": "2026-12-20T05:03:55.707067+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e1fc4bf504bceb8f",
+      "title": "E Commerce Operation Executive",
+      "company": "GEM Opticians",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=232c775a5ff1010a",
+      "posted": "2026-12-20T05:03:55.707029+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dfd315e32fc1284b",
+      "title": "Textile Field Sales Executive",
+      "company": "Keona Textile",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4f3c151e4302a6fa",
+      "posted": "2026-12-20T05:03:55.706981+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a23f644fefde5848",
+      "title": "Sr. Analyst, Intelligent Data Management 4A",
+      "company": "Genpact",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-EFZ-Kharadi-Knowledge-Park-Pune/Sr-Analyst--Intelligent-Data-Management-4A_JR10036908",
+      "posted": "2026-12-20T05:03:51.609550+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9b091d006e637b85",
+      "title": "Service Now - Developer",
+      "company": "dunnhumby",
+      "location": "HR, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/t746kxlt3us",
+      "posted": "2026-12-20T05:03:49.442809+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e939fd928fd06a4a",
       "title": "Software Development Engineer in Test - Assistant Vice President",
