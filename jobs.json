@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T09:23:14.755844+00:00",
-  "total": 2759,
+  "generated_at": "2026-12-20T09:26:01.883241+00:00",
+  "total": 2762,
   "jobs": [
+    {
+      "id": "2e3cb95e11e511da",
+      "title": "Business Development Executive \u2013 Software Sales",
+      "company": "alomax",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fdc684017b1aaebd",
+      "posted": "2026-12-20T09:25:56.107237+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e5fde2460e45379a",
+      "title": "Software Development Engineering - Sr Professional II",
+      "company": "Fiserv",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.fiserv.com/us/en/job/R-10408645",
+      "posted": "2026-12-20T09:25:54.111166+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "387471726cca1b24",
+      "title": "Marketing Executive",
+      "company": "Seacom Skill School",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=24521e41c465108d",
+      "posted": "2026-12-20T09:25:49.871958+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "7bc58ab8ec01999e",
       "title": "Sales Executive Printing and Packaging",
