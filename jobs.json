@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T04:05:41.842779+00:00",
-  "total": 2558,
+  "generated_at": "2026-12-20T04:28:15.219001+00:00",
+  "total": 2560,
   "jobs": [
+    {
+      "id": "e939fd928fd06a4a",
+      "title": "Software Development Engineer in Test - Assistant Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/software-development-engineer-in-test-assistant-vice-president/287/104765113968",
+      "posted": "2026-12-20T04:23:41.644168+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ac39e311091026fc",
+      "title": "Lead Software Development Engineer in Test",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/lead-software-development-engineer-in-test/287/104759103168",
+      "posted": "2026-12-20T04:23:41.644133+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e31191d5cb55974f",
       "title": "Senior Lead Product Analyst",
