@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T04:02:55.230102+00:00",
-  "total": 2555,
+  "generated_at": "2026-12-20T04:05:41.842779+00:00",
+  "total": 2558,
   "jobs": [
+    {
+      "id": "e31191d5cb55974f",
+      "title": "Senior Lead Product Analyst",
+      "company": "infinite Computer Solution",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.infinite.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62463",
+      "posted": "2026-12-20T04:05:32.231810+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b20b60d80163bfa5",
+      "title": "Lead Product Analyst",
+      "company": "infinite Computer Solution",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.infinite.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62466",
+      "posted": "2026-12-20T04:05:32.231772+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7d969de8b5a909e1",
+      "title": "Software Engineer III ( Java, AWS, SQL)",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://JPMorganChase.contacthr.com/154579515",
+      "posted": "2026-12-20T04:05:30.132203+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "bf51097048ed7f20",
       "title": "AWS Agentic AI Architect",
