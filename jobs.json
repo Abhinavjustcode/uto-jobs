@@ -1,7 +1,444 @@
 {
-  "generated_at": "2026-12-20T14:56:17.684258+00:00",
-  "total": 2917,
+  "generated_at": "2026-12-20T14:59:05.153975+00:00",
+  "total": 2936,
   "jobs": [
+    {
+      "id": "01914e7acacbf2ba",
+      "title": "Trainee Chartered Accountant",
+      "company": "jus Veritas Associates LLP",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=cee3766f0c0dd9a4",
+      "posted": "2026-12-20T14:58:59.581662+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b7a97479f6388e96",
+      "title": "sales excutive",
+      "company": "sunnyoverseas",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f996fe0485f298fd",
+      "posted": "2026-12-20T14:58:59.581623+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "701b3df036e2604a",
+      "title": "SEO Internship",
+      "company": "Dynamisers Solutions",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a3398c200fc59cc0",
+      "posted": "2026-12-20T14:58:59.581598+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "743b76fff73861a9",
+      "title": "Field Executive",
+      "company": "Masayuki",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=448d4ff26bc21344",
+      "posted": "2026-12-20T14:58:59.581541+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0de86d1c57773ecb",
+      "title": "Telesales Executive",
+      "company": "Prestamo wings india pvt ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8aabdeaf5227b1e0",
+      "posted": "2026-12-20T14:58:59.581393+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "85812f377e85cbca",
+      "title": "Graphic Designer Internship",
+      "company": "Website Builders Shop",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9e17e088347aceaa",
+      "posted": "2026-12-20T14:58:59.581367+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ce03f4c789a6649",
+      "title": "Business Development Associate",
+      "company": "Crowned Concept",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5783eca2307cf2a0",
+      "posted": "2026-12-20T14:58:59.581326+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "969defb70a0092e0",
+      "title": "Telesales Executive",
+      "company": "Pacerouters",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=35fe58b2dbe2f761",
+      "posted": "2026-12-20T14:58:59.581282+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7e998cbd00f9f06c",
+      "title": "Marketing and Business Development Intern",
+      "company": "You Heard It Right Solutions & Yes We Connect Dots",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=81cf223b441a87df",
+      "posted": "2026-12-20T14:58:59.581256+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "215fdf82765e5970",
+      "title": "Retail Sales Consultant",
+      "company": "MIDS&LOWS",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=164814c36e4aaefc",
+      "posted": "2026-12-20T14:58:59.581230+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d00b1674162164ae",
+      "title": "Junior Telecaller executive",
+      "company": "Chhabra Enterprise",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a3ebb3c6b3f7d3f0",
+      "posted": "2026-12-20T14:58:59.581203+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ffd739458d187dec",
+      "title": "Field Sales Officer",
+      "company": "Ebro India",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6a1547f5bfe33537",
+      "posted": "2026-12-20T14:58:59.581171+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1a7e90cdcdc6a02f",
+      "title": "Assistant Manager",
+      "company": "Info Tech",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=eb3f242c35138516",
+      "posted": "2026-12-20T14:58:59.581129+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bf6118353abb1bae",
+      "title": "Medical Representative (MR)",
+      "company": "AGSHOV PHARMA",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e9fb4c3bce4961dc",
+      "posted": "2026-12-20T14:58:57.543191+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8662182e8db565f5",
+      "title": "Telesales Executive",
+      "company": "Ascensive Educare Ltd.",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=80d88379453df2bf",
+      "posted": "2026-12-20T14:58:57.543148+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6bf90816c891dc98",
+      "title": "Steward",
+      "company": "Pragma Eateries Pvt Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a65dd0b35adf9958",
+      "posted": "2026-12-20T14:58:57.542988+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b83fccc6c051cd15",
+      "title": "YouTube Video Expert & Influencer \u2013 Part Time",
+      "company": "HItech Mart",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c4bd38ef734981b6",
+      "posted": "2026-12-20T14:58:57.542835+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dc8bd2c6314424f0",
+      "title": "HR Recruiter : Kolkata",
+      "company": "Naukari Consultancy Services",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9e588ad93908036c",
+      "posted": "2026-12-20T14:58:57.542796+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cce06f923198adf4",
+      "title": "customer support executive - travel voice",
+      "company": "outpace consulting services",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=c33ea26e60ad0b37",
+      "posted": "2026-12-20T14:58:57.542747+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "8121b5a8cfb9c7b0",
       "title": "MIS cum Data Analyst",
