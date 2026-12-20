@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T07:36:01.193279+00:00",
-  "total": 2647,
+  "generated_at": "2026-12-20T07:38:48.405400+00:00",
+  "total": 2650,
   "jobs": [
+    {
+      "id": "c28c460ba8ef51d7",
+      "title": "Sr. Specialist Digital Product Integrations",
+      "company": "adidas",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.adidas-group.com/job/Gurgaon-Sr_-Specialist-Digital-Product-Integrations-HR/1467251433/?feedId=301201&utm_source=j2w",
+      "posted": "2026-12-20T07:38:42.686468+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9342e8fbdb1e6872",
+      "title": "Product Designer",
+      "company": "EXCEL NET SOLUTIONS PVT. LTD.",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.investwellonline.com/jobs/product-designer/",
+      "posted": "2026-12-20T07:38:42.686165+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "10cbe5d0e296d4f3",
+      "title": "Senior Software Developer - C#/.NET Developer",
+      "company": "NeST Digital",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.nestdigital.com/apply?job=2839",
+      "posted": "2026-12-20T07:38:36.646057+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "69dbf3da6aefb460",
       "title": "Apprentice - Representative, Universal Fraud (L04)",
