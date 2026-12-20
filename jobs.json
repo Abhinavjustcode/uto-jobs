@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T03:26:01.256014+00:00",
-  "total": 2552,
+  "generated_at": "2026-12-20T04:02:55.230102+00:00",
+  "total": 2555,
   "jobs": [
+    {
+      "id": "bf51097048ed7f20",
+      "title": "AWS Agentic AI Architect",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000400698/aws-agentic-ai-architect/",
+      "posted": "2026-12-20T04:02:53.718174+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b372b30e34fd3345",
+      "title": "Devops - Gitbuh / Harness",
+      "company": "Cognizant",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000393181/devops-gitbuh-harness/",
+      "posted": "2026-12-20T04:02:51.584662+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ddda8e1edfd8a596",
+      "title": "QA Tester \u2013 Sitecore AI Web Testing & Automation",
+      "company": "Guidehouse",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Chennai/QA-Tester---Sitecore-AI-Web-Testing---Automation_45381",
+      "posted": "2026-12-20T04:02:51.584436+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "0ddd3d79560af4fb",
       "title": "DE&A - AIML - Machine Learning - Python",
