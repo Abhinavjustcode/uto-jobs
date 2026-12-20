@@ -13,3 +13,4 @@ startup_dirs_cache.json
 
 .surge/
 CNAME
+.wrangler/
