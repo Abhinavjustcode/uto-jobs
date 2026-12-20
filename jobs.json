@@ -1,7 +1,697 @@
 {
-  "generated_at": "2026-12-20T07:49:56.816049+00:00",
-  "total": 2678,
+  "generated_at": "2026-12-20T07:52:43.835988+00:00",
+  "total": 2708,
   "jobs": [
+    {
+      "id": "5c36efeecaad7cd6",
+      "title": "Course Counselor - EdTech Sales",
+      "company": "Crux",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/CRUX1/744000167632753-course-counselor-edtech-sales-",
+      "posted": "2026-12-20T07:52:40.157713+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7d46da599819a285",
+      "title": "Digital Marketing Specialist",
+      "company": "Career bridge Consultancy",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b3799053e5e355ba",
+      "posted": "2026-12-20T07:52:38.119824+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "889e2bd8b0acedbf",
+      "title": "Senior Sales Executive",
+      "company": "VARAHI TMT PVT LTD",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=2cb40fcd7b363b83",
+      "posted": "2026-12-20T07:52:38.119790+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "57035cc6db560220",
+      "title": "SENIOR EXECUTIVE / ASSISTANT MANAGER \u2013 FFD SALES",
+      "company": "Luxten Technology",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b9ccf92c8388be73",
+      "posted": "2026-12-20T07:52:38.119759+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1cf09d54ac77c07d",
+      "title": "Store Sales Executive",
+      "company": "BYLD Group",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a342cebc335c5a1c",
+      "posted": "2026-12-20T07:52:38.119721+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1dcc54e93c16b0af",
+      "title": "Inside Sales Executive",
+      "company": "Nandi Jewellers",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b197c0b924a0b5b7",
+      "posted": "2026-12-20T07:52:38.119675+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "deb14c65bdbc5d0d",
+      "title": "Sales Executive \u2013 Hyderabad",
+      "company": "IMpeller",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3a1ab53dbdb038bd",
+      "posted": "2026-12-20T07:52:38.119643+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4e1cba1a4308ac92",
+      "title": "State Head",
+      "company": "VARAHI TMT PVT LTD",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5173f0efeb9e2aa6",
+      "posted": "2026-12-20T07:52:38.119605+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "22db7065365a8cf7",
+      "title": "Inside Sales Executive",
+      "company": "Vkollab Technologies",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=65df52a034b95f71",
+      "posted": "2026-12-20T07:52:38.119573+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "16eb6ab9cf9cb38c",
+      "title": "Evaluator",
+      "company": "Sree Jayarama Automotives Pvt Ltd",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5e191088b687e868",
+      "posted": "2026-12-20T07:52:38.119540+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1a41e28bfb3013ad",
+      "title": "Senior Sales Executive",
+      "company": "Idili Technologies",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e6186215b5c090c7",
+      "posted": "2026-12-20T07:52:38.119506+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "efd35d44d507601c",
+      "title": "Tele Calling Executive",
+      "company": "Jainil bath tech",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=66a017ddc02a5dbb",
+      "posted": "2026-12-20T07:52:38.119474+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "90cce68b525ebe03",
+      "title": "Stock Management Executive",
+      "company": "Sainath jewels",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7ab074610f58f0ae",
+      "posted": "2026-12-20T07:52:38.119440+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c4b47bd7936f941c",
+      "title": "Sales & Marketing Executive",
+      "company": "Vpe healthcare",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=db5399c91022f9a0",
+      "posted": "2026-12-20T07:52:38.119405+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "36147f85951bc416",
+      "title": "Senior Business Development Executive - Food & Beverages",
+      "company": "KAYNE BIO SCIENCES LIMITED",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3ec47b0760ddab2c",
+      "posted": "2026-12-20T07:52:38.119372+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dfe391ebcbb3608b",
+      "title": "Executive Assistant",
+      "company": "CJ konsultants",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bb6cdc733c154986",
+      "posted": "2026-12-20T07:52:38.119336+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "553da13ec8144371",
+      "title": "Counter Sales Executive",
+      "company": "SRI MAHALAXMI GEMS AND JEWELLERS",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ce7e8855356efc11",
+      "posted": "2026-12-20T07:52:38.119302+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "93a353249cd2f3a8",
+      "title": "Sales & Marketing Executive",
+      "company": "jain mill stores",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1e1b4eb426922cd4",
+      "posted": "2026-12-20T07:52:38.119268+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2d8232157f21d2ee",
+      "title": "Sales ad Marketing",
+      "company": "Nahata Hosiery",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4ce0760e0e9ada3a",
+      "posted": "2026-12-20T07:52:38.119233+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c331a52831a610eb",
+      "title": "Operations Manager",
+      "company": "F1 Info Solutions & Services Private Limited",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=248506d1bdd296ec",
+      "posted": "2026-12-20T07:52:38.119199+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ca887ecdf0dc19d6",
+      "title": "Jewellery Field Sales Executive",
+      "company": "Jewellery manufacturing",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=9bedec131a863e0c",
+      "posted": "2026-12-20T07:52:38.119164+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "97d81991986c3005",
+      "title": "Presales Executive",
+      "company": "HOMZINTERIO",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b514e80c2c9ca562",
+      "posted": "2026-12-20T07:52:38.119127+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0b66ca4b96e1ec46",
+      "title": "PPC Manager / Production Planning Executive",
+      "company": "Deevyashakti India Private Limited",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=02c5d53c76c062ab",
+      "posted": "2026-12-20T07:52:38.119091+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7074a98de2bc4507",
+      "title": "Healthcare Sales Professionals",
+      "company": "ENDIMENSION TECHNOLOGY",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=bf26a61d3d0664fa",
+      "posted": "2026-12-20T07:52:38.119050+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2b5df505ccedebc2",
+      "title": "Field Sales Executive",
+      "company": "Acuerdo India Private Limited",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ac1e712c751ade95",
+      "posted": "2026-12-20T07:52:38.119005+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "49f00d4f2de7c817",
+      "title": "Inside Sales Executive",
+      "company": "Skillvedika",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=224bb255cc794bc3",
+      "posted": "2026-12-20T07:52:38.118948+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2918cabd20ee4f23",
+      "title": "Copy of SAP VC Expert (all genders)",
+      "company": "Kelvion",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000167697818-copy-of-sap-vc-expert-all-genders-",
+      "posted": "2026-12-20T07:52:35.776696+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8c023eb7856b0410",
+      "title": "Sr. Software Platform Engineer I",
+      "company": "MetLife",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Sr-Software-Platform-Engineer-I-Sr-DevOps-Engineer/22201",
+      "posted": "2026-12-20T07:52:35.776650+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "54a4e668d7e0c777",
+      "title": "Process Manager",
+      "company": "eClerx",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/86139",
+      "posted": "2026-12-20T07:52:35.776353+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7f2f35e6bb095cd5",
+      "title": "Technical Services Engineer",
+      "company": "MongoDB",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/ntcna7051us",
+      "posted": "2026-12-20T07:52:31.530894+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "b24424c160b2f239",
       "title": "Business Developement Executive",
