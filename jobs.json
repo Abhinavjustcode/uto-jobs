@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T07:52:43.835988+00:00",
-  "total": 2708,
+  "generated_at": "2026-12-20T07:55:31.245028+00:00",
+  "total": 2710,
   "jobs": [
+    {
+      "id": "39333758f1967c5c",
+      "title": "Sales & Business Development Executive",
+      "company": "SAMATIC",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=a1a3dd4f9e7cf5ad",
+      "posted": "2026-12-20T07:55:25.674197+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e8e811eaec72e446",
+      "title": "Meraki Network Support Engineer",
+      "company": "Cisco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cisco.com/global/en/job/2033460",
+      "posted": "2026-12-20T07:55:20.822908+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "5c36efeecaad7cd6",
       "title": "Course Counselor - EdTech Sales",
