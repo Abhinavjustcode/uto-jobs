@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-20T07:24:52.762106+00:00",
-  "total": 2639,
+  "generated_at": "2026-12-20T07:27:39.174378+00:00",
+  "total": 2644,
   "jobs": [
+    {
+      "id": "85c0d8be5f666bd7",
+      "title": "Sr. Engineer, Application Development 4B",
+      "company": "Genpact",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Sr-Engineer--Application-Development-4B_JR10041528",
+      "posted": "2026-12-20T07:27:35.796324+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1b242a63233ffe24",
+      "title": "Principal Engineer, Java& AWS, VP",
+      "company": "NatWest Group",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.natwestgroup.com/jobs/18580482-principal-engineer-java-and-aws-vp",
+      "posted": "2026-12-20T07:27:35.796262+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "58117d7ee8f39054",
+      "title": "QA Tester \u2013 Sitecore AI Web Testing & Automation",
+      "company": "Guidehouse",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Chennai/QA-Tester---Sitecore-AI-Web-Testing---Automation_45381",
+      "posted": "2026-12-20T07:27:31.755167+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0d690b39efa74c22",
+      "title": "AI Solution Architect - AI-DLC Agentic Platform",
+      "company": "BMW TechWorks India",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers-bmwtechworks.peoplestrong.com/api/cp/rest/altone/cp/job/1962194/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-20T07:27:31.755128+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7af2b2a6755624a8",
+      "title": "DELIVERY OPERATIONS MANAGER L1",
+      "company": "Wipro",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.wipro.com/job/DELIVERY-OPERATIONS-MANAGER-L1/227961-en_US",
+      "posted": "2026-12-20T07:27:29.743238+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "9482f99326608071",
       "title": "Senior Technical Consultant, Water Engineer",
