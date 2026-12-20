@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-20T14:50:40.989435+00:00",
-  "total": 2907,
+  "generated_at": "2026-12-20T14:53:29.530235+00:00",
+  "total": 2911,
   "jobs": [
+    {
+      "id": "f62c784d8265ff12",
+      "title": "Senior Site Reliability Engineer",
+      "company": "Oracle",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354187",
+      "posted": "2026-12-20T14:53:28.021937+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4a980300e55a8d97",
+      "title": "AVP- Invoice to Pay Operations - P2P",
+      "company": "Barclays",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://search.jobs.barclays/job/noida/avp-invoice-to-pay-operations-p2p/13015/93411785616",
+      "posted": "2026-12-20T14:53:25.909117+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8980257cec511059",
+      "title": "Track Manager (Support & Operations)",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=208297&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-20T14:53:25.909068+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "997f71f98b11d06a",
+      "title": "Support Associate (Gurgaon)",
+      "company": "Agoda",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/94z4moqd1us",
+      "posted": "2026-12-20T14:53:25.908622+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "af50a38906d01ab2",
       "title": "Logistics Coordinator",
