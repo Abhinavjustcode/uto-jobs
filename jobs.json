@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-20T07:47:09.578023+00:00",
-  "total": 2674,
+  "generated_at": "2026-12-20T07:49:56.816049+00:00",
+  "total": 2678,
   "jobs": [
+    {
+      "id": "b24424c160b2f239",
+      "title": "Business Developement Executive",
+      "company": "Seacom Skill School",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ca8b66c594dd7cd6",
+      "posted": "2026-12-20T07:49:49.001399+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "2b96da0a166d6e19",
+      "title": "Machinery Sales Executive",
+      "company": "SPLENDID INDUSTRIES PRIVATE LIMITED",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=983bd62707b7f1cf",
+      "posted": "2026-12-20T07:49:49.001327+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "3ba8abef4c86407e",
+      "title": "Customer Sales Executive",
+      "company": "Broomboom transportation services private limited",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e1d2289eb6b126e9",
+      "posted": "2026-12-20T07:49:49.000893+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "96fe4bfde6eb3782",
+      "title": "Support Associate (Gurgaon)",
+      "company": "Agoda",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/94z4moqd1us",
+      "posted": "2026-12-20T07:49:44.821439+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "b246e6c243887982",
       "title": "Lead II - Software Engineering (Full Stack Lead Developer)",
