@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-20T06:54:13.917340+00:00",
-  "total": 2617,
+  "generated_at": "2026-12-20T06:57:01.236366+00:00",
+  "total": 2622,
   "jobs": [
+    {
+      "id": "dc6fd83bd2dfdd4d",
+      "title": "Audit Assistant",
+      "company": "DEV MARKETING",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=561a1ec0cf15689c",
+      "posted": "2026-12-20T06:56:57.155098+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fe5a1345c5f76de0",
+      "title": "Trainee Barista - Freshers Welcome",
+      "company": "Flour & Feine",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=04a88bca133a44fd",
+      "posted": "2026-12-20T06:56:57.155069+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45d21063643bd14d",
+      "title": "Junior AI & Process Automation Associate",
+      "company": "Sigma IT Park Co-operative Society",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=79f6b546101e58cf",
+      "posted": "2026-12-20T06:56:57.154872+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a7bb9a3748d8fbd3",
+      "title": "Business Development Manager - Global Trade Solutions",
+      "company": "HSBC",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612834127",
+      "posted": "2026-12-20T06:56:52.856585+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "dadac02a081f6ae2",
+      "title": "Web Experience and SEO Specialist",
+      "company": "LEDFLEX",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ledflexgroup.com/careers/position/?id=Web+Experience+and+SEO+Specialist&lid=Hyderabad%2C+India",
+      "posted": "2026-12-20T06:56:52.856224+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "fd59caf3aed1ba70",
       "title": "GCP Developer",
