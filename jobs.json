@@ -1,7 +1,145 @@
 {
-  "generated_at": "2026-12-20T09:20:27.158428+00:00",
-  "total": 2753,
+  "generated_at": "2026-12-20T09:23:14.755844+00:00",
+  "total": 2759,
   "jobs": [
+    {
+      "id": "7bc58ab8ec01999e",
+      "title": "Sales Executive Printing and Packaging",
+      "company": "Placenest Services Private Limited",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=364044b419ffee3c",
+      "posted": "2026-12-20T09:23:10.804244+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8b8587219724a890",
+      "title": "Area Sales Manager",
+      "company": "Manipal Trutest",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d10511dff916892a",
+      "posted": "2026-12-20T09:23:10.804092+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d233dafa74ba91ca",
+      "title": "Inside Sales Representative",
+      "company": "Seaport Intermodal",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5e7cdd975cf1c130",
+      "posted": "2026-12-20T09:23:10.803883+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1a86831d47435bcb",
+      "title": "Customer Support Associate",
+      "company": "outpace consulting services",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3bcdd16d02ee99c5",
+      "posted": "2026-12-20T09:23:10.803783+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f8368c1b5c9af3b7",
+      "title": "Business Development Associate",
+      "company": "MeetUniversity.com",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d5901543fa7499a7",
+      "posted": "2026-12-20T09:23:10.803712+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c288288f81ac4ad0",
+      "title": "NodeJS Developer",
+      "company": "Globant",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.globant.com/",
+      "posted": "2026-12-20T09:23:02.174502+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "2a0f08a874b35b48",
       "title": "Cloud Engineer",
