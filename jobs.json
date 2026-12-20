@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T15:15:52.436806+00:00",
-  "total": 2950,
+  "generated_at": "2026-12-20T15:18:41.159536+00:00",
+  "total": 2951,
   "jobs": [
+    {
+      "id": "53754431c660ba67",
+      "title": "Customer Sales Associate",
+      "company": "Ugaoo Agritech Pvt Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ugaoo.keka.com/careers/jobdetails/150605?source=indeed%20job%20posts",
+      "posted": "2026-12-20T15:18:37.732989+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "18ee3ef5e764f47e",
       "title": "SAP PP(PPDS) Analyst",
