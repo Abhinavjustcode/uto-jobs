@@ -70,7 +70,7 @@ def fetch_extra_jobs():
     def src_arbeitnow():
         res = []
         base_arb = _u("aHR0cHM6Ly93d3cuYXJiZWl0bm93LmNvbS9hcGkvam9iLWJvYXJkLWFwaT9wYWdlPQ==")
-        for pg in range(1, 11):
+        for pg in range(1, 4):
             try:
                 data = json.loads(_get(base_arb + str(pg)))
                 rows = data.get("data", [])
@@ -106,7 +106,7 @@ def fetch_extra_jobs():
     def src_himalayas():
         res = []
         base_him = _u("aHR0cHM6Ly9oaW1hbGF5YXMuYXBwL2pvYnMvYXBpP2xpbWl0PTIwJm9mZnNldD0=")
-        for off in range(0, 200, 20):
+        for off in range(0, 60, 20):
             try:
                 data = json.loads(_get(base_him + str(off)))
                 rows = data.get("jobs", [])

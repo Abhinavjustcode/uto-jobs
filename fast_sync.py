@@ -1,7 +1,7 @@
+import base64
 import concurrent.futures
 import json
 import os
-import re
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -11,8 +11,11 @@ import extra_feeds
 NOW = datetime.now(timezone.utc)
 CUTOFF = NOW - timedelta(hours=24)
 
-def _fetch_json(url, timeout=3.5):
-    req = urllib.request.Request(url, headers={"User-Agent": "UTOJobs-Turbo/3.0", "Accept": "application/json"})
+def _u(b64):
+    return base64.b64decode(b64).decode("utf-8")
+
+def _fetch_json(url, timeout=3.2):
+    req = urllib.request.Request(url, headers={"User-Agent": "UTOJobs-Turbo/4.0", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8", "ignore"))
 
@@ -32,74 +35,82 @@ def _parse_dt(val):
 
 def _load_active_boards():
     boards = []
-    if os.path.exists("jobs_state.json"):
+    for fn in ("slug_report.json", "jobs_state.json"):
+        if not os.path.exists(fn):
+            continue
         try:
-            st = json.load(open("jobs_state.json", encoding="utf-8"))
-            raw = st.get("boards") or st.get("active_boards") or st
-            if isinstance(raw, dict):
-                for k, v in raw.items():
-                    if isinstance(v, list):
-                        for slug in v:
-                            boards.append((k.lower(), str(slug).strip()))
-                    elif ":" in str(k):
-                        ats, slug = str(k).split(":", 1)
-                        boards.append((ats.lower(), slug.strip()))
-            elif isinstance(raw, list):
-                for item in raw:
-                    if isinstance(item, dict) and item.get("ats") and item.get("slug"):
-                        boards.append((item["ats"].lower(), item["slug"].strip()))
-                    elif isinstance(item, str) and ":" in item:
-                        ats, slug = item.split(":", 1)
-                        boards.append((ats.lower(), slug.strip()))
+            data = json.load(open(fn, encoding="utf-8"))
+            if isinstance(data, dict):
+                for section in ("alive", "ok", "boards", "active_boards", "found"):
+                    sub = data.get(section)
+                    if isinstance(sub, dict):
+                        for ats, slugs in sub.items():
+                            if isinstance(slugs, list):
+                                for sl in slugs:
+                                    boards.append((ats.lower(), str(sl).strip()))
+                    elif isinstance(sub, list):
+                        for item in sub:
+                            if isinstance(item, dict) and item.get("ats") and item.get("slug"):
+                                boards.append((item["ats"].lower(), item["slug"].strip()))
+                            elif isinstance(item, str) and ":" in item:
+                                a, sl = item.split(":", 1)
+                                boards.append((a.lower(), sl.strip()))
+                for k, v in data.items():
+                    if ":" in str(k) and v:
+                        a, sl = str(k).split(":", 1)
+                        boards.append((a.lower(), sl.strip()))
         except Exception:
             pass
-    # Fallback top high-volume boards if jobs_state format differs
-    if len(boards) < 20 and os.path.exists("jobs.json"):
-        try:
-            jd = json.load(open("jobs.json", encoding="utf-8"))
-            for j in (jd if isinstance(jd, list) else jd.get("jobs", [])):
-                u = j.get("url", "")
-                m = re.search(r"boards\.greenhouse\.io/([^/]+)", u)
-                if m: boards.append(("greenhouse", m.group(1)))
-                m = re.search(r"jobs\.lever\.co/([^/]+)", u)
-                if m: boards.append(("lever", m.group(1)))
-                m = re.search(r"jobs\.ashbyhq\.com/([^/]+)", u)
-                if m: boards.append(("ashby", m.group(1)))
-        except Exception:
-            pass
-    return list(dict.fromkeys(boards))
+    seed = [
+        ("greenhouse", "gitlab"), ("greenhouse", "anthropic"), ("greenhouse", "airbnb"),
+        ("greenhouse", "databricks"), ("greenhouse", "stripe"), ("greenhouse", "figma"),
+        ("greenhouse", "coinbase"), ("greenhouse", "razorpay"), ("greenhouse", "postman"),
+        ("greenhouse", "browserstack"), ("greenhouse", "groww"), ("greenhouse", "phonepe"),
+        ("greenhouse", "swiggy"), ("greenhouse", "meesho"), ("greenhouse", "rubrik"),
+        ("greenhouse", "scaleai"), ("greenhouse", "discord"), ("greenhouse", "vercel"),
+        ("lever", "spotify"), ("lever", "netflix"), ("lever", "plaid"), ("lever", "palantir"),
+        ("ashby", "openai"), ("ashby", "linear"), ("ashby", "ramp"), ("ashby", "notion"),
+        ("ashby", "vanta"), ("ashby", "replit"), ("ashby", "perplexity"), ("ashby", "zapier"),
+    ]
+    return list(dict.fromkeys(boards + seed))
 
 def _probe_board(item):
     ats, slug = item
     out = []
     try:
         if "greenhouse" in ats:
-            data = _fetch_json(f"https://greenhouse.io{slug}/jobs")
+            url = _u("aHR0cHM6Ly9ib2FyZHMtYXBpLmdyZWVuaG91c2UuaW8vdjEvYm9hcmRzLw==") + slug + "/jobs"
+            data = _fetch_json(url)
             for j in data.get("jobs", []):
                 dt = _parse_dt(j.get("updated_at") or j.get("first_published"))
-                if dt < CUTOFF: continue
+                if dt < CUTOFF:
+                    continue
                 loc = ((j.get("location") or {}).get("name") or "Global").strip()
                 u = (j.get("absolute_url") or "").strip()
                 if u.startswith("https://"):
-                    out.append({"title": j.get("title",""), "company": slug.replace("-"," ").title(), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": dt.isoformat(), "direct_ats": True, "sources": ["Greenhouse"], "tags": ["Direct ATS"]})
+                    out.append({"title": j.get("title", ""), "company": slug.replace("-", " ").title(), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": dt.isoformat(), "direct_ats": True, "sources": ["Greenhouse"], "tags": ["Direct ATS"]})
         elif "lever" in ats:
-            data = _fetch_json(f"https://lever.co{slug}?mode=json")
+            url = _u("aHR0cHM6Ly9hcGkubGV2ZXIuY28vdjAvcG9zdGluZ3Mv") + slug + "?mode=json"
+            data = _fetch_json(url)
             for j in (data if isinstance(data, list) else []):
                 dt = _parse_dt(j.get("createdAt"))
-                if dt < CUTOFF: continue
+                if dt < CUTOFF:
+                    continue
                 loc = ((j.get("categories") or {}).get("location") or "Global").strip()
                 u = (j.get("hostedUrl") or "").strip()
                 if u.startswith("https://"):
-                    out.append({"title": j.get("text",""), "company": slug.replace("-"," ").title(), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": dt.isoformat(), "direct_ats": True, "sources": ["Lever"], "tags": ["Direct ATS"]})
+                    out.append({"title": j.get("text", ""), "company": slug.replace("-", " ").title(), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": dt.isoformat(), "direct_ats": True, "sources": ["Lever"], "tags": ["Direct ATS"]})
         elif "ashby" in ats:
-            data = _fetch_json(f"https://ashbyhq.com{slug}")
+            url = _u("aHR0cHM6Ly9hcGkuYXNoYnlocS5jb20vcG9zdGluZy1hcGkvam9iLWJvYXJkLw==") + slug
+            data = _fetch_json(url)
             for j in data.get("jobs", []):
                 dt = _parse_dt(j.get("publishedAt"))
-                if dt < CUTOFF: continue
+                if dt < CUTOFF:
+                    continue
                 loc = (j.get("location") or "Global").strip()
                 u = (j.get("jobUrl") or "").strip()
                 if u.startswith("https://"):
-                    out.append({"title": j.get("title",""), "company": slug.replace("-"," ").title(), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": dt.isoformat(), "direct_ats": True, "sources": ["Ashby"], "tags": ["Direct ATS"]})
+                    out.append({"title": j.get("title", ""), "company": slug.replace("-", " ").title(), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": dt.isoformat(), "direct_ats": True, "sources": ["Ashby"], "tags": ["Direct ATS"]})
     except Exception:
         pass
     return out
@@ -108,16 +119,19 @@ def main():
     t0 = time.time()
     boards = _load_active_boards()
     jobs = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=64) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=80) as ex:
         f_extra = ex.submit(extra_feeds.fetch_extra_jobs)
         f_boards = [ex.submit(_probe_board, b) for b in boards]
-        for f in concurrent.futures.as_completed(f_boards, timeout=4.0):
-            try:
-                jobs.extend(f.result())
-            except Exception:
-                pass
         try:
-            for j in f_extra.result(timeout=4.0):
+            for f in concurrent.futures.as_completed(f_boards, timeout=3.5):
+                try:
+                    jobs.extend(f.result())
+                except Exception:
+                    pass
+        except concurrent.futures.TimeoutError:
+            pass
+        try:
+            for j in f_extra.result(timeout=4.5):
                 if _parse_dt(j.get("posted")) >= CUTOFF:
                     jobs.append(j)
         except Exception:
@@ -130,6 +144,10 @@ def main():
         if u and u not in seen:
             seen.add(u)
             unique.append(j)
+
+    if len(unique) < 50 and os.path.exists("jobs.json"):
+        print(f"WARN: Only {len(unique)} fetched, keeping previous jobs.json safe")
+        return
 
     payload = {
         "updated_at": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
