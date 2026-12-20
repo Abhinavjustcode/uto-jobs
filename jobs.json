@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-20T06:04:58.980348+00:00",
-  "total": 2586,
+  "generated_at": "2026-12-20T06:43:06.741306+00:00",
+  "total": 2594,
   "jobs": [
+    {
+      "id": "551d635cb467a47a",
+      "title": "Sr. Tech Lead, Application Development 4D",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Tech-Lead--Application-Development-4D_JR10041038",
+      "posted": "2026-12-20T06:43:05.235484+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e32f3a212f24cba0",
+      "title": "Tech Lead, Application Development 4C",
+      "company": "Genpact",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Lead--Application-Development-4C_JR10037513",
+      "posted": "2026-12-20T06:43:05.235386+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "86e9953fec3925c3",
+      "title": "Business Development Associate - Real Estate",
+      "company": "Money Tree Realty Services",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=defaffeaeca4525d",
+      "posted": "2026-12-20T06:43:03.006986+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b41ac6a7ece1ebd4",
+      "title": "AI TOOLS & AUTOMATION",
+      "company": "Gamma Draconic",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ebe8746de7a4e677",
+      "posted": "2026-12-20T06:43:03.006909+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c662a1c47b705e3f",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://finstrat-management.breezy.hr/p/976fb07389ba-senior-software-engineer-ui-ux?source=indeed",
+      "posted": "2026-12-20T06:43:00.862793+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "bcf0b5a9da99eff9",
+      "title": "[C]-Sr. Tech Lead - Cloud Technologies Level 2",
+      "company": "Genpact",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Ph-V--STPI-Gurgaon/XMLNAME--C--Sr-Tech-Lead---Cloud-Technologies-Level-2_JR10041512",
+      "posted": "2026-12-20T06:42:56.684372+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5d85b6b235a3d783",
+      "title": "Senior Practice Manager (DPO)",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=203959&lang=en_US&jobPipeline=Indeed",
+      "posted": "2026-12-20T06:42:56.684337+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eee74e01a83c8df8",
+      "title": "Cloud Engineer",
+      "company": "Valocity",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://valocityglobal.bamboohr.com/careers/184",
+      "posted": "2026-12-20T06:42:56.683864+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "bff5f83e3a8b77c2",
       "title": "Founding Creative Lead",
