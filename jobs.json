@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T08:19:30.117998+00:00",
-  "total": 2745,
+  "generated_at": "2026-12-20T08:37:44.414703+00:00",
+  "total": 2746,
   "jobs": [
+    {
+      "id": "c5dee27e19f3f109",
+      "title": "ETL Lead Developer\u00a0(6-10 Years) \u2013 Pune",
+      "company": "FIS",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.fisglobal.com/us/en/job/FIGLUSJR0311412EXTERNAL/ETL-Lead-Developer-6-10-Years-Pune?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-20T08:37:40.852404+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "2c3957e62fe89181",
       "title": "Field Sales Executive \u2013 Itanagar",
