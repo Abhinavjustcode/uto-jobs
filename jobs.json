@@ -1,7 +1,237 @@
 {
-  "generated_at": "2026-12-20T15:01:55.040978+00:00",
-  "total": 2936,
+  "generated_at": "2026-12-20T15:04:42.048918+00:00",
+  "total": 2946,
   "jobs": [
+    {
+      "id": "4de1441013d58a80",
+      "title": "Social Worker",
+      "company": "ALL INDIA MOVEMENT FOR SERVICE",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=f863aaee75a78dea",
+      "posted": "2026-12-20T15:04:40.542558+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fad10b91720c94a7",
+      "title": "Management Assistant",
+      "company": "SMC corporation india pvt ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=70238b58894a7096",
+      "posted": "2026-12-20T15:04:40.542405+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "07475b9c51ccdc92",
+      "title": "Accounts Executive- Fresher",
+      "company": "Navarathna Housing Finance Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6b9c97b56cee68ad",
+      "posted": "2026-12-20T15:04:40.542288+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0f2653f707669048",
+      "title": "Medical Billing Executive - Non Voice (Freshers Only)",
+      "company": "INFINITY NEXTGEN ENTERPRISES PRIVATE LIMITED",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=5d6080ffeac68cda",
+      "posted": "2026-12-20T15:04:40.542143+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b9f18bd4b91955a3",
+      "title": "Tele Caller Executive",
+      "company": "ABC solutions private limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=d8c52086afb3d8c0",
+      "posted": "2026-12-20T15:04:40.542115+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7c267deeb1d4eece",
+      "title": "Junior Executive - HR",
+      "company": "Chilleta Foods Private Limited",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0ca65379ed333a41",
+      "posted": "2026-12-20T15:04:40.542038+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e4a159c3d020d9a5",
+      "title": "Lead Full Stack GenAI Engineer",
+      "company": "Persistent Systems",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-2026102214392817",
+      "posted": "2026-12-20T15:04:34.194590+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9f0b421090fb7f9d",
+      "title": "Senior Software Engineer, YouTube Commerce Platform",
+      "company": "Youtube",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.google.com/jobs/results/107048938808189638-senior-software-engineer/",
+      "posted": "2026-12-20T15:04:34.194527+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "37d4a6fd151fbdd5",
+      "title": "Senior Data Scientist",
+      "company": "Persistent Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.persistent.com/jobview/programmer-dev-india-pune-2026111716441055",
+      "posted": "2026-12-20T15:04:30.160209+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "79899a0d38b67a2d",
+      "title": "QEMU Simulation Engineer",
+      "company": "UST",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=0r8jNtfCoNRQoayPaSV5&lang=en&source=INDEED&ref=INDEED#detail/job/70091",
+      "posted": "2026-12-20T15:04:30.160109+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "01914e7acacbf2ba",
       "title": "Trainee Chartered Accountant",
