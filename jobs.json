@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T15:27:04.291343+00:00",
-  "total": 2952,
+  "generated_at": "2026-12-20T15:29:51.329230+00:00",
+  "total": 2953,
   "jobs": [
+    {
+      "id": "fed1426fe9043ef6",
+      "title": "Associate III - Data Engineering",
+      "company": "UST",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=wYt6nwc4L4r3Z6RDyTML&lang=en&source=INDEED&ref=INDEED#detail/job/70104",
+      "posted": "2026-12-20T15:29:41.423237+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e036f2231842750d",
       "title": "Sr Software Engineer - Software",
