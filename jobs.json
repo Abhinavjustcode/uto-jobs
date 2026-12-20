@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T07:58:18.303194+00:00",
-  "total": 2712,
+  "generated_at": "2026-12-20T08:01:06.006793+00:00",
+  "total": 2714,
   "jobs": [
+    {
+      "id": "080b1af3aba42887",
+      "title": "Customer Operations Specialist",
+      "company": "Reckitt",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.reckitt.com/job-invite/89044/?utm_source=Indeed&locale=en_GB",
+      "posted": "2026-12-20T08:01:04.498884+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "953d98352681b279",
+      "title": "Centre Operations and Administration Manager",
+      "company": "Mahindra Ecole Centrale",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.mahindrauniversity.edu.in/career/centre-operations-and-administration-manager/",
+      "posted": "2026-12-20T08:01:04.498645+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e9d7034138e1ff4a",
       "title": "Business Development Executive, LE/GE, GTS",
