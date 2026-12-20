@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T15:07:29.165530+00:00",
-  "total": 2947,
+  "generated_at": "2026-12-20T15:10:16.540224+00:00",
+  "total": 2948,
   "jobs": [
+    {
+      "id": "a651adde8f25c03d",
+      "title": "Assistant Manager \u2013 OFR Export Operations",
+      "company": "DHL",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV397457ENGLOBALEXTERNAL/Assistant-Manager-OFR-Export-Operations?utm_source=indeed&utm_medium=phenom-feeds&utm_campaign=organic_indeed",
+      "posted": "2026-12-20T15:10:15.034010+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e6cf5bbee9542eb7",
       "title": "Growth and Marketing Intern",
