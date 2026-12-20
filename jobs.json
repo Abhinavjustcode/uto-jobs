@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-20T07:44:22.326617+00:00",
-  "total": 2666,
+  "generated_at": "2026-12-20T07:47:09.578023+00:00",
+  "total": 2674,
   "jobs": [
+    {
+      "id": "b246e6c243887982",
+      "title": "Lead II - Software Engineering (Full Stack Lead Developer)",
+      "company": "UST",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://usource.ripplehire.com/candidate/?token=Uw128JZQabaiDnrouQF8&lang=en&source=INDEED&ref=INDEED#detail/job/69998",
+      "posted": "2026-12-20T07:47:08.070819+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "68aabe1171cdc4b7",
+      "title": "Technical Recruiter",
+      "company": "Zillow",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Bengaluru/Recruiter_P752362-1",
+      "posted": "2026-12-20T07:47:08.070742+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "80dc696b21a616b6",
+      "title": "Senior Full Stack Engineer (Python+ React)",
+      "company": "Mobility Global",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://mobility.wd503.myworkdayjobs.com/en-US/Mobility/job/Bengaluru-Karnataka/Senior-Full-Stack-Engineer--Python--React-or-Angular-_474",
+      "posted": "2026-12-20T07:47:08.070454+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "97f35702fc4d5427",
+      "title": "Business Analyst",
+      "company": "Indegene",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.indegene.com/job/Bangalore-Business-Analyst/62514644",
+      "posted": "2026-12-20T07:47:05.921660+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b20c7a72ab1da84a",
+      "title": "Gaming Attendant",
+      "company": "Nyxus the gaming experience",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0ed5b9ae44d5ba29",
+      "posted": "2026-12-20T07:47:03.627588+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d52518afd055035e",
+      "title": "AI/ML Intern",
+      "company": "TechnipFMC AI",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fdaeadb67f36be36",
+      "posted": "2026-12-20T07:47:03.627538+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a312a156814da8c8",
+      "title": "Technical Analyst Cyber Resilience and Trust",
+      "company": "Fidelity International",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://fil.wd3.myworkdayjobs.com/en-US/jobs/job/Gurgaon-Office/Technical-Analyst-Cyber-Resilience-and-Trust_J72861",
+      "posted": "2026-12-20T07:46:57.592291+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "43f3d9b23edb77c0",
+      "title": "Senior Manager",
+      "company": "Luminous Power Technologies",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.luminousindia.com/job/GURGAON-Senior-Manager-Hary/1371819966/",
+      "posted": "2026-12-20T07:46:57.592236+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "64f4300345788bd9",
       "title": "Senior Full Stack Software Engineer - Securities Trading / Order Capture",
