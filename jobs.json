@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-20T14:42:15.267866+00:00",
-  "total": 2890,
+  "generated_at": "2026-12-20T14:45:04.020243+00:00",
+  "total": 2894,
   "jobs": [
+    {
+      "id": "cf7c34df453f4a5b",
+      "title": "Social Media Manager",
+      "company": "Oliver Agency",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/xbhb5x2u1us",
+      "posted": "2026-12-20T14:45:02.511264+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e3eb44e5b185b66e",
+      "title": "Specialty Marketing Apprentice (Digital & Special Projects)",
+      "company": "Eli Lilly",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.lilly.com/us/en/job/R-117049",
+      "posted": "2026-12-20T14:45:02.511213+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "1db7c514206acc1a",
+      "title": "Senior Area Business Manager - Agency - Business Partner",
+      "company": "Hdfc Life Ltd",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.hdfclife.com/hdfc-careers/find-your-fit.html?jobRole=%20&location=&reqId=27153",
+      "posted": "2026-12-20T14:45:02.510808+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "109f3729c32263c1",
+      "title": "AGM - Warehouse & Logistics",
+      "company": "VodafoneZiggo",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.vodafoneidea.com/job/Lucknow-AGM-Warehouse-&-Logistics-Utta/1464564133/",
+      "posted": "2026-12-20T14:44:57.884963+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "268dd64f60b05db5",
       "title": "Senior Python Software Engineer",
