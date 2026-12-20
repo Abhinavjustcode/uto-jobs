@@ -1,7 +1,145 @@
 {
-  "generated_at": "2026-12-20T14:53:29.530235+00:00",
-  "total": 2911,
+  "generated_at": "2026-12-20T14:56:17.684258+00:00",
+  "total": 2917,
   "jobs": [
+    {
+      "id": "8121b5a8cfb9c7b0",
+      "title": "MIS cum Data Analyst",
+      "company": "cubic solution",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3fdcff18714a47ba",
+      "posted": "2026-12-20T14:56:14.293742+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "70f2288ddfa4646d",
+      "title": "Real Estate Sales Consultant",
+      "company": "Asif and Co",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=fb69dbba34852f20",
+      "posted": "2026-12-20T14:56:07.962187+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cc507288a2359c06",
+      "title": "Real Estate Sales Executive",
+      "company": "sanyadhingra4",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=aea5891fd850ba93",
+      "posted": "2026-12-20T14:56:07.962159+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "85895a24d39121ed",
+      "title": "real estate tele sales",
+      "company": "Discovery Homes India",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=51637aba3c4784bd",
+      "posted": "2026-12-20T14:56:07.961995+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c89390f5297a95cc",
+      "title": "sales executive",
+      "company": "KK Homes",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=87e70ae4b8bda471",
+      "posted": "2026-12-20T14:56:07.961962+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fc2d7ea9604b481e",
+      "title": "Front Office Executive",
+      "company": "STYLCOVE MODULARS PRIVATE LIMITED",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=6abc7700bd063fc4",
+      "posted": "2026-12-20T14:56:07.961886+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "f62c784d8265ff12",
       "title": "Senior Site Reliability Engineer",
