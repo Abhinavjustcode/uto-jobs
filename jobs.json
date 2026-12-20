@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T12:24:41.393331+00:00",
-  "total": 2833,
+  "generated_at": "2026-12-20T12:27:31.685737+00:00",
+  "total": 2836,
   "jobs": [
+    {
+      "id": "fa6b127c706a4ca6",
+      "title": "CP Mechanical Design engineer",
+      "company": "CNH Industrial",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://join.cnh.com/job/CP-Mechanical-Design-engineer/6795-en_US",
+      "posted": "2026-12-20T12:27:27.975824+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "04a10f8cc8f0635b",
+      "title": "Sr. Internal Auditor",
+      "company": "Lenovo",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/Sr-Internal-Auditor/85110",
+      "posted": "2026-12-20T12:27:27.975795+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "472304281a02c9ca",
+      "title": "Product Specialist, Policy gTech Ads Customer Experience",
+      "company": "Google",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.google.com/jobs/results/101538186529776326-product-specialist/",
+      "posted": "2026-12-20T12:27:27.975760+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "aae23b7e86abb42c",
       "title": "Engineer I, Platform Engineer",
