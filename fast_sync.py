@@ -15,7 +15,7 @@ def _u(b64):
     return base64.b64decode(b64).decode("utf-8")
 
 def _fetch_json(url, timeout=3.2):
-    req = urllib.request.Request(url, headers={"User-Agent": "UTOJobs-Turbo/4.0", "Accept": "application/json"})
+    req = urllib.request.Request(url, headers={"User-Agent": "UTOJobs-Turbo/5.0", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8", "ignore"))
 
@@ -149,8 +149,11 @@ def main():
         print(f"WARN: Only {len(unique)} fetched, keeping previous jobs.json safe")
         return
 
+    now_iso = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
     payload = {
-        "updated_at": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generated_at": now_iso,
+        "updated_at": now_iso,
+        "total": len(unique),
         "count": len(unique),
         "window_hours": 24,
         "jobs": unique,
