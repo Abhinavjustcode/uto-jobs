@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T07:27:39.174378+00:00",
-  "total": 2644,
+  "generated_at": "2026-12-20T07:30:26.686197+00:00",
+  "total": 2647,
   "jobs": [
+    {
+      "id": "69dbf3da6aefb460",
+      "title": "Apprentice - Representative, Universal Fraud (L04)",
+      "company": "Synchrony",
+      "location": "TS, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.synchronycareers.com/job/hyderabad/apprentice-representative-universal-fraud-l04/49398/104809709424",
+      "posted": "2026-12-20T07:30:22.957606+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Hyderabad",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "eda4a1cc4ba23c47",
+      "title": "Senior Executive Operations",
+      "company": "MAERSK",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Ops & HR",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/INCCU06---Kolkata---Building-No-1-Nabasan-Petrol-Pump/Senior-Executive-Operations_R207611",
+      "posted": "2026-12-20T07:30:18.526843+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "62ad000ac45b333a",
+      "title": "EXECUTIVE",
+      "company": "SPML Infra Ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://spml.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b23961c46826",
+      "posted": "2026-12-20T07:30:18.526578+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "85c0d8be5f666bd7",
       "title": "Sr. Engineer, Application Development 4B",
