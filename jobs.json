@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T12:35:55.576934+00:00",
-  "total": 2850,
+  "generated_at": "2026-12-20T12:38:42.841267+00:00",
+  "total": 2851,
   "jobs": [
+    {
+      "id": "c6d79685d3bfdb7b",
+      "title": "Guest Relation Executive",
+      "company": "Hyatt Centric Janakpuri, New Delhi",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.hyatt.com/en-US/careers/details/10880/JAN000203",
+      "posted": "2026-12-20T12:38:37.178413+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "8d7ce0a83a391126",
       "title": "Demand Manager",
