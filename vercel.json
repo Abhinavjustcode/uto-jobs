@@ -1,19 +1,6 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "redirects": [
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "uto-jobs.vercel.app"
-        }
-      ],
-      "destination": "https://vercel.app*",
-      "permanent": true
-    }
-  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -55,7 +42,7 @@
       ]
     }
   ],
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':!jobs.json' ':!jobs_state.json' ':!jobs.db' ':!slug_report.json' ':!discovered.json' ':!jobs' ':!sitemap.xml' ':!README.md'",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':!jobs.json' ':!discovered_ledger.json' ':!jobs_state.json' ':!jobs.db' ':!slug_report.json' ':!discovered.json' ':!jobs' ':!sitemap.xml' ':!README.md'",
   "framework": null,
   "buildCommand": "",
   "outputDirectory": "."
