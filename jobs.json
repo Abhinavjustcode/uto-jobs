@@ -1,7 +1,168 @@
 {
-  "generated_at": "2026-12-20T08:06:42.134541+00:00",
-  "total": 2736,
+  "generated_at": "2026-12-20T08:09:29.821818+00:00",
+  "total": 2743,
   "jobs": [
+    {
+      "id": "844c5546094f007e",
+      "title": "Customer Care Associate",
+      "company": "Shivila Technologies pvt ltd",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0b2559a68e954ae2",
+      "posted": "2026-12-20T08:09:21.846803+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0d33c07ba9849d35",
+      "title": "Tele - Caller - Admission Staff Support",
+      "company": "My First Choice",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=eab390040a435392",
+      "posted": "2026-12-20T08:09:21.846622+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "25281ee89d6a1695",
+      "title": "Data Entry Operator/Computer Operator",
+      "company": "checkoro.com",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e41cccf61635639b",
+      "posted": "2026-12-20T08:09:21.846578+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f03581b1ca785345",
+      "title": "Medical Typist",
+      "company": "Medical Website",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=b0b1b7cc9bbfa2d9",
+      "posted": "2026-12-20T08:09:21.846538+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "d2436556662d2d7a",
+      "title": "AI Artist \u2013 Cinematic Video Creation",
+      "company": "Tutopia Pvt Ltd.",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=94c8a57ba1c9fde3",
+      "posted": "2026-12-20T08:09:21.846290+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "43ddb6a2868907c8",
+      "title": "FRESHER WITH ADVANCE EXCEL KNOWLEDGE",
+      "company": "DHANANJAI LIFESTYLE LIMITED",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=694815b77fd871c7",
+      "posted": "2026-12-20T08:09:21.846237+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cd1a7cbab11ac0bf",
+      "title": "Office Assistant",
+      "company": "SREEMAA CHEMICALS",
+      "location": "WB, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4cce29a5330a74e3",
+      "posted": "2026-12-20T08:09:21.846150+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Kolkata",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "9167cf04c0abe39e",
       "title": "Media, Influencer and E-comm Marketing Manager",
