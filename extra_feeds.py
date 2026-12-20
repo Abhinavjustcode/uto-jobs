@@ -1,10 +1,10 @@
 import json
+import re
 import urllib.request
-import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 def _get(url, timeout=15):
-    req = urllib.request.Request(url, headers={"User-Agent": "UTO-Jobs-Aggregator/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "UTO-Jobs-Aggregator/1.0", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", "ignore")
 
@@ -12,14 +12,15 @@ def fetch_extra_jobs():
     out = []
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    # 1. WorkingNomads JSON API
     try:
         data = json.loads(_get("https://workingnomads.com"))
-        for item in data[:250]:
+        for item in data[:200]:
             title = (item.get("title") or "").strip()
             company = (item.get("company_name") or "").strip()
             url = (item.get("url") or "").strip()
             loc = (item.get("location") or "Worldwide Remote").strip()
-            if title and company and url.startswith("http"):
+            if title and company and url.startswith("https://"):
                 out.append({
                     "title": title,
                     "company": company,
@@ -27,52 +28,18 @@ def fetch_extra_jobs():
                     "country": "India" if "india" in loc.lower() else "Global",
                     "url": url,
                     "posted": item.get("pub_date") or now_iso,
-                    "direct_ats": True,
+                    "direct_ats": False,
                     "sources": ["WorkingNomads"],
-                    "tags": ["Remote", item.get("category_name") or "Tech"]
+                    "tags": ["Remote", item.get("category_name") or "Tech"],
                 })
     except Exception as e:
         print("WorkingNomads warning:", e)
 
-    wwr_feeds = [
-        "https://weworkremotely.com",
-        "https://weworkremotely.com",
-        "https://weworkremotely.com",
-        "https://weworkremotely.com"
-    ]
-    for feed_url in wwr_feeds:
-        try:
-            root = ET.fromstring(_get(feed_url))
-            for item in root.findall(".//item")[:80]:
-                raw_title = (item.findtext("title") or "").strip()
-                link = (item.findtext("link") or "").strip()
-                region = (item.findtext("region") or "Worldwide Remote").strip()
-                if ":" in raw_title:
-                    company, title = [x.strip() for x in raw_title.split(":", 1)]
-                else:
-                    company, title = "Remote Startup", raw_title
-                if title and link.startswith("http"):
-                    out.append({
-                        "title": title,
-                        "company": company,
-                        "location": region,
-                        "country": "India" if "india" in region.lower() else "Global",
-                        "url": link,
-                        "posted": now_iso,
-                        "direct_ats": True,
-                        "sources": ["WeWorkRemotely"],
-                        "tags": ["Remote", "Startup"]
-                    })
-        except Exception as e:
-            print("WWR warning:", e)
-
-
-    # --- High-Credibility Zero-Key APIs (The Muse India/Remote + Hacker News Direct) ---
-    import re
+    # 2. The Muse Public API (India + Software Engineering + Data Science)
     muse_urls = [
-        "https://" + "themuse.com",
-        "https://" + "themuse.com",
-        "https://" + "themuse.com",
+        "https://themuse.com",
+        "https://themuse.com",
+        "https://themuse.com",
     ]
     for m_url in muse_urls:
         try:
@@ -93,13 +60,14 @@ def fetch_extra_jobs():
                         "posted": item.get("publication_date") or now_iso,
                         "direct_ats": False,
                         "sources": ["TheMuse"],
-                        "tags": ["TheMuse", "Verified Co"] + [c.get("name", "") for c in (item.get("categories") or [])[:1]],
+                        "tags": ["TheMuse", "Verified Co"],
                     })
         except Exception as e:
             print("TheMuse warning:", e)
 
+    # 3. Hacker News Direct Startup Hiring Posts (Algolia API)
     try:
-        hn_url = "https://" + "algolia.com"
+        hn_url = "https://algolia.com"
         hn_data = json.loads(_get(hn_url, timeout=12))
         for h in hn_data.get("hits", []):
             txt = h.get("comment_text") or ""
@@ -126,4 +94,3 @@ def fetch_extra_jobs():
         print("HN Direct warning:", e)
 
     return out
-
