@@ -1,7 +1,214 @@
 {
-  "generated_at": "2026-12-20T12:30:19.535871+00:00",
-  "total": 2840,
+  "generated_at": "2026-12-20T12:33:08.273399+00:00",
+  "total": 2849,
   "jobs": [
+    {
+      "id": "e9834bf8e421f28d",
+      "title": "Associate - Data Analyst, Research & Training Programs",
+      "company": "Centre for Civil Society",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ccs.in/associate-data-analyst-research-training-programs",
+      "posted": "2026-12-20T12:33:04.799158+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "788b625b4a56fdd5",
+      "title": "Sales Compensation Systems Analyst",
+      "company": "Nutanix",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=oIcbBfwq&s=Indeed",
+      "posted": "2026-12-20T12:33:02.802298+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "af3273f238bcdc56",
+      "title": "Senior Data Analyst / Data Scientist \u2013 Assurance",
+      "company": "Siemens Healthineers",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP102168EXTERNALENGLOBAL/Senior-Data-Analyst-Data-Scientist-Assurance?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-20T12:33:02.802274+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "b2473aa393ace54d",
+      "title": "SR PRICING ANALYST I-INDIA",
+      "company": "Lumen",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.lumen.com/careers/job/1133916968867",
+      "posted": "2026-12-20T12:33:02.802246+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9f769de110bbb9c2",
+      "title": "Senior Content Analyst",
+      "company": "LSEG (London Stock Exchange Group)",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-BLR-Divyasree-Technopolis/Senior-Content-Analyst_R0124931",
+      "posted": "2026-12-20T12:33:02.802221+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f07c23359697cc0a",
+      "title": "Analyst Investment Reporting",
+      "company": "Empower",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.empower.com/job/bengaluru/analyst-investment-reporting/42743/104756431440",
+      "posted": "2026-12-20T12:33:02.802191+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "90cdd5b5bdc20500",
+      "title": "CA Industrial Trainee (12 Months)",
+      "company": "HSBC",
+      "location": "HR, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://portal.careers.hsbc.com/careers/job/563774612862307",
+      "posted": "2026-12-20T12:33:00.737673+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Gurugram",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5ab45a769ad1d535",
+      "title": "Senior Java Backend with GCP",
+      "company": "Luxoft",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://career.luxoft.com/jobs/senior-java-backend-with-gcp-31008",
+      "posted": "2026-12-20T12:32:58.626353+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "fc845cee7c4c2a16",
+      "title": "Engineer II, Software Engineer",
+      "company": "Semtech",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/IND---Pune/Engineer-II--Software-Engineer_REQ3766",
+      "posted": "2026-12-20T12:32:58.626066+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "a65d2bbfc3694079",
       "title": "Operations Manager",
