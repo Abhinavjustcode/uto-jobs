@@ -55,5 +55,8 @@
       ]
     }
   ],
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':!jobs.json' ':!jobs_state.json' ':!jobs.db' ':!slug_report.json' ':!discovered.json' ':!jobs' ':!sitemap.xml' ':!README.md'"
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':!jobs.json' ':!jobs_state.json' ':!jobs.db' ':!slug_report.json' ':!discovered.json' ':!jobs' ':!sitemap.xml' ':!README.md'",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "."
 }
