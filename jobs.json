@@ -1,7 +1,53 @@
 {
-  "generated_at": "2026-12-20T09:14:49.979421+00:00",
-  "total": 2748,
+  "generated_at": "2026-12-20T09:17:39.248810+00:00",
+  "total": 2750,
   "jobs": [
+    {
+      "id": "32deb4d52481c154",
+      "title": "Sales Executive",
+      "company": "We Grow Wealth Pvt Ltd",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1cac9142d8d34936",
+      "posted": "2026-12-20T09:17:32.826265+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "cb8039871ea83f57",
+      "title": "Social Media Executive",
+      "company": "Holyindia Service Private Limited",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=24ab178d0d6aa43a",
+      "posted": "2026-12-20T09:17:32.826170+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "793e5407e0035a90",
       "title": "Senior Software Engineer - Boomi Integration Developer",
