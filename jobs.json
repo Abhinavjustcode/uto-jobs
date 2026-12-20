@@ -1,7 +1,168 @@
 {
-  "generated_at": "2026-12-20T12:21:51.631483+00:00",
-  "total": 2826,
+  "generated_at": "2026-12-20T12:24:41.393331+00:00",
+  "total": 2833,
   "jobs": [
+    {
+      "id": "aae23b7e86abb42c",
+      "title": "Engineer I, Platform Engineer",
+      "company": "GSK",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.gsk.com/gb/en/job/453430?utm_source=indeed&utm_medium=phenom-feeds",
+      "posted": "2026-12-20T12:24:35.549364+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6953a9c528e33f60",
+      "title": "Tech S and T- Azure DevOps -Senior -RT-GD02",
+      "company": "EY",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.ey.com/ey/job/Bengaluru-Tech-S-and-T-Azure-DevOps-Senior-RT-GD02-KA-560016/1467318733/",
+      "posted": "2026-12-20T12:24:35.549302+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9535ae3f7102865d",
+      "title": "Business Architect",
+      "company": "Airbus",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Business-Architect_JR10467036",
+      "posted": "2026-12-20T12:24:35.549164+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "15af0fa844626646",
+      "title": "MBBS Intern",
+      "company": "Aariyamala Hospital",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=40ad19e1b012f44b",
+      "posted": "2026-12-20T12:24:31.246250+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ee181edfdb9396d5",
+      "title": "Desktop support Intern",
+      "company": "Instameta Worldwide Pvt. Ltd.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3547d5b6c6f1df49",
+      "posted": "2026-12-20T12:24:31.246209+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a91ba86c59d0ffb0",
+      "title": "Site Engineer Intern",
+      "company": "Austra Energy India Pvt Ltd",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=93460d7a4c8204b8",
+      "posted": "2026-12-20T12:24:31.245963+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8dd0245860fbf377",
+      "title": "Digital Marketing Intern",
+      "company": "mercury connections",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0839c491ff6ff72d",
+      "posted": "2026-12-20T12:24:31.245790+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "1c128d3b041b9059",
       "title": "Support Operations",
