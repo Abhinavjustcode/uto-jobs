@@ -69,8 +69,24 @@ def fetch_extra_jobs():
 
     def src_arbeitnow():
         res = []
-        data = json.loads(_get(_u("aHR0cHM6Ly93d3cuYXJiZWl0bm93LmNvbS9hcGkvam9iLWJvYXJkLWFwaQ==")))
-        for j in data.get("data", [])[:200]:
+        base_arb = _u("aHR0cHM6Ly93d3cuYXJiZWl0bm93LmNvbS9hcGkvam9iLWJvYXJkLWFwaT9wYWdlPQ==")
+        for pg in range(1, 11):
+            try:
+                data = json.loads(_get(base_arb + str(pg)))
+                rows = data.get("data", [])
+                if not rows:
+                    break
+                for j in rows:
+                    u = (j.get("url") or "").strip()
+                    loc = (j.get("location") or "Remote").strip()
+                    if u.startswith("https://"):
+                        res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["Arbeitnow"], "tags": ["Tech", "Arbeitnow"]})
+            except Exception:
+                break
+        return res
+
+    def _unused_arb_block():
+        for j in []:
             u = (j.get("url") or "").strip()
             loc = (j.get("location") or "Remote").strip()
             if u.startswith("https://"):
@@ -89,8 +105,24 @@ def fetch_extra_jobs():
 
     def src_himalayas():
         res = []
-        data = json.loads(_get(_u("aHR0cHM6Ly9oaW1hbGF5YXMuYXBwL2pvYnMvYXBpP2xpbWl0PTEwMA==")))
-        for j in data.get("jobs", []):
+        base_him = _u("aHR0cHM6Ly9oaW1hbGF5YXMuYXBwL2pvYnMvYXBpP2xpbWl0PTIwJm9mZnNldD0=")
+        for off in range(0, 200, 20):
+            try:
+                data = json.loads(_get(base_him + str(off)))
+                rows = data.get("jobs", [])
+                if not rows:
+                    break
+                for j in rows:
+                    u = (j.get("applicationLink") or j.get("guid") or "").strip()
+                    locs = ", ".join(j.get("locationRestrictions") or []) or "Worldwide Remote"
+                    if u.startswith("https://"):
+                        res.append({"title": j.get("title", ""), "company": j.get("companyName", ""), "location": locs, "country": "India" if "india" in locs.lower() else "Global", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["Himalayas"], "tags": ["Remote", "Himalayas"]})
+            except Exception:
+                break
+        return res
+
+    def _unused_him_block():
+        for j in []:
             u = (j.get("applicationLink") or j.get("guid") or "").strip()
             locs = ", ".join(j.get("locationRestrictions") or []) or "Worldwide Remote"
             if u.startswith("https://"):
