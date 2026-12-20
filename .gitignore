@@ -10,3 +10,6 @@ startup_dirs_cache.json
 .vercel
 .env*
 .backup/
+
+.surge/
+CNAME

@@ -807,17 +807,17 @@ function syncControls(){
 /* ---------- events ---------- */
 $('sf').onsubmit=e=>{e.preventDefault();runSearch($('q').value,true)};
 let deb;$('q').oninput=()=>{clearTimeout(deb);deb=setTimeout(()=>runSearch($('q').value,false),180)};
-$('levels').onclick=e=>{const b=e.target.closest('[data-lv]');if(!b)return;F.levels.has(b.dataset.lv)?F.levels.delete(b.dataset.lv):F.levels.add(b.dataset.lv);shown=50;syncControls();render()};
+if ($('levels')) $('levels').onclick =e=>{const b=e.target.closest('[data-lv]');if(!b)return;F.levels.has(b.dataset.lv)?F.levels.delete(b.dataset.lv):F.levels.add(b.dataset.lv);shown=50;syncControls();render()};
 for(const [id,key] of [['hours','hours'],['country','country'],['mode','mode'],['category','category'],['source','source']])
   $(id).onchange=e=>{F[key]=key==='hours'?+e.target.value:e.target.value;shown=50;render()};
-$('reset').onclick=()=>{Object.assign(F,{text:'',hours:99999,country:'',mode:'',category:'',source:'',savedOnly:false});F.levels=new Set();$('q').value='';$('hint').textContent='';shown=50;syncControls();render()};
-$('more').onclick=()=>{shown+=50;render()};
-$('savedBtn').onclick=()=>{F.savedOnly=!F.savedOnly;syncControls();render()};
-$('list').onclick=e=>{const b=e.target.closest('.star');if(!b)return;const id=b.dataset.id;
+if ($('reset')) $('reset').onclick =()=>{Object.assign(F,{text:'',hours:99999,country:'',mode:'',category:'',source:'',savedOnly:false});F.levels=new Set();$('q').value='';$('hint').textContent='';shown=50;syncControls();render()};
+if ($('more')) $('more').onclick =()=>{shown+=50;render()};
+if ($('savedBtn')) $('savedBtn').onclick =()=>{F.savedOnly=!F.savedOnly;syncControls();render()};
+if ($('list')) $('list').onclick =e=>{const b=e.target.closest('.star');if(!b)return;const id=b.dataset.id;
   if(saved[id])delete saved[id];else{const j=BYID.get(id);if(j)saved[id]=j}
   store.set('uto_saved',saved);render()};
-$('setBtn').onclick=()=>{const c=store.get('uto_llm',{});$('llmOn').checked=!!c.on;$('llmUrl').value=c.url||'http://localhost:11434';$('llmModel').value=c.model||'llama3.2';$('dlg').showModal()};
-$('dlgClose').onclick=()=>{store.set('uto_llm',{on:$('llmOn').checked,url:$('llmUrl').value.trim(),model:$('llmModel').value.trim()});$('dlg').close()};
+if ($('setBtn')) $('setBtn').onclick =()=>{const c=store.get('uto_llm',{});$('llmOn').checked=!!c.on;$('llmUrl').value=c.url||'http://localhost:11434';$('llmModel').value=c.model||'llama3.2';$('dlg').showModal()};
+if ($('dlgClose')) $('dlgClose').onclick =()=>{store.set('uto_llm',{on:$('llmOn').checked,url:$('llmUrl').value.trim(),model:$('llmModel').value.trim()});$('dlg').close()};
 addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}});
 
 
@@ -1125,7 +1125,7 @@ window.addEventListener('DOMContentLoaded', () => {
   const origFetch = window.fetch;
   window.fetch = function(input, init) {
     if (typeof input === "string" && input.includes("jobs.json") && !input.includes("githubusercontent.com")) {
-      const bust = (input.includes("?") ? "&" : "?") + "_rt=" + Date.now();
+      const bust = (RAW_URL.includes("?") ? "&" : "?") + "_rt=" + Date.now();
       return origFetch(RAW_URL + bust, { cache: "no-store" }).catch(() => origFetch(input + bust, { cache: "no-store" }));
     }
     return origFetch(input, init);
