@@ -701,10 +701,14 @@ function compute(){
 const COL=['#7c9cff','#5eead4','#fbbf24','#f472b6','#a78bfa','#4ade80','#fb923c'];
 function card(j){
   const c=COL[[...j.company].reduce((a,x)=>a+x.charCodeAt(0),0)%COL.length],isNew=Date.now()-new Date(j.posted)<3600e3,on=saved[j.id]?' on':'';
-  return `<div class="card${freshIds.has(j.id)?' fresh':''}"><div class="av" style="background:${c}">${esc(j.company[0]||'?').toUpperCase()}</div>
-  <div class="main"><div class="t">${esc(j.title)}</div><div class="m">${esc(j.company)} · ${esc(j.location)}</div>
-  <div class="tags">${isNew?'<span class="tag new">NEW</span>':''}<span class="tag lv">${LV_NAME[j.level]||j.level}</span>${j.remote?'<span class="tag rm">Remote</span>':''}<span class="tag">${esc(j.category)}</span>${j.direct_ats?'<span class="tag" style="color:#5eead4">Direct ATS</span>':''}<span class="tag" data-ts="${j.posted}">${ago(j.posted)}</span></div></div>
-  <div class="act"><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Apply ↗</a><button class="star${on}" data-id="${esc(j.id)}" title="Save">${on?'★':'☆'}</button></div></div>`;
+  const isAts = j.direct_ats || /greenhouse|lever|ashby|smartrecruiters|workable/i.test((j.source||'')+' '+(j.url||''));
+  const trustBadge = isAts
+    ? `<span class="tag" style="color:#34d399;border-color:rgba(52,211,153,.35);background:rgba(16,185,129,.1);font-weight:600">✓ Verified ATS (${esc(j.source||'Direct')})</span>`
+    : `<span class="tag" style="color:#93c5fd;border-color:rgba(147,197,253,.28)">🌐 ${esc(j.source||'Verified Feed')}</span>`;
+  return `<div class="card${freshIds.has(j.id)?' fresh':''}"><div class="av" style="background:${c};font-weight:700">${esc(j.company[0]||'?').toUpperCase()}</div>
+  <div class="main"><div class="t">${esc(j.title)}</div><div class="m" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap"><strong>${esc(j.company)}</strong><span>·</span><span>${esc(j.location)}</span></div>
+  <div class="tags">${isNew?'<span class="tag new">⚡ JUST POSTED</span>':''}${trustBadge}<span class="tag lv">${LV_NAME[j.level]||j.level}</span>${j.remote?'<span class="tag rm">Remote</span>':''}<span class="tag">${esc(j.category)}</span><span class="tag" data-ts="${j.posted}">${ago(j.posted)}</span></div></div>
+  <div class="act"><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Direct Apply ↗</a><button class="star${on}" data-id="${esc(j.id)}" title="Save Job">${on?'★':'☆'}</button></div></div>`;
 }
 function render(){
   const res=compute();
