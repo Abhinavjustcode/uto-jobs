@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-20T09:17:39.248810+00:00",
-  "total": 2750,
+  "generated_at": "2026-12-20T09:20:27.158428+00:00",
+  "total": 2753,
   "jobs": [
+    {
+      "id": "2a0f08a874b35b48",
+      "title": "Cloud Engineer",
+      "company": "Cognizant",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.cognizant.com/global-en/jobs/20000352906/cloud-engineer/",
+      "posted": "2026-12-20T09:20:25.649575+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "889c4e87825b1c84",
+      "title": "Python Software Engineer",
+      "company": "EPAM Systems",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltj493f420c23na54o_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-20T09:20:25.649227+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6fed9d85241d1213",
+      "title": "Senior software Engineer: Tieto Indtech (m/f/d)",
+      "company": "Tieto",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.tietoevry.com/job/senior-software-engineer-tieto-indtech-m-f-d-in-pune-india-jid-1712",
+      "posted": "2026-12-20T09:20:23.514903+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "32deb4d52481c154",
       "title": "Sales Executive",
