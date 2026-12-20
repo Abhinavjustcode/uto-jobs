@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-20T08:03:53.158684+00:00",
-  "total": 2732,
+  "generated_at": "2026-12-20T08:06:42.134541+00:00",
+  "total": 2736,
   "jobs": [
+    {
+      "id": "9167cf04c0abe39e",
+      "title": "Media, Influencer and E-comm Marketing Manager",
+      "company": "Castrol",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/3y5t5ls2teu",
+      "posted": "2026-12-20T08:06:40.624740+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "42eb1718ad4b271d",
+      "title": "Indusind-pvt rm-Kalpesh Joshi -Mum-Priyanka-Q3 (Diksha)",
+      "company": "Bharti Consultants",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.caypro.io/Home/ViewJobDetail?Id=B1XK%2fzfErPRV1t%2fG6EobnIM0NMAml7GcqVTaZtls08GChj0PWT9s1wgK%2fA6SljvVzc2EyLhLZ3zMPsUNCbeiUg%3d%3d",
+      "posted": "2026-12-20T08:06:40.624603+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7433fafd4b22d474",
+      "title": "Prime Banking- Supervisor",
+      "company": "HDFC Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/23426",
+      "posted": "2026-12-20T08:06:40.624470+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7fb2dac5cd32fc59",
+      "title": "Client Service Manager - Phoenix",
+      "company": "Standard Chartered Bank",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.standardchartered.com/job/Client-Service-Manager-Phoenix/64925-en_GB",
+      "posted": "2026-12-20T08:06:40.624415+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Mumbai",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "f2c1e0c682ea47ea",
       "title": "Data Entry Operator",
