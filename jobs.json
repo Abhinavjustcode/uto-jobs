@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T12:33:08.273399+00:00",
-  "total": 2849,
+  "generated_at": "2026-12-20T12:35:55.576934+00:00",
+  "total": 2850,
   "jobs": [
+    {
+      "id": "8d7ce0a83a391126",
+      "title": "Demand Manager",
+      "company": "Ericsson",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.ericsson.com/careers/job/563121777803957?domain=ericsson.com",
+      "posted": "2026-12-20T12:35:47.274344+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Noida",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "e9834bf8e421f28d",
       "title": "Associate - Data Analyst, Research & Training Programs",
