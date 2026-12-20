@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-20T06:57:01.236366+00:00",
-  "total": 2622,
+  "generated_at": "2026-12-20T07:16:31.252960+00:00",
+  "total": 2626,
   "jobs": [
+    {
+      "id": "50768141a76f4987",
+      "title": "Sales Representative",
+      "company": "Sciventra",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=64ee327400fa7d58",
+      "posted": "2026-12-20T07:16:19.625507+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "a2b8d91b1c98beab",
+      "title": "Retail Sales Executive",
+      "company": "By Adab",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=e8f4084dc0abec06",
+      "posted": "2026-12-20T07:16:19.625380+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "39c37bf07d643739",
+      "title": "Renewable energy Assistant Manager business development",
+      "company": "PRMK ENERGY",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=dd367a97dcee590e",
+      "posted": "2026-12-20T07:16:19.625211+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "45599012b479093b",
+      "title": "E-Commerce Executive ( Quick )",
+      "company": "ACA Ashu Career Aim",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=0626ccd625ff0e9d",
+      "posted": "2026-12-20T07:16:19.625144+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "dc6fd83bd2dfdd4d",
       "title": "Audit Assistant",
