@@ -1,7 +1,260 @@
 {
-  "generated_at": "2026-12-20T06:43:06.741306+00:00",
-  "total": 2594,
+  "generated_at": "2026-12-20T06:45:53.983180+00:00",
+  "total": 2605,
   "jobs": [
+    {
+      "id": "47ea190b6f8bd17f",
+      "title": "Sales executive",
+      "company": "RADIATE DESIGNS",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4fad9e34958a57c1",
+      "posted": "2026-12-20T06:45:43.556537+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "ba52c1b5aa962ba1",
+      "title": "Business Development Executive (BDE)",
+      "company": "IH&HM Infra pvt. litd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=39e532bd2c3e0f95",
+      "posted": "2026-12-20T06:45:43.556504+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "4aa6cffb3f09e011",
+      "title": "Sales : Sewage Treatment Plants Sales",
+      "company": "Waterneer Biokube Technologies",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=8e40f0665432ab67",
+      "posted": "2026-12-20T06:45:43.556470+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "c77b5c69564e12e9",
+      "title": "Corporate Sales Executive",
+      "company": "The OmniJobs",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=11222e1181dd469e",
+      "posted": "2026-12-20T06:45:43.556435+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "50258bb3625e0b78",
+      "title": "International Voice Process",
+      "company": "outpace consultancy service",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "intern",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=1ebd45ef19719328",
+      "posted": "2026-12-20T06:45:43.556330+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "5224ca1404822177",
+      "title": "Business Development Executive (BDE)",
+      "company": "Ultimate Business System Pvt Ltd",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=7e0e5876eb1b30b0",
+      "posted": "2026-12-20T06:45:43.556274+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "e6c5f0d5352ae538",
+      "title": "Business Development Executive (BDE)",
+      "company": "Made Easy Prime",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=19af59915a9d4bb9",
+      "posted": "2026-12-20T06:45:43.556214+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "f891af610921e380",
+      "title": "Performance Marketing Executive",
+      "company": "AWISH CLINIC",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=37ab0a6ef3968257",
+      "posted": "2026-12-20T06:45:43.556045+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "7205ff6abce5a457",
+      "title": "LUXURY RETAILE(SILVERWARE)",
+      "company": "Jewelglam",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=ae49fc32e276860d",
+      "posted": "2026-12-20T06:45:43.555983+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "8655b99e4a307e02",
+      "title": "Account Executive",
+      "company": "Arista Vault",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=4bab28e867248331",
+      "posted": "2026-12-20T06:45:43.555859+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "050d47d3c079b9fb",
+      "title": "Field Sales Executive \u2013 B2B Software Sales",
+      "company": "Aalekh",
+      "location": "DL, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Sales & Growth",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://in.indeed.com/viewjob?jk=3253a32a82b6093b",
+      "posted": "2026-12-20T06:45:43.555799+00:00",
+      "direct_ats": false,
+      "lang": "en",
+      "tags": [
+        "Delhi",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "551d635cb467a47a",
       "title": "Sr. Tech Lead, Application Development 4D",
