@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-20T07:41:35.552554+00:00",
-  "total": 2665,
+  "generated_at": "2026-12-20T07:44:22.326617+00:00",
+  "total": 2666,
   "jobs": [
+    {
+      "id": "64f4300345788bd9",
+      "title": "Senior Full Stack Software Engineer - Securities Trading / Order Capture",
+      "company": "EPAM Systems",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltf8v8i79smg9eq1x2_en?city=Pune&state=Maharashtra&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-20T07:44:10.923650+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "34b91760f940b22c",
       "title": "Principal Specialist - SAP MDG",
