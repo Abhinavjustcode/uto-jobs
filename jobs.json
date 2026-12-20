@@ -1,7 +1,122 @@
 {
-  "generated_at": "2026-12-20T14:45:04.020243+00:00",
-  "total": 2894,
+  "generated_at": "2026-12-20T14:47:52.722029+00:00",
+  "total": 2899,
   "jobs": [
+    {
+      "id": "6556759e9f528383",
+      "title": "Product Owner - Data Science/AI",
+      "company": "Capco",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://grnh.se/6ltc5mm61us",
+      "posted": "2026-12-20T14:47:51.213006+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9cccdb63daec11c3",
+      "title": "Sr Staff Product Manager - AI",
+      "company": "GE Vernova",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "staff",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.gevernova.com/de/sr-staff-product-manager-ai/job/R5062502",
+      "posted": "2026-12-20T14:47:51.212904+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "9afec1531aaea3d0",
+      "title": "Senior Product Manager - Tech, Verification Services",
+      "company": "Amazon.com",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Design",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://www.amazon.jobs/jobs/10629187/senior-product-manager--tech-verification-services?cmpid=DA_INAD200785B",
+      "posted": "2026-12-20T14:47:51.212879+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "77cc49370c0c4941",
+      "title": "Associate, Co-Founders' Office",
+      "company": "MrMed",
+      "location": "KA, India",
+      "country": "India",
+      "remote": false,
+      "level": "entry",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://eazymedtechnologies.greythr.com/hire/jobs/associate-co-founders-office",
+      "posted": "2026-12-20T14:47:51.212681+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Bengaluru",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "deb98cd6bb83f08d",
+      "title": "Front Office - Manager",
+      "company": "Marriott International",
+      "location": "UP, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.marriott.com/front-office-manager/job/PDX_MI_1EF3A6AA-E43D-4D63-9F24-66FCEA8505B4_22326162?utm_medium=jobboard&utm_source=indeed",
+      "posted": "2026-12-20T14:47:48.759707+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Lucknow",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "cf7c34df453f4a5b",
       "title": "Social Media Manager",
