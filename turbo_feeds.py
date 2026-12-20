@@ -48,7 +48,7 @@ def get_crazy_jobs():
     try:
         u3 = "https://hn.algolia." + "com/api/v1/search_by_date?tags=comment&query=hiring&hitsPerPage=30"
         for h in fetch_json(u3).get("hits", []):
-            txt = (h.get("comment_text") or "")[:95].replace("<p>", " ").replace("&#x27;", "'").strip()
+            import html as _h; raw_txt = _h.unescape(h.get("comment_text") or "").replace("<p>", " ").strip(); txt = raw_txt[:95] if any(k in raw_txt.lower() for k in ["remote", "engineer", "developer", "intern", "full-time", "apply", "@"]) and not raw_txt.startswith(">") else ""
             if txt and len(txt) > 25:
                 new_jobs.append({
                     "title": f"HN Startup Hiring: {txt}...",
