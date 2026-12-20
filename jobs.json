@@ -1,7 +1,145 @@
 {
-  "generated_at": "2026-12-20T13:50:52.698307+00:00",
-  "total": 2852,
+  "generated_at": "2026-12-20T14:28:16.697466+00:00",
+  "total": 2858,
   "jobs": [
+    {
+      "id": "82b8e1d9b95df959",
+      "title": "QA Engineer - In-House & Vendor Quality",
+      "company": "L&T Technology Services Ltd.",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://larsentoubrocareers.peoplestrong.com/api/cp/rest/altone/cp/job/1941282/v2?part=basic,organisational,descriprion,qualification,skills&isReqId=true",
+      "posted": "2026-12-20T14:28:13.173932+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "0df0e2bba62f85bd",
+      "title": "Quality Engineer",
+      "company": "Alfa Laval",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://alfalaval.wd3.myworkdayjobs.com/en-US/Alfa_Laval_jobs/job/Satara/Quality-Engineer_JR0050444",
+      "posted": "2026-12-20T14:28:13.173904+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "96d87f13ded87d44",
+      "title": "Software Development Engineer in Test",
+      "company": "SigFig",
+      "location": "Remote, India",
+      "country": "India",
+      "remote": true,
+      "level": "mid",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.lever.co/tandems/0d4255d1-21e1-4159-b30f-9afb1d66b631?lever-source=Indeed",
+      "posted": "2026-12-20T14:28:13.173788+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "India",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "6d38764a3229ee5f",
+      "title": "Senior Python Software Engineer - AI Agents",
+      "company": "EPAM Systems",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Data & AI",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/bltktsvc2j1sgtlfx4w_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-20T14:28:10.738289+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "185efc29bdead2c2",
+      "title": "Lead Python Web Software Engineer",
+      "company": "EPAM Systems",
+      "location": "TN, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://careers.epam.com/en/vacancy/blt2427p65ihx5oisep_en?city=Chennai&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta",
+      "posted": "2026-12-20T14:28:10.738208+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Chennai",
+        "India",
+        "Indeed"
+      ]
+    },
+    {
+      "id": "217e8f7da9e5dc2e",
+      "title": "Application Developer Senior Lead - Senior Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "country": "India",
+      "remote": false,
+      "level": "senior",
+      "category": "Engineering",
+      "source": "Indeed India",
+      "sources": [
+        "Indeed India"
+      ],
+      "url": "https://jobs.citi.com/job/pune/application-developer-senior-lead-senior-vice-president/287/104716272656",
+      "posted": "2026-12-20T14:28:04.405529+00:00",
+      "direct_ats": true,
+      "lang": "en",
+      "tags": [
+        "Pune",
+        "India",
+        "Indeed"
+      ]
+    },
     {
       "id": "69a79b7cc733a139",
       "title": "Senior Analyst Investment Reporting",
