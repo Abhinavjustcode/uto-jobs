@@ -1,4 +1,4 @@
-import concurrent.futures, datetime, json, pathlib, re, subprocess, urllib.request
+import concurrent.futures, datetime, hashlib, json, pathlib, re, subprocess, urllib.request
 
 LEDGER_PATH = pathlib.Path("discovered_ledger.json")
 JOBS_PATH = pathlib.Path("jobs.json")
@@ -105,6 +105,10 @@ def probe_board(spec):
     return india + other
 
 def enrich_job(j):
+    if not j.get("id") and j.get("url"):
+        j["id"] = hashlib.sha1(j["url"].strip().encode()).hexdigest()[:16]
+    if not j.get("source") and j.get("sources"):
+        j["source"] = j["sources"][0]
     title_l = (j.get("title") or "").lower()
     loc_l = (j.get("location") or "").lower()
     tags = list(dict.fromkeys(j.get("tags") or []))

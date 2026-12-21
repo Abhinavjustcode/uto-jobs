@@ -43,7 +43,13 @@ def map_cat(title):
 
 jobs_file = Path("jobs.json")
 existing = json.loads(jobs_file.read_text(encoding="utf-8")) if jobs_file.exists() else {"jobs": []}
-by_id = {j["id"]: j for j in existing.get("jobs", []) if "news.google" not in (j.get("url") or "")}
+by_id = {}
+for j in existing.get("jobs", []):
+    if "news.google" in (j.get("url") or ""):
+        continue
+    jid = j.get("id") or hashlib.md5((j.get("url") or "").encode()).hexdigest()[:16]
+    j["id"] = jid
+    by_id[jid] = j
 
 # Pick 6 fresh role+city pairs every cycle so each 2.5m run discovers new Indian jobs fast
 pairs = [(random.choice(ROLES), c) for c in random.sample(CITIES, 6)]

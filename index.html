@@ -626,10 +626,48 @@ async function liveBrowserFetch(){
 }
 
 /* ---------- data loading + live refresh ---------- */
+const LV_ALIAS={intern:'intern',entry:'entry','1-2yrs':'1-2yrs',mid:'mid',senior:'senior',staff:'senior',junior:'entry','mid-level':'mid','mid level':'mid','intern / entry':'intern','intern/entry':'intern','entry level':'entry','entry-level':'entry','lead / staff':'senior','lead/staff':'senior',lead:'senior',principal:'senior'};
+function normLevel(j){
+  const raw=String(j.level||'').toLowerCase().trim();
+  return LV_ALIAS[raw] || lvl(j.title||'');
+}
+function normCategory(j){
+  if(j.category)return j.category;
+  const dom=String(j.ml_domain||'').toLowerCase();
+  if(/ai|ml|data/.test(dom))return 'Data & AI';
+  if(dom==='product')return 'Product';
+  if(/frontend|backend|devops|software/.test(dom))return 'Engineering';
+  return catOf(j.title||'');
+}
+function normJob(j){
+  if(!j || !j.title || !/^https?:/.test(j.url||''))return null;
+  const pd=new Date(String(j.posted || j.discovered_at || '').replace(' ','T'));
+  const posted=isNaN(pd) ? new Date().toISOString() : pd.toISOString();
+  const location=j.location || 'Not specified';
+  const remote=!!j.remote || /remote|wfh|work from home|anywhere/i.test(location+' '+j.title);
+  const sources=Array.isArray(j.sources)?j.sources:[];
+  return {
+    ...j,
+    id:j.id || hid(j.url),
+    title:j.title,
+    company:j.company || 'Unknown',
+    location,
+    country:j.country || ctry(location,remote),
+    remote,
+    level:normLevel(j),
+    category:normCategory(j),
+    source:j.source || sources[0] || 'Feed',
+    sources:sources.length?sources:(j.source?[j.source]:[]),
+    posted,
+    discovered_at:j.discovered_at || posted,
+    lang:j.lang || 'en'
+  };
+}
 function ingest(list,announce){
-  const cutoff=Date.now()-30*24*3600e3;let added=0;
-  for(const j of list){
-    if(!j||!j.id||BYID.has(j.id))continue;
+  let added=0;
+  for(const raw of (list||[])){
+    const j=normJob(raw);
+    if(!j || BYID.has(j.id))continue;
     if(j.lang && j.lang!=='en')continue;
     BYID.set(j.id,j);added++;if(announce)freshIds.add(j.id);
   }

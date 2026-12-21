@@ -1,5 +1,6 @@
 import base64
 import concurrent.futures
+import hashlib
 import json
 import os
 import time
@@ -166,6 +167,10 @@ def main():
     if len(unique) < 50 and os.path.exists("jobs.json"):
         print(f"WARN: Only {len(unique)} fetched, keeping previous jobs.json safe")
         return
+
+    for j in unique:
+        if not j.get("id") and j.get("url"):
+            j["id"] = hashlib.sha1(j["url"].encode()).hexdigest()[:16]
 
     now_iso = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
     payload = {

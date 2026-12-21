@@ -43,14 +43,20 @@ jobs:
           git config user.name "uto-bot"
           git config user.email "uto-bot@github.com"
           python3 generate_seo_pages.py
-          git add jobs.json sitemap.xml README.md jobs/
+          git add -A
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0
           fi
           git commit -m "chore: auto-sync jobs $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push origin main && exit 0
+            if GIT_EDITOR=true git pull --rebase --autostash -X ours origin main; then
+              python3 generate_seo_pages.py
+              git add -A
+              git diff --staged --quiet || git commit --amend --no-edit
+              git push origin main && exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
             sleep 3
           done
           exit 1

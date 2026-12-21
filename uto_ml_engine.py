@@ -37,6 +37,8 @@ def execute_ml(jobs_path="jobs.json"):
             continue
         seen_sigs[ck].append(sig)
         comp_freq[ck] += 1
+        if not j.get("id") and j.get("url"):
+            j["id"] = hashlib.sha1(j["url"].encode()).hexdigest()[:16]
 
         tset = set(toks)
         best_d, best_s = "Software", 0.0
