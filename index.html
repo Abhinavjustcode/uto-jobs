@@ -1213,10 +1213,16 @@ window.addEventListener('DOMContentLoaded', () => {
 
   // Intercept any cached /jobs.json fetch to prefer fresh network data
   const origFetch = window.fetch;
+  let _jobsP = null, _jobsAt = 0;
   window.fetch = function(input, init) {
-    if (typeof input === "string" && input.includes("jobs.json") && !input.includes("githubusercontent.com")) {
-      const bust = (RAW_URL.includes("?") ? "&" : "?") + "_rt=" + Date.now();
-      return origFetch(RAW_URL + bust, { cache: "no-store" }).catch(() => origFetch(input + bust, { cache: "no-store" }));
+    if (typeof input === "string" && input.includes("jobs.json")) {
+      if (_jobsP && Date.now() - _jobsAt < 8000) return _jobsP.then(r => r.clone());
+      _jobsAt = Date.now();
+      const bust = "?_rt=" + _jobsAt;
+      _jobsP = origFetch(RAW_URL + bust, { cache: "no-store" })
+        .then(r => r.ok ? r : origFetch(LOCAL_URL + bust, { cache: "no-store" }))
+        .catch(() => origFetch(LOCAL_URL + bust, { cache: "no-store" }));
+      return _jobsP.then(r => r.clone());
     }
     return origFetch(input, init);
   };
