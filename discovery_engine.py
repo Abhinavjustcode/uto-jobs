@@ -50,9 +50,9 @@ def probe_board(spec):
         if kind == "gh":
             u = f"https://boards-api.greenhouse." + f"io/v1/boards/{slug}/jobs"
             data = fetch_json(u).get("jobs", [])
-            for item in data[:40]:
+            for item in data[:400]:
                 loc = (item.get("location") or {}).get("name") or default_region
-                is_in = any(c in loc.lower() for c in INDIA_CITIES) or "india" in default_region.lower()
+                is_in = any(c in loc.lower() for c in INDIA_CITIES) or ("india" in default_region.lower() and loc == default_region)
                 results.append({
                     "title": item.get("title", "").strip(),
                     "company": company,
@@ -67,9 +67,9 @@ def probe_board(spec):
         elif kind == "lever":
             u = f"https://api.lever." + f"co/v0/postings/{slug}?mode=json"
             data = fetch_json(u)
-            for item in data[:40]:
+            for item in data[:400]:
                 loc = (item.get("categories") or {}).get("location") or default_region
-                is_in = any(c in loc.lower() for c in INDIA_CITIES) or "india" in default_region.lower()
+                is_in = any(c in loc.lower() for c in INDIA_CITIES) or ("india" in default_region.lower() and loc == default_region)
                 results.append({
                     "title": item.get("text", "").strip(),
                     "company": company,
@@ -84,9 +84,9 @@ def probe_board(spec):
         elif kind == "ashby":
             u = f"https://api.ashbyhq." + f"com/posting-api/job-board/{slug}"
             data = fetch_json(u).get("jobs", [])
-            for item in data[:40]:
+            for item in data[:400]:
                 loc = item.get("location") or default_region
-                is_in = any(c in loc.lower() for c in INDIA_CITIES) or "india" in default_region.lower()
+                is_in = any(c in loc.lower() for c in INDIA_CITIES) or ("india" in default_region.lower() and loc == default_region)
                 results.append({
                     "title": item.get("title", "").strip(),
                     "company": company,
@@ -100,7 +100,9 @@ def probe_board(spec):
                 })
     except Exception:
         pass
-    return results
+    india = [r for r in results if r["country"] == "India"]
+    other = [r for r in results if r["country"] != "India"][:40]
+    return india + other
 
 def enrich_job(j):
     title_l = (j.get("title") or "").lower()
