@@ -1,33 +1,71 @@
 """finalize_jobs.py - last step before commit. Makes every job usable by the site.
-The site silently drops jobs without `id`, and its level filter only knows
-intern / entry / 1-2yrs / mid / senior. Idempotent, safe to run repeatedly."""
-import hashlib, json, re
+Sanitizes HTML entities, multiline LinkedIn dumps, Indiana/India false positives,
+and non-job X/Twitter noise. Idempotent, safe to run repeatedly."""
+import hashlib, html, json, re
 from pathlib import Path
 from jobspy_india import map_cat, map_level
+
+INDIA_RX = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|chandigarh|mohali|bhubaneswar|lucknow|kanpur|coimbatore|thiruvananthapuram|trivandrum|ghaziabad|faridabad)\b", re.I)
+BAD_TITLE_RX = re.compile(r"^(search|jobs|careers|home|about|reposts by .+)$", re.I)
+X_PROFILE_RX = re.compile(r"^[^-]+ - X$", re.I)
+HIRING_KW_RX = re.compile(r"\b(hiring|role|intern|engineer|developer|designer|manager|analyst|architect|lead|sde|swe|opening|opportunity|apply|job)\b", re.I)
+
+def clean_text(val: str) -> str:
+    txt = html.unescape(str(val or ""))
+    # Cut off LinkedIn multiline metadata dumps ("Company\n  City...\n  18 minutes ago")
+    first_line = txt.splitlines()[0] if txt.splitlines() else txt
+    return re.sub(r"\s+", " ", first_line).strip()
 
 p = Path("jobs.json")
 d = json.loads(p.read_text(encoding="utf-8"))
 jobs = d["jobs"] if isinstance(d, dict) else d
 out, seen, fixed = [], set(), 0
+
 for j in jobs:
-    title, url = (j.get("title") or "").strip(), (j.get("url") or "").strip()
+    title = clean_text(j.get("title"))
+    url = (j.get("url") or "").strip()
     if not title or not url.lower().startswith("http") or not j.get("posted"):
         continue
+    if BAD_TITLE_RX.match(title):
+        continue
+    if X_PROFILE_RX.match(title) and not HIRING_KW_RX.search(title):
+        continue
+
+    company = clean_text(j.get("company")) or "Unknown"
+    location = clean_text(j.get("location"))
+
+    # Fix Indiana -> India false positive using word boundaries
+    tags = [t for t in (j.get("tags") or []) if t != "India"]
+    if INDIA_RX.search(f"{location} {title}"):
+        country = "India"
+        if "India" not in tags:
+            tags.append("India")
+    else:
+        country = "Global" if (j.get("country") == "India") else (j.get("country") or "Global")
+
     if not j.get("id"):
         j["id"] = hashlib.md5(re.sub(r"[?#].*$", "", url).lower().encode()).hexdigest()[:16]
         fixed += 1
     if j["id"] in seen:
         continue
     seen.add(j["id"])
+
+    j["title"] = title
+    j["company"] = company
+    j["location"] = location
+    j["country"] = country
+    j["tags"] = tags
     j["source"] = j.get("source") or (j.get("sources") or ["Direct"])[0]
     j["sources"] = j.get("sources") or [j["source"]]
     j["level"] = map_level(title)
     j["category"] = j.get("category") if j.get("category") in ("Engineering", "Data & AI", "Design", "Sales & Growth", "Ops & HR") else map_cat(title)
-    j["remote"] = bool(j.get("remote")) or "remote" in f"{title} {j.get('location') or ''} {' '.join(j.get('tags') or [])}".lower()
+    j["remote"] = bool(j.get("remote")) or "remote" in f"{title} {location} {' '.join(tags)}".lower()
     out.append(j)
+
 if isinstance(d, dict):
     d.update({"jobs": out, "total": len(out), "count": len(out), "india_count": sum(1 for x in out if x.get("country") == "India")})
 else:
     d = {"jobs": out, "total": len(out)}
+
 p.write_text(json.dumps(d, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
 print(f"FINALIZE: {len(out)} jobs ok | ids added {fixed} | dropped {len(jobs) - len(out)}")
