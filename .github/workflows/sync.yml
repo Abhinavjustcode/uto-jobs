@@ -46,7 +46,7 @@ jobs:
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore: auto-sync jobs $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "chore: auto-sync jobs $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push origin main && exit 0
             sleep 3
