@@ -45,12 +45,5 @@
   "ignoreCommand": "git log -1 --pretty=%B | grep -q \"skip ci\" && exit 0 || exit 1",
   "framework": null,
   "buildCommand": "",
-  "outputDirectory": ".",
-  "redirects": [
-    {
-      "source": "/jobs.json",
-      "destination": "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json",
-      "permanent": false
-    }
-  ]
+  "outputDirectory": "."
 }
