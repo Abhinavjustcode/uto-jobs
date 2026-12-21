@@ -1,18 +1,18 @@
 """finalize_jobs.py - last step before commit. Makes every job usable by the site.
 Sanitizes HTML entities, multiline LinkedIn dumps, Indiana/India false positives,
-and non-job X/Twitter noise. Idempotent, safe to run repeatedly."""
+non-job X/Twitter noise, and scam/non-tech spam. Idempotent, safe to run repeatedly."""
 import hashlib, html, json, re
 from pathlib import Path
 from jobspy_india import map_cat, map_level
 
 INDIA_RX = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|chandigarh|mohali|bhubaneswar|lucknow|kanpur|coimbatore|thiruvananthapuram|trivandrum|ghaziabad|faridabad)\b", re.I)
 BAD_TITLE_RX = re.compile(r"^(search|jobs|careers|home|about|reposts by .+)$", re.I)
+SCAM_RX = re.compile(r"\b(bodyguard|security guard|telecaller|registration fee|pay to apply|whatsapp only|earn daily|telegram group|data entry work from home|part time typing|building material)\b", re.I)
 X_PROFILE_RX = re.compile(r"^[^-]+ - X$", re.I)
 HIRING_KW_RX = re.compile(r"\b(hiring|role|intern|engineer|developer|designer|manager|analyst|architect|lead|sde|swe|opening|opportunity|apply|job)\b", re.I)
 
 def clean_text(val: str) -> str:
     txt = html.unescape(str(val or ""))
-    # Cut off LinkedIn multiline metadata dumps ("Company\n  City...\n  18 minutes ago")
     first_line = txt.splitlines()[0] if txt.splitlines() else txt
     return re.sub(r"\s+", " ", first_line).strip()
 
@@ -26,7 +26,7 @@ for j in jobs:
     url = (j.get("url") or "").strip()
     if not title or not url.lower().startswith("http") or not j.get("posted"):
         continue
-    if BAD_TITLE_RX.match(title):
+    if BAD_TITLE_RX.match(title) or SCAM_RX.search(title):
         continue
     if X_PROFILE_RX.match(title) and not HIRING_KW_RX.search(title):
         continue
@@ -34,7 +34,6 @@ for j in jobs:
     company = clean_text(j.get("company")) or "Unknown"
     location = clean_text(j.get("location"))
 
-    # Fix Indiana -> India false positive using word boundaries
     tags = [t for t in (j.get("tags") or []) if t != "India"]
     if INDIA_RX.search(f"{location} {title}"):
         country = "India"
