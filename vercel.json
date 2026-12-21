@@ -42,7 +42,7 @@
       ]
     }
   ],
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':!jobs.json' ':!discovered_ledger.json' ':!jobs_state.json' ':!jobs.db' ':!slug_report.json' ':!discovered.json' ':!jobs' ':!sitemap.xml' ':!README.md'",
+  "ignoreCommand": "git log -1 --pretty=%B | grep -q \"skip ci\" && exit 0 || exit 1",
   "framework": null,
   "buildCommand": "",
   "outputDirectory": ".",
