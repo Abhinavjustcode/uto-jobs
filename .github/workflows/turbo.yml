@@ -23,6 +23,7 @@ jobs:
       - name: Auto-Extract & ML Rank (5K+ Jobs)
         run: |
           python3 india_ats_crawler.py --merge || true
+          python3 india_ats_crawler.py --merge || true
           python3 discovery_engine.py || true
           python3 uto_ml_engine.py || true
       - name: Auto-Approve Commit & Push
