@@ -109,7 +109,7 @@ async def enrich(client, cfg, fetchers, names_out, args):
 async def _http(client, method, url, **kw):
     for _ in range(2):
         try:
-            r = await client.request(method, url, timeout=20, **kw)
+            r = await client.request(method, url, timeout=6, **kw)
             if r.status_code == 200:
                 return r.json()
             if r.status_code in (401, 403, 404, 429):

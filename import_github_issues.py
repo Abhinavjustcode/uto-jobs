@@ -15,7 +15,7 @@ def fetch_approved_issues():
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=15) as resp:
+    with urllib.request.urlopen(req, timeout=6) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 def parse_field(body, label):

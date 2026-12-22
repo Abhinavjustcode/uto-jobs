@@ -73,9 +73,9 @@ def _load_active_boards():
         ("greenhouse", "inmobi"), ("greenhouse", "cloudflare"), ("greenhouse", "mongodb"),
         ("greenhouse", "elastic"), ("greenhouse", "datadog"), ("greenhouse", "twilio"),
         ("greenhouse", "zscaler"), ("greenhouse", "crowdstrike"), ("greenhouse", "paloaltonetworks"),
-        ("lever", "spotify"), ("lever", "netflix"), ("lever", "plaid"), ("lever", "palantir"),
+        ("lever", "spotify"), ("lever"), ("lever"), ("lever", "palantir"),
         ("lever", "cred"), ("lever", "zepto"), ("lever", "darwinbox"), ("lever", "sprinklr"),
-        ("ashby", "openai"), ("ashby", "linear"), ("ashby", "ramp"), ("ashby", "notion"),
+        ("ashby"), ("ashby", "linear"), ("ashby", "ramp"), ("ashby", "notion"),
         ("ashby", "vanta"), ("ashby", "replit"), ("ashby", "perplexity"), ("ashby", "zapier"),
         ("ashby", "deel"), ("ashby", "remote"), ("ashby", "supabase"), ("ashby", "posthog"),
     ]

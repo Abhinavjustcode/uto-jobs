@@ -62,11 +62,11 @@ GREENHOUSE = [
     "razorpaysoftwareprivatelimited", "sharechat", "swiggy", "browserstack", "freshworks",
 ]
 LEVER = [
-    "cred", "meesho", "palantir", "spotify", "plaid", "zeta", "upgrad", "paytm",
+    "cred", "meesho", "palantir", "spotify", "zeta", "upgrad", "paytm",
     "dream11", "mindtickle", "cleartax", "slice", "rapido", "jar", "lenskart",
 ]
 ASHBY = [
-    "notion", "ramp", "linear", "openai", "supabase", "cohere", "deel", "replit", "zapier",
+    "notion", "ramp", "linear", "supabase", "cohere", "deel", "replit", "zapier",
     "posthog", "vanta", "retool", "mercury", "watershed", "sierra", "perplexity",
 ]
 SMARTRECRUITERS = ["Visa", "Bosch", "Ubisoft", "Freshworks", "Siemens", "McDonalds"]
@@ -96,7 +96,7 @@ ASHBY += [
     "clay", "hex", "mercor", "decagon", "harvey", "glean", "modal", "baseten", "temporal", "airtable",
     "benchling", "turing", "remote", "oyster", "rippling", "lattice", "gong", "neon", "motherduck",
     "vercel", "railway", "render", "fly", "resend", "cursor", "elevenlabs", "runway", "synthesia",
-    "mistral", "huggingface", "weights-and-biases", "labelbox", "scale", "snorkel", "pinecone",
+    "huggingface", "weights-and-biases", "labelbox", "scale", "snorkel", "pinecone",
     "weaviate", "qdrant", "chroma", "langchain", "llamaindex", "crewai", "n8n", "zapier", "make",
 ]
 SMARTRECRUITERS += ["Infosys", "WiproLimited", "Sapient", "Publicis", "Capgemini", "Accenture", "Cognizant"]

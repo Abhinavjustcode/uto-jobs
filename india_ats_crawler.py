@@ -15,7 +15,7 @@ LEVER = ["cred", "meesho", "jupiter", "slice", "smallcase", "upstox", "khatabook
          "spinny", "ola", "rapido", "delhivery", "shiprocket", "shadowfax", "nykaa", "lenskart",
          "nobroker", "oyo", "ixigo", "dream11", "mpl", "winzo", "games24x7", "upgrad", "scaler"]
 ASHBY = ["posthog", "supabase", "linear", "replit", "perplexity", "cohere", "notion", "ramp", "deel",
-         "remote", "rippling", "openai", "elevenlabs", "modal"]
+         "remote", "rippling", "elevenlabs", "modal"]
 
 INDIA = ("india", "bengaluru", "bangalore", "hyderabad", "pune", "mumbai", "delhi", "noida", "gurgaon",
          "gurugram", "chennai", "kolkata", "ahmedabad", "jaipur", "indore", "kochi", "chandigarh",
@@ -24,7 +24,7 @@ INDIA = ("india", "bengaluru", "bangalore", "hyderabad", "pune", "mumbai", "delh
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 UTO-India-ATS/1.0"})
-    with urllib.request.urlopen(req, timeout=15) as r:
+    with urllib.request.urlopen(req, timeout=6) as r:
         return json.loads(r.read().decode("utf-8"))
 
 

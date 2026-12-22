@@ -9,14 +9,14 @@ LEDGER_FILE = ROOT / "discovered_ledger.json"
 HEALTH_FILE = ROOT / "pipeline_health.json"
 
 SCRAPERS = [
-    ("core_ats", ["python3", "sync_jobs.py", "--region", "all"], 140),
-    ("india_ats", ["python3", "india_ats_crawler.py"], 90),
+    ("core_ats", ["python3", "sync_jobs.py", "--region", "all"], 65),
+    ("india_ats", ["python3", "india_ats_crawler.py"], 55),
     ("india_boost", ["python3", "india_discovery_boost.py"], 75),
     ("wellfound", ["python3", "wellfound_scraper.py"], 75),
     ("global_dev", ["python3", "global_dev_scraper.py"], 75),
     ("extra_feeds", ["python3", "extra_feeds.py"], 60),
     ("turbo_feeds", ["python3", "turbo_feeds.py"], 60),
-    ("jobspy_india", ["python3", "jobspy_india.py"], 90),
+    ("jobspy_india", ["python3", "jobspy_india.py"], 55),
     ("ncs_india", ["python3", "fetch_ncs_india.py"], 60),
 ]
 
@@ -89,7 +89,7 @@ def main():
     ref_files = [p.name for p in ROOT.glob("*.py")] + ["india_companies.txt", "jobs_state.json", "jobs.india_ats.json"]
 
     telemetry = []
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=9) as pool:
         futures = {}
         for name, cmd, timeout_sec in SCRAPERS:
             wdir = tmp_base / name

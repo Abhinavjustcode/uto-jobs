@@ -2,7 +2,7 @@ import json, urllib.request, datetime
 
 def fetch_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 UTO-Jobs/2.0"})
-    with urllib.request.urlopen(req, timeout=15) as r:
+    with urllib.request.urlopen(req, timeout=6) as r:
         return json.loads(r.read().decode("utf-8"))
 
 def get_crazy_jobs():

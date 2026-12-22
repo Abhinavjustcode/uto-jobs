@@ -11,7 +11,7 @@ HEADERS = {
 url = "https://ncs.gov.in"
 req = urllib.request.Request(url, headers=HEADERS)
 try:
-    html = urllib.request.urlopen(req, timeout=15, context=ctx).read().decode("utf-8", errors="ignore")
+    html = urllib.request.urlopen(req, timeout=6, context=ctx).read().decode("utf-8", errors="ignore")
     print(f"✅ Connected to NCS Portal ({len(html)} bytes received)")
     import re
     titles = re.findall(r'class="[^"]*job[^"]*"[^>]*>(.*?)<', html, re.I)

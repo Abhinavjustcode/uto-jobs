@@ -41,7 +41,7 @@ def fetch_linkedin_public():
                 "Referer": "https://google.com",
             }
             req = urllib.request.Request(base + urllib.parse.urlencode(params), headers=headers)
-            html = urllib.request.urlopen(req, timeout=12).read().decode("utf-8", "ignore")
+            html = urllib.request.urlopen(req, timeout=6).read().decode("utf-8", "ignore")
             cards = re.findall(r'<li[^>]*>(.*?)</li>', html, re.S)
             for c in cards:
                 m_u = re.search(r'href="(https://[^"]*linkedin\.com/jobs/view/[^"?]+)', c)

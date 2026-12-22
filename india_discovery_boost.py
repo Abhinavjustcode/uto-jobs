@@ -75,7 +75,7 @@ SEED_INDIA_COMPANIES = [
     "astrazeneca", "novartis", "roche", "pfizer", "sanofi", "gsk", "eli-lilly",
     "expedia", "booking", "agoda", "tripadvisor", "uber-eats", "doordash",
     "instacart", "deliveroo", "grab", "gojek", "shopee", "lazada", "coupang",
-    "bytedance", "tiktok", "spotify", "netflix", "disney", "warnerbros",
+    "bytedance", "tiktok", "spotify", "disney", "warnerbros",
     "electronicarts", "ubisoft", "zynga", "roblox", "unity", "epicgames",
 ]
 
@@ -86,7 +86,7 @@ def slugify(name: str) -> str:
 async def fetch_yc_india_slugs(client: httpx.AsyncClient) -> set[str]:
     slugs = set()
     try:
-        r = await client.get(YC_INDIA_URL, timeout=15)
+        r = await client.get(YC_INDIA_URL, timeout=6)
         if r.status_code == 200:
             for item in r.json():
                 name = item.get("name") or ""

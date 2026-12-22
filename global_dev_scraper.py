@@ -16,28 +16,28 @@ ARBEITNOW_API = "https://" + "arbeitnow.com"
 REMOTIVE_API = "https://" + "remotive.com"
 
 LEVER_BOARDS = [
-    ("preferrednetworks", "Preferred Networks", "Japan"),
-    ("smartnews", "SmartNews", "Japan"),
+    ("Preferred Networks", "Japan"),
+    ("SmartNews", "Japan"),
     ("woven-by-toyota", "Woven by Toyota", "Japan"),
-    ("mistral", "Mistral AI", "Europe"),
+    ("Mistral AI", "Europe"),
     ("spotify", "Spotify", "Europe"),
-    ("n26", "N26", "Europe"),
+    ("N26", "Europe"),
     ("palantir", "Palantir", "USA"),
-    ("plaid", "Plaid", "USA"),
-    ("netflix", "Netflix", "USA"),
+    ("Plaid", "USA"),
+    ("Netflix", "USA"),
 ]
 
 GH_BOARDS = [
     ("mercari", "Mercari", "Japan"),
-    ("linecorp", "LINE Yahoo", "Japan"),
+    ("LINE Yahoo", "Japan"),
     ("anthropic", "Anthropic", "USA"),
-    ("openai", "OpenAI", "USA"),
+    ("OpenAI", "USA"),
     ("stripe", "Stripe", "USA"),
     ("databricks", "Databricks", "USA"),
     ("figma", "Figma", "USA"),
     ("adyen", "Adyen", "Europe"),
     ("monzo", "Monzo", "Europe"),
-    ("deepmind", "Google DeepMind", "Europe"),
+    ("Google DeepMind", "Europe"),
 ]
 
 
@@ -47,7 +47,7 @@ def make_id(url: str) -> str:
 
 def get_json(url: str):
     req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=12, context=CTX) as resp:
+    with urllib.request.urlopen(req, timeout=6, context=CTX) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 

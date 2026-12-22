@@ -1,81 +1,80 @@
 {
-  "updated_at": "2026-12-22T10:53:53.370049+00:00",
-  "duration_sec": 140.18,
-  "initial_jobs": 1851,
-  "final_jobs": 1937,
-  "active_companies": 656,
+  "updated_at": "2026-12-22T11:41:45.514406+00:00",
+  "duration_sec": 65.17,
+  "initial_jobs": 2053,
+  "final_jobs": 2198,
+  "active_companies": 829,
   "sources": {
-    "Arbeitnow": 770,
-    "Greenhouse": 336,
+    "Arbeitnow": 778,
+    "Greenhouse": 410,
+    "Greenhouse Direct": 192,
+    "Indeed India": 189,
     "Wellfound": 144,
     "Ashby Direct": 99,
-    "Jobicy": 98,
-    "Greenhouse Direct": 80,
+    "Jobicy": 94,
     "WeWorkRemotely DevOps": 73,
-    "Greenhouse ATS": 71,
     "RemoteOK": 59,
-    "Lever ATS": 58,
-    "Himalayas": 57,
-    "LinkedIn Public": 51,
+    "Himalayas": 59,
+    "LinkedIn Public": 54,
     "WeWorkRemotely": 21,
+    "Ashby": 14,
     "Remotive": 11,
-    "Ashby": 8,
     "WorkingNomads": 1
   },
   "workers": [
     {
       "name": "core_ats",
       "status": "timeout",
-      "count": 1851,
-      "sec": 140.0
+      "count": 2053,
+      "sec": 65.0
     },
     {
       "name": "extra_feeds",
       "status": "ok",
-      "count": 1851,
-      "sec": 0.1
+      "count": 2053,
+      "sec": 0.12
     },
     {
       "name": "global_dev",
-      "status": "ok",
-      "count": 1982,
-      "sec": 47.26
+      "status": "exit_1",
+      "count": 2053,
+      "sec": 0.56
     },
     {
       "name": "india_ats",
       "status": "ok",
-      "count": 1851,
-      "sec": 11.82
+      "count": 2053,
+      "sec": 12.6
     },
     {
       "name": "india_boost",
       "status": "ok",
-      "count": 1851,
-      "sec": 0.14
+      "count": 2053,
+      "sec": 0.17
     },
     {
       "name": "jobspy_india",
       "status": "timeout",
-      "count": 1851,
-      "sec": 90.0
+      "count": 2053,
+      "sec": 55.0
     },
     {
       "name": "ncs_india",
       "status": "ok",
-      "count": 1851,
-      "sec": 0.65
+      "count": 2053,
+      "sec": 0.62
     },
     {
       "name": "turbo_feeds",
       "status": "ok",
-      "count": 1852,
-      "sec": 2.0
+      "count": 2056,
+      "sec": 1.74
     },
     {
       "name": "wellfound",
       "status": "ok",
-      "count": 1995,
-      "sec": 22.27
+      "count": 2197,
+      "sec": 20.56
     }
   ]
 }

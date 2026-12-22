@@ -13,7 +13,7 @@ DIRECT_BOARDS = [
     ("gh", "razorpay", "Razorpay", "Bengaluru / India"),
     ("gh", "groww", "Groww", "Bengaluru / India"),
     ("gh", "figma", "Figma", "Global"),
-    ("ashby", "openai", "OpenAI", "Global"),
+    ("ashby", "OpenAI", "Global"),
     ("ashby", "linear", "Linear", "Global"),
     ("ashby", "perplexity", "Perplexity AI", "Global"),
     ("lever", "CRED", "CRED", "Bengaluru / India"),
@@ -39,7 +39,7 @@ def save_ledger(ledger):
 
 def fetch_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 UTO-DeepEngine/3.0"})
-    with urllib.request.urlopen(req, timeout=12) as r:
+    with urllib.request.urlopen(req, timeout=6) as r:
         return json.loads(r.read().decode("utf-8"))
 
 def probe_board(spec):
