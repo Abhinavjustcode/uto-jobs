@@ -400,17 +400,19 @@ window.addEventListener("error", function(e) {
       
       async function fetchBrowserLiveBoost(nowIso) {
         const boards = [
-          ["Greenhouse", "databricks", "https://greenhouse.io"],
-          ["Greenhouse", "stripe", "https://greenhouse.io"],
-          ["Greenhouse", "anthropic", "https://greenhouse.io"],
-          ["Greenhouse", "razorpay", "https://greenhouse.io"],
-          ["Ashby", "openai", "https://ashbyhq.com"],
-          ["Ashby", "perplexity", "https://ashbyhq.com"],
+          ["Greenhouse", "databricks", "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"],
+          ["Greenhouse", "stripe", "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"],
+          ["Greenhouse", "anthropic", "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"],
+          ["Greenhouse", "razorpay", "https://boards-api.greenhouse.io/v1/boards/razorpay/jobs"],
+          ["Greenhouse", "cloudflare", "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"],
+          ["Ashby", "openai", "https://api.ashbyhq.comopenai"],
+          ["Ashby", "perplexity", "https://api.ashbyhq.comperplexity"],
+          ["Ashby", "linear", "https://api.ashbyhq.comlinear"],
           ["RemoteOK", "remoteok", "https://remoteok.com"]
         ];
         const fresh = [];
         await Promise.allSettled(boards.map(async ([type, slug, url]) => {
-          const r = await fetchWithTimeout(url, 3500);
+          const r = await fetchWithTimeout(url, 4000);
           if (!r.ok) return;
           const d = await r.json();
           if (type === "Greenhouse") {
@@ -443,6 +445,8 @@ window.addEventListener("error", function(e) {
         }));
         return fresh;
       }
+
+      
 
       async function loadJobs(isFirst) {
         $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
