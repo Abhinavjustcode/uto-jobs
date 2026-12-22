@@ -1050,3 +1050,243 @@ mistral
 cohere
 perplexity
 scaleai
+Netcore Cloud
+Knowlarity
+Ozonetel
+Kaleyra
+Route Mobile
+Tanla Platforms
+Leena AI
+Glean India
+Murf AI
+Soket AI
+Tricog
+Happay
+EnKash
+Open Financial
+Volopay
+M2P Fintech
+Lentra
+Bizongo
+Solrazr
+Polygon Technology
+Netmeds
+MFine
+MediBuddy
+Cult.fit
+Ultrahuman
+BeatO
+Orange Health
+Redcliffe Labs
+Thyrocare
+Emeritus
+Newton School
+Masai School
+GeeksforGeeks
+Coding Ninjas
+Quizizz India
+boAt
+99acres
+CommonFloor
+NestAway
+Stanza Living
+ZoloStays
+Colive
+ShipsY
+JioMart
+Dailyhunt
+InShorts
+Public App
+Aha
+District
+Junglee Games
+Head Digital Works
+Zupee
+A23
+Moonfrog Labs
+99Games
+Nukebox Studios
+SuperGaming
+Nodwin Gaming
+Druva India
+Commvault India
+Veeam India
+Acronis India
+Red Hat India
+SUSE India
+Canonical India
+HashiCorp India
+GitLab India
+GitHub India
+JetBrains India
+SonarSource India
+JFrog India
+Docker India
+Snyk India
+Veracode India
+Checkmarx India
+Qualys India
+Tenable India
+Rapid7 India
+SentinelOne India
+F5 Networks India
+Cloudflare India
+New Relic India
+Dynatrace India
+Elastic India
+Grafana Labs India
+Sumo Logic India
+PagerDuty India
+Freshdesk
+Zoho Corporation
+Tally Solutions
+Marg ERP
+Busy Infotech
+QuickHeal
+Seqrite
+K7 Computing
+Subex
+Tejas Networks
+HFCL
+Sterlite Technologies
+Tata Communications
+Vodafone Idea
+Indus Towers
+American Tower India
+Target Corporation India
+Walmart Labs India
+Lowes Services India
+Home Depot India
+Best Buy India
+Nordstrom India
+Gap Inc India
+Nike India Tech
+Adidas India Tech
+Puma India Tech
+Unilever India Tech
+P&G India Tech
+PepsiCo India GBS
+Coca-Cola India
+Mondelez India
+AB InBev India GCC
+Diageo India
+Heineken India
+Shell India
+BP India
+ExxonMobil India
+Chevron India
+Schlumberger India
+SLB India
+Halliburton India
+Baker Hughes India
+GE Vernova India
+GE HealthCare India
+Siemens Healthineers India
+Philips India
+Medtronic India
+Stryker India
+Boston Scientific India
+Abbott India
+Novartis India
+Pfizer India
+AstraZeneca India
+GSK India
+Sanofi India
+Roche India
+Eli Lilly India
+Bristol Myers Squibb India
+UnitedHealth Group India
+Optum India
+Cigna India
+Elevance Health India
+Humana India
+Aetna India
+Bupa India
+Fidelity Investments India
+Vanguard India
+State Street India
+BNY Mellon India
+Northern Trust India
+Franklin Templeton India
+Invesco India
+Schroders India
+NatWest Group India
+Lloyds Banking Group India
+HSBC India
+Standard Chartered India
+ANZ Bengaluru
+Commonwealth Bank India
+NAB India
+Westpac India
+Macquarie India
+Nomura India
+Mizuho India
+MUFG India
+Societe Generale India
+BNP Paribas India
+Credit Agricole India
+ING Hubs India
+Rabobank India
+Danske Bank India
+American Express
+Discover Financial India
+Capital One India
+Synchrony India
+Fiserv India
+FIS Global India
+Worldline India
+Global Payments India
+Adyen India
+Checkout.com India
+Wise India
+Revolut India
+Nium India
+Airwallex India
+S&P Global India
+Moodys India
+Fitch Ratings India
+MSCI India
+Morningstar India
+FactSet India
+Bloomberg India
+Thomson Reuters India
+LSEG India
+Nasdaq India
+Boeing India
+Airbus India
+Honeywell India
+Collins Aerospace India
+Raytheon India
+Rolls-Royce India
+Safran India
+Thales India
+BAE Systems India
+Bosch Global Software
+Continental Automotive India
+ZF India
+Aptiv India
+Harman India
+Visteon India
+Magna India
+Valeo India
+Denso India
+Mercedes-Benz R&D India
+BMW TechWorks India
+Volvo Group India
+Daimler Truck India
+Ford Business Solutions India
+General Motors India
+Stellantis India
+Hyundai Mobis India
+Renault Nissan Tech India
+Samsung R&D India
+LG Soft India
+Sony India Software
+Panasonic India
+Toshiba India
+Hitachi Vantara India
+NRI FinTech India
+Rakuten India
+Mercari India
+PayPay India
+Line Yahoo India
