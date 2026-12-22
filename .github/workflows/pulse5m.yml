@@ -1,7 +1,7 @@
 name: Fast 5-Min Job Pulse
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "* * * * *"
   workflow_dispatch:
 
 concurrency:
