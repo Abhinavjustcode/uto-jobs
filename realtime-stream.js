@@ -18,24 +18,24 @@
     { slug: "highradius", company: "HighRadius", country: "India" },
     { slug: "juspay", company: "Juspay", country: "India" },
     { slug: "cashfree", company: "Cashfree Payments", country: "India" },
-    { slug: "stripe", company: "Stripe", country: "Global" },
-    { slug: "databricks", company: "Databricks", country: "Global" },
-    { slug: "anthropic", company: "Anthropic", country: "Global" },
-    { slug: "openai", company: "OpenAI", country: "Global" },
+    { slug: "stripe", company: "Stripe", country: "USA" },
+    { slug: "databricks", company: "Databricks", country: "USA" },
+    { slug: "anthropic", company: "Anthropic", country: "USA" },
+    { slug: "openai", company: "OpenAI", country: "USA" },
     { slug: "gitlab", company: "GitLab", country: "Global" },
-    { slug: "cloudflare", company: "Cloudflare", country: "Global" },
-    { slug: "figma", company: "Figma", country: "Global" },
-    { slug: "airbnb", company: "Airbnb", country: "Global" },
-    { slug: "coinbase", company: "Coinbase", country: "Global" },
-    { slug: "scaleai", company: "Scale AI", country: "Global" },
-    { slug: "vercel", company: "Vercel", country: "Global" },
+    { slug: "cloudflare", company: "Cloudflare", country: "USA" },
+    { slug: "figma", company: "Figma", country: "USA" },
+    { slug: "airbnb", company: "Airbnb", country: "USA" },
+    { slug: "coinbase", company: "Coinbase", country: "USA" },
+    { slug: "scaleai", company: "Scale AI", country: "USA" },
+    { slug: "vercel", company: "Vercel", country: "USA" },
     { slug: "supabase", company: "Supabase", country: "Global" },
-    { slug: "datadog", company: "Datadog", country: "Global" },
+    { slug: "datadog", company: "Datadog", country: "USA" },
     { slug: "atlassian", company: "Atlassian", country: "Australia" },
     { slug: "canva", company: "Canva", country: "Australia" },
-    { slug: "careem", company: "Careem", country: "UAE" },
-    { slug: "talabat", company: "Talabat", country: "UAE" },
-    { slug: "noon", company: "Noon", country: "UAE" },
+    { slug: "careem", company: "Careem", country: "UAE / Middle East" },
+    { slug: "talabat", company: "Talabat", country: "UAE / Middle East" },
+    { slug: "noon", company: "Noon", country: "UAE / Middle East" },
     { slug: "booking", company: "Booking.com", country: "Europe" },
     { slug: "adyen", company: "Adyen", country: "Europe" },
     { slug: "spotify", company: "Spotify", country: "Europe" },
@@ -57,17 +57,20 @@
   ];
 
   const INDIA_RE = /\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|lucknow)\b/i;
-  const ARAB_RE = /\b(uae|dubai|abu dhabi|saudi|riyadh|jeddah|qatar|doha|kuwait|oman|muscat|bahrain|manama|middle east|mena)\b/i;
+  const ARAB_RE = /\b(uae|dubai|abu dhabi|saudi|riyadh|jeddah|qatar|doha|kuwait|oman|muscat|bahrain|manama|middle east|mena|arab)\b/i;
   const EUROPE_RE = /\b(uk|united kingdom|london|germany|berlin|munich|netherlands|amsterdam|france|paris|ireland|dublin|switzerland|zurich|spain|madrid|barcelona|sweden|stockholm|poland|warsaw|europe|emea)\b/i;
   const AUS_RE = /\b(australia|sydney|melbourne|brisbane|perth|new zealand|auckland|anz)\b/i;
   const AFRICA_RE = /\b(africa|south africa|johannesburg|cape town|nigeria|lagos|kenya|nairobi|egypt|cairo|ghana|morocco)\b/i;
-  const US_RE = /\b(usa|united states|new york|san francisco|seattle|austin|boston|chicago|california|texas|remote us|north america)\b/i;
+  const ASIA_RE = /\b(singapore|japan|tokyo|south korea|seoul|hong kong|taiwan|malaysia|kuala lumpur|indonesia|jakarta|vietnam|thailand|philippines|asia|apac)\b/i;
+  const US_RE = /\b(usa|united states|new york|san francisco|seattle|austin|boston|chicago|california|texas|remote us|north america|canada|toronto|vancouver)\b/i;
 
-  const CACHE_KEY = "uto_rt_stream_v8";
+  const CACHE_KEY = "uto_rt_stream_v9";
   const BASE_TITLE = document.title || "UTO Jobs — Fresh Direct-ATS Jobs & Internships";
 
   let atomicOffsetMs = 0;
   let atomicSynced = false;
+  let activeRegionFilter = "ALL";
+  let activeStackFilter = "";
 
   async function syncAtomicWorldClock() {
     const endpoints = [
@@ -114,12 +117,13 @@
 
   function detectRegion(loc, fallback) {
     const s = `${loc} ${fallback}`;
-    if (INDIA_RE.test(s)) return { country: "India", region: "Asia" };
-    if (ARAB_RE.test(s)) return { country: "UAE / Middle East", region: "Middle East" };
+    if (INDIA_RE.test(s)) return { country: "India", region: "India" };
+    if (ARAB_RE.test(s)) return { country: "UAE / Middle East", region: "Arab" };
     if (AUS_RE.test(s)) return { country: "Australia", region: "Australia" };
     if (AFRICA_RE.test(s)) return { country: "Africa", region: "Africa" };
     if (EUROPE_RE.test(s)) return { country: "Europe", region: "Europe" };
-    if (US_RE.test(s)) return { country: "USA", region: "North America" };
+    if (ASIA_RE.test(s)) return { country: "Asia-Pacific", region: "Asia" };
+    if (US_RE.test(s)) return { country: "USA", region: "USA" };
     return { country: fallback || "Global", region: "Global" };
   }
 
@@ -286,6 +290,85 @@
   let knownUrls = new Set(liveStreamCache.map(j => (j.url || "").split("?")[0].toLowerCase()));
   let pendingNewCount = 0;
 
+  function applyGlobalRadarFilter(list) {
+    return list.filter(j => {
+      const blob = `${j.title || ""} ${j.location || ""} ${j.country || ""} ${(j.tags || []).join(" ")}`;
+      if (activeRegionFilter !== "ALL") {
+        if (activeRegionFilter === "India" && !INDIA_RE.test(blob) && j.country !== "India") return false;
+        if (activeRegionFilter === "Arab" && !ARAB_RE.test(blob)) return false;
+        if (activeRegionFilter === "Europe" && !EUROPE_RE.test(blob)) return false;
+        if (activeRegionFilter === "USA" && !US_RE.test(blob)) return false;
+        if (activeRegionFilter === "Australia" && !AUS_RE.test(blob)) return false;
+        if (activeRegionFilter === "Asia" && !ASIA_RE.test(blob) && !INDIA_RE.test(blob)) return false;
+        if (activeRegionFilter === "Africa" && !AFRICA_RE.test(blob)) return false;
+      }
+      if (activeStackFilter) {
+        const rx = new RegExp("\\b" + activeStackFilter.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i");
+        if (!rx.test(blob)) return false;
+      }
+      return true;
+    });
+  }
+
+  function injectGlobalRadarBar() {
+    if (document.getElementById("uto-global-radar-bar")) return;
+    const anchor = document.querySelector("#search, input[type='search'], .filters, main");
+    if (!anchor) return;
+
+    const bar = document.createElement("div");
+    bar.id = "uto-global-radar-bar";
+    bar.style.cssText = "margin:12px auto;padding:12px;border-radius:12px;background:rgba(15,23,42,0.85);border:1px solid rgba(52,211,153,0.25);max-width:1200px;";
+
+    const regions = [
+      { id: "ALL", label: "🌍 All Globe" },
+      { id: "India", label: "🇮🇳 India" },
+      { id: "Arab", label: "🇦🇪 Arab / UAE / Saudi" },
+      { id: "Europe", label: "🇪🇺 Europe / UK" },
+      { id: "USA", label: "🇺🇸 USA & Canada" },
+      { id: "Australia", label: "🇦🇺 Australia" },
+      { id: "Asia", label: "🇸🇬 Asia-Pacific" },
+      { id: "Africa", label: "🇿🇦 Africa" }
+    ];
+
+    const stacks = ["AWS", "Azure", "SQL", "Python", "MERN", "MEAN", "Java", "Java Full Stack", "React", "Node.js", "DevOps", "AI / ML"];
+
+    const mkBtn = (text, isActive, onClick) => {
+      const b = document.createElement("button");
+      b.textContent = text;
+      b.style.cssText = `margin:3px;padding:5px 11px;border-radius:999px;font-size:12px;font-weight:600;cursor:pointer;border:1px solid ${isActive ? "#10b981" : "rgba(148,163,184,0.25)"};background:${isActive ? "#10b981" : "rgba(30,41,59,0.8)"};color:${isActive ? "#052e16" : "#e2e8f0"};`;
+      b.onclick = onClick;
+      return b;
+    };
+
+    const renderBar = () => {
+      bar.innerHTML = "";
+      const rRow = document.createElement("div");
+      rRow.style.marginBottom = "6px";
+      regions.forEach(r => {
+        rRow.appendChild(mkBtn(r.label, activeRegionFilter === r.id, () => {
+          activeRegionFilter = r.id;
+          renderBar();
+          if (typeof window.syncLiveHealth === "function") window.syncLiveHealth(true);
+        }));
+      });
+
+      const sRow = document.createElement("div");
+      stacks.forEach(st => {
+        sRow.appendChild(mkBtn(st, activeStackFilter === st, () => {
+          activeStackFilter = activeStackFilter === st ? "" : st;
+          renderBar();
+          if (typeof window.syncLiveHealth === "function") window.syncLiveHealth(true);
+        }));
+      });
+
+      bar.appendChild(rRow);
+      bar.appendChild(sRow);
+    };
+
+    renderBar();
+    anchor.parentNode.insertBefore(bar, anchor);
+  }
+
   function showToast(count) {
     if (count <= 0) return;
     document.title = `(${count} New) ${BASE_TITLE}`;
@@ -360,11 +443,14 @@
         }
         const seen = new Set(baseJobs.map(j => (j.url || "").split("?")[0].toLowerCase()));
         const freshOnly = liveStreamCache.filter(j => !seen.has((j.url || "").split("?")[0].toLowerCase()));
-        const merged = [...freshOnly, ...baseJobs];
+        const merged = applyGlobalRadarFilter([...freshOnly, ...baseJobs]);
         const payload = Array.isArray(data)
           ? merged
           : { ...data, jobs: merged, total: merged.length, count: merged.length, generated_at: atomicNow().toISOString() };
-        setTimeout(() => updateStatusBadge(liveStreamCache.length), 200);
+        setTimeout(() => {
+          injectGlobalRadarBar();
+          updateStatusBadge(liveStreamCache.length);
+        }, 200);
         return new Response(JSON.stringify(payload), {
           status: 200,
           headers: { "Content-Type": "application/json" }
@@ -376,6 +462,7 @@
     return response;
   };
 
+  document.addEventListener("DOMContentLoaded", injectGlobalRadarBar);
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") {
       syncAtomicWorldClock();
