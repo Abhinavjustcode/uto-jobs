@@ -93,7 +93,7 @@ select{padding:7px 12px;border-radius:999px;border:1px solid var(--bd);backgroun
 .act{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
 .apply{padding:8px 16px;border-radius:999px;background:var(--tx);color:#06070c;font-weight:600;text-decoration:none;font-size:14px;white-space:nowrap}
 .apply:hover{background:var(--ac2)}
-.star{background:none;border:0;color:var(--mu);font-size:20px;line-height:1}.star.on{color:#fbbf24}
+.star{background:none;border:0;color:var(--mu);font-size:20px;line-height:1}.star.on{color:#ffffff}
 .empty{text-align:center;color:var(--mu);padding:60px 20px;border:1px dashed var(--bd);border-radius:var(--r);background:rgba(12,14,22,.5)}
 .empty code{background:var(--sf2);padding:2px 8px;border-radius:6px;color:var(--tx)}
 .more{display:block;margin:18px auto;padding:10px 26px}
@@ -259,7 +259,7 @@ select{padding:6px 11px;border-radius:8px;border:1px solid var(--bd);background:
 .act{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .apply{padding:7px 15px;border-radius:8px;background:#fff;color:#080512;font-weight:600;text-decoration:none;font-size:13px;white-space:nowrap}
 .star{background:none;border:1px solid var(--bd);border-radius:8px;padding:5px 9px;color:var(--mu);font-size:14px;cursor:pointer}
-.star.on{color:#fbbf24;border-color:rgba(251,191,36,.45)}
+.star.on{color:#ffffff;border-color:rgba(251,191,36,.45)}
 @media(max-width:640px){.card{flex-wrap:wrap;align-items:flex-start}.act{width:100%;justify-content:flex-end;margin-top:6px}}
 
 /* UTO_DESIGN_POLISH */
@@ -278,21 +278,19 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
     --emerald-bg: #0b533a;
     --emerald-deep: #063524;
     --grid-line: rgba(255, 255, 255, 0.11);
-    --card-glass: rgba(6, 38, 26, 0.80);
-    --card-hover: rgba(4, 28, 19, 0.92);
+    --card-glass: rgba(6, 38, 26, 0.82);
+    --card-hover: rgba(4, 28, 19, 0.94);
     --white: #ffffff;
-    --white-soft: rgba(255, 255, 255, 0.85);
+    --white-soft: rgba(255, 255, 255, 0.84);
     --white-border: rgba(255, 255, 255, 0.22);
-    --yellow-hl: #fde047;
     --spring: cubic-bezier(0.22, 1.35, 0.36, 1);
   }
   html, body {
     background-color: var(--emerald-bg) !important;
     background-image:
-      radial-gradient(ellipse 85% 42% at 50% -6%, rgba(253, 224, 71, 0.14), transparent 62%),
       linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
       linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px) !important;
-    background-size: 100% 100%, 28px 28px, 28px 28px !important;
+    background-size: 28px 28px !important;
     background-attachment: fixed !important;
     color: var(--white) !important;
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif !important;
@@ -300,16 +298,19 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
     letter-spacing: -0.012em;
   }
   canvas#bg { display: none !important; }
-  ::selection { background: var(--yellow-hl) !important; color: var(--emerald-deep) !important; }
+  ::selection { background: #ffffff !important; color: var(--emerald-deep) !important; }
+
   header {
     position: sticky !important; top: 0 !important; z-index: 40 !important;
-    background: rgba(6, 38, 26, 0.80) !important;
-    backdrop-filter: blur(26px) saturate(180%) !important; -webkit-backdrop-filter: blur(26px) saturate(180%) !important;
+    background: rgba(6, 38, 26, 0.84) !important;
+    backdrop-filter: blur(24px) saturate(170%) !important;
+    -webkit-backdrop-filter: blur(24px) saturate(170%) !important;
     border-bottom: 1px solid var(--white-border) !important;
-    padding: 13px 18px !important; margin: 0 -18px !important; border-radius: 0 0 20px 20px !important;
+    padding: 13px 18px !important; margin: 0 -18px !important; border-radius: 0 0 18px 18px !important;
   }
   .logo, .logo * { color: #ffffff !important; font-weight: 700 !important; letter-spacing: -0.025em !important; }
-  .dot { background: var(--yellow-hl) !important; box-shadow: 0 0 10px var(--yellow-hl) !important; }
+  .dot { background: #ffffff !important; box-shadow: 0 0 8px rgba(255, 255, 255, 0.8) !important; }
+
   .hero { padding: 48px 0 22px !important; }
   .hero h1 {
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif !important;
@@ -317,71 +318,75 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
     font-weight: 700 !important; letter-spacing: -0.038em !important; line-height: 1.1 !important; color: #ffffff !important;
   }
   .hero h1 span {
-    background: var(--yellow-hl) !important; -webkit-background-clip: border-box !important; background-clip: border-box !important;
+    background: #ffffff !important;
+    -webkit-background-clip: border-box !important; background-clip: border-box !important;
     -webkit-text-fill-color: var(--emerald-deep) !important; color: var(--emerald-deep) !important;
     padding: 2px 15px 5px !important; border-radius: 14px !important; display: inline-block !important;
-    transform: rotate(-0.8deg); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25) !important;
-    transition: transform 0.35s var(--spring) !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25) !important;
   }
-  .hero h1 span:hover { transform: rotate(0deg) scale(1.03) !important; }
-  .hero p, .bar { color: var(--white-soft) !important; }
-  .hint, .hint em { color: var(--yellow-hl) !important; font-weight: 600 !important; }
+  .hero p, .bar, .hint, .hint em { color: var(--white-soft) !important; }
+
   .search input {
-    background: rgba(5, 31, 21, 0.85) !important; backdrop-filter: blur(22px) !important; -webkit-backdrop-filter: blur(22px) !important;
+    background: rgba(5, 31, 21, 0.86) !important;
+    backdrop-filter: blur(20px) !important; -webkit-backdrop-filter: blur(20px) !important;
     border: 1.5px solid rgba(255, 255, 255, 0.28) !important; color: #ffffff !important;
-    border-radius: 18px !important; padding: 16px 116px 16px 48px !important; font-size: 16px !important;
-    transition: transform 0.3s var(--spring), border-color 0.2s ease !important;
+    border-radius: 16px !important; padding: 16px 116px 16px 48px !important; font-size: 16px !important;
   }
   .search input::placeholder { color: rgba(255, 255, 255, 0.62) !important; }
-  .search input:focus { border-color: var(--yellow-hl) !important; box-shadow: 0 0 0 3px rgba(253, 224, 71, 0.28) !important; }
-  .search svg { color: var(--yellow-hl) !important; }
+  .search input:focus { border-color: #ffffff !important; box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.22) !important; }
+  .search svg { color: #ffffff !important; }
   .search button {
-    border-radius: 12px !important; background: var(--yellow-hl) !important; color: var(--emerald-deep) !important;
-    font-weight: 800 !important; padding: 9px 18px !important;
+    border-radius: 11px !important; background: #ffffff !important; color: var(--emerald-deep) !important;
+    font-weight: 700 !important; padding: 9px 18px !important;
   }
+
   .chip, .btn, .pill, select {
-    background: rgba(6, 38, 26, 0.80) !important; backdrop-filter: blur(16px) !important;
+    background: rgba(6, 38, 26, 0.82) !important;
+    backdrop-filter: blur(16px) !important; -webkit-backdrop-filter: blur(16px) !important;
     border: 1px solid var(--white-border) !important; color: #ffffff !important;
     border-radius: 999px !important; font-weight: 500 !important;
-    transition: transform 0.28s var(--spring), background 0.16s ease, border-color 0.16s ease !important;
+    transition: transform 0.25s var(--spring), background 0.15s ease, border-color 0.15s ease !important;
   }
-  .chip:hover, .btn:hover, select:hover { border-color: var(--yellow-hl) !important; background: rgba(253, 224, 71, 0.14) !important; transform: translateY(-2px) !important; }
-  .chip.on, .btn.on { background: var(--yellow-hl) !important; color: var(--emerald-deep) !important; border-color: var(--yellow-hl) !important; font-weight: 700 !important; }
+  .chip:hover, .btn:hover, select:hover { border-color: #ffffff !important; background: rgba(255, 255, 255, 0.16) !important; transform: translateY(-1px) !important; }
+  .chip.on, .btn.on { background: #ffffff !important; color: var(--emerald-deep) !important; border-color: #ffffff !important; font-weight: 700 !important; }
+
   .card {
-    background: var(--card-glass) !important; backdrop-filter: blur(22px) !important; -webkit-backdrop-filter: blur(22px) !important;
-    border: 1px solid var(--white-border) !important; border-radius: 20px !important;
-    padding: 18px 20px !important; margin-bottom: 12px !important;
-    box-shadow: 0 10px 28px -8px rgba(0, 0, 0, 0.36) !important;
-    transition: transform 0.34s var(--spring), background 0.2s ease, border-color 0.2s ease !important;
+    background: var(--card-glass) !important;
+    backdrop-filter: blur(22px) !important; -webkit-backdrop-filter: blur(22px) !important;
+    border: 1px solid var(--white-border) !important; border-radius: 18px !important;
+    padding: 17px 20px !important; margin-bottom: 11px !important;
+    box-shadow: 0 10px 26px -8px rgba(0, 0, 0, 0.36) !important;
+    transition: transform 0.3s var(--spring), background 0.2s ease, border-color 0.2s ease !important;
   }
-  .card:hover { background: var(--card-hover) !important; border-color: var(--yellow-hl) !important; transform: translateY(-3px) scale(1.004) !important; }
-  .av { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 800 !important; border: 2px solid var(--yellow-hl) !important; border-radius: 13px !important; }
+  .card:hover { background: var(--card-hover) !important; border-color: #ffffff !important; transform: translateY(-2px) !important; }
+  .av { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 800 !important; border-radius: 12px !important; }
   .card .t { font-size: 16.5px !important; font-weight: 600 !important; letter-spacing: -0.02em !important; color: #ffffff !important; }
   .card .m { color: var(--white-soft) !important; font-size: 13.5px !important; }
   .tag { background: rgba(255, 255, 255, 0.12) !important; border: 1px solid rgba(255, 255, 255, 0.2) !important; color: #ffffff !important; }
-  .tag.lv, .tag.rm, .tag.new { background: var(--yellow-hl) !important; border-color: var(--yellow-hl) !important; color: var(--emerald-deep) !important; font-weight: 700 !important; }
+  .tag.lv, .tag.rm, .tag.new { background: #ffffff !important; border-color: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 700 !important; }
   .apply { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 700 !important; border-radius: 12px !important; padding: 9px 18px !important; font-size: 13.5px !important; }
-  .apply:hover { background: var(--yellow-hl) !important; color: var(--emerald-deep) !important; transform: scale(1.04) !important; }
-  .star { color: rgba(255, 255, 255, 0.65) !important; }
-  .star.on { color: var(--yellow-hl) !important; }
-  a { color: #ffffff !important; }
+  .apply:hover { background: rgba(255, 255, 255, 0.88) !important; transform: scale(1.02) !important; }
+  .star, .star.on, a { color: #ffffff !important; }
+
+  /* Apple Dynamic Island / Notch Pill — Pure Emerald & White */
   #uto-apple-notch {
     position: fixed; top: 12px; left: 50%;
-    transform: translateX(-50%) translateY(-90px) scale(0.86);
+    transform: translateX(-50%) translateY(-90px) scale(0.88);
     z-index: 9999; display: flex; align-items: center; gap: 11px;
     padding: 9px 14px 9px 10px; border-radius: 999px;
-    background: #042217; border: 1.5px solid var(--yellow-hl);
+    background: #042217; border: 1.5px solid rgba(255, 255, 255, 0.35);
     box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55); color: #ffffff;
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
     width: min(410px, calc(100vw - 24px)); cursor: pointer; opacity: 0;
-    transition: transform 0.48s var(--spring), opacity 0.28s ease;
+    transition: transform 0.46s var(--spring), opacity 0.28s ease;
   }
   #uto-apple-notch.show { transform: translateX(-50%) translateY(0) scale(1); opacity: 1; }
-  .notch-badge { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--yellow-hl); color: var(--emerald-deep); display: grid; place-items: center; font-weight: 800; font-size: 10.5px; }
+  .notch-badge { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #ffffff; color: var(--emerald-deep); display: grid; place-items: center; font-weight: 800; font-size: 10.5px; }
   .notch-text { flex: 1; min-width: 0; }
   .notch-title { font-size: 13px; font-weight: 600; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .notch-sub { font-size: 11.5px; color: rgba(255, 255, 255, 0.82); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .notch-pill { flex: none; background: var(--yellow-hl); color: var(--emerald-deep); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .notch-pill { flex: none; background: #ffffff; color: var(--emerald-deep); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+
   @media (max-width: 640px) {
     .card { flex-direction: column !important; align-items: flex-start !important; }
     .act { width: 100% !important; justify-content: space-between !important; }
@@ -727,7 +732,8 @@ function ingest(list,announce){
 async function poll(first){
   let added=0;
   try{
-    let r=await fetch('https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json?t='+Date.now(),{cache:'no-store'}).catch(()=>({ok:false}));if(!r.ok)r=await fetch('./jobs.json?t='+Date.now(),{cache:'no-store'});
+    let r=await fetch('https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json?t='+Date.now(),{cache:'no-store'}).catch(()=>({ok:false}));
+    if(!r.ok)r=await fetch('./jobs.json?t='+Date.now(),{cache:'no-store'});
     if(r.ok){const d=await r.json();generated=new Date(d.generated_at).getTime();added+=ingest(d.jobs||[],!first);lastCheck=Date.now();}
   }catch(e){}
   if(!first||!JOBS.length){const live=await liveBrowserFetch();if(live.length){added+=ingest(live,!first);lastCheck=Date.now();}}
@@ -856,7 +862,7 @@ function compute(){
 }
 
 /* ---------- rendering ---------- */
-const COL=['#7c9cff','#5eead4','#fbbf24','#f472b6','#a78bfa','#4ade80','#fb923c'];
+const COL=['#7c9cff','#5eead4','#ffffff','#f472b6','#a78bfa','#4ade80','#fb923c'];
 function card(j){
   const c=COL[[...j.company].reduce((a,x)=>a+x.charCodeAt(0),0)%COL.length],isNew=Date.now()-new Date((j.discovered_at || j.posted))<3600e3,on=saved[j.id]?' on':'';
   const isAts = j.direct_ats || /greenhouse|lever|ashby|smartrecruiters|workable/i.test((j.source||'')+' '+(j.url||''));
@@ -1168,14 +1174,15 @@ window.addEventListener('DOMContentLoaded', () => {
   </div>
   <span class="notch-pill">Apply ↗</span>
 </div>
-<script>
-(function(){
+<script id="uto-guaranteed-boot">
+(async function(){
   const notch = document.getElementById("uto-apple-notch");
   const nTitle = document.getElementById("notch-title");
   const nSub = document.getElementById("notch-sub");
+  const liveEl = document.getElementById("live");
+  const listEl = document.getElementById("list");
   let activeUrl = "";
   let hideTimer = null;
-  const seen = new Set();
 
   window.utoAppleNotify = function({ title, subtitle, company = "UTO", url = "" }) {
     if (!notch) return;
@@ -1192,93 +1199,6 @@ window.addEventListener('DOMContentLoaded', () => {
     notch.classList.remove("show");
   };
 
-  setTimeout(() => {
-    const list = window.JOBS || [];
-    list.slice(0, 15).forEach(j => seen.add(j.id || j.url));
-    if (list[0]) {
-      window.utoAppleNotify({
-        company: list[0].company || "Direct ATS",
-        title: list[0].title,
-        subtitle: list[0].location || "Remote",
-        url: list[0].url || ""
-      });
-    }
-  }, 1800);
-
-  setInterval(() => {
-    const list = window.JOBS || [];
-    for (const j of list.slice(0, 5)) {
-      const k = j.id || j.url;
-      if (k && !seen.has(k)) {
-        seen.add(k);
-        window.utoAppleNotify({
-          company: j.company || "New Role",
-          title: j.title,
-          subtitle: j.location || "Global / India",
-          url: j.url || ""
-        });
-        break;
-      }
-    }
-  }, 15000);
-
-  // Guaranteed Failsafe: if #live is still 'connecting...' after 1.5s, load and render jobs directly
-  setTimeout(async () => {
-    const liveEl = document.getElementById("live");
-    const listEl = document.getElementById("list");
-    if (!liveEl || !liveEl.textContent.includes("connecting")) return;
-    try {
-      const gh = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/jobs.json?t=" + Date.now();
-      let r = await fetch(gh, { cache: "no-store" }).catch(() => ({ ok: false }));
-      if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), { cache: "no-store" });
-      if (!r.ok) return;
-      const d = await r.json();
-      const jobs = Array.isArray(d) ? d : (d.jobs || []);
-      if (!jobs.length) return;
-      liveEl.textContent = "Live • " + jobs.length.toLocaleString() + " jobs";
-      if (typeof window.ingest === "function" && typeof window.render === "function") {
-        window.ingest(jobs, false);
-        window.render();
-      } else if (listEl && !listEl.children.length) {
-        listEl.innerHTML = jobs.slice(0, 50).map(j => `
-          <div class="card">
-            <div class="av">${(j.company || "U").slice(0, 2).toUpperCase()}</div>
-            <div class="main">
-              <div class="t">${j.title || ""}</div>
-              <div class="m">${j.company || ""} • ${j.location || "Remote"}</div>
-              <div class="tags">
-                <span class="tag lv">${j.level || "mid"}</span>
-                <span class="tag">${j.category || "Engineering"}</span>
-                ${j.remote ? '<span class="tag rm">Remote</span>' : ''}
-                <span class="tag">${j.source || "Direct ATS"}</span>
-              </div>
-            </div>
-            <div class="act">
-              <a class="apply" href="${j.url || "#"}" target="_blank" rel="noopener">Apply ↗</a>
-            </div>
-          </div>
-        `).join("");
-      }
-      if (jobs[0] && window.utoAppleNotify) {
-        window.utoAppleNotify({
-          company: jobs[0].company || "Live ATS",
-          title: jobs[0].title,
-          subtitle: jobs[0].location || "Remote",
-          url: jobs[0].url || ""
-        });
-      }
-    } catch (e) {
-      liveEl.textContent = "Feed Error: " + e.message;
-    }
-  }, 1500);
-
-})();
-</script>
-<!-- /UTO_APPLE_NOTIFICATIONS -->
-<script id="uto-guaranteed-boot">
-(async function(){
-  const liveEl = document.getElementById("live");
-  const listEl = document.getElementById("list");
   const gh = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/jobs.json?t=" + Date.now();
   try {
     let r = await fetch("./jobs.json?t=" + Date.now(), { cache: "no-store" }).catch(() => ({ ok: false }));
@@ -1288,6 +1208,7 @@ window.addEventListener('DOMContentLoaded', () => {
     const jobs = Array.isArray(d) ? d : (d.jobs || []);
     if (liveEl) liveEl.textContent = "Live • " + jobs.length.toLocaleString() + " jobs";
     window.__UTO_LIVE_JOBS = jobs;
+
     setTimeout(() => {
       if (listEl && listEl.children.length === 0 && jobs.length > 0) {
         listEl.innerHTML = jobs.slice(0, 60).map(j => `
@@ -1309,19 +1230,20 @@ window.addEventListener('DOMContentLoaded', () => {
           </div>
         `).join("");
       }
-      if (jobs[0] && typeof window.utoAppleNotify === "function") {
+      if (jobs[0]) {
         window.utoAppleNotify({
-          company: jobs[0].company || "Live ATS",
+          company: jobs[0].company || "Direct ATS",
           title: jobs[0].title,
           subtitle: jobs[0].location || "Remote",
           url: jobs[0].url || ""
         });
       }
-    }, 800);
+    }, 600);
   } catch (err) {
     if (liveEl) liveEl.textContent = "Err: " + err.message;
   }
 })();
 </script>
+<!-- /UTO_APPLE_NOTIFICATIONS -->
 </body>
 </html>
