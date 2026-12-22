@@ -454,7 +454,7 @@
       const ib = document.createElement("button");
       ib.id = "uto-install-btn";
       ib.className = "uto-btn";
-      ib.style.background = "#4f46e5";
+      ib.style.background = "#ffffff";
       ib.style.borderColor = "#ffffff";
       ib.textContent = "📲 Install App";
       ib.onclick = async () => {
@@ -1374,7 +1374,7 @@
   const pill = document.createElement("button");
   pill.id = "uto-unified-pill";
   pill.className = "uto-btn";
-  pill.style.cssText = "background:linear-gradient(135deg,#2563eb,#4f46e5);border-color:#60a5fa;font-weight:700;padding:10px 16px;";
+  pill.style.cssText = "background:linear-gradient(135deg,#2563eb,#ffffff);border-color:#60a5fa;font-weight:700;padding:10px 16px;";
   pill.textContent = "⚡ Career OS (10 Tools)";
 
   const syncVisibility = () => {

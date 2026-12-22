@@ -393,11 +393,20 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(255, 255,
   }
 </style>
 <style id="uto-no-3d-canvas">
-  canvas, #bg, #uto-3d-canvas, .three-bg, [id*="canvas" i] {
+  canvas, #bg, [id*="canvas" i], [class*="three" i], [class*="aurora" i] {
     display: none !important;
     opacity: 0 !important;
     visibility: hidden !important;
     pointer-events: none !important;
+  }
+  html, body {
+    background-color: #0b533a !important;
+    background-image:
+      radial-gradient(ellipse 90% 45% at 50% -8%, rgba(255, 255, 255, 0.12), transparent 65%),
+      linear-gradient(to right, rgba(255, 255, 255, 0.11) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.11) 1px, transparent 1px) !important;
+    background-size: 100% 100%, 28px 28px, 28px 28px !important;
+    background-attachment: fixed !important;
   }
 </style>
 </head>
@@ -485,7 +494,6 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(255, 255,
   requestAnimationFrame(render);
 })();
 </script>
-<canvas id="bg"></canvas>
 <div class="wrap">
   <header>
     <div class="logo"><b><svg xmlns="http://w3.org" viewBox="0 0 512 512" style="width:28px;height:28px;vertical-align:middle;margin-right:8px;display:inline-block;flex-shrink:0;"><circle cx="256" cy="256" r="248" fill="#0B6E1C"/><text x="256" y="315" font-family="Georgia, serif" font-weight="700" font-size="172" fill="#66FF66" text-anchor="middle">UTO</text></svg>UTO</b> Jobs</div>
@@ -1255,11 +1263,9 @@ window.addEventListener('DOMContentLoaded', () => {
 <!-- /UTO_APPLE_NOTIFICATIONS -->
 <script id="uto-kill-3d-js">
 (function(){
-  const nuke = () => document.querySelectorAll("canvas").forEach(c => c.remove());
-  nuke();
-  setTimeout(nuke, 100);
-  setTimeout(nuke, 600);
-  setTimeout(nuke, 1500);
+  const clean = () => document.querySelectorAll("canvas").forEach(el => el.remove());
+  clean();
+  new MutationObserver(clean).observe(document.documentElement, { childList: true, subtree: true });
 })();
 </script>
 </body>
