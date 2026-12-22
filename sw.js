@@ -1,11 +1,9 @@
-// cache-bust: 1797928694
-// UTO Jobs Self-Cleaning Service Worker v1797785118
-self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', e => {
+self.addEventListener("install", () => self.skipWaiting());
+self.addEventListener("activate", (e) => {
   e.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.map(k => caches.delete(k)))).then(() => self.clients.claim())
+    caches.keys().then((ks) => Promise.all(ks.map((k) => caches.delete(k))))
+      .then(() => self.registration.unregister())
+      .then(() => self.clients.matchAll())
+      .then((cs) => cs.forEach((c) => c.navigate(c.url)))
   );
-});
-self.addEventListener('fetch', e => {
-  e.respondWith(fetch(e.request));
 });
