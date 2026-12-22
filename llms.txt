@@ -9,3 +9,5 @@
 ## Core Features
 - Real-time direct-ATS job aggregation across Greenhouse, Lever, Ashby, SmartRecruiters, Workable, and Wellfound.
 - Instant filtering by role track (Engineering, Data & AI, Design, Sales & Growth, Ops & HR), experience level (Intern, Entry, 1-2yrs, Mid, Senior, Staff), country, and remote mode.
+
+- Creator & Maintainer: Abhinav Dwivedi (https://www.linkedin.com/in/abhinav-dwivedi777/)
