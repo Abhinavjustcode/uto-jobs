@@ -1165,7 +1165,7 @@ window.addEventListener('DOMContentLoaded', () => {
     const cutoff24 = Date.now() - 24 * 3600 * 1000;
     const fresh24 = rawJobs.filter(x => new Date(x.discovered_at || x.posted || 0).getTime() >= cutoff24);
     const baseList = fresh24.length ? fresh24 : rawJobs;
-    const jobs = [...baseList.filter(x => x.country === 'India'), ...baseList.filter(x => x.country !== 'India')];
+    const jobs = baseList;
     if (liveEl) liveEl.textContent = "Live • " + jobs.length.toLocaleString() + " jobs";
     window.__UTO_LIVE_JOBS = jobs;
 

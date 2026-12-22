@@ -73,10 +73,47 @@ for j in jobs:
     j.pop("city", None)
     out.append(j)
 
-# Keep direct ATS & core jobs ahead of Wellfound so Wellfound never overrides the top feed
-core_jobs = [x for x in out if x.get("source") != "Wellfound"]
-wf_jobs = [x for x in out if x.get("source") == "Wellfound"]
-ordered = core_jobs + wf_jobs
+# Permanent Multi-Source + Company Diversity Round-Robin Blend
+def smart_multi_source_blend(items):
+    buckets = {"India": [], "Wellfound": [], "LinkedIn": [], "Indeed": [], "RemoteOK": [], "ATS": []}
+    for x in items:
+        src = str(x.get("source", "")).lower()
+        if "wellfound" in src:
+            buckets["Wellfound"].append(x)
+        elif x.get("country") == "India":
+            buckets["India"].append(x)
+        elif "linkedin" in src:
+            buckets["LinkedIn"].append(x)
+        elif "indeed" in src:
+            buckets["Indeed"].append(x)
+        elif "remoteok" in src:
+            buckets["RemoteOK"].append(x)
+        else:
+            buckets["ATS"].append(x)
+
+    # Avoid back-to-back duplicate companies inside each bucket
+    for k in buckets:
+        b = buckets[k]
+        spaced, deferred = [], []
+        last_co = ""
+        for item in b:
+            co = str(item.get("company", "")).lower()
+            if co == last_co:
+                deferred.append(item)
+            else:
+                spaced.append(item)
+                last_co = co
+        buckets[k] = spaced + deferred
+
+    merged = []
+    order = ("India", "Wellfound", "LinkedIn", "Indeed", "RemoteOK", "ATS")
+    while any(buckets.values()):
+        for k in order:
+            if buckets[k]:
+                merged.append(buckets[k].pop(0))
+    return merged
+
+ordered = smart_multi_source_blend(out)
 
 if isinstance(d, dict):
     d.update({
@@ -89,4 +126,4 @@ else:
     d = {"jobs": ordered, "total": len(ordered)}
 
 p.write_text(json.dumps(d, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
-print(f"FINALIZE: {len(ordered)} jobs ok ({len(core_jobs)} core + {len(wf_jobs)} Wellfound) | ids added {fixed} | dropped {len(jobs) - len(ordered)}")
+print(f"FINALIZE BLENDED: {len(ordered)} jobs across India/Wellfound/LinkedIn/Indeed/ATS | ids added {fixed} | dropped {len(jobs) - len(ordered)}")
