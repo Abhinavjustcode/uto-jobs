@@ -17,6 +17,10 @@
     { slug: "moengage", company: "MoEngage", country: "India" },
     { slug: "whatfix", company: "Whatfix", country: "India" },
     { slug: "highradius", company: "HighRadius", country: "India" },
+    { slug: "hasura", company: "Hasura", country: "India" },
+    { slug: "juspay", company: "Juspay", country: "India" },
+    { slug: "cashfree", company: "Cashfree Payments", country: "India" },
+    { slug: "coindcx", company: "CoinDCX", country: "India" },
     { slug: "stripe", company: "Stripe", country: "Global" },
     { slug: "databricks", company: "Databricks", country: "Global" },
     { slug: "anthropic", company: "Anthropic", country: "Global" },
@@ -27,7 +31,10 @@
     { slug: "discord", company: "Discord", country: "Global" },
     { slug: "airbnb", company: "Airbnb", country: "Global" },
     { slug: "coinbase", company: "Coinbase", country: "Global" },
-    { slug: "scaleai", company: "Scale AI", country: "Global" }
+    { slug: "scaleai", company: "Scale AI", country: "Global" },
+    { slug: "vercel", company: "Vercel", country: "Global" },
+    { slug: "supabase", company: "Supabase", country: "Global" },
+    { slug: "datadog", company: "Datadog", country: "Global" }
   ];
 
   const LEVER_BOARDS = [
@@ -36,6 +43,7 @@
     { slug: "cred", company: "CRED", country: "India" },
     { slug: "udaan", company: "Udaan", country: "India" },
     { slug: "paytm", company: "Paytm", country: "India" },
+    { slug: "darwinbox", company: "Darwinbox", country: "India" },
     { slug: "plaid", company: "Plaid", country: "Global" },
     { slug: "mistral", company: "Mistral AI", country: "Global" }
   ];
@@ -48,11 +56,12 @@
     { slug: "ramp", company: "Ramp", country: "Global" },
     { slug: "deel", company: "Deel", country: "Global" },
     { slug: "notion", company: "Notion", country: "Global" },
-    { slug: "vanta", company: "Vanta", country: "Global" }
+    { slug: "vanta", company: "Vanta", country: "Global" },
+    { slug: "cursor", company: "Cursor (Anysphere)", country: "Global" }
   ];
 
   const INDIA_RE = /\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|lucknow)\b/i;
-  const CACHE_KEY = "uto_rt_stream_v4";
+  const CACHE_KEY = "uto_rt_stream_v5";
   const BASE_TITLE = document.title || "UTO Jobs — Fresh Direct-ATS Jobs & Internships";
 
   let liveStreamCache = [];
@@ -163,6 +172,34 @@
     } catch (_) { return []; }
   }
 
+  async function fetchRemotive() {
+    try {
+      const u = ["https://", "remotive.com"].join("");
+      const r = await fetch(u);
+      if (!r.ok) return [];
+      const d = await r.json();
+      return (d.jobs || []).slice(0, 15).map(j => {
+        const loc = j.candidate_required_location || "Worldwide Remote";
+        const isInd = INDIA_RE.test(loc);
+        return {
+          id: "rt_rm_" + j.id,
+          title: j.title,
+          company: j.company_name,
+          location: loc,
+          country: isInd ? "India" : "Global",
+          remote: true,
+          level: inferLevel(j.title),
+          category: inferCat(j.title),
+          source: "⚡ Live Remote",
+          sources: ["Remotive Live"],
+          url: j.url,
+          posted: j.publication_date || new Date().toISOString(),
+          tags: ["⚡ Live Stream", "Remote"].concat(isInd ? ["India"] : [])
+        };
+      });
+    } catch (_) { return []; }
+  }
+
   function showToast(count) {
     if (count <= 0) return;
     document.title = `(${count} New) ${BASE_TITLE}`;
@@ -170,7 +207,7 @@
     if (!toast) {
       toast = document.createElement("button");
       toast.id = "uto-live-toast";
-      toast.style.cssText = "position:fixed;bottom:20px;right:20px;z-index:9999;background:#10b981;color:#052e16;font-weight:700;padding:10px 16px;border-radius:999px;border:none;box-shadow:0 8px 25px rgba(16,185,129,0.4);cursor:pointer;font-size:13px;transition:transform 0.2s;";
+      toast.style.cssText = "position:fixed;bottom:20px;right:20px;z-index:9999;background:#10b981;color:#052e16;font-weight:700;padding:10px 16px;border-radius:999px;border:none;box-shadow:0 8px 25px rgba(16,185,129,0.45);cursor:pointer;font-size:13px;";
       toast.onclick = () => {
         pendingNewCount = 0;
         document.title = BASE_TITLE;
@@ -188,7 +225,7 @@
     const pill = document.querySelector("#live-sync-status, .live-pill, [data-live-status]");
     if (pill) {
       pill.style.color = "#34d399";
-      pill.textContent = `● LIVE ATS (${count} roles • 39 boards) • ${ts}`;
+      pill.textContent = `● LIVE STREAM (${count} live • 49 sources) • ${ts}`;
     }
   }
 
@@ -196,7 +233,8 @@
     const res = await Promise.all([
       ...GH_BOARDS.map(fetchGH),
       ...LEVER_BOARDS.map(fetchLever),
-      ...ASHBY_BOARDS.map(fetchAshby)
+      ...ASHBY_BOARDS.map(fetchAshby),
+      fetchRemotive()
     ]);
     const all = res.flat().filter(x => x && x.url && x.title);
     all.sort((a, b) => new Date(b.posted) - new Date(a.posted));
@@ -210,7 +248,7 @@
       }
       all.forEach(j => knownUrls.add((j.url || "").split("?")[0].toLowerCase()));
       liveStreamCache = all;
-      try { localStorage.setItem(CACHE_KEY, JSON.stringify(all.slice(0, 200))); } catch (_) {}
+      try { localStorage.setItem(CACHE_KEY, JSON.stringify(all.slice(0, 250))); } catch (_) {}
     }
     window.__UTO_LIVE_STREAM__ = liveStreamCache;
     updateStatusBadge(liveStreamCache.length);
@@ -237,7 +275,7 @@
         const payload = Array.isArray(data)
           ? merged
           : { ...data, jobs: merged, total: merged.length, count: merged.length, generated_at: new Date().toISOString() };
-        setTimeout(() => updateStatusBadge(liveStreamCache.length), 250);
+        setTimeout(() => updateStatusBadge(liveStreamCache.length), 200);
         return new Response(JSON.stringify(payload), {
           status: 200,
           headers: { "Content-Type": "application/json" }
@@ -249,10 +287,11 @@
     return response;
   };
 
+  setInterval(() => updateStatusBadge(liveStreamCache.length), 1000);
   setInterval(async () => {
     await refreshLiveCache(true);
     if (typeof window.syncLiveHealth === "function") {
       window.syncLiveHealth(true);
     }
-  }, 25000);
+  }, 15000);
 })();
