@@ -1275,5 +1275,53 @@ window.addEventListener('DOMContentLoaded', () => {
 })();
 </script>
 <!-- /UTO_APPLE_NOTIFICATIONS -->
+<script id="uto-guaranteed-boot">
+(async function(){
+  const liveEl = document.getElementById("live");
+  const listEl = document.getElementById("list");
+  const gh = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/jobs.json?t=" + Date.now();
+  try {
+    let r = await fetch("./jobs.json?t=" + Date.now(), { cache: "no-store" }).catch(() => ({ ok: false }));
+    if (!r.ok) r = await fetch(gh, { cache: "no-store" });
+    if (!r.ok) { if (liveEl) liveEl.textContent = "Offline"; return; }
+    const d = await r.json();
+    const jobs = Array.isArray(d) ? d : (d.jobs || []);
+    if (liveEl) liveEl.textContent = "Live • " + jobs.length.toLocaleString() + " jobs";
+    window.__UTO_LIVE_JOBS = jobs;
+    setTimeout(() => {
+      if (listEl && listEl.children.length === 0 && jobs.length > 0) {
+        listEl.innerHTML = jobs.slice(0, 60).map(j => `
+          <div class="card">
+            <div class="av">${(j.company || "U").slice(0, 2).toUpperCase()}</div>
+            <div class="main">
+              <div class="t">${j.title || ""}</div>
+              <div class="m">${j.company || ""} • ${j.location || "Remote"}</div>
+              <div class="tags">
+                <span class="tag lv">${j.level || "mid"}</span>
+                <span class="tag">${j.category || "Engineering"}</span>
+                ${j.remote ? '<span class="tag rm">Remote</span>' : ''}
+                <span class="tag">${j.source || "Direct ATS"}</span>
+              </div>
+            </div>
+            <div class="act">
+              <a class="apply" href="${j.url || "#"}" target="_blank" rel="noopener">Apply ↗</a>
+            </div>
+          </div>
+        `).join("");
+      }
+      if (jobs[0] && typeof window.utoAppleNotify === "function") {
+        window.utoAppleNotify({
+          company: jobs[0].company || "Live ATS",
+          title: jobs[0].title,
+          subtitle: jobs[0].location || "Remote",
+          url: jobs[0].url || ""
+        });
+      }
+    }, 800);
+  } catch (err) {
+    if (liveEl) liveEl.textContent = "Err: " + err.message;
+  }
+})();
+</script>
 </body>
 </html>
