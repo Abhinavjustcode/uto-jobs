@@ -16,3 +16,4 @@ CNAME
 .wrangler/
 
 index.html.bak
+.tmp_merge/

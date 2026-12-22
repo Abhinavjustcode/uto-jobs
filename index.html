@@ -382,7 +382,9 @@
           }
           ALL_JOBS = blended;
           window.JOBS = ALL_JOBS;
-          $("live").textContent = `${ALL_JOBS.length.toLocaleString()} live jobs`;
+          const coCount = new Set(ALL_JOBS.map(j => (j.company || "").toLowerCase()).filter(Boolean)).size;
+          const srcCount = new Set(ALL_JOBS.map(j => (j.source || "").toLowerCase()).filter(Boolean)).size;
+          $("live").textContent = `${ALL_JOBS.length.toLocaleString()} jobs • ${coCount} companies • ${srcCount} sources`;
           if (data.generated_at) {
             $("syncText").textContent = `Updated ${timeAgo(new Date(data.generated_at).getTime())}`;
           }
