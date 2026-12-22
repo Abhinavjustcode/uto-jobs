@@ -275,118 +275,122 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
 <script src="realtime-stream.js?v=11"></script>
 <style id="uto-emerald-grid-apple">
   :root {
-    --emerald-bg: #0b533a;
-    --emerald-deep: #063524;
-    --grid-line: rgba(255, 255, 255, 0.11);
-    --glass: rgba(6, 38, 26, 0.74);
-    --glass-strong: rgba(5, 31, 21, 0.88);
+    --forest-base: #07261a;
+    --glass-panel: rgba(9, 38, 25, 0.56);
+    --glass-card: rgba(7, 30, 20, 0.64);
+    --glass-card-hover: rgba(5, 24, 16, 0.82);
     --white: #ffffff;
-    --white-soft: rgba(255, 255, 255, 0.84);
-    --border-w: rgba(255, 255, 255, 0.20);
+    --white-soft: rgba(255, 255, 255, 0.86);
+    --glass-border: rgba(255, 255, 255, 0.24);
     --spring: cubic-bezier(0.22, 1.35, 0.36, 1);
   }
 
   canvas, #bg { display: none !important; }
 
+  /* Dreamy Sun-Dappled Lush Green Nature Wallpaper Gradient + Subtle Organic Grain */
   html, body {
-    background-color: var(--emerald-bg) !important;
+    background-color: var(--forest-base) !important;
     background-image:
-      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px) !important;
-    background-size: 28px 28px !important;
+      radial-gradient(ellipse 90% 55% at 22% 8%, rgba(74, 222, 128, 0.28), transparent 62%),
+      radial-gradient(ellipse 80% 60% at 82% 18%, rgba(16, 185, 129, 0.32), transparent 65%),
+      radial-gradient(ellipse 100% 70% at 50% 95%, rgba(6, 78, 59, 0.65), transparent 70%),
+      linear-gradient(160deg, #0b3b28 0%, #07291c 48%, #041b12 100%) !important;
     background-attachment: fixed !important;
     color: var(--white) !important;
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif !important;
     -webkit-font-smoothing: antialiased;
   }
 
-  /* Override ALL dark navy/slate inline boxes from uto-pro.js / uto-algo.js / visitor bar */
+  /* Unify all injected dark boxes into translucent Apple VisionOS Frosted Glass */
   #uto-visit-bar, #india-hubs, [style*="#0f172a"], [style*="#1e293b"], [style*="#334155"], .uto-panel, .uto-box {
-    background: var(--glass) !important;
-    backdrop-filter: blur(22px) !important;
-    -webkit-backdrop-filter: blur(22px) !important;
-    border: 1px solid var(--border-w) !important;
+    background: var(--glass-panel) !important;
+    backdrop-filter: blur(26px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(26px) saturate(180%) !important;
+    border: 1px solid var(--glass-border) !important;
     color: var(--white) !important;
-    box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.28) !important;
+    box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
   }
-  #uto-visit-bar *, #india-hubs * {
-    color: var(--white) !important;
-    border-color: var(--border-w) !important;
-  }
-  #uto-visit-bar button, #uto-visit-bar [style*="background:#1e293b"] {
-    background: rgba(255, 255, 255, 0.16) !important;
-    color: #ffffff !important;
-  }
+  #uto-visit-bar *, #india-hubs * { color: var(--white) !important; border-color: var(--glass-border) !important; }
+  #uto-visit-bar button, #uto-visit-bar [style*="background:#1e293b"] { background: rgba(255, 255, 255, 0.18) !important; }
 
-  /* Apple Frosted Top Header */
   header {
     position: sticky !important; top: 0 !important; z-index: 40 !important;
-    background: rgba(6, 38, 26, 0.80) !important;
-    backdrop-filter: blur(24px) !important; -webkit-backdrop-filter: blur(24px) !important;
-    border-bottom: 1px solid var(--border-w) !important;
-    padding: 13px 18px !important; margin: 0 -18px !important; border-radius: 0 0 18px 18px !important;
+    background: rgba(7, 30, 20, 0.62) !important;
+    backdrop-filter: blur(28px) saturate(190%) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(190%) !important;
+    border-bottom: 1px solid var(--glass-border) !important;
+    padding: 13px 18px !important; margin: 0 -18px !important; border-radius: 0 0 20px 20px !important;
   }
   .logo, .logo * { color: #ffffff !important; font-weight: 700 !important; letter-spacing: -0.02em !important; }
-  .dot { background: #ffffff !important; box-shadow: 0 0 8px #ffffff !important; }
+  .dot { background: #ffffff !important; box-shadow: 0 0 10px #ffffff !important; }
 
-  /* Hero */
-  .hero { padding: 44px 0 20px !important; }
-  .hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem) !important; font-weight: 700 !important; letter-spacing: -0.038em !important; color: #ffffff !important; }
+  .hero { padding: 48px 0 22px !important; }
+  .hero h1 {
+    font-size: clamp(2.25rem, 5.2vw, 3.6rem) !important; font-weight: 700 !important;
+    letter-spacing: -0.038em !important; color: #ffffff !important;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.28);
+  }
   .hero h1 span {
-    background: #ffffff !important; -webkit-background-clip: border-box !important; background-clip: border-box !important;
-    -webkit-text-fill-color: var(--emerald-deep) !important; color: var(--emerald-deep) !important;
-    padding: 2px 15px 5px !important; border-radius: 14px !important; display: inline-block !important;
+    background: rgba(255, 255, 255, 0.94) !important;
+    -webkit-background-clip: border-box !important; background-clip: border-box !important;
+    -webkit-text-fill-color: #06281c !important; color: #06281c !important;
+    padding: 2px 16px 5px !important; border-radius: 15px !important; display: inline-block !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22) !important;
   }
   .hero p, .bar, .hint, .hint em { color: var(--white-soft) !important; }
 
-  /* Search Input */
   .search input {
-    background: var(--glass-strong) !important; border: 1.5px solid rgba(255, 255, 255, 0.28) !important;
-    color: #ffffff !important; border-radius: 16px !important; padding: 16px 116px 16px 48px !important;
+    background: rgba(6, 26, 18, 0.68) !important;
+    backdrop-filter: blur(24px) saturate(180%) !important; -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important; color: #ffffff !important;
+    border-radius: 18px !important; padding: 16px 116px 16px 48px !important;
+    box-shadow: 0 14px 34px -8px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.22) !important;
   }
-  .search input::placeholder { color: rgba(255, 255, 255, 0.62) !important; }
+  .search input::placeholder { color: rgba(255, 255, 255, 0.65) !important; }
   .search svg { color: #ffffff !important; }
-  .search button { border-radius: 11px !important; background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 700 !important; }
+  .search button { border-radius: 12px !important; background: #ffffff !important; color: #06281c !important; font-weight: 700 !important; }
 
-  /* Filter Chips & Dropdowns */
   .chip, .btn, .pill, select {
-    background: var(--glass) !important; border: 1px solid var(--border-w) !important;
-    color: #ffffff !important; border-radius: 999px !important; font-weight: 500 !important;
+    background: var(--glass-panel) !important;
+    backdrop-filter: blur(20px) saturate(170%) !important; -webkit-backdrop-filter: blur(20px) saturate(170%) !important;
+    border: 1px solid var(--glass-border) !important; color: #ffffff !important; border-radius: 999px !important;
   }
-  .chip:hover, .btn:hover, select:hover { border-color: #ffffff !important; background: rgba(255, 255, 255, 0.16) !important; }
-  .chip.on, .btn.on { background: #ffffff !important; color: var(--emerald-deep) !important; border-color: #ffffff !important; font-weight: 700 !important; }
+  .chip:hover, .btn:hover, select:hover { border-color: #ffffff !important; background: rgba(255, 255, 255, 0.2) !important; }
+  .chip.on, .btn.on { background: #ffffff !important; color: #06281c !important; border-color: #ffffff !important; font-weight: 700 !important; }
 
-  /* Job Cards */
   .card {
-    background: var(--glass-strong) !important; backdrop-filter: blur(22px) !important;
-    border: 1px solid var(--border-w) !important; border-radius: 18px !important;
+    background: var(--glass-card) !important;
+    backdrop-filter: blur(26px) saturate(185%) !important; -webkit-backdrop-filter: blur(26px) saturate(185%) !important;
+    border: 1px solid var(--glass-border) !important; border-radius: 20px !important;
     padding: 17px 20px !important; margin-bottom: 11px !important;
-    transition: transform 0.28s var(--spring), background 0.18s ease, border-color 0.18s ease !important;
+    box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+    transition: transform 0.3s var(--spring), background 0.18s ease, border-color 0.18s ease !important;
   }
-  .card:hover { background: rgba(4, 26, 18, 0.96) !important; border-color: #ffffff !important; transform: translateY(-2px) !important; }
-  .av { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 800 !important; }
+  .card:hover { background: var(--glass-card-hover) !important; border-color: #ffffff !important; transform: translateY(-2px) !important; }
+  .av { background: #ffffff !important; color: #06281c !important; font-weight: 800 !important; border-radius: 13px !important; }
   .card .t { font-size: 16.5px !important; font-weight: 600 !important; color: #ffffff !important; }
   .card .m { color: var(--white-soft) !important; }
-  .tag { background: rgba(255, 255, 255, 0.12) !important; border: 1px solid rgba(255, 255, 255, 0.2) !important; color: #ffffff !important; }
-  .tag.lv, .tag.rm, .tag.new { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 700 !important; }
-  .apply { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 700 !important; border-radius: 12px !important; }
+  .tag { background: rgba(255, 255, 255, 0.14) !important; border: 1px solid rgba(255, 255, 255, 0.22) !important; color: #ffffff !important; }
+  .tag.lv, .tag.rm, .tag.new { background: #ffffff !important; color: #06281c !important; font-weight: 700 !important; }
+  .apply { background: #ffffff !important; color: #06281c !important; font-weight: 700 !important; border-radius: 12px !important; }
   .star, .star.on, a { color: #ffffff !important; }
 
-  /* Apple Dynamic Island Notification Pill */
   #uto-apple-notch {
     position: fixed; top: 12px; left: 50%; transform: translateX(-50%) translateY(-90px) scale(0.88);
     z-index: 9999; display: flex; align-items: center; gap: 11px; padding: 9px 14px 9px 10px;
-    border-radius: 999px; background: #042217; border: 1.5px solid rgba(255, 255, 255, 0.35);
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55); color: #ffffff;
+    border-radius: 999px; background: rgba(5, 24, 16, 0.86);
+    backdrop-filter: blur(28px) saturate(190%); -webkit-backdrop-filter: blur(28px) saturate(190%);
+    border: 1.5px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5); color: #ffffff;
     width: min(410px, calc(100vw - 24px)); cursor: pointer; opacity: 0;
     transition: transform 0.45s var(--spring), opacity 0.28s ease;
   }
   #uto-apple-notch.show { transform: translateX(-50%) translateY(0) scale(1); opacity: 1; }
-  .notch-badge { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #ffffff; color: var(--emerald-deep); display: grid; place-items: center; font-weight: 800; font-size: 10.5px; }
+  .notch-badge { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #ffffff; color: #06281c; display: grid; place-items: center; font-weight: 800; font-size: 10.5px; }
   .notch-text { flex: 1; min-width: 0; }
   .notch-title { font-size: 13px; font-weight: 600; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .notch-sub { font-size: 11.5px; color: rgba(255, 255, 255, 0.82); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .notch-pill { flex: none; background: #ffffff; color: var(--emerald-deep); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
+  .notch-sub { font-size: 11.5px; color: rgba(255, 255, 255, 0.84); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .notch-pill { flex: none; background: #ffffff; color: #06281c; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
 </style>
 </head>
 <body>
