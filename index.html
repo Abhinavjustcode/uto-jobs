@@ -539,7 +539,7 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(255, 255,
 
   <div class="filters" id="levels"></div>
   <div class="filters">
-    <select id="hours"><option value="24">Last 24 hours</option><option value="72">Last 3 days</option><option value="168">Last 7 days</option><option value="99999" selected>All active jobs</option></select>
+    <select id="hours"><option value="24" selected>Last 24 hours</option><option value="72">Last 3 days</option><option value="168">Last 7 days</option><option value="99999">All active jobs</option></select>
     <select id="country"><option value="">All countries</option></select>
     <select id="mode"><option value="">Any work mode</option><option value="remote">Remote</option><option value="onsite">On-site / hybrid</option></select>
     <select id="category"><option value="">All categories</option></select>
@@ -624,7 +624,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 
 let JOBS=[],BYID=new Map(),generated=0,lastCheck=0;
 let saved=store.get('uto_saved',{});
-const F={text:'',hub:'',levels:new Set(),hours:99999,country:'',mode:'',category:'',source:'',savedOnly:false};
+const F={text:'',hub:'',levels:new Set(),hours:24,country:'',mode:'',category:'',source:'',savedOnly:false};
 let shown=50,freshIds=new Set();
 
 /* ---------- classification (used for browser-fetched live APIs) ---------- */
@@ -839,7 +839,7 @@ let deb;$('q').oninput=()=>{clearTimeout(deb);deb=setTimeout(()=>runSearch($('q'
 if ($('levels')) $('levels').onclick =e=>{const b=e.target.closest('[data-lv]');if(!b)return;F.levels.has(b.dataset.lv)?F.levels.delete(b.dataset.lv):F.levels.add(b.dataset.lv);shown=50;syncControls();render()};
 for(const [id,key] of [['hours','hours'],['country','country'],['mode','mode'],['category','category'],['source','source']])
   $(id).onchange=e=>{F[key]=key==='hours'?+e.target.value:e.target.value;shown=50;render()};
-if ($('reset')) $('reset').onclick =()=>{Object.assign(F,{text:'',hours:99999,country:'',mode:'',category:'',source:'',savedOnly:false});F.levels=new Set();$('q').value='';$('hint').textContent='';shown=50;syncControls();render()};
+if ($('reset')) $('reset').onclick =()=>{Object.assign(F,{text:'',hours:24,country:'',mode:'',category:'',source:'',savedOnly:false});F.levels=new Set();$('q').value='';$('hint').textContent='';shown=50;syncControls();render()};
 if ($('more')) $('more').onclick =()=>{shown+=50;render()};
 if ($('savedBtn')) $('savedBtn').onclick =()=>{F.savedOnly=!F.savedOnly;syncControls();render()};
 if ($('list')) $('list').onclick =e=>{const b=e.target.closest('.star');if(!b)return;const id=b.dataset.id;
@@ -917,7 +917,7 @@ syncControls();poll(true);
       resetBtn.onclick = function() {
         if (hubBox) hubBox.querySelectorAll(".chip").forEach(c => c.classList.remove("on"));
         if (typeof F !== "undefined") {
-          Object.assign(F, { text: "", hub: "", hours: 99999, country: "", mode: "", category: "", source: "", savedOnly: false });
+          Object.assign(F, { text: "", hub: "", hours:24, country: "", mode: "", category: "", source: "", savedOnly: false });
           F.levels = new Set();
         }
         if (qInput) qInput.value = "";
@@ -1161,7 +1161,11 @@ window.addEventListener('DOMContentLoaded', () => {
     if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) { if (liveEl) liveEl.textContent = "Offline"; return; }
     const d = await r.json();
-    const rawJobs = Array.isArray(d) ? d : (d.jobs || []); const jobs = [...rawJobs.filter(x => x.country === 'India'), ...rawJobs.filter(x => x.country !== 'India')];
+    const rawJobs = Array.isArray(d) ? d : (d.jobs || []);
+    const cutoff24 = Date.now() - 24 * 3600 * 1000;
+    const fresh24 = rawJobs.filter(x => new Date(x.discovered_at || x.posted || 0).getTime() >= cutoff24);
+    const baseList = fresh24.length ? fresh24 : rawJobs;
+    const jobs = [...baseList.filter(x => x.country === 'India'), ...baseList.filter(x => x.country !== 'India')];
     if (liveEl) liveEl.textContent = "Live • " + jobs.length.toLocaleString() + " jobs";
     window.__UTO_LIVE_JOBS = jobs;
 
