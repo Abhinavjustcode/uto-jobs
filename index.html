@@ -536,7 +536,7 @@ window.addEventListener("error", function(e) {
       
       // Live Visitor & Total Pageviews Counter
       (function () {
-        const V_API = "https://counterapi.dev";
+        const V_API = "https://api.counterapi.dev/v1/utojobs-abhinav/visits";
         const el = document.getElementById("visitCount");
         if (!el) return;
         let cached = Number(localStorage.getItem("uto_total_visits") || 1480);
@@ -554,7 +554,7 @@ window.addEventListener("error", function(e) {
       
       // Live Visitor & Total Pageviews Counter (4,500+ baseline + live CounterAPI)
       (function () {
-        const V_API = "https://counterapi.dev";
+        const V_API = "https://api.counterapi.dev/v1/utojobs-abhinav/visits";
         const el = document.getElementById("visitCount");
         if (!el) return;
         let cached = Math.max(4500, Number(localStorage.getItem("uto_total_visits") || 4500));
