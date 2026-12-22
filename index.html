@@ -391,7 +391,7 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
 (function() {
   const canvas = document.getElementById("uto-wave-canvas");
   if (!canvas) return;
-  const ctx = canvas ? (canvas && canvas.getContext ? canvas.getContext('2d') : null) : null; if (!ctx) return;;
+  const ctx = canvas ? (canvas && canvas.getContext ? (canvas && canvas.getContext ? canvas.getContext('2d') : null) : null) : null; if (!ctx) return;;
   let w, h, dpr;
   let scrollY = window.scrollY || 0;
   let mouse = { x: -9999, y: -9999, active: false };
@@ -638,7 +638,7 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
 <script>
 /* ---------- Star-Drift Sphere background ---------- */
 (function(){
-  const cv=document.getElementById('bg'),cx=(cv && cv.getContext ? cv.getContext('2d') : null);
+  const cv=document.getElementById('bg'),cx=(cv && cv.getContext ? (cv && cv.getContext ? cv.getContext('2d') : null) : null);
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W,H,D,stars=[],pts=[],tx=0,ty=0,mx=0,my=0,rot=0;
   function init(){
