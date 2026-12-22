@@ -10,156 +10,108 @@
   <link rel="manifest" href="manifest.json" />
   <style>
     :root {
-      --forest-base: #07261a;
-      --glass-panel: rgba(9, 38, 25, 0.58);
-      --glass-card: rgba(7, 30, 20, 0.68);
-      --glass-card-hover: rgba(4, 22, 14, 0.88);
-      --white: #ffffff;
-      --white-soft: rgba(255, 255, 255, 0.85);
-      --glass-border: rgba(255, 255, 255, 0.24);
-      --spring: cubic-bezier(0.22, 1.35, 0.36, 1);
+      --bg:          #F3EFE6;
+      --surface:     #FBF9F4;
+      --hover:       #EAE5D9;
+      --line:        #CFC8B8;
+      --line-strong: #827B6C;
+      --text:        #1A1814;
+      --text-muted:  #625C52;
+      --btn-bg:      #1A1814;
+      --btn-text:    #F3EFE6;
+      --btn-hover:   #38342D;
+      --new:         #B3321B;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
-      min-height: 100vh;
-      background-color: var(--forest-base);
-      background-image:
-        radial-gradient(ellipse 90% 55% at 22% 8%, rgba(74, 222, 128, 0.28), transparent 62%),
-        radial-gradient(ellipse 80% 60% at 82% 18%, rgba(16, 185, 129, 0.32), transparent 65%),
-        radial-gradient(ellipse 100% 70% at 50% 95%, rgba(6, 78, 59, 0.65), transparent 70%),
-        linear-gradient(160deg, #0b3b28 0%, #07291c 48%, #041b12 100%);
-      background-attachment: fixed;
-      color: var(--white);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
       -webkit-font-smoothing: antialiased;
+      line-height: 1.45;
     }
-    .wrap { max-width: 980px; margin: 0 auto; padding: 0 18px 80px; }
-
-    /* Sticky Apple Frosted Header */
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 18px 80px; }
     header {
       position: sticky; top: 0; z-index: 40;
       display: flex; justify-content: space-between; align-items: center; gap: 12px;
-      background: rgba(7, 30, 20, 0.66);
-      backdrop-filter: blur(28px) saturate(190%);
-      -webkit-backdrop-filter: blur(28px) saturate(190%);
-      border-bottom: 1px solid var(--glass-border);
-      padding: 13px 18px; margin: 0 -18px; border-radius: 0 0 20px 20px;
+      background: rgba(243, 239, 230, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      padding: 13px 0;
     }
-    .logo { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 17px; letter-spacing: -0.02em; color: #fff; }
+    .logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
     .right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .pill, .btn, .chip, select {
-      background: var(--glass-panel);
-      backdrop-filter: blur(20px) saturate(170%);
-      -webkit-backdrop-filter: blur(20px) saturate(170%);
-      border: 1px solid var(--glass-border);
-      color: #fff; border-radius: 999px;
-      font-size: 13px; font-weight: 500; padding: 7px 14px;
-      cursor: pointer; transition: all 0.18s ease;
+    .pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--surface); border: 1px solid var(--line);
+      color: var(--text-muted); border-radius: 4px;
+      font-size: 12.5px; font-weight: 500; padding: 6px 11px;
     }
-    .pill { display: inline-flex; align-items: center; gap: 7px; cursor: default; }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 10px #4ade80; }
-    .btn:hover, .chip:hover, select:hover { border-color: #fff; background: rgba(255, 255, 255, 0.2); }
-    .chip.on, .btn.on { background: #fff; color: #06281c; border-color: #fff; font-weight: 700; }
-
-    /* Hero */
-    .hero { text-align: center; padding: 48px 0 24px; }
-    .hero h1 {
-      font-size: clamp(2.2rem, 5.2vw, 3.55rem); font-weight: 700;
-      letter-spacing: -0.038em; line-height: 1.1; color: #fff;
-      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--new); }
+    input, select {
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--line-strong); border-radius: 4px;
+      font-size: 13.5px; padding: 8px 12px;
     }
-    .hero h1 span {
-      background: rgba(255, 255, 255, 0.96); color: #06281c;
-      padding: 2px 16px 5px; border-radius: 15px; display: inline-block;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    button {
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--line-strong); border-radius: 4px;
+      font-size: 13px; font-weight: 500; padding: 7px 13px;
+      cursor: pointer; transition: background 0.14s ease, color 0.14s ease;
     }
-    .hero p { color: var(--white-soft); font-size: 15.5px; margin-top: 14px; }
-
-    /* Spotlight Search */
-    .search { position: relative; max-width: 720px; margin: 24px auto 0; }
-    .search input {
-      width: 100%; background: rgba(6, 26, 18, 0.72);
-      backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.3); color: #fff;
-      border-radius: 18px; padding: 16px 110px 16px 22px; font-size: 15.5px;
-      outline: none; box-shadow: 0 14px 34px -8px rgba(0, 0, 0, 0.35);
-    }
-    .search input::placeholder { color: rgba(255, 255, 255, 0.65); }
-    .search input:focus { border-color: #fff; }
-    .search button {
-      position: absolute; right: 7px; top: 50%; transform: translateY(-50%);
-      border: 0; border-radius: 12px; background: #fff; color: #06281c;
-      font-weight: 700; font-size: 14px; padding: 10px 18px; cursor: pointer;
-    }
-
-    /* Controls & India Hubs */
-    .controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
-    .hub-box {
-      margin-top: 18px; padding: 14px 16px; border-radius: 20px;
-      background: var(--glass-panel); backdrop-filter: blur(24px);
-      border: 1px solid var(--glass-border);
-    }
-    .hub-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; font-size: 13px; font-weight: 600; }
-    .hub-links { display: flex; gap: 6px; flex-wrap: wrap; }
-    .hub-links a { text-decoration: none; color: #fff; font-size: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.2); }
-    .hub-chips { display: flex; flex-wrap: wrap; gap: 7px; }
-
-    .status-bar { display: flex; justify-content: space-between; align-items: center; margin: 22px 0 12px; font-size: 13.5px; color: var(--white-soft); }
-
-    /* Apple Frosted Job Cards */
-    .card {
-      display: flex; align-items: center; gap: 15px;
-      background: var(--glass-card);
-      backdrop-filter: blur(26px) saturate(185%); -webkit-backdrop-filter: blur(26px) saturate(185%);
-      border: 1px solid var(--glass-border); border-radius: 20px;
-      padding: 17px 20px; margin-bottom: 11px;
-      box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.18);
-      transition: transform 0.28s var(--spring), background 0.18s ease, border-color 0.18s ease;
-    }
-    .card:hover { background: var(--glass-card-hover); border-color: #fff; transform: translateY(-2px); }
-    .av {
-      flex: none; width: 44px; height: 44px; border-radius: 13px;
-      background: #fff; color: #06281c; display: grid; place-items: center;
-      font-weight: 800; font-size: 15px;
-    }
-    .main { flex: 1; min-width: 0; }
-    .t { font-size: 16.5px; font-weight: 600; color: #fff; margin-bottom: 3px; }
-    .m { font-size: 13.5px; color: var(--white-soft); }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-    .tag { font-size: 11.5px; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); color: #fff; }
-    .tag.hi { background: #fff; color: #06281c; font-weight: 700; }
-    .act { display: flex; align-items: center; gap: 10px; flex: none; }
-    .star { background: transparent; border: 0; color: #fff; font-size: 19px; cursor: pointer; opacity: 0.75; }
-    .star.on { opacity: 1; }
-    .apply {
-      text-decoration: none; background: #fff; color: #06281c;
-      font-weight: 700; font-size: 13.5px; padding: 9px 18px; border-radius: 12px;
-      transition: transform 0.15s ease;
-    }
-    .apply:hover { transform: scale(1.03); }
-    .more-wrap { text-align: center; margin-top: 20px; }
-
-    /* Apple Dynamic Island Notification Pill */
+    button:hover { background: var(--hover); }
+    button.on { background: var(--btn-bg); color: var(--btn-text); border-color: var(--btn-bg); font-weight: 600; }
+    button.primary { background: var(--btn-bg); color: var(--btn-text); border: 0; border-radius: 4px; font-weight: 600; }
+    button.primary:hover { background: var(--btn-hover); }
+    .hero { padding: 40px 0 22px; border-bottom: 1px solid var(--line); }
+    .hero h1 { font-size: clamp(2rem, 4.8vw, 3.1rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.08; }
+    .hero .highlight { color: var(--new); background: none; box-shadow: none; }
+    .hero p { color: var(--text-muted); font-size: 15px; margin-top: 10px; }
+    .search { display: flex; gap: 8px; max-width: 720px; margin-top: 20px; }
+    .search input { flex: 1; padding: 12px 14px; font-size: 15px; }
+    .search button.primary { padding: 12px 20px; font-size: 14px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .hub-box { margin-top: 16px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
+    .hub-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 9px; font-size: 12.5px; font-weight: 600; color: var(--text-muted); }
+    .hub-links { display: flex; gap: 12px; font-size: 12.5px; }
+    .hub-links a { text-decoration: underline; text-underline-offset: 2px; }
+    .hub-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .hub-chips button { padding: 5px 11px; font-size: 12.5px; }
+    .status-bar { display: flex; justify-content: space-between; align-items: center; padding: 14px 0 10px; font-size: 13px; color: var(--text-muted); border-bottom: 1px solid var(--line); }
+    .job { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 15px 10px; border-bottom: 1px solid var(--line); transition: background 0.12s ease; }
+    .job:hover { background: var(--hover); }
+    .job-main { flex: 1; min-width: 0; }
+    .job h3 { font-size: 16px; font-weight: 700; letter-spacing: -0.015em; color: var(--text); margin-bottom: 4px; }
+    .job.seen h3 { color: var(--text-muted); font-weight: 600; }
+    .job.new h3::before { content: "● "; color: var(--new); }
+    .job-meta { font-size: 13.5px; color: var(--text-muted); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .job.new time { color: var(--new); font-weight: 600; }
+    .tag { font-size: 11.5px; padding: 1px 7px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--text-muted); }
+    .job-act { display: flex; align-items: center; gap: 10px; flex: none; }
+    .star { background: transparent; border: 1px solid var(--line); color: var(--text-muted); padding: 6px 10px; font-size: 14px; }
+    .star.on { color: var(--text); border-color: var(--text); font-weight: 700; }
+    .apply { text-decoration: none; background: var(--btn-bg); color: var(--btn-text); font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 4px; }
+    .apply:hover { background: var(--btn-hover); }
+    .more-wrap { text-align: center; margin-top: 22px; }
     #uto-apple-notch {
-      position: fixed; top: 12px; left: 50%; transform: translateX(-50%) translateY(-90px) scale(0.88);
-      z-index: 9999; display: flex; align-items: center; gap: 11px; padding: 9px 14px 9px 10px;
-      border-radius: 999px; background: rgba(5, 24, 16, 0.92);
-      backdrop-filter: blur(28px) saturate(190%); -webkit-backdrop-filter: blur(28px) saturate(190%);
-      border: 1.5px solid rgba(255, 255, 255, 0.35);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5); color: #fff;
-      width: min(420px, calc(100vw - 24px)); cursor: pointer; opacity: 0;
-      transition: transform 0.45s var(--spring), opacity 0.28s ease;
+      position: fixed; bottom: 18px; right: 18px; transform: translateY(110px); z-index: 9999;
+      display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 4px;
+      background: var(--btn-bg); color: var(--btn-text); border: 1px solid var(--line-strong);
+      box-shadow: 0 12px 28px rgba(26, 24, 20, 0.25); width: min(390px, calc(100vw - 36px));
+      cursor: pointer; opacity: 0; transition: transform 0.28s ease, opacity 0.22s ease;
     }
-    #uto-apple-notch.show { transform: translateX(-50%) translateY(0) scale(1); opacity: 1; }
-    .notch-badge { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #06281c; display: grid; place-items: center; font-weight: 800; font-size: 10.5px; }
+    #uto-apple-notch.show { transform: translateY(0); opacity: 1; }
+    .notch-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--new); flex: none; }
     .notch-text { flex: 1; min-width: 0; }
-    .notch-title { font-size: 13px; font-weight: 600; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .notch-sub { font-size: 11.5px; color: rgba(255, 255, 255, 0.84); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .notch-pill { flex: none; background: #fff; color: #06281c; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; }
-
+    .notch-title { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .notch-sub { font-size: 12px; opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .notch-pill { font-size: 12px; font-weight: 700; text-decoration: underline; flex: none; }
     @media (max-width: 640px) {
-      .card { flex-direction: column; align-items: flex-start; }
-      .act { width: 100%; justify-content: space-between; }
+      .search { flex-direction: column; }
+      .job { flex-direction: column; align-items: flex-start; }
+      .job-act { width: 100%; justify-content: space-between; }
     }
   </style>
 </head>
@@ -167,23 +119,23 @@
   <div class="wrap">
     <header>
       <div class="logo">
-        <svg xmlns="http://w3.org" viewBox="0 0 512 512" width="28" height="28"><circle cx="256" cy="256" r="248" fill="#0B6E1C"/><text x="256" y="315" font-family="Georgia, serif" font-weight="700" font-size="172" fill="#66FF66" text-anchor="middle">UTO</text></svg>
+        <svg xmlns="http://w3.org" viewBox="0 0 512 512" width="24" height="24"><rect width="512" height="512" rx="64" fill="#1A1814"/><text x="256" y="315" font-family="Georgia, serif" font-weight="700" font-size="172" fill="#F3EFE6" text-anchor="middle">UTO</text></svg>
         <span>UTO Jobs</span>
       </div>
       <div class="right">
-        <span class="pill"><i class="dot"></i><span id="live">Loading live jobs…</span></span>
-        <button class="btn" id="uto-alert-trigger" type="button">🔔 Live Alerts</button>
-        <button class="btn" id="savedBtn" type="button">★ Saved <span id="savedN">0</span></button>
+        <span class="pill"><i class="dot"></i><span id="live">Loading…</span></span>
+        <button id="uto-alert-trigger" type="button">Latest Alert</button>
+        <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
       </div>
     </header>
 
     <section class="hero">
-      <h1>Every fresh job. <span>Right now.</span></h1>
+      <h1>Every fresh job. <span class="highlight">Right now.</span></h1>
       <p>Intern to senior, India &amp; worldwide — sorted newest first with direct apply links.</p>
 
       <div class="search">
-        <input id="q" type="search" placeholder='Try "backend bengaluru", "react remote", "intern", or "databricks"...' />
-        <button id="go" type="button">Search</button>
+        <input id="q" type="search" placeholder='Search "backend bengaluru", "react remote", "intern", or "databricks"...' />
+        <button class="primary" id="go" type="button">Search</button>
       </div>
 
       <div class="controls">
@@ -201,47 +153,51 @@
         </select>
         <select id="category"><option value="">All categories</option></select>
         <select id="source"><option value="">All sources</option></select>
-        <button class="btn" id="reset" type="button">Reset</button>
+        <button id="reset" type="button">Reset</button>
       </div>
 
       <div class="hub-box" id="india-hubs">
         <div class="hub-head">
-          <span>🇮🇳 India Hubs &amp; Direct Startup Launchers</span>
+          <span>India Hubs &amp; Direct Directories</span>
           <div class="hub-links">
             <a href="https://hirist.tech" target="_blank" rel="noopener">Hirist ↗</a>
             <a href="https://wellfound.com" target="_blank" rel="noopener">Wellfound India ↗</a>
-            <a href="jobs/index.html">All 322 SEO Tracks →</a>
+            <a href="jobs/index.html">322 SEO Tracks →</a>
           </div>
         </div>
         <div class="hub-chips">
-          <button class="chip" data-hub="india" type="button">All India</button>
-          <button class="chip" data-hub="bengaluru" type="button">Bengaluru</button>
-          <button class="chip" data-hub="hyderabad" type="button">Hyderabad</button>
-          <button class="chip" data-hub="ncr" type="button">Noida / Delhi NCR</button>
-          <button class="chip" data-hub="mumbai" type="button">Mumbai / Pune</button>
-          <button class="chip" data-hub="up" type="button">Uttar Pradesh</button>
-          <button class="chip" data-hub="ai" type="button">AI / ML India</button>
+          <button data-hub="india" type="button">All India</button>
+          <button data-hub="bengaluru" type="button">Bengaluru</button>
+          <button data-hub="hyderabad" type="button">Hyderabad</button>
+          <button data-hub="ncr" type="button">Noida / Delhi NCR</button>
+          <button data-hub="mumbai" type="button">Mumbai / Pune</button>
+          <button data-hub="up" type="button">Uttar Pradesh</button>
+          <button data-hub="ai" type="button">AI / ML India</button>
         </div>
       </div>
     </section>
 
     <div class="status-bar">
       <span id="countText">Fetching latest openings…</span>
-      <span id="syncText">Live 3m auto-refresh</span>
+      <span id="syncText">Auto-updates every 3m</span>
     </div>
 
     <main id="list"></main>
 
     <div class="more-wrap">
-      <button class="btn" id="more" type="button" style="display:none;">Show more</button>
+      <button id="more" type="button" style="display:none;">Show more</button>
     </div>
+
+    <section id="uto-seo-directory" style="margin-top:36px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--text-muted);">
+      <a href="jobs/index.html">Browse all 322 Direct-ATS Hiring Directories →</a>
+    </section>
   </div>
 
   <div id="uto-apple-notch" role="status" aria-live="polite">
-    <div class="notch-badge">UTO</div>
+    <span class="notch-dot"></span>
     <div class="notch-text">
       <div class="notch-title" id="notch-title">Latest Live Opening</div>
-      <div class="notch-sub" id="notch-sub">Tap Live Alerts to preview</div>
+      <div class="notch-sub" id="notch-sub">Tap to apply directly</div>
     </div>
     <span class="notch-pill">Apply ↗</span>
   </div>
@@ -268,6 +224,7 @@
       let alertIdx = 0;
 
       const savedSet = new Set(JSON.parse(localStorage.getItem("uto_saved_v2") || "[]"));
+      const seenSet = new Set(JSON.parse(localStorage.getItem("uto_seen_v1") || "[]"));
       const $ = (id) => document.getElementById(id);
 
       function esc(s) {
@@ -347,36 +304,41 @@
       function render() {
         const list = filteredJobs();
         const slice = list.slice(0, shown);
-        $("countText").textContent = `Showing ${slice.length} of ${list.length.toLocaleString()} matching jobs`;
+        const now = Date.now();
+        $("countText").textContent = `Showing ${slice.length} of ${list.length.toLocaleString()} jobs`;
         $("savedN").textContent = savedSet.size;
         $("more").style.display = list.length > shown ? "inline-block" : "none";
 
         if (!slice.length) {
-          $("list").innerHTML = `<div class="card"><div class="main"><div class="t">No jobs matched this filter</div><div class="m">Try switching "Last 24 hours" to "All active jobs" or click Reset.</div></div></div>`;
+          $("list").innerHTML = `<div class="job"><div class="job-main"><h3>No jobs matched this filter</h3><div class="job-meta">Try switching "Last 24 hours" to "All active jobs" or click Reset.</div></div></div>`;
           return;
         }
 
         $("list").innerHTML = slice.map((j) => {
+          const ts = jobTime(j);
+          const isNew = ts && (now - ts) < 2 * 3600000;
+          const isSeen = seenSet.has(j.id);
           const isSaved = savedSet.has(j.id);
-          const initials = esc((j.company || "U").slice(0, 2).toUpperCase());
+          const cls = `job${isNew ? " new" : ""}${isSeen ? " seen" : ""}`;
           return `
-            <div class="card">
-              <div class="av">${initials}</div>
-              <div class="main">
-                <div class="t">${esc(j.title)}</div>
-                <div class="m">${esc(j.company)} • ${esc(j.location || "Remote")} • <strong>${timeAgo(jobTime(j))}</strong></div>
-                <div class="tags">
-                  ${j.remote ? '<span class="tag hi">Remote</span>' : ""}
+            <article class="${cls}" data-id="${esc(j.id)}">
+              <div class="job-main">
+                <h3><a href="${esc(j.url || "#")}" target="_blank" rel="noopener" data-open="${esc(j.id)}" style="text-decoration:none;">${esc(j.title)}</a></h3>
+                <div class="job-meta">
+                  <strong>${esc(j.company)}</strong>
+                  <span>• ${esc(j.location || "Remote")}</span>
+                  <span>• <time>${timeAgo(ts)}</time></span>
+                  ${j.remote ? '<span class="tag">Remote</span>' : ""}
                   <span class="tag">${esc(j.level || "mid")}</span>
                   <span class="tag">${esc(j.category || "Engineering")}</span>
                   <span class="tag">${esc(j.source || "Direct ATS")}</span>
                 </div>
               </div>
-              <div class="act">
-                <button class="star ${isSaved ? "on" : ""}" data-save="${esc(j.id)}" type="button" title="Save job">${isSaved ? "★" : "☆"}</button>
-                <a class="apply" href="${esc(j.url || "#")}" target="_blank" rel="noopener">Apply ↗</a>
+              <div class="job-act">
+                <button class="star ${isSaved ? "on" : ""}" data-save="${esc(j.id)}" type="button" title="Save job">${isSaved ? "★ Saved" : "☆ Save"}</button>
+                <a class="apply" href="${esc(j.url || "#")}" target="_blank" rel="noopener" data-open="${esc(j.id)}">Apply ↗</a>
               </div>
-            </div>`;
+            </article>`;
         }).join("");
       }
 
@@ -387,10 +349,9 @@
           if (!r.ok) { $("live").textContent = "Offline"; return; }
           const data = await r.json();
           const raw = Array.isArray(data) ? data : (data.jobs || []);
-          // Strict latest-first sort (discovered_at vs posted descending) — never overridden
           ALL_JOBS = raw.sort((a, b) => jobTime(b) - jobTime(a));
           window.JOBS = ALL_JOBS;
-          $("live").textContent = `Live • ${ALL_JOBS.length.toLocaleString()} jobs`;
+          $("live").textContent = `${ALL_JOBS.length.toLocaleString()} live jobs`;
           if (data.generated_at) {
             $("syncText").textContent = `Updated ${timeAgo(new Date(data.generated_at).getTime())}`;
           }
@@ -402,7 +363,6 @@
         }
       }
 
-      // Wire events
       $("go").onclick = () => { shown = 50; render(); };
       $("q").oninput = () => { shown = 50; render(); };
       ["hours", "country", "mode", "category", "source"].forEach((id) => {
@@ -439,11 +399,21 @@
       });
       $("list").onclick = (e) => {
         const star = e.target.closest("[data-save]");
-        if (!star) return;
-        const id = star.dataset.save;
-        if (savedSet.has(id)) savedSet.delete(id); else savedSet.add(id);
-        localStorage.setItem("uto_saved_v2", JSON.stringify([...savedSet]));
-        render();
+        if (star) {
+          const id = star.dataset.save;
+          if (savedSet.has(id)) savedSet.delete(id); else savedSet.add(id);
+          localStorage.setItem("uto_saved_v2", JSON.stringify([...savedSet]));
+          render();
+          return;
+        }
+        const openLink = e.target.closest("[data-open]");
+        if (openLink) {
+          const id = openLink.dataset.open;
+          seenSet.add(id);
+          localStorage.setItem("uto_seen_v1", JSON.stringify([...seenSet]));
+          const row = openLink.closest(".job");
+          if (row) row.classList.add("seen");
+        }
       };
       $("uto-alert-trigger").onclick = () => {
         if (!ALL_JOBS.length) return;
