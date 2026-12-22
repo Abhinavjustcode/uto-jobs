@@ -45,14 +45,14 @@
       <div class="row">
         <button id="dlCsv" type="button">Download Filtered CSV ↓</button>
         <button id="dlJson" class="sec" type="button">Download Filtered JSON ↓</button>
-        <a class="back" href="https://githubusercontent.com" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;">Raw Feed API ↗</a>
+        <a class="back" href="https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;">Raw Feed API ↗</a>
       </div>
       <div class="stat" id="st">Loading live dataset…</div>
     </div>
   </div>
   <script>
     (async function(){
-      const u = "https://githubusercontent.com" + Date.now();
+      const u = "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json" + Date.now();
       let r = await fetch(u, {cache:"no-store"}).catch(()=>({ok:false}));
       if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), {cache:"no-store"});
       if (!r.ok) { document.getElementById("st").textContent = "Unable to load feed."; return; }

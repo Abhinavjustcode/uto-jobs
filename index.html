@@ -399,7 +399,15 @@ window.addEventListener("error", function(e) {
       async function loadJobs(isFirst) {
         $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
         let data = null;
-        for (const base of [GH_RAW, "./jobs.json"]) {
+        let refSha = "main";
+        try {
+          const refRes = await fetchWithTimeout("https://api.github.com/repos/Abhinavjustcode/uto-jobs/git/refs/heads/main?t=" + Date.now(), 3000);
+          if (refRes.ok) {
+            const refData = await refRes.json();
+            if (refData && refData.object && refData.object.sha) refSha = refData.object.sha;
+          }
+        } catch (e) {}
+        for (const base of [`https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/${refSha}/jobs.json`, GH_RAW, "./jobs.json"]) {
           try {
             const r = await fetchWithTimeout(base + "?t=" + Date.now(), 7000);
             if (r.ok) { data = await r.json(); break; }
