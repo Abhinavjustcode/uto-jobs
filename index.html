@@ -372,12 +372,16 @@
         }).join("");
       }
 
-      async function loadJobs(isFirst) {
+            async function loadJobs(isFirst) {
         try {
-          let r = await fetch(GH_RAW + "?t=" + Date.now(), { cache: "no-store" }).catch(() => ({ ok: false }));
-          if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), { cache: "no-store" });
-          if (!r.ok) { $("live").textContent = "Offline"; return; }
-          const data = await r.json();
+          let data = null;
+          for (const base of ["https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json", "./jobs.json"]) {
+            try {
+              const r = await fetch(base + "?t=" + Date.now(), { cache: "no-store" });
+              if (r.ok) { data = await r.json(); break; }
+            } catch (e) {}
+          }
+          if (!data) { $("live").textContent = "Offline"; return; }
           const raw = Array.isArray(data) ? data : (data.jobs || []);
           const newestFirst = [...raw].sort((a, b) => jobTime(b) - jobTime(a));
           const buckets = { India: [], Wellfound: [], LinkedIn: [], Indeed: [], ATS: [] };
@@ -407,9 +411,11 @@
           render();
           if (isFirst && ALL_JOBS[0]) showNotch(ALL_JOBS[0]);
         } catch (err) {
-          $("live").textContent = "Sync error";
+          $("live").textContent = "Err: " + err.message;
         }
       }
+
+
 
       $("go").onclick = () => { shown = 50; render(); };
       $("q").oninput = () => { shown = 50; render(); };
