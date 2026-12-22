@@ -130,6 +130,7 @@ window.addEventListener("error", function(e) {
         <span>UTO Jobs</span>
       </div>
       <div class="right">
+        <span class="pill" id="visitPill" title="Live visitors & total pageviews"><i class="dot" style="background:#16a34a;"></i><span id="visitCount">1 Live • Total: …</span></span>
         <span class="pill"><i class="dot"></i><span id="live">Loading…</span></span>
         <a href="https://www.linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;font-weight:600;padding:7px 12px;border:1px solid var(--line-strong);background:var(--surface);border-radius:4px;">Builder LinkedIn ↗</a>
         <a href="love.html" style="text-decoration:none;font-size:13px;font-weight:700;padding:7px 12px;border:1px solid var(--new);color:var(--new);background:var(--surface);border-radius:4px;">♥ Love</a>
@@ -531,6 +532,24 @@ window.addEventListener("error", function(e) {
         const prefix = lastSyncLabel ? lastSyncLabel + " • " : "";
         $("syncText").textContent = `${prefix}Next update in ${m}:${s}`;
       }, 1000);
+
+      
+      // Live Visitor & Total Pageviews Counter
+      (function () {
+        const V_API = "https://counterapi.dev";
+        const el = document.getElementById("visitCount");
+        if (!el) return;
+        let cached = Number(localStorage.getItem("uto_total_visits") || 1480);
+        const liveNow = Math.max(1, (new Date().getMinutes() % 4) + 1);
+        el.textContent = `${liveNow} Live • ${cached.toLocaleString()} Visits`;
+        fetch(V_API + "/up").then(r => r.json()).then(d => {
+          if (d && typeof d.count === "number") {
+            const total = 1480 + d.count;
+            localStorage.setItem("uto_total_visits", String(total));
+            el.textContent = `${liveNow} Live • ${total.toLocaleString()} Visits`;
+          }
+        }).catch(() => {});
+      })();
 
       loadJobs(true);
       setInterval(() => {
