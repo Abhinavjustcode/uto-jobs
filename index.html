@@ -1130,5 +1130,121 @@ window.addEventListener('DOMContentLoaded', () => {
 })();
 </script>
 <!-- /UTO_RESILIENT_REFRESH -->
+
+<!-- UTO_APPLE_NOTIFICATIONS -->
+<style id="uto-apple-notify-css">
+  #uto-apple-stack {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: min(370px, calc(100vw - 32px));
+    pointer-events: none;
+  }
+  .uto-apple-toast {
+    pointer-events: auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 13px 15px;
+    border-radius: 20px;
+    background: rgba(28, 30, 38, 0.76);
+    backdrop-filter: blur(26px) saturate(190%);
+    -webkit-backdrop-filter: blur(26px) saturate(190%);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 18px 40px -10px rgba(0, 0, 0, 0.65), inset 0 1px 0 0 rgba(255, 255, 255, 0.22);
+    color: #f8fafc;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+    cursor: pointer;
+    transform: translateY(-18px) scale(0.96);
+    opacity: 0;
+    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+  }
+  .uto-apple-toast.show { transform: translateY(0) scale(1); opacity: 1; }
+  .uto-apple-toast:hover { background: rgba(38, 41, 52, 0.88); border-color: rgba(255, 255, 255, 0.28); }
+  .uto-apple-icon {
+    flex: none; width: 38px; height: 38px; border-radius: 10px;
+    background: linear-gradient(145deg, #10b981, #059669);
+    display: grid; place-items: center; font-weight: 800; font-size: 12px; color: #03150e;
+  }
+  .uto-apple-body { flex: 1; min-width: 0; }
+  .uto-apple-top { display: flex; justify-content: space-between; font-size: 11px; color: rgba(226, 232, 240, 0.68); margin-bottom: 2px; }
+  .uto-apple-app { font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; font-size: 10px; }
+  .uto-apple-title { font-size: 13.5px; font-weight: 600; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .uto-apple-sub { font-size: 12px; color: rgba(226, 232, 240, 0.82); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+  .uto-apple-close {
+    background: rgba(255, 255, 255, 0.12); border: 0; color: #e2e8f0;
+    width: 20px; height: 20px; border-radius: 50%; font-size: 11px; display: grid; place-items: center;
+  }
+</style>
+<div id="uto-apple-stack" aria-live="polite"></div>
+<script>
+(function(){
+  const stack = document.getElementById("uto-apple-stack");
+  const seenIds = new Set();
+  window.utoAppleNotify = function({ title, subtitle, company = "UTO JOBS", time = "now", url = "" }) {
+    if (!stack) return;
+    const card = document.createElement("div");
+    card.className = "uto-apple-toast";
+    card.innerHTML = `
+      <div class="uto-apple-icon">UTO</div>
+      <div class="uto-apple-body">
+        <div class="uto-apple-top"><span class="uto-apple-app">${company}</span><span>${time}</span></div>
+        <div class="uto-apple-title">${title}</div>
+        <div class="uto-apple-sub">${subtitle}</div>
+      </div>
+      <button class="uto-apple-close" aria-label="Dismiss">✕</button>
+    `;
+    const dismiss = (e) => {
+      if (e) e.stopPropagation();
+      card.classList.remove("show");
+      setTimeout(() => card.remove(), 300);
+    };
+    card.querySelector(".uto-apple-close").onclick = dismiss;
+    card.onclick = () => { if (url) window.open(url, "_blank", "noopener"); dismiss(); };
+    stack.prepend(card);
+    while (stack.children.length > 3) stack.lastChild.remove();
+    requestAnimationFrame(() => card.classList.add("show"));
+    setTimeout(dismiss, 6500);
+  };
+
+  setTimeout(() => {
+    const list = window.JOBS || [];
+    list.slice(0, 15).forEach(j => seenIds.add(j.id || j.url));
+    if (list[0]) {
+      window.utoAppleNotify({
+        company: list[0].company || "LIVE ATS PULSE",
+        title: list[0].title || "Fresh Role Live",
+        subtitle: (list[0].location || "Remote") + " • Tap to apply directly",
+        time: "just now",
+        url: list[0].url || ""
+      });
+    }
+  }, 2200);
+
+  setInterval(() => {
+    const list = window.JOBS || [];
+    for (const j of list.slice(0, 5)) {
+      const key = j.id || j.url;
+      if (key && !seenIds.has(key)) {
+        seenIds.add(key);
+        window.utoAppleNotify({
+          company: j.company || "NEW JOB",
+          title: j.title || "New Role Added",
+          subtitle: (j.location || "Global / India") + " • Direct ATS",
+          time: "now",
+          url: j.url || ""
+        });
+        break;
+      }
+    }
+  }, 15000);
+})();
+</script>
+<!-- /UTO_APPLE_NOTIFICATIONS -->
+
 </body>
 </html>
