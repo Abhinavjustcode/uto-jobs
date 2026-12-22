@@ -115,6 +115,12 @@
     }
   </style>
   <script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(r=>r.forEach(sw=>sw.unregister()));}</script>
+  <script>
+window.addEventListener("error", function(e) {
+  var el = document.getElementById("live");
+  if (el) el.textContent = "JS Err: " + (e.message || "unknown");
+});
+</script>
 </head>
 <body>
   <div class="wrap">
