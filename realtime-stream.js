@@ -12,15 +12,12 @@
     { slug: "chargebee", company: "Chargebee", country: "India" },
     { slug: "druva", company: "Druva", country: "India" },
     { slug: "inmobi", company: "InMobi", country: "India" },
-    { slug: "gupshup", company: "Gupshup", country: "India" },
     { slug: "clevertap", company: "CleverTap", country: "India" },
     { slug: "moengage", company: "MoEngage", country: "India" },
     { slug: "whatfix", company: "Whatfix", country: "India" },
     { slug: "highradius", company: "HighRadius", country: "India" },
-    { slug: "hasura", company: "Hasura", country: "India" },
     { slug: "juspay", company: "Juspay", country: "India" },
     { slug: "cashfree", company: "Cashfree Payments", country: "India" },
-    { slug: "coindcx", company: "CoinDCX", country: "India" },
     { slug: "stripe", company: "Stripe", country: "Global" },
     { slug: "databricks", company: "Databricks", country: "Global" },
     { slug: "anthropic", company: "Anthropic", country: "Global" },
@@ -28,40 +25,45 @@
     { slug: "gitlab", company: "GitLab", country: "Global" },
     { slug: "cloudflare", company: "Cloudflare", country: "Global" },
     { slug: "figma", company: "Figma", country: "Global" },
-    { slug: "discord", company: "Discord", country: "Global" },
     { slug: "airbnb", company: "Airbnb", country: "Global" },
     { slug: "coinbase", company: "Coinbase", country: "Global" },
     { slug: "scaleai", company: "Scale AI", country: "Global" },
     { slug: "vercel", company: "Vercel", country: "Global" },
     { slug: "supabase", company: "Supabase", country: "Global" },
-    { slug: "datadog", company: "Datadog", country: "Global" }
+    { slug: "datadog", company: "Datadog", country: "Global" },
+    { slug: "atlassian", company: "Atlassian", country: "Australia" },
+    { slug: "canva", company: "Canva", country: "Australia" },
+    { slug: "careem", company: "Careem", country: "UAE" },
+    { slug: "talabat", company: "Talabat", country: "UAE" },
+    { slug: "noon", company: "Noon", country: "UAE" },
+    { slug: "booking", company: "Booking.com", country: "Europe" },
+    { slug: "adyen", company: "Adyen", country: "Europe" },
+    { slug: "spotify", company: "Spotify", country: "Europe" },
+    { slug: "revolut", company: "Revolut", country: "Europe" },
+    { slug: "wise", company: "Wise", country: "Europe" },
+    { slug: "monzo", company: "Monzo", country: "Europe" },
+    { slug: "flutterwave", company: "Flutterwave", country: "Africa" },
+    { slug: "paystack", company: "Paystack", country: "Africa" }
   ];
 
   const LEVER_BOARDS = [
     { slug: "meesho", company: "Meesho", country: "India" },
     { slug: "zepto", company: "Zepto", country: "India" },
     { slug: "cred", company: "CRED", country: "India" },
-    { slug: "udaan", company: "Udaan", country: "India" },
     { slug: "paytm", company: "Paytm", country: "India" },
     { slug: "darwinbox", company: "Darwinbox", country: "India" },
-    { slug: "plaid", company: "Plaid", country: "Global" },
-    { slug: "mistral", company: "Mistral AI", country: "Global" }
+    { slug: "plaid", company: "Plaid", country: "USA" },
+    { slug: "mistral", company: "Mistral AI", country: "Europe" }
   ];
 
-  const ASHBY_BOARDS = [
-    { slug: "perplexity", company: "Perplexity AI", country: "Global" },
-    { slug: "linear", company: "Linear", country: "Global" },
-    { slug: "cohere", company: "Cohere", country: "Global" },
-    { slug: "elevenlabs", company: "ElevenLabs", country: "Global" },
-    { slug: "ramp", company: "Ramp", country: "Global" },
-    { slug: "deel", company: "Deel", country: "Global" },
-    { slug: "notion", company: "Notion", country: "Global" },
-    { slug: "vanta", company: "Vanta", country: "Global" },
-    { slug: "cursor", company: "Cursor (Anysphere)", country: "Global" }
-  ];
+  const INDIA_RE = /\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|lucknow)\b/i;
+  const ARAB_RE = /\b(uae|dubai|abu dhabi|saudi|riyadh|jeddah|qatar|doha|kuwait|oman|muscat|bahrain|manama|middle east|mena)\b/i;
+  const EUROPE_RE = /\b(uk|united kingdom|london|germany|berlin|munich|netherlands|amsterdam|france|paris|ireland|dublin|switzerland|zurich|spain|madrid|barcelona|sweden|stockholm|poland|warsaw|europe|emea)\b/i;
+  const AUS_RE = /\b(australia|sydney|melbourne|brisbane|perth|new zealand|auckland|anz)\b/i;
+  const AFRICA_RE = /\b(africa|south africa|johannesburg|cape town|nigeria|lagos|kenya|nairobi|egypt|cairo|ghana|morocco)\b/i;
+  const US_RE = /\b(usa|united states|new york|san francisco|seattle|austin|boston|chicago|california|texas|remote us|north america)\b/i;
 
-  const INDIA_RE = /\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|lucknow)\b/i;
-  const CACHE_KEY = "uto_rt_stream_v7";
+  const CACHE_KEY = "uto_rt_stream_v8";
   const BASE_TITLE = document.title || "UTO Jobs — Fresh Direct-ATS Jobs & Internships";
 
   let atomicOffsetMs = 0;
@@ -92,38 +94,57 @@
     }
   }
 
-  function atomicNow() {
-    return new Date(Date.now() + atomicOffsetMs);
-  }
-
+  function atomicNow() { return new Date(Date.now() + atomicOffsetMs); }
   function formatZone(date, timeZone, hour12) {
     return new Intl.DateTimeFormat("en-GB", {
-      timeZone,
-      hour: "2-digit",
-      minute: "2-digit",
-      second: "2-digit",
-      hour12: Boolean(hour12)
+      timeZone, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: Boolean(hour12)
     }).format(date);
   }
 
   function getWorldClocks() {
     const now = atomicNow();
-    const ist = formatZone(now, "Asia/Kolkata", true);
-    const utc = formatZone(now, "UTC", false);
-    const nyc = formatZone(now, "America/New_York", false);
-    const lon = formatZone(now, "Europe/London", false);
-    const tyo = formatZone(now, "Asia/Tokyo", false);
-    return { ist, utc, nyc, lon, tyo };
+    return {
+      ist: formatZone(now, "Asia/Kolkata", true),
+      utc: formatZone(now, "UTC", false),
+      nyc: formatZone(now, "America/New_York", false),
+      lon: formatZone(now, "Europe/London", false),
+      tyo: formatZone(now, "Asia/Tokyo", false)
+    };
   }
 
-  let liveStreamCache = [];
-  try {
-    const saved = JSON.parse(localStorage.getItem(CACHE_KEY) || "[]");
-    if (Array.isArray(saved)) liveStreamCache = saved;
-  } catch (_) {}
+  function detectRegion(loc, fallback) {
+    const s = `${loc} ${fallback}`;
+    if (INDIA_RE.test(s)) return { country: "India", region: "Asia" };
+    if (ARAB_RE.test(s)) return { country: "UAE / Middle East", region: "Middle East" };
+    if (AUS_RE.test(s)) return { country: "Australia", region: "Australia" };
+    if (AFRICA_RE.test(s)) return { country: "Africa", region: "Africa" };
+    if (EUROPE_RE.test(s)) return { country: "Europe", region: "Europe" };
+    if (US_RE.test(s)) return { country: "USA", region: "North America" };
+    return { country: fallback || "Global", region: "Global" };
+  }
 
-  let knownUrls = new Set(liveStreamCache.map(j => (j.url || "").split("?")[0].toLowerCase()));
-  let pendingNewCount = 0;
+  function detectStackTags(text) {
+    const tags = ["⚡ Live Stream", "Direct ATS"];
+    const rules = [
+      [/\baws\b|amazon web services/i, "AWS"],
+      [/\bazure\b/i, "Azure"],
+      [/\bgcp\b|google cloud/i, "GCP"],
+      [/\bsql\b|postgres|mysql|oracle db/i, "SQL"],
+      [/\bpython\b|django|fastapi|flask/i, "Python"],
+      [/\bmern\b|mongodb.*react|react.*node/i, "MERN"],
+      [/\bmean\b|angular.*node/i, "MEAN"],
+      [/\bjava\b(?!script)/i, "Java"],
+      [/java.*full\s*stack|spring\s*boot.*react|spring\s*boot.*angular/i, "Java Full Stack"],
+      [/\breact\b|next\.?js|frontend/i, "React"],
+      [/\bnode\.?js\b|express|backend/i, "Node.js"],
+      [/\bdevops\b|kubernetes|docker|terraform/i, "DevOps"],
+      [/\bai\b|\bml\b|machine learning|llm|data scientist/i, "AI / ML"]
+    ];
+    for (const [rx, label] of rules) {
+      if (rx.test(text)) tags.push(label);
+    }
+    return tags;
+  }
 
   function inferLevel(t) {
     if (/\b(intern|internship|fresher|graduate|trainee|apprentice|entry)\b/i.test(t)) return "intern";
@@ -133,7 +154,7 @@
   }
 
   function inferCat(t) {
-    if (/\b(ai|ml|machine learning|data|llm|nlp|vision|analytics)\b/i.test(t)) return "Data & AI";
+    if (/\b(ai|ml|machine learning|data|llm|nlp|vision|analytics|sql)\b/i.test(t)) return "Data & AI";
     if (/\b(design|ux|ui|product manager|pm)\b/i.test(t)) return "Design";
     if (/\b(sales|growth|marketing|account|bdm|business development)\b/i.test(t)) return "Sales & Growth";
     if (/\b(hr|recruiter|talent|people|operations|ops|finance)\b/i.test(t)) return "Ops & HR";
@@ -146,15 +167,16 @@
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
-      return (d.jobs || []).slice(0, 10).map(j => {
+      return (d.jobs || []).slice(0, 8).map(j => {
         const loc = j.location?.name || b.country;
-        const isInd = b.country === "India" || INDIA_RE.test(loc);
+        const reg = detectRegion(loc, b.country);
+        const tags = [...detectStackTags(`${j.title} ${loc}`), reg.country, reg.region];
         return {
           id: "rt_gh_" + j.id,
           title: j.title,
           company: b.company,
           location: loc,
-          country: isInd ? "India" : "Global",
+          country: reg.country,
           remote: /remote/i.test(loc + " " + j.title),
           level: inferLevel(j.title),
           category: inferCat(j.title),
@@ -162,7 +184,7 @@
           sources: ["Greenhouse Live"],
           url: j.absolute_url,
           posted: j.updated_at || atomicNow().toISOString(),
-          tags: ["⚡ Live Stream", "Direct ATS"].concat(isInd ? ["India"] : [])
+          tags: Array.from(new Set(tags))
         };
       });
     } catch (_) { return []; }
@@ -174,15 +196,16 @@
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
-      return (Array.isArray(d) ? d : []).slice(0, 10).map(j => {
+      return (Array.isArray(d) ? d : []).slice(0, 8).map(j => {
         const loc = j.categories?.location || b.country;
-        const isInd = b.country === "India" || INDIA_RE.test(loc);
+        const reg = detectRegion(loc, b.country);
+        const tags = [...detectStackTags(`${j.text} ${loc}`), reg.country, reg.region];
         return {
           id: "rt_lv_" + j.id,
           title: j.text,
           company: b.company,
           location: loc,
-          country: isInd ? "India" : "Global",
+          country: reg.country,
           remote: /remote/i.test(loc + " " + j.text),
           level: inferLevel(j.text),
           category: inferCat(j.text),
@@ -190,67 +213,78 @@
           sources: ["Lever Live"],
           url: j.hostedUrl,
           posted: j.createdAt ? new Date(j.createdAt).toISOString() : atomicNow().toISOString(),
-          tags: ["⚡ Live Stream", "Direct ATS"].concat(isInd ? ["India"] : [])
+          tags: Array.from(new Set(tags))
         };
       });
     } catch (_) { return []; }
   }
 
-  async function fetchAshby(b) {
+  async function fetchArbeitnow() {
     try {
-      const u = ["https://", "ashbyhq.com", b.slug].join("");
+      const u = ["https://", "arbeitnow.com"].join("");
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
-      return (d.jobs || []).slice(0, 10).map(j => {
-        const loc = j.location || b.country;
-        const isInd = b.country === "India" || INDIA_RE.test(loc);
+      return (d.data || []).slice(0, 25).map(j => {
+        const loc = j.location || "Europe";
+        const reg = detectRegion(loc, "Europe");
+        const tags = [...detectStackTags(`${j.title} ${(j.tags || []).join(" ")}`), "Europe", reg.country];
         return {
-          id: "rt_ab_" + j.id,
-          title: j.title,
-          company: b.company,
-          location: loc,
-          country: isInd ? "India" : "Global",
-          remote: Boolean(j.isRemote) || /remote/i.test(loc + " " + j.title),
-          level: inferLevel(j.title),
-          category: inferCat(j.title),
-          source: "⚡ Live ATS",
-          sources: ["Ashby Live"],
-          url: j.jobUrl,
-          posted: j.publishedAt || atomicNow().toISOString(),
-          tags: ["⚡ Live Stream", "Direct ATS"].concat(isInd ? ["India"] : [])
-        };
-      });
-    } catch (_) { return []; }
-  }
-
-  async function fetchRemotive() {
-    try {
-      const u = ["https://", "remotive.com"].join("");
-      const r = await fetch(u);
-      if (!r.ok) return [];
-      const d = await r.json();
-      return (d.jobs || []).slice(0, 15).map(j => {
-        const loc = j.candidate_required_location || "Worldwide Remote";
-        const isInd = INDIA_RE.test(loc);
-        return {
-          id: "rt_rm_" + j.id,
+          id: "rt_arb_" + (j.slug || Math.random()),
           title: j.title,
           company: j.company_name,
           location: loc,
-          country: isInd ? "India" : "Global",
-          remote: true,
+          country: reg.country,
+          remote: Boolean(j.remote) || /remote/i.test(loc),
           level: inferLevel(j.title),
           category: inferCat(j.title),
-          source: "⚡ Live Remote",
-          sources: ["Remotive Live"],
+          source: "⚡ Europe Live",
+          sources: ["Arbeitnow Live"],
           url: j.url,
-          posted: j.publication_date || atomicNow().toISOString(),
-          tags: ["⚡ Live Stream", "Remote"].concat(isInd ? ["India"] : [])
+          posted: j.created_at ? new Date(j.created_at * 1000).toISOString() : atomicNow().toISOString(),
+          tags: Array.from(new Set(tags))
         };
       });
     } catch (_) { return []; }
   }
+
+  async function fetchJobicy() {
+    try {
+      const u = ["https://", "jobicy.com"].join("");
+      const r = await fetch(u);
+      if (!r.ok) return [];
+      const d = await r.json();
+      return (d.jobs || []).map(j => {
+        const loc = j.jobGeo || "Worldwide";
+        const reg = detectRegion(loc, "Global");
+        const tags = [...detectStackTags(`${j.jobTitle} ${j.jobIndustry || ""}`), reg.country, reg.region];
+        return {
+          id: "rt_jbc_" + j.id,
+          title: j.jobTitle,
+          company: j.companyName,
+          location: loc,
+          country: reg.country,
+          remote: true,
+          level: inferLevel(j.jobTitle),
+          category: inferCat(j.jobTitle),
+          source: "⚡ Global Live",
+          sources: ["Jobicy Live"],
+          url: j.url,
+          posted: j.pubDate ? new Date(j.pubDate).toISOString() : atomicNow().toISOString(),
+          tags: Array.from(new Set(tags))
+        };
+      });
+    } catch (_) { return []; }
+  }
+
+  let liveStreamCache = [];
+  try {
+    const saved = JSON.parse(localStorage.getItem(CACHE_KEY) || "[]");
+    if (Array.isArray(saved)) liveStreamCache = saved;
+  } catch (_) {}
+
+  let knownUrls = new Set(liveStreamCache.map(j => (j.url || "").split("?")[0].toLowerCase()));
+  let pendingNewCount = 0;
 
   function showToast(count) {
     if (count <= 0) return;
@@ -269,7 +303,7 @@
       };
       document.body.appendChild(toast);
     }
-    toast.textContent = `⚡ +${count} New Live ATS Roles • Click to view`;
+    toast.textContent = `⚡ +${count} New Global Live Roles • Click to view`;
   }
 
   function updateStatusBadge(count) {
@@ -278,7 +312,7 @@
     const pill = document.querySelector("#live-sync-status, .live-pill, [data-live-status]");
     if (pill) {
       pill.style.color = "#34d399";
-      pill.textContent = `● ${syncTag} (${count} ATS) • IND ${ist} | UTC ${utc} | NYC ${nyc} | LON ${lon} | TYO ${tyo}`;
+      pill.textContent = `● ${syncTag} (${count} Global Live) • IND ${ist} | UTC ${utc} | NYC ${nyc} | LON ${lon} | TYO ${tyo}`;
     }
   }
 
@@ -287,8 +321,8 @@
     const res = await Promise.all([
       ...GH_BOARDS.map(fetchGH),
       ...LEVER_BOARDS.map(fetchLever),
-      ...ASHBY_BOARDS.map(fetchAshby),
-      fetchRemotive()
+      fetchArbeitnow(),
+      fetchJobicy()
     ]);
     const all = res.flat().filter(x => x && x.url && x.title);
     all.sort((a, b) => new Date(b.posted) - new Date(a.posted));
@@ -302,7 +336,7 @@
       }
       all.forEach(j => knownUrls.add((j.url || "").split("?")[0].toLowerCase()));
       liveStreamCache = all;
-      try { localStorage.setItem(CACHE_KEY, JSON.stringify(all.slice(0, 250))); } catch (_) {}
+      try { localStorage.setItem(CACHE_KEY, JSON.stringify(all.slice(0, 300))); } catch (_) {}
     }
     window.__UTO_LIVE_STREAM__ = liveStreamCache;
     updateStatusBadge(liveStreamCache.length);
