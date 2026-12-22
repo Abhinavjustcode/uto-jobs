@@ -1,54 +1,48 @@
-name: Sync Fresh ATS Jobs
+name: Full ATS & SEO Auto-Deploy
 on:
-  issues:
-    types: [labeled]
+  schedule:
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 concurrency:
-  group: sync-jobs-main
+  group: jobs-writer
   cancel-in-progress: false
 
 permissions:
   contents: write
-  issues: read
 
 jobs:
-  sync:
+  full-sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install dependencies and sync
+      - name: Install dependencies
+        run: pip install -q python-jobspy httpx requests aiohttp beautifulsoup4
+      - name: Full Crawl & Sanitize
+        continue-on-error: true
         run: |
-          pip install -r requirements.txt 2>/dev/null || pip install aiohttp httpx beautifulsoup4
-          if [ "${{ github.event_name }}" != "issues" ]; then
-            python3 sync_jobs.py --hours 24 --region all --hours 24
-          fi
-          python3 import_github_issues.py || true
-          python3 update_digest.py || true
-          python3 build_programmatic_pages.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-      - name: Conflict-safe commit and push
-        run: |
-          git config user.name "uto-bot"
-          git config user.email "uto-bot@github.com"
+          python3 sync_jobs.py --region all
+          python3 jobspy_india.py
+          python3 india_ats_crawler.py --merge
+          python3 finalize_jobs.py
           python3 generate_seo_pages.py
-          git add jobs.json sitemap.xml README.md jobs/
-          if git diff --staged --quiet; then
-            echo "No changes to commit."
-            exit 0
-          fi
-          git commit -m "chore: auto-sync jobs $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+      - name: Commit and Trigger Vercel Deploy
+        run: |
+          git config user.name "uto-seo-bot[bot]"
+          git config user.email "uto-seo-bot@github.com"
+          git add jobs.json discovered_ledger.json jobs_state.json index.html sitemap.xml README.md jobs/
+          git diff --staged --quiet && exit 0
+          git commit -q -m "chore: 3h full ATS & static SEO deploy $(date -u +%H:%M)"
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push origin main && exit 0
+            git push -q origin HEAD:main && exit 0
+            git fetch -q origin main
+            git reset -q --soft origin/main
+            git reset -q
+            git add jobs.json discovered_ledger.json jobs_state.json index.html sitemap.xml README.md jobs/
+            git commit -q -m "chore: 3h full ATS & static SEO deploy" || exit 0
             sleep 3
           done
-          exit 1
