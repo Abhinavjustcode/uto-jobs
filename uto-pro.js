@@ -130,7 +130,7 @@
   });
 
   async function loadJobs() {
-    for (const p of ["./jobs.json", "jobs.json", "./data/jobs.json"]) {
+    for (const p of ["https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json", "jobs.json", "./data/jobs.json"]) {
       try {
         const r = await fetch(p);
         if (r.ok) {
@@ -352,7 +352,7 @@
     modal.style.display = "flex";
 
     let jobs = [];
-    for (const p of ["./jobs.json", "jobs.json", "./data/jobs.json"]) {
+    for (const p of ["https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json", "jobs.json", "./data/jobs.json"]) {
       try {
         const r = await fetch(p);
         if (r.ok) {
@@ -1024,7 +1024,7 @@
   async function checkNewMatchingJobs(isTest = false) {
     if (!alertsEnabled || Notification.permission !== "granted") return;
     try {
-      const res = await fetch("./jobs.json", { cache: "no-store" });
+      const res = await fetch("https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json", { cache: "no-store" });
       if (!res.ok) return;
       const raw = await res.json();
       const jobs = Array.isArray(raw) ? raw : (raw.jobs || []);
@@ -1093,7 +1093,7 @@
     modal.style.display = "flex";
 
     let jobs = [];
-    for (const p of ["./jobs.json", "jobs.json", "./data/jobs.json"]) {
+    for (const p of ["https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json", "jobs.json", "./data/jobs.json"]) {
       try {
         const r = await fetch(p);
         if (r.ok) {

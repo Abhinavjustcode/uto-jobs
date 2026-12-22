@@ -56,7 +56,7 @@
   async function loadJobsData() {
     if (cachedJobs.length) return cachedJobs;
     try {
-      const res = await fetch('./jobs.json');
+      const res = await fetch('https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json');
       const data = await res.json();
       cachedJobs = Array.isArray(data) ? data : (data.jobs || []);
       if (window.UTO_DSA) window.UTO_DSA.buildIndex(cachedJobs);
