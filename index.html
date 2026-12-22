@@ -1221,6 +1221,57 @@ window.addEventListener('DOMContentLoaded', () => {
       }
     }
   }, 15000);
+
+  // Guaranteed Failsafe: if #live is still 'connecting...' after 1.5s, load and render jobs directly
+  setTimeout(async () => {
+    const liveEl = document.getElementById("live");
+    const listEl = document.getElementById("list");
+    if (!liveEl || !liveEl.textContent.includes("connecting")) return;
+    try {
+      const gh = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/jobs.json?t=" + Date.now();
+      let r = await fetch(gh, { cache: "no-store" }).catch(() => ({ ok: false }));
+      if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) return;
+      const d = await r.json();
+      const jobs = Array.isArray(d) ? d : (d.jobs || []);
+      if (!jobs.length) return;
+      liveEl.textContent = "Live • " + jobs.length.toLocaleString() + " jobs";
+      if (typeof window.ingest === "function" && typeof window.render === "function") {
+        window.ingest(jobs, false);
+        window.render();
+      } else if (listEl && !listEl.children.length) {
+        listEl.innerHTML = jobs.slice(0, 50).map(j => `
+          <div class="card">
+            <div class="av">${(j.company || "U").slice(0, 2).toUpperCase()}</div>
+            <div class="main">
+              <div class="t">${j.title || ""}</div>
+              <div class="m">${j.company || ""} • ${j.location || "Remote"}</div>
+              <div class="tags">
+                <span class="tag lv">${j.level || "mid"}</span>
+                <span class="tag">${j.category || "Engineering"}</span>
+                ${j.remote ? '<span class="tag rm">Remote</span>' : ''}
+                <span class="tag">${j.source || "Direct ATS"}</span>
+              </div>
+            </div>
+            <div class="act">
+              <a class="apply" href="${j.url || "#"}" target="_blank" rel="noopener">Apply ↗</a>
+            </div>
+          </div>
+        `).join("");
+      }
+      if (jobs[0] && window.utoAppleNotify) {
+        window.utoAppleNotify({
+          company: jobs[0].company || "Live ATS",
+          title: jobs[0].title,
+          subtitle: jobs[0].location || "Remote",
+          url: jobs[0].url || ""
+        });
+      }
+    } catch (e) {
+      liveEl.textContent = "Feed Error: " + e.message;
+    }
+  }, 1500);
+
 })();
 </script>
 <!-- /UTO_APPLE_NOTIFICATIONS -->
