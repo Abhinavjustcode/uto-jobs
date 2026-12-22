@@ -443,7 +443,10 @@
         }
         const seen = new Set(baseJobs.map(j => (j.url || "").split("?")[0].toLowerCase()));
         const freshOnly = liveStreamCache.filter(j => !seen.has((j.url || "").split("?")[0].toLowerCase()));
-        const merged = applyGlobalRadarFilter([...freshOnly, ...baseJobs]);
+        const cleanBase = baseJobs.filter(j => !/^(about fake|hiring - x|log in to x|x help center)/i.test((j.title || "").trim()));
+        const nonX = cleanBase.filter(j => !/x\s*\/\s*twitter/i.test(j.company || j.source || ""));
+        const xOnly = cleanBase.filter(j => /x\s*\/\s*twitter/i.test(j.company || j.source || ""));
+        const merged = applyGlobalRadarFilter([...freshOnly, ...nonX, ...xOnly]);
         const payload = Array.isArray(data)
           ? merged
           : { ...data, jobs: merged, total: merged.length, count: merged.length, generated_at: atomicNow().toISOString() };

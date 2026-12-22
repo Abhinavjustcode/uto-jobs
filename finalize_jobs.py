@@ -6,7 +6,8 @@ from pathlib import Path
 from jobspy_india import map_cat, map_level
 
 INDIA_RX = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|chandigarh|mohali|bhubaneswar|lucknow|kanpur|coimbatore|thiruvananthapuram|trivandrum|ghaziabad|faridabad)\b", re.I)
-BAD_TITLE_RX = re.compile(r"^(search|jobs|careers|home|about|reposts by .+)$", re.I)
+BAD_TITLE_RX = re.compile(r"^(about fake|hiring - x|log in to x|sign up for x|x help center)", re.I)
+OLD_BAD = re.compile(r"^(search|jobs|careers|home|about|reposts by .+)$", re.I)
 SCAM_RX = re.compile(r"\b(bodyguard|security guard|telecaller|registration fee|pay to apply|whatsapp only|earn daily|telegram group|data entry work from home|part time typing|building material)\b", re.I)
 X_PROFILE_RX = re.compile(r"^[^-]+ - X$", re.I)
 HIRING_KW_RX = re.compile(r"\b(hiring|role|intern|engineer|developer|designer|manager|analyst|architect|lead|sde|swe|opening|opportunity|apply|job)\b", re.I)
