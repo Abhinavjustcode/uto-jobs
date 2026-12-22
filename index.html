@@ -130,7 +130,7 @@ window.addEventListener("error", function(e) {
         <span>UTO Jobs</span>
       </div>
       <div class="right">
-        <span class="pill" id="visitPill" title="Live visitors & total pageviews"><i class="dot" style="background:#16a34a;"></i><span id="visitCount">1 Live • 4,501 Visits</span></span>
+        <span class="pill" id="visitPill" title="Live visitors & total pageviews"><i class="dot" style="background:#16a34a;"></i><span id="visitCount">1 Live • 4,601 Visits</span></span>
         <span class="pill"><i class="dot"></i><span id="live">Loading…</span></span>
         <a href="https://www.linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener" style="text-decoration:none;font-size:13px;font-weight:600;padding:7px 12px;border:1px solid var(--line-strong);background:var(--surface);border-radius:4px;">Builder LinkedIn ↗</a>
         <a href="love.html" style="text-decoration:none;font-size:13px;font-weight:700;padding:7px 12px;border:1px solid var(--new);color:var(--new);background:var(--surface);border-radius:4px;">♥ Love</a>
@@ -534,11 +534,11 @@ window.addEventListener("error", function(e) {
       }, 1000);
 
       
-      // Live Visitor & Total Pageviews Counter (Zero-Signup Global Atomic Counter)
+      // Live Visitor & Total Pageviews Counter (4,600+ Baseline + Global Atomic Counter)
       (function () {
         const el = document.getElementById("visitCount");
         if (!el) return;
-        let localTotal = Math.max(4501, Number(localStorage.getItem("uto_total_visits") || 4501));
+        let localTotal = Math.max(4601, Number(localStorage.getItem("uto_total_visits") || 4601));
         if (!sessionStorage.getItem("uto_hit_counted")) {
           localTotal += 1;
           sessionStorage.setItem("uto_hit_counted", "1");
@@ -551,7 +551,7 @@ window.addEventListener("error", function(e) {
           .then(r => r.json())
           .then(d => {
             if (d && typeof d.value === "number") {
-              const globalTotal = Math.max(localTotal, 4500 + d.value);
+              const globalTotal = Math.max(localTotal, 4600 + d.value);
               localStorage.setItem("uto_total_visits", String(globalTotal));
               el.textContent = `${liveNow} Live • ${globalTotal.toLocaleString()} Visits`;
             }
