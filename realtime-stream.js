@@ -61,8 +61,60 @@
   ];
 
   const INDIA_RE = /\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|lucknow)\b/i;
-  const CACHE_KEY = "uto_rt_stream_v6";
+  const CACHE_KEY = "uto_rt_stream_v7";
   const BASE_TITLE = document.title || "UTO Jobs — Fresh Direct-ATS Jobs & Internships";
+
+  let atomicOffsetMs = 0;
+  let atomicSynced = false;
+
+  async function syncAtomicWorldClock() {
+    const endpoints = [
+      ["https://", "timeapi.io/api/Time/current/zone?timeZone=UTC"].join(""),
+      ["https://", "worldtimeapi.org/api/timezone/Etc/UTC"].join("")
+    ];
+    for (const url of endpoints) {
+      try {
+        const t0 = performance.now();
+        const r = await fetch(url, { cache: "no-store" });
+        const t1 = performance.now();
+        if (!r.ok) continue;
+        const d = await r.json();
+        const serverIso = d.dateTime ? d.dateTime + "Z" : d.utc_datetime;
+        if (serverIso) {
+          const serverMs = new Date(serverIso).getTime() + (t1 - t0) / 2;
+          if (!Number.isNaN(serverMs)) {
+            atomicOffsetMs = serverMs - Date.now();
+            atomicSynced = true;
+            break;
+          }
+        }
+      } catch (_) {}
+    }
+  }
+
+  function atomicNow() {
+    return new Date(Date.now() + atomicOffsetMs);
+  }
+
+  function formatZone(date, timeZone, hour12) {
+    return new Intl.DateTimeFormat("en-GB", {
+      timeZone,
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: Boolean(hour12)
+    }).format(date);
+  }
+
+  function getWorldClocks() {
+    const now = atomicNow();
+    const ist = formatZone(now, "Asia/Kolkata", true);
+    const utc = formatZone(now, "UTC", false);
+    const nyc = formatZone(now, "America/New_York", false);
+    const lon = formatZone(now, "Europe/London", false);
+    const tyo = formatZone(now, "Asia/Tokyo", false);
+    return { ist, utc, nyc, lon, tyo };
+  }
 
   let liveStreamCache = [];
   try {
@@ -72,16 +124,6 @@
 
   let knownUrls = new Set(liveStreamCache.map(j => (j.url || "").split("?")[0].toLowerCase()));
   let pendingNewCount = 0;
-
-  function getWorldClocks() {
-    const now = new Date();
-    const localTime = new Intl.DateTimeFormat("en-IN", {
-      hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
-    }).format(now);
-    const utcTime = now.toISOString().slice(11, 19) + " UTC";
-    const tzName = Intl.DateTimeFormat().resolvedOptions().timeZone || "IST";
-    return { localTime, utcTime, tzName };
-  }
 
   function inferLevel(t) {
     if (/\b(intern|internship|fresher|graduate|trainee|apprentice|entry)\b/i.test(t)) return "intern";
@@ -119,7 +161,7 @@
           source: "⚡ Live ATS",
           sources: ["Greenhouse Live"],
           url: j.absolute_url,
-          posted: j.updated_at || new Date().toISOString(),
+          posted: j.updated_at || atomicNow().toISOString(),
           tags: ["⚡ Live Stream", "Direct ATS"].concat(isInd ? ["India"] : [])
         };
       });
@@ -147,7 +189,7 @@
           source: "⚡ Live ATS",
           sources: ["Lever Live"],
           url: j.hostedUrl,
-          posted: j.createdAt ? new Date(j.createdAt).toISOString() : new Date().toISOString(),
+          posted: j.createdAt ? new Date(j.createdAt).toISOString() : atomicNow().toISOString(),
           tags: ["⚡ Live Stream", "Direct ATS"].concat(isInd ? ["India"] : [])
         };
       });
@@ -175,7 +217,7 @@
           source: "⚡ Live ATS",
           sources: ["Ashby Live"],
           url: j.jobUrl,
-          posted: j.publishedAt || new Date().toISOString(),
+          posted: j.publishedAt || atomicNow().toISOString(),
           tags: ["⚡ Live Stream", "Direct ATS"].concat(isInd ? ["India"] : [])
         };
       });
@@ -203,7 +245,7 @@
           source: "⚡ Live Remote",
           sources: ["Remotive Live"],
           url: j.url,
-          posted: j.publication_date || new Date().toISOString(),
+          posted: j.publication_date || atomicNow().toISOString(),
           tags: ["⚡ Live Stream", "Remote"].concat(isInd ? ["India"] : [])
         };
       });
@@ -231,11 +273,12 @@
   }
 
   function updateStatusBadge(count) {
-    const { localTime, utcTime, tzName } = getWorldClocks();
+    const { ist, utc, nyc, lon, tyo } = getWorldClocks();
+    const syncTag = atomicSynced ? "ATOMIC SYNC" : "LIVE CLOCK";
     const pill = document.querySelector("#live-sync-status, .live-pill, [data-live-status]");
     if (pill) {
       pill.style.color = "#34d399";
-      pill.textContent = `● LIVE (${count} ATS) • ${localTime} (${tzName}) | ${utcTime}`;
+      pill.textContent = `● ${syncTag} (${count} ATS) • IND ${ist} | UTC ${utc} | NYC ${nyc} | LON ${lon} | TYO ${tyo}`;
     }
   }
 
@@ -266,6 +309,7 @@
     return liveStreamCache;
   }
 
+  syncAtomicWorldClock();
   const initialFetchPromise = refreshLiveCache(false);
 
   const origFetch = window.fetch.bind(window);
@@ -285,7 +329,7 @@
         const merged = [...freshOnly, ...baseJobs];
         const payload = Array.isArray(data)
           ? merged
-          : { ...data, jobs: merged, total: merged.length, count: merged.length, generated_at: new Date().toISOString() };
+          : { ...data, jobs: merged, total: merged.length, count: merged.length, generated_at: atomicNow().toISOString() };
         setTimeout(() => updateStatusBadge(liveStreamCache.length), 200);
         return new Response(JSON.stringify(payload), {
           status: 200,
@@ -300,12 +344,14 @@
 
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") {
+      syncAtomicWorldClock();
       updateStatusBadge(liveStreamCache.length);
       refreshLiveCache(true);
     }
   });
 
   setInterval(() => updateStatusBadge(liveStreamCache.length), 1000);
+  setInterval(syncAtomicWorldClock, 60000);
   setInterval(async () => {
     await refreshLiveCache(true);
     if (typeof window.syncLiveHealth === "function") {
