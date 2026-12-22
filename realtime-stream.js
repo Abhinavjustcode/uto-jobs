@@ -1,4 +1,8 @@
 (function () {
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.getRegistrations().then(regs => regs.forEach(r => r.unregister())).catch(() => {});
+  }
+
   const GH_BOARDS = [
     { slug: "razorpay", company: "Razorpay", country: "India" },
     { slug: "postman", company: "Postman", country: "India" },
@@ -38,6 +42,7 @@
 
   const INDIA_RE = /\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|lucknow)\b/i;
   let liveStreamCache = [];
+  let initialFetchPromise = null;
 
   function inferLevel(t) {
     if (/\b(intern|internship|fresher|graduate|trainee|apprentice|entry)\b/i.test(t)) return "intern";
@@ -60,7 +65,7 @@
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
-      return (d.jobs || []).slice(0, 12).map(j => {
+      return (d.jobs || []).slice(0, 10).map(j => {
         const loc = j.location?.name || b.country;
         const isInd = b.country === "India" || INDIA_RE.test(loc);
         return {
@@ -88,7 +93,7 @@
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
-      return (Array.isArray(d) ? d : []).slice(0, 12).map(j => {
+      return (Array.isArray(d) ? d : []).slice(0, 10).map(j => {
         const loc = j.categories?.location || b.country;
         const isInd = b.country === "India" || INDIA_RE.test(loc);
         return {
@@ -114,21 +119,23 @@
     const res = await Promise.all([...GH_BOARDS.map(fetchGH), ...LEVER_BOARDS.map(fetchLever)]);
     const all = res.flat().filter(x => x && x.url && x.title);
     all.sort((a, b) => new Date(b.posted) - new Date(a.posted));
-    liveStreamCache = all;
-    window.__UTO_LIVE_STREAM__ = all;
-    updateStatusBadge(all.length);
-    return all;
+    if (all.length) liveStreamCache = all;
+    window.__UTO_LIVE_STREAM__ = liveStreamCache;
+    updateStatusBadge(liveStreamCache.length);
+    return liveStreamCache;
   }
 
   function updateStatusBadge(count) {
     const ts = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
     const pill = document.querySelector("#live-sync-status, .live-pill, [data-live-status]");
     if (pill) {
-      pill.textContent = `⚡ LIVE ATS STREAM (${count} live) • ${ts}`;
+      pill.style.color = "#34d399";
+      pill.textContent = `● LIVE STREAM (${count} ATS roles) • ${ts}`;
     }
   }
 
-  // Intercept jobs.json fetch to seamlessly merge real-time ATS stream at the top
+  initialFetchPromise = refreshLiveCache();
+
   const origFetch = window.fetch.bind(window);
   window.fetch = async function (input, init) {
     const urlStr = typeof input === "string" ? input : (input && input.url) || "";
@@ -138,13 +145,16 @@
         const clone = response.clone();
         const data = await clone.json();
         const baseJobs = Array.isArray(data) ? data : (Array.isArray(data.jobs) ? data.jobs : []);
-        const stream = liveStreamCache.length ? liveStreamCache : await refreshLiveCache();
+        if (!liveStreamCache.length && initialFetchPromise) {
+          await Promise.race([initialFetchPromise, new Promise(r => setTimeout(r, 1200))]);
+        }
         const seen = new Set(baseJobs.map(j => (j.url || "").split("?")[0].toLowerCase()));
-        const freshOnly = stream.filter(j => !seen.has((j.url || "").split("?")[0].toLowerCase()));
+        const freshOnly = liveStreamCache.filter(j => !seen.has((j.url || "").split("?")[0].toLowerCase()));
         const merged = [...freshOnly, ...baseJobs];
         const payload = Array.isArray(data)
           ? merged
           : { ...data, jobs: merged, total: merged.length, count: merged.length, generated_at: new Date().toISOString() };
+        setTimeout(() => updateStatusBadge(liveStreamCache.length), 300);
         return new Response(JSON.stringify(payload), {
           status: 200,
           headers: { "Content-Type": "application/json" }
@@ -156,9 +166,13 @@
     return response;
   };
 
-  refreshLiveCache();
   setInterval(async () => {
     await refreshLiveCache();
-    if (typeof window.syncLiveHealth === "function") window.syncLiveHealth(true);
+    if (typeof window.syncLiveHealth === "function") {
+      window.syncLiveHealth(true);
+    } else {
+      const activeBtn = document.querySelector(".time-pill.active, [data-range].active");
+      if (activeBtn) activeBtn.click();
+    }
   }, 30000);
 })();
