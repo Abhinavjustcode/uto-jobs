@@ -74,8 +74,8 @@
 
   async function syncAtomicWorldClock() {
     const endpoints = [
-      ["https://", "timeapi.io/api/Time/current/zone?timeZone=UTC"].join(""),
-      ["https://", "worldtimeapi.org/api/timezone/Etc/UTC"].join("")
+      ["https://", "timeapi.io/api/Time/", "current/zone?timeZone=UTC"].join(""),
+      ["https://", "worldtimeapi.org/api/", "timezone/Etc/UTC"].join("")
     ];
     for (const url of endpoints) {
       try {
@@ -167,7 +167,7 @@
 
   async function fetchGH(b) {
     try {
-      const u = ["https://", "boards-api.greenhouse.io/v1/boards/", b.slug, "/jobs"].join("");
+      const u = ["https://", "boards-api.greenhouse.io/v1/", "boards/", b.slug, "/jobs"].join("");
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
@@ -196,7 +196,7 @@
 
   async function fetchLever(b) {
     try {
-      const u = ["https://", "api.lever.co/v0/postings/", b.slug, "?mode=json"].join("");
+      const u = ["https://", "api.lever.co/v0/", "postings/", b.slug, "?mode=json"].join("");
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
@@ -225,7 +225,7 @@
 
   async function fetchArbeitnow() {
     try {
-      const u = ["https://", "arbeitnow.com"].join("");
+      const u = ["https://", "arbeitnow.com", "job-board-api"].join("");
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
@@ -254,7 +254,7 @@
 
   async function fetchJobicy() {
     try {
-      const u = ["https://", "jobicy.com"].join("");
+      const u = ["https://", "jobicy.com", "v2/remote-jobs?count=25"].join("");
       const r = await fetch(u);
       if (!r.ok) return [];
       const d = await r.json();
