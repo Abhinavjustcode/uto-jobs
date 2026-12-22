@@ -10,5 +10,5 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://vercel.app
-# LLMs: https://vercel.app
+Sitemap: https://uto-jobs.vercel.app/sitemap.xml
+# LLMs: https://uto-jobs.vercel.app/llms.txt
