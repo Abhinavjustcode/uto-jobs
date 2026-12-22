@@ -273,57 +273,130 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
 /* /UTO_DESIGN_POLISH */
 </style>
 <script src="realtime-stream.js?v=11"></script>
-<style id="uto-obsidian-v4">
-  html, body {
-    background-color: #05070B !important;
-    background-image:
-      radial-gradient(ellipse 80% 45% at 50% -10%, rgba(16, 185, 129, 0.17), transparent 62%),
-      radial-gradient(ellipse 60% 40% at 85% 12%, rgba(59, 130, 246, 0.13), transparent 58%) !important;
-    background-attachment: fixed !important;
-    color: #F8FAFC !important;
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+<style id="uto-emerald-grid-apple">
+  :root {
+    --grid-bg: #0b4f38;
+    --grid-line: rgba(255, 255, 255, 0.085);
+    --glass-card: rgba(6, 28, 20, 0.74);
+    --glass-card-hover: rgba(8, 38, 27, 0.88);
+    --glass-border: rgba(255, 255, 255, 0.16);
+    --mint-accent: #6ee7b7;
+    --mint-bright: #a7f3d0;
   }
+  html, body {
+    background-color: var(--grid-bg) !important;
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px),
+      radial-gradient(ellipse 90% 55% at 50% 0%, rgba(16, 185, 129, 0.22), transparent 70%) !important;
+    background-size: 28px 28px, 28px 28px, 100% 100% !important;
+    background-attachment: fixed !important;
+    color: #f8fafc !important;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.011em;
+  }
+  canvas#bg { display: none !important; }
   header {
     position: sticky !important; top: 0 !important; z-index: 40 !important;
-    background: rgba(5, 7, 11, 0.84) !important;
-    backdrop-filter: blur(16px) !important;
-    border-bottom: 1px solid rgba(148, 163, 184, 0.14) !important;
+    background: rgba(7, 36, 26, 0.76) !important;
+    backdrop-filter: blur(24px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+    border-bottom: 1px solid var(--glass-border) !important;
+    padding: 13px 18px !important; margin: 0 -18px !important; border-radius: 0 0 18px 18px !important;
+  }
+  .logo { font-weight: 700 !important; font-size: 17px !important; letter-spacing: -0.025em !important; color: #ffffff !important; }
+  .hero { padding: 44px 0 22px !important; }
+  .hero h1 {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif !important;
+    font-size: clamp(2.25rem, 5.2vw, 3.6rem) !important;
+    font-weight: 700 !important; letter-spacing: -0.038em !important; line-height: 1.06 !important;
+    color: #ffffff !important; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.25);
+  }
+  .hero h1 span {
+    background: linear-gradient(110deg, #a7f3d0 0%, #6ee7b7 50%, #ffffff 100%) !important;
+    -webkit-background-clip: text !important; background-clip: text !important; -webkit-text-fill-color: transparent !important;
+  }
+  .hero p { color: rgba(236, 253, 245, 0.84) !important; font-size: 16px !important; letter-spacing: -0.01em !important; }
+  .search input {
+    background: rgba(5, 25, 18, 0.78) !important;
+    backdrop-filter: blur(22px) saturate(180%) !important; -webkit-backdrop-filter: blur(22px) saturate(180%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.22) !important; color: #ffffff !important;
+    border-radius: 16px !important; padding: 16px 116px 16px 48px !important; font-size: 16px !important;
+    box-shadow: 0 14px 34px -8px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+  }
+  .search input::placeholder { color: rgba(209, 250, 229, 0.55) !important; }
+  .search input:focus { border-color: var(--mint-accent) !important; box-shadow: 0 0 0 4px rgba(110, 231, 183, 0.22) !important; }
+  .search button {
+    border-radius: 11px !important; background: #ffffff !important; color: #06281c !important;
+    font-weight: 600 !important; letter-spacing: -0.01em !important; padding: 9px 18px !important;
+  }
+  .search button:hover { background: var(--mint-bright) !important; }
+  .chip, .btn, .pill {
+    background: rgba(6, 28, 20, 0.7) !important;
+    backdrop-filter: blur(18px) saturate(170%) !important; -webkit-backdrop-filter: blur(18px) saturate(170%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.16) !important; color: #ecfdf5 !important;
+    border-radius: 999px !important; font-weight: 500 !important; transition: all 0.16s ease !important;
+  }
+  .chip:hover, .btn:hover { background: rgba(10, 44, 32, 0.88) !important; border-color: rgba(167, 243, 208, 0.45) !important; transform: translateY(-1px) !important; }
+  .chip.on, .btn.on { background: #ffffff !important; color: #06281c !important; border-color: #ffffff !important; font-weight: 600 !important; }
+  select {
+    background: rgba(6, 28, 20, 0.8) !important; backdrop-filter: blur(18px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important; color: #ecfdf5 !important;
+    border-radius: 12px !important; padding: 7px 13px !important; font-weight: 500 !important;
   }
   .card {
-    background: linear-gradient(180deg, rgba(13, 18, 28, 0.86) 0%, rgba(8, 11, 18, 0.95) 100%) !important;
-    border: 1px solid rgba(148, 163, 184, 0.14) !important;
-    border-left: 3px solid rgba(16, 185, 129, 0.7) !important;
-    border-radius: 14px !important;
+    background: var(--glass-card) !important;
+    backdrop-filter: blur(24px) saturate(180%) !important; -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+    border: 1px solid var(--glass-border) !important; border-radius: 18px !important;
+    padding: 17px 20px !important; margin-bottom: 11px !important;
+    box-shadow: 0 10px 28px -8px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, border-color 0.2s ease !important;
   }
-  .card:hover {
-    border-color: rgba(52, 211, 153, 0.55) !important;
-    transform: translateY(-2px) !important;
+  .card:hover { background: var(--glass-card-hover) !important; border-color: rgba(167, 243, 208, 0.45) !important; transform: translateY(-2px) !important; }
+  .card .t { font-size: 16.5px !important; font-weight: 600 !important; letter-spacing: -0.02em !important; color: #ffffff !important; }
+  .card .m { color: rgba(209, 250, 229, 0.78) !important; font-size: 13.5px !important; }
+  .tag { background: rgba(255, 255, 255, 0.1) !important; border: 1px solid rgba(255, 255, 255, 0.12) !important; color: #ecfdf5 !important; }
+  .tag.lv { background: rgba(110, 231, 183, 0.18) !important; border-color: rgba(110, 231, 183, 0.35) !important; color: #a7f3d0 !important; }
+  .tag.rm { background: rgba(52, 211, 153, 0.22) !important; border-color: rgba(110, 231, 183, 0.4) !important; color: #ffffff !important; }
+  .apply {
+    background: #ffffff !important; color: #06281c !important; font-weight: 600 !important;
+    border-radius: 12px !important; padding: 9px 18px !important; font-size: 13.5px !important; letter-spacing: -0.01em !important;
   }
+  .apply:hover { background: var(--mint-bright) !important; transform: scale(1.02) !important; }
+
+  /* Apple iOS / macOS Notification Center Stack */
   #uto-apple-stack {
     position: fixed; top: 16px; right: 16px; z-index: 9999;
     display: flex; flex-direction: column; gap: 10px;
-    width: min(360px, calc(100vw - 32px)); pointer-events: none;
+    width: min(370px, calc(100vw - 32px)); pointer-events: none;
   }
   .uto-apple-toast {
     pointer-events: auto; display: flex; align-items: flex-start; gap: 12px;
-    padding: 13px 15px; border-radius: 20px;
-    background: rgba(28, 30, 38, 0.78); backdrop-filter: blur(26px) saturate(190%);
-    -webkit-backdrop-filter: blur(26px) saturate(190%);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    box-shadow: 0 18px 40px -10px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.22);
-    color: #f8fafc; cursor: pointer; transform: translateY(-18px) scale(0.96); opacity: 0;
-    transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.26s ease;
+    padding: 13px 15px; border-radius: 22px;
+    background: rgba(10, 34, 25, 0.8);
+    backdrop-filter: blur(28px) saturate(195%); -webkit-backdrop-filter: blur(28px) saturate(195%);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 20px 44px -10px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    color: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+    cursor: pointer; transform: translateY(-20px) scale(0.96); opacity: 0;
+    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.26s ease;
   }
   .uto-apple-toast.show { transform: translateY(0) scale(1); opacity: 1; }
   .uto-apple-icon {
-    flex: none; width: 36px; height: 36px; border-radius: 10px;
-    background: linear-gradient(145deg, #10b981, #059669);
-    display: grid; place-items: center; font-weight: 800; font-size: 11px; color: #03150e;
+    flex: none; width: 38px; height: 38px; border-radius: 11px;
+    background: linear-gradient(145deg, #34d399, #059669);
+    display: grid; place-items: center; font-weight: 800; font-size: 11.5px; color: #03150e;
   }
   .uto-apple-body { flex: 1; min-width: 0; }
-  .uto-apple-top { display: flex; justify-content: space-between; font-size: 10.5px; color: rgba(226,232,240,.68); }
-  .uto-apple-title { font-size: 13.5px; font-weight: 600; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .uto-apple-sub { font-size: 12px; color: rgba(226,232,240,.82); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .uto-apple-top { display: flex; justify-content: space-between; font-size: 11px; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; color: rgba(209, 250, 229, 0.72); margin-bottom: 2px; }
+  .uto-apple-title { font-size: 14px; font-weight: 600; letter-spacing: -0.015em; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .uto-apple-sub { font-size: 12.5px; color: rgba(236, 253, 245, 0.84); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+  .uto-apple-close { background: rgba(255, 255, 255, 0.14); border: 0; color: #ffffff; width: 20px; height: 20px; border-radius: 50%; font-size: 11px; display: grid; place-items: center; }
+  @media (max-width: 640px) {
+    .card { flex-direction: column !important; align-items: flex-start !important; }
+    .act { width: 100% !important; justify-content: space-between !important; }
+  }
 </style>
 </head>
 <body>
@@ -665,7 +738,7 @@ function ingest(list,announce){
 async function poll(first){
   let added=0;
   try{
-    let r=await fetch('https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json?t='+Date.now(),{cache:'no-store'}).catch(()=>({ok:false}));if(!r.ok)r=await fetch('./jobs.json?t='+Date.now(),{cache:'no-store'});
+    let r=await fetch('https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json?t='+Date.now(),{cache:'no-store'}).catch(()=>({ok:false}));if(!r.ok)r=await fetch('./jobs.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)r=await fetch('./jobs.json?t='+Date.now(),{cache:'no-store'});
     if(r.ok){const d=await r.json();generated=new Date(d.generated_at).getTime();added+=ingest(d.jobs||[],!first);lastCheck=Date.now();}
   }catch(e){}
   if(!first||!JOBS.length){const live=await liveBrowserFetch();if(live.length){added+=ingest(live,!first);lastCheck=Date.now();}}
@@ -1097,26 +1170,51 @@ window.addEventListener('DOMContentLoaded', () => {
 </section>
 <script id="uto-home-postings" type="application/ld+json">[{"@context": "https://schema.org", "@type": "JobPosting", "title": "Front Office Receptionist", "description": "Front Office Receptionist at Elance Learning Provider (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Elance Learning Provider"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Customer Care Executive", "description": "Customer Care Executive at AQUILA FINANCE LIMITED (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "AQUILA FINANCE LIMITED"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Customer Support Executive (CSE)", "description": "Customer Support Executive (CSE) at GV Travel And Tourism LLC (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "GV Travel And Tourism LLC"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Customer Relation Executive", "description": "Customer Relation Executive at DEBTFIX ASSOCIATES (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "DEBTFIX ASSOCIATES"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Customer Support Executive (CSE)", "description": "Customer Support Executive (CSE) at Loaves & Muffins-Artisan Bake House (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Loaves & Muffins-Artisan Bake House"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "QA Manager", "description": "QA Manager at God Speed Visa (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "God Speed Visa"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Team Lead - Sales", "description": "Team Lead - Sales at catalyst education (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "catalyst education"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "CASHIER - THAKKOLAM RESTURENT", "description": "CASHIER - THAKKOLAM RESTURENT at Thakkolam Restaurant (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Thakkolam Restaurant"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Zonal Sales Manager", "description": "Zonal Sales Manager at Hawaii Store (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Hawaii Store"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Service Coordinator", "description": "Service Coordinator at Aquaneeta (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Aquaneeta"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Receptionist", "description": "Receptionist at DHC Gem Lab & Institute Pvt Ltd (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "DHC Gem Lab & Institute Pvt Ltd"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "DHL-Retail Sales executive", "description": "DHL-Retail Sales executive at QUESS CORP LTD (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "QUESS CORP LTD"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Spare Parts Manager-Sales & Operations", "description": "Spare Parts Manager-Sales & Operations at Cornier Private Limited (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Cornier Private Limited"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Business Development Executive Intern", "description": "Business Development Executive Intern at techtaru digital (RJ, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "techtaru digital"}, "jobLocation": {"@type": "Place", "address": "RJ, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Student Intern", "description": "Student Intern at SLB (TN, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "SLB"}, "jobLocation": {"@type": "Place", "address": "TN, India"}}]</script>
 
-<div id="uto-apple-stack"></div>
+<!-- UTO_APPLE_NOTIFICATIONS -->
+<div id="uto-apple-stack" aria-live="polite"></div>
 <script>
 (function(){
   const stack = document.getElementById("uto-apple-stack");
+  const seen = new Set();
   window.utoAppleNotify = function({ title, subtitle, company = "UTO JOBS", time = "now", url = "" }) {
     if (!stack) return;
     const c = document.createElement("div");
     c.className = "uto-apple-toast";
-    c.innerHTML = `<div class="uto-apple-icon">UTO</div><div class="uto-apple-body"><div class="uto-apple-top"><span>${company}</span><span>${time}</span></div><div class="uto-apple-title">${title}</div><div class="uto-apple-sub">${subtitle}</div></div>`;
-    c.onclick = () => { if (url) window.open(url, "_blank", "noopener"); c.remove(); };
+    c.innerHTML = `<div class="uto-apple-icon">UTO</div><div class="uto-apple-body"><div class="uto-apple-top"><span>${company}</span><span>${time}</span></div><div class="uto-apple-title">${title}</div><div class="uto-apple-sub">${subtitle}</div></div><button class="uto-apple-close" aria-label="Dismiss">✕</button>`;
+    const dismiss = (e) => { if (e) e.stopPropagation(); c.classList.remove("show"); setTimeout(() => c.remove(), 280); };
+    c.querySelector(".uto-apple-close").onclick = dismiss;
+    c.onclick = () => { if (url) window.open(url, "_blank", "noopener"); dismiss(); };
     stack.prepend(c);
     while (stack.children.length > 3) stack.lastChild.remove();
     requestAnimationFrame(() => c.classList.add("show"));
-    setTimeout(() => { c.classList.remove("show"); setTimeout(() => c.remove(), 300); }, 6000);
+    setTimeout(() => dismiss(), 6500);
   };
   setTimeout(() => {
-    const j = (window.JOBS && window.JOBS[0]) || null;
-    if (j) window.utoAppleNotify({ company: j.company || "LIVE ATS", title: j.title, subtitle: (j.location || "Remote") + " • Direct Apply", time: "just now", url: j.url });
-  }, 2200);
+    const list = window.JOBS || [];
+    list.slice(0, 15).forEach(j => seen.add(j.id || j.url));
+    if (list[0]) {
+      window.utoAppleNotify({
+        company: list[0].company || "LIVE ATS PULSE",
+        title: list[0].title,
+        subtitle: (list[0].location || "Remote") + " • Tap to apply directly",
+        time: "just now",
+        url: list[0].url || ""
+      });
+    }
+  }, 2000);
+  setInterval(() => {
+    const list = window.JOBS || [];
+    for (const j of list.slice(0, 5)) {
+      const k = j.id || j.url;
+      if (k && !seen.has(k)) {
+        seen.add(k);
+        window.utoAppleNotify({ company: j.company || "NEW ROLE", title: j.title, subtitle: (j.location || "Global / India") + " • Direct ATS", time: "now", url: j.url || "" });
+        break;
+      }
+    }
+  }, 15000);
 })();
 </script>
+<!-- /UTO_APPLE_NOTIFICATIONS -->
 </body>
 </html>
