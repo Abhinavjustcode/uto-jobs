@@ -42,7 +42,7 @@
       ]
     }
   ],
-  "ignoreCommand": "git log -1 --pretty=%B | grep -q \"skip ci\" && exit 0 || exit 1",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- index.html uto-pro.js uto-algo.js uto-crazy.js sw.js vercel.json",
   "framework": null,
   "buildCommand": "",
   "outputDirectory": "."
