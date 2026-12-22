@@ -1198,7 +1198,7 @@ window.addEventListener('DOMContentLoaded', () => {
       const mins = Math.max(0, Math.round((Date.now() - new Date(updated).getTime()) / 60000));
       pill.innerHTML = `<span style="width:8px;height:8px;border-radius:50%;background:#10b981;display:inline-block;"></span> LIVE • ${jobs.length.toLocaleString()} jobs • Synced ${mins}m ago`;
 
-      if (lastCount > 0 && jobs.length !== lastCount && !forceReload) {
+      if (lastCount > 0 && !forceReload) {
         if (typeof window.renderJobs === "function") {
           window.allJobs = jobs;
           window.renderJobs(jobs);
