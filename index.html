@@ -1148,7 +1148,7 @@ window.addEventListener('DOMContentLoaded', () => {
     if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) { if (liveEl) liveEl.textContent = "Offline"; return; }
     const d = await r.json();
-    const jobs = Array.isArray(d) ? d : (d.jobs || []);
+    const rawJobs = Array.isArray(d) ? d : (d.jobs || []); const jobs = [...rawJobs.filter(x => x.country === 'India'), ...rawJobs.filter(x => x.country !== 'India')];
     if (liveEl) liveEl.textContent = "Live • " + jobs.length.toLocaleString() + " jobs";
     window.__UTO_LIVE_JOBS = jobs;
 
