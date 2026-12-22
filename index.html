@@ -641,7 +641,7 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
   const cv=document.getElementById('bg'),cx=(cv && cv.getContext ? (cv && cv.getContext ? cv.getContext('2d') : null) : null);
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W,H,D,stars=[],pts=[],tx=0,ty=0,mx=0,my=0,rot=0;
-  function init(){
+  function init(){if(!c)return;
     D=Math.min(devicePixelRatio||1,2);W=cv.width=innerWidth*D;H=cv.height=innerHeight*D;
     stars=Array.from({length:Math.round(innerWidth*innerHeight/8500)},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*.8+.2,v:(Math.random()*.18+.04)*D}));
     const N=innerWidth<700?380:850;pts=[];
@@ -682,7 +682,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 var JOBS = window.JOBS =[],BYID=new Map(),generated=0,lastCheck=0;
 let saved=store.get('uto_saved',{});
 const F={text:'',hub:'',levels:new Set(),hours:24,country:'',mode:'',category:'',source:'',savedOnly:false};
-let shown=50,freshIds=new Set();
+var shown=50,freshIds=new Set();
 
 /* ---------- classification (used for browser-fetched live APIs) ---------- */
 const reI=/\b(intern|internship|interns|trainee|apprentice|co-?op|working student)\b/i,
@@ -725,13 +725,16 @@ function ingest(list,announce){
   });
   return added;
 }
+var JOBS = window.JOBS = window.JOBS || [];
+var BYID = window.BYID || new Map();
+var freshIds = window.freshIds || new Set();
 async function poll(first){
   let added=0;
   try{
     let r=await fetch('https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json?t='+Date.now(),{cache:'no-store'}).catch(()=>({ok:false}));if(!r.ok)r=await fetch('./jobs.json?t='+Date.now(),{cache:'no-store'});
     if(r.ok){const d=await r.json();generated=new Date(d.generated_at).getTime();added+=ingest(d.jobs||[],!first);lastCheck=Date.now();}
   }catch(e){}
-  if(!first||!JOBS.length){const live=await liveBrowserFetch();if(live.length){added+=ingest(live,!first);lastCheck=Date.now();}}
+  if(!first||!(JOBS&&JOBS.length)){const live=await liveBrowserFetch();if(live.length){added+=ingest(live,!first);lastCheck=Date.now();}}
   buildSelects();
   if(added&&!first){toast(added+' new job'+(added>1?'s':'')+' — click to view',()=>{scrollTo({top:0,behavior:'smooth'})});}
   render();
@@ -794,7 +797,7 @@ async function runSearch(raw,useLLM){
 
 /* ---------- filtering + ranking ---------- */
 function lev(a,b){const m=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=m[0];m[0]=i;for(let j=1;j<=b.length;j++){const t=m[j];m[j]=Math.min(m[j]+1,m[j-1]+1,p+(a[i-1]!==b[j-1]));p=t}}return m[b.length]}
-let companyWords=[];
+var companyWords=[];
 function fuzzyFix(text){
   return text.split(' ').map(w=>{if(w.length<5||companyWords.includes(w))return w;let best=w,bd=3;for(const c of companyWords){if(Math.abs(c.length-w.length)>2)continue;const d=lev(w,c);if(d<bd){bd=d;best=c}}return bd<=2?best:w}).join(' ');
 }
