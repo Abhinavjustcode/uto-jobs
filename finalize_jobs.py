@@ -73,47 +73,11 @@ for j in jobs:
     j.pop("city", None)
     out.append(j)
 
-# Permanent Multi-Source + Company Diversity Round-Robin Blend
-def smart_multi_source_blend(items):
-    buckets = {"India": [], "Wellfound": [], "LinkedIn": [], "Indeed": [], "RemoteOK": [], "ATS": []}
-    for x in items:
-        src = str(x.get("source", "")).lower()
-        if "wellfound" in src:
-            buckets["Wellfound"].append(x)
-        elif x.get("country") == "India":
-            buckets["India"].append(x)
-        elif "linkedin" in src:
-            buckets["LinkedIn"].append(x)
-        elif "indeed" in src:
-            buckets["Indeed"].append(x)
-        elif "remoteok" in src:
-            buckets["RemoteOK"].append(x)
-        else:
-            buckets["ATS"].append(x)
+# Always sort strictly latest-first by newest timestamp (discovered_at vs posted) — never overridden
+def newest_ts(x):
+    return max(str(x.get("discovered_at") or ""), str(x.get("posted") or ""))
 
-    # Avoid back-to-back duplicate companies inside each bucket
-    for k in buckets:
-        b = buckets[k]
-        spaced, deferred = [], []
-        last_co = ""
-        for item in b:
-            co = str(item.get("company", "")).lower()
-            if co == last_co:
-                deferred.append(item)
-            else:
-                spaced.append(item)
-                last_co = co
-        buckets[k] = spaced + deferred
-
-    merged = []
-    order = ("India", "Wellfound", "LinkedIn", "Indeed", "RemoteOK", "ATS")
-    while any(buckets.values()):
-        for k in order:
-            if buckets[k]:
-                merged.append(buckets[k].pop(0))
-    return merged
-
-ordered = smart_multi_source_blend(out)
+ordered = sorted(out, key=newest_ts, reverse=True)
 
 if isinstance(d, dict):
     d.update({
