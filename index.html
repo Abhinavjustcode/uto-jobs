@@ -1114,6 +1114,19 @@ window.addEventListener('DOMContentLoaded', () => {
 </div>
 <script id="uto-guaranteed-boot">
 (async function(){
+  
+  function timeAgo(iso) {
+    if (!iso) return "Live";
+    const diff = Math.max(0, Date.now() - new Date(iso).getTime());
+    const mins = Math.floor(diff / 60000);
+    if (mins < 2) return "Just now";
+    if (mins < 60) return mins + "m ago";
+    const hrs = Math.floor(mins / 60);
+    if (hrs < 24) return hrs + "h ago";
+    const days = Math.floor(hrs / 24);
+    return days + "d ago";
+  }
+
   const notch = document.getElementById("uto-apple-notch");
   const nTitle = document.getElementById("notch-title");
   const nSub = document.getElementById("notch-sub");
@@ -1173,7 +1186,7 @@ window.addEventListener('DOMContentLoaded', () => {
             <div class="av">${(j.company || "U").slice(0, 2).toUpperCase()}</div>
             <div class="main">
               <div class="t">${j.title || ""}</div>
-              <div class="m">${j.company || ""} • ${j.location || "Remote"}</div>
+              <div class="m">${j.company || ""} • ${j.location || "Remote"} • <strong>${timeAgo(j.discovered_at || j.posted)}</strong></div>
               <div class="tags">
                 <span class="tag lv">${j.level || "mid"}</span>
                 <span class="tag">${j.category || "Engineering"}</span>
@@ -1191,7 +1204,7 @@ window.addEventListener('DOMContentLoaded', () => {
         window.utoAppleNotify({
           company: jobs[0].company || "Direct ATS",
           title: jobs[0].title,
-          subtitle: jobs[0].location || "Remote",
+          subtitle: (jobs[0].location || "Remote") + " • " + timeAgo(jobs[0].discovered_at || jobs[0].posted),
           url: jobs[0].url || ""
         });
       }
@@ -1205,7 +1218,7 @@ window.addEventListener('DOMContentLoaded', () => {
       window.utoAppleNotify({
         company: j.company || "Direct ATS",
         title: j.title,
-        subtitle: (j.location || "Remote") + " • Fresh Opening",
+        subtitle: (j.location || "Remote") + " • " + timeAgo(j.discovered_at || j.posted),
         url: j.url || ""
       });
     }, 22000);
