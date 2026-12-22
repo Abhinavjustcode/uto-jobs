@@ -700,7 +700,7 @@ function ingest(list,announce){
 async function poll(first){
   let added=0;
   try{
-    const r=await fetch('jobs.json?v=1797928694?t='+Date.now(),{cache:'no-store'});
+    let r=await fetch('https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json?t='+Date.now(),{cache:'no-store'}).catch(()=>({ok:false}));if(!r.ok)r=await fetch('./jobs.json?t='+Date.now(),{cache:'no-store'});
     if(r.ok){const d=await r.json();generated=new Date(d.generated_at).getTime();added+=ingest(d.jobs||[],!first);lastCheck=Date.now();}
   }catch(e){}
   if(!first||!JOBS.length){const live=await liveBrowserFetch();if(live.length){added+=ingest(live,!first);lastCheck=Date.now();}}
