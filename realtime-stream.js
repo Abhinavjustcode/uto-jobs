@@ -61,7 +61,7 @@
   ];
 
   const INDIA_RE = /\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|lucknow)\b/i;
-  const CACHE_KEY = "uto_rt_stream_v5";
+  const CACHE_KEY = "uto_rt_stream_v6";
   const BASE_TITLE = document.title || "UTO Jobs — Fresh Direct-ATS Jobs & Internships";
 
   let liveStreamCache = [];
@@ -72,6 +72,16 @@
 
   let knownUrls = new Set(liveStreamCache.map(j => (j.url || "").split("?")[0].toLowerCase()));
   let pendingNewCount = 0;
+
+  function getWorldClocks() {
+    const now = new Date();
+    const localTime = new Intl.DateTimeFormat("en-IN", {
+      hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+    }).format(now);
+    const utcTime = now.toISOString().slice(11, 19) + " UTC";
+    const tzName = Intl.DateTimeFormat().resolvedOptions().timeZone || "IST";
+    return { localTime, utcTime, tzName };
+  }
 
   function inferLevel(t) {
     if (/\b(intern|internship|fresher|graduate|trainee|apprentice|entry)\b/i.test(t)) return "intern";
@@ -221,15 +231,16 @@
   }
 
   function updateStatusBadge(count) {
-    const ts = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    const { localTime, utcTime, tzName } = getWorldClocks();
     const pill = document.querySelector("#live-sync-status, .live-pill, [data-live-status]");
     if (pill) {
       pill.style.color = "#34d399";
-      pill.textContent = `● LIVE STREAM (${count} live • 49 sources) • ${ts}`;
+      pill.textContent = `● LIVE (${count} ATS) • ${localTime} (${tzName}) | ${utcTime}`;
     }
   }
 
   async function refreshLiveCache(isPoll) {
+    if (document.visibilityState === "hidden" && isPoll) return liveStreamCache;
     const res = await Promise.all([
       ...GH_BOARDS.map(fetchGH),
       ...LEVER_BOARDS.map(fetchLever),
@@ -286,6 +297,13 @@
     }
     return response;
   };
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") {
+      updateStatusBadge(liveStreamCache.length);
+      refreshLiveCache(true);
+    }
+  });
 
   setInterval(() => updateStatusBadge(liveStreamCache.length), 1000);
   setInterval(async () => {
