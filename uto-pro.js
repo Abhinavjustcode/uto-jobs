@@ -455,7 +455,7 @@
       ib.id = "uto-install-btn";
       ib.className = "uto-btn";
       ib.style.background = "#4f46e5";
-      ib.style.borderColor = "#6366f1";
+      ib.style.borderColor = "#ffffff";
       ib.textContent = "📲 Install App";
       ib.onclick = async () => {
         if (!deferredPrompt) return;
