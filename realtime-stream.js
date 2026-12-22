@@ -40,9 +40,29 @@
     { slug: "mistral", company: "Mistral AI", country: "Global" }
   ];
 
+  const ASHBY_BOARDS = [
+    { slug: "perplexity", company: "Perplexity AI", country: "Global" },
+    { slug: "linear", company: "Linear", country: "Global" },
+    { slug: "cohere", company: "Cohere", country: "Global" },
+    { slug: "elevenlabs", company: "ElevenLabs", country: "Global" },
+    { slug: "ramp", company: "Ramp", country: "Global" },
+    { slug: "deel", company: "Deel", country: "Global" },
+    { slug: "notion", company: "Notion", country: "Global" },
+    { slug: "vanta", company: "Vanta", country: "Global" }
+  ];
+
   const INDIA_RE = /\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|lucknow)\b/i;
+  const CACHE_KEY = "uto_rt_stream_v4";
+  const BASE_TITLE = document.title || "UTO Jobs — Fresh Direct-ATS Jobs & Internships";
+
   let liveStreamCache = [];
-  let initialFetchPromise = null;
+  try {
+    const saved = JSON.parse(localStorage.getItem(CACHE_KEY) || "[]");
+    if (Array.isArray(saved)) liveStreamCache = saved;
+  } catch (_) {}
+
+  let knownUrls = new Set(liveStreamCache.map(j => (j.url || "").split("?")[0].toLowerCase()));
+  let pendingNewCount = 0;
 
   function inferLevel(t) {
     if (/\b(intern|internship|fresher|graduate|trainee|apprentice|entry)\b/i.test(t)) return "intern";
@@ -115,14 +135,52 @@
     } catch (_) { return []; }
   }
 
-  async function refreshLiveCache() {
-    const res = await Promise.all([...GH_BOARDS.map(fetchGH), ...LEVER_BOARDS.map(fetchLever)]);
-    const all = res.flat().filter(x => x && x.url && x.title);
-    all.sort((a, b) => new Date(b.posted) - new Date(a.posted));
-    if (all.length) liveStreamCache = all;
-    window.__UTO_LIVE_STREAM__ = liveStreamCache;
-    updateStatusBadge(liveStreamCache.length);
-    return liveStreamCache;
+  async function fetchAshby(b) {
+    try {
+      const u = ["https://", "ashbyhq.com", b.slug].join("");
+      const r = await fetch(u);
+      if (!r.ok) return [];
+      const d = await r.json();
+      return (d.jobs || []).slice(0, 10).map(j => {
+        const loc = j.location || b.country;
+        const isInd = b.country === "India" || INDIA_RE.test(loc);
+        return {
+          id: "rt_ab_" + j.id,
+          title: j.title,
+          company: b.company,
+          location: loc,
+          country: isInd ? "India" : "Global",
+          remote: Boolean(j.isRemote) || /remote/i.test(loc + " " + j.title),
+          level: inferLevel(j.title),
+          category: inferCat(j.title),
+          source: "⚡ Live ATS",
+          sources: ["Ashby Live"],
+          url: j.jobUrl,
+          posted: j.publishedAt || new Date().toISOString(),
+          tags: ["⚡ Live Stream", "Direct ATS"].concat(isInd ? ["India"] : [])
+        };
+      });
+    } catch (_) { return []; }
+  }
+
+  function showToast(count) {
+    if (count <= 0) return;
+    document.title = `(${count} New) ${BASE_TITLE}`;
+    let toast = document.getElementById("uto-live-toast");
+    if (!toast) {
+      toast = document.createElement("button");
+      toast.id = "uto-live-toast";
+      toast.style.cssText = "position:fixed;bottom:20px;right:20px;z-index:9999;background:#10b981;color:#052e16;font-weight:700;padding:10px 16px;border-radius:999px;border:none;box-shadow:0 8px 25px rgba(16,185,129,0.4);cursor:pointer;font-size:13px;transition:transform 0.2s;";
+      toast.onclick = () => {
+        pendingNewCount = 0;
+        document.title = BASE_TITLE;
+        toast.remove();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        if (typeof window.syncLiveHealth === "function") window.syncLiveHealth(true);
+      };
+      document.body.appendChild(toast);
+    }
+    toast.textContent = `⚡ +${count} New Live ATS Roles • Click to view`;
   }
 
   function updateStatusBadge(count) {
@@ -130,11 +188,36 @@
     const pill = document.querySelector("#live-sync-status, .live-pill, [data-live-status]");
     if (pill) {
       pill.style.color = "#34d399";
-      pill.textContent = `● LIVE STREAM (${count} ATS roles) • ${ts}`;
+      pill.textContent = `● LIVE ATS (${count} roles • 39 boards) • ${ts}`;
     }
   }
 
-  initialFetchPromise = refreshLiveCache();
+  async function refreshLiveCache(isPoll) {
+    const res = await Promise.all([
+      ...GH_BOARDS.map(fetchGH),
+      ...LEVER_BOARDS.map(fetchLever),
+      ...ASHBY_BOARDS.map(fetchAshby)
+    ]);
+    const all = res.flat().filter(x => x && x.url && x.title);
+    all.sort((a, b) => new Date(b.posted) - new Date(a.posted));
+    if (all.length) {
+      if (isPoll && knownUrls.size > 0) {
+        const newlyArrived = all.filter(j => !knownUrls.has((j.url || "").split("?")[0].toLowerCase()));
+        if (newlyArrived.length > 0) {
+          pendingNewCount += newlyArrived.length;
+          showToast(pendingNewCount);
+        }
+      }
+      all.forEach(j => knownUrls.add((j.url || "").split("?")[0].toLowerCase()));
+      liveStreamCache = all;
+      try { localStorage.setItem(CACHE_KEY, JSON.stringify(all.slice(0, 200))); } catch (_) {}
+    }
+    window.__UTO_LIVE_STREAM__ = liveStreamCache;
+    updateStatusBadge(liveStreamCache.length);
+    return liveStreamCache;
+  }
+
+  const initialFetchPromise = refreshLiveCache(false);
 
   const origFetch = window.fetch.bind(window);
   window.fetch = async function (input, init) {
@@ -145,7 +228,7 @@
         const clone = response.clone();
         const data = await clone.json();
         const baseJobs = Array.isArray(data) ? data : (Array.isArray(data.jobs) ? data.jobs : []);
-        if (!liveStreamCache.length && initialFetchPromise) {
+        if (!liveStreamCache.length) {
           await Promise.race([initialFetchPromise, new Promise(r => setTimeout(r, 1200))]);
         }
         const seen = new Set(baseJobs.map(j => (j.url || "").split("?")[0].toLowerCase()));
@@ -154,7 +237,7 @@
         const payload = Array.isArray(data)
           ? merged
           : { ...data, jobs: merged, total: merged.length, count: merged.length, generated_at: new Date().toISOString() };
-        setTimeout(() => updateStatusBadge(liveStreamCache.length), 300);
+        setTimeout(() => updateStatusBadge(liveStreamCache.length), 250);
         return new Response(JSON.stringify(payload), {
           status: 200,
           headers: { "Content-Type": "application/json" }
@@ -167,12 +250,9 @@
   };
 
   setInterval(async () => {
-    await refreshLiveCache();
+    await refreshLiveCache(true);
     if (typeof window.syncLiveHealth === "function") {
       window.syncLiveHealth(true);
-    } else {
-      const activeBtn = document.querySelector(".time-pill.active, [data-range].active");
-      if (activeBtn) activeBtn.click();
     }
-  }, 30000);
+  }, 25000);
 })();
