@@ -190,7 +190,7 @@
 
     <div class="status-bar">
       <span id="countText">Fetching latest openings…</span>
-      <span id="syncText">Auto-updates every 3m</span>
+      <span id="syncText">Auto-updates every 5m</span>
     </div>
 
     <main id="list"></main>
@@ -482,7 +482,7 @@
       };
 
       loadJobs(true);
-      setInterval(() => loadJobs(false), 180000);
+      setInterval(() => loadJobs(false), 300000);
       setInterval(() => {
         if (ALL_JOBS.length) {
           alertIdx = (alertIdx + 1) % Math.min(ALL_JOBS.length, 20);
