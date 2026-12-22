@@ -1,16 +1,17 @@
 """finalize_jobs.py - last step before commit. Makes every job usable by the site.
 Sanitizes HTML entities, multiline LinkedIn dumps, Indiana/India false positives,
-non-job X/Twitter noise, and scam/non-tech spam. Idempotent, safe to run repeatedly."""
+non-job X/Twitter noise, Wellfound anchor noise, and scam/non-tech spam. Idempotent."""
 import hashlib, html, json, re
 from pathlib import Path
 from jobspy_india import map_cat, map_level
 
 INDIA_RX = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|gurgaon|chennai|kolkata|ahmedabad|jaipur|kochi|indore|chandigarh|mohali|bhubaneswar|lucknow|kanpur|coimbatore|thiruvananthapuram|trivandrum|ghaziabad|faridabad)\b", re.I)
-BAD_TITLE_RX = re.compile(r"^(about fake|hiring - x|log in to x|sign up for x|x help center)", re.I)
-OLD_BAD = re.compile(r"^(search|jobs|careers|home|about|reposts by .+)$", re.I)
+BAD_TITLE_RX = re.compile(r"^(about fake|hiring - x|log in to x|sign up for x|x help center|apply|view job|learn more|save job)$", re.I)
 SCAM_RX = re.compile(r"\b(bodyguard|security guard|telecaller|registration fee|pay to apply|whatsapp only|earn daily|telegram group|data entry work from home|part time typing|building material)\b", re.I)
 X_PROFILE_RX = re.compile(r"^[^-]+ - X$", re.I)
 HIRING_KW_RX = re.compile(r"\b(hiring|role|intern|engineer|developer|designer|manager|analyst|architect|lead|sde|swe|opening|opportunity|apply|job)\b", re.I)
+VALID_CATS = {"Engineering", "Data & AI", "Design", "Sales & Growth", "Ops & HR"}
+ATS_SOURCES = {"Greenhouse ATS", "Lever ATS", "Ashby", "SmartRecruiters", "Workable", "Direct ATS"}
 
 def clean_text(val: str) -> str:
     txt = html.unescape(str(val or ""))
@@ -25,9 +26,13 @@ out, seen, fixed = [], set(), 0
 for j in jobs:
     title = clean_text(j.get("title"))
     url = (j.get("url") or "").strip()
-    if not title or not url.lower().startswith("http") or not j.get("posted"):
+    source = j.get("source") or (j.get("sources") or ["Direct"])[0]
+
+    if not title or len(title) < 4 or not url.lower().startswith("http") or not j.get("posted"):
         continue
-    if "twitter" in str(j.get("company","")).lower() or "x hiring" in str(j.get("source","")).lower():
+    if source == "Wellfound" and len(title) < 6:
+        continue
+    if "twitter" in str(j.get("company", "")).lower() or "x hiring" in str(source).lower():
         continue
     if BAD_TITLE_RX.match(title) or SCAM_RX.search(title):
         continue
@@ -57,17 +62,31 @@ for j in jobs:
     j["location"] = location
     j["country"] = country
     j["tags"] = tags
-    j["source"] = j.get("source") or (j.get("sources") or ["Direct"])[0]
-    j["sources"] = j.get("sources") or [j["source"]]
+    j["source"] = source
+    j["sources"] = j.get("sources") or [source]
     j["level"] = map_level(title)
-    j["category"] = j.get("category") if j.get("category") in ("Engineering", "Data & AI", "Design", "Sales & Growth", "Ops & HR") else map_cat(title)
+    j["category"] = j.get("category") if j.get("category") in VALID_CATS else map_cat(title)
     j["remote"] = bool(j.get("remote")) or "remote" in f"{title} {location} {' '.join(tags)}".lower()
+    j["direct_ats"] = bool(j.get("direct_ats", source in ATS_SOURCES))
+    j["lang"] = j.get("lang") or "en"
+    j.pop("work_mode", None)
+    j.pop("city", None)
     out.append(j)
 
+# Keep direct ATS & core jobs ahead of Wellfound so Wellfound never overrides the top feed
+core_jobs = [x for x in out if x.get("source") != "Wellfound"]
+wf_jobs = [x for x in out if x.get("source") == "Wellfound"]
+ordered = core_jobs + wf_jobs
+
 if isinstance(d, dict):
-    d.update({"jobs": out, "total": len(out), "count": len(out), "india_count": sum(1 for x in out if x.get("country") == "India")})
+    d.update({
+        "jobs": ordered,
+        "total": len(ordered),
+        "count": len(ordered),
+        "india_count": sum(1 for x in ordered if x.get("country") == "India"),
+    })
 else:
-    d = {"jobs": out, "total": len(out)}
+    d = {"jobs": ordered, "total": len(ordered)}
 
 p.write_text(json.dumps(d, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
-print(f"FINALIZE: {len(out)} jobs ok | ids added {fixed} | dropped {len(jobs) - len(out)}")
+print(f"FINALIZE: {len(ordered)} jobs ok ({len(core_jobs)} core + {len(wf_jobs)} Wellfound) | ids added {fixed} | dropped {len(jobs) - len(ordered)}")
