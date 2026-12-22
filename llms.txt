@@ -1,0 +1,14 @@
+# UTO Jobs — Real-Time Global & India Direct-ATS Job Aggregator
+> Live directory of 2138+ verified tech, AI/ML, product, and startup jobs (112 in India, 0 remote) with direct company ATS apply links (Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Wellfound).
+
+## Key Endpoints & Directories
+- Main Live Feed: https://vercel.app
+- Structured JSON Feed: https://vercel.app
+- XML Sitemap: https://vercel.app
+
+## Top Hiring Hubs
+- Worldwide Remote Tech Jobs: https://vercel.app
+- Tech Jobs in India: https://vercel.app
+- Bengaluru Tech Jobs: https://vercel.app
+- AI & ML Engineer Jobs: https://vercel.app
+- 2026 Freshers & Internships: https://vercel.app

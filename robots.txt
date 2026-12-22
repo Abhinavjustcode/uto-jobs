@@ -1,4 +1,14 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vercel.app/sitemap.xml
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://vercel.app
+# LLMs: https://vercel.app
