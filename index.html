@@ -641,7 +641,7 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
   const cv=document.getElementById('bg'),cx=(cv && cv.getContext ? (cv && cv.getContext ? cv.getContext('2d') : null) : null);
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W,H,D,stars=[],pts=[],tx=0,ty=0,mx=0,my=0,rot=0;
-  function init(){if(!c)return;if(!c)return;
+  function init(){if(!c)return;if(!c)return;if(!c)return;
     D=Math.min(devicePixelRatio||1,2);W=cv.width=innerWidth*D;H=cv.height=innerHeight*D;
     stars=Array.from({length:Math.round(innerWidth*innerHeight/8500)},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*.8+.2,v:(Math.random()*.18+.04)*D}));
     const N=innerWidth<700?380:850;pts=[];
@@ -725,6 +725,9 @@ function ingest(list,announce){
   });
   return added;
 }
+var JOBS = window.JOBS = window.JOBS || [];
+var BYID = window.BYID || new Map();
+var freshIds = window.freshIds || new Set();
 var JOBS = window.JOBS = window.JOBS || [];
 var BYID = window.BYID || new Map();
 var freshIds = window.freshIds || new Set();
