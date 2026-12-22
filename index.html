@@ -412,88 +412,6 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(255, 255,
 </head>
 <body>
 <canvas id="uto-wave-canvas"></canvas>
-<script id="uto-wave-field-js">
-(function() {
-  const canvas = document.getElementById("uto-wave-canvas");
-  if (!canvas) return;
-  const ctx = canvas.getContext("2d");
-  let w, h, dpr;
-  let scrollY = window.scrollY || 0;
-  let mouse = { x: -9999, y: -9999, active: false };
-
-  function resize() {
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
-    w = window.innerWidth;
-    h = window.innerHeight;
-    canvas.width = w * dpr;
-    canvas.height = h * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  }
-  window.addEventListener("resize", resize, { passive: true });
-  window.addEventListener("scroll", () => { scrollY = window.scrollY || 0; }, { passive: true });
-  window.addEventListener("mousemove", (e) => { mouse.x = e.clientX; mouse.y = e.clientY; mouse.active = true; }, { passive: true });
-  window.addEventListener("mouseleave", () => { mouse.active = false; }, { passive: true });
-  resize();
-
-  const COLS = 58;
-  const ROWS = 34;
-  let t = 0;
-
-  function render() {
-    t += 0.016;
-    ctx.fillStyle = "#080512";
-    ctx.fillRect(0, 0, w, h);
-
-    const horizonY = h * 0.24;
-    const fieldH = h * 0.85;
-    const scrollShift = scrollY * 0.004;
-
-    for (let r = 0; r < ROWS; r++) {
-      const depth = r / (ROWS - 1); // 0 = far horizon, 1 = near foreground
-      const persp = Math.pow(depth, 1.45);
-      const baseY = horizonY + persp * fieldH;
-      const spread = 0.55 + persp * 0.95;
-      const rowWidth = w * spread * 1.35;
-      const startX = (w - rowWidth) * 0.5;
-
-      for (let c = 0; c < COLS; c++) {
-        const u = c / (COLS - 1);
-        const x = startX + u * rowWidth;
-
-        // Primary rolling wave + secondary swell + scroll phase
-        const w1 = Math.sin(u * 7.5 + t * 1.1 - depth * 4.5 + scrollShift) * 26 * persp;
-        const w2 = Math.cos(u * 3.2 - t * 0.6 + depth * 2.8 - scrollShift * 0.6) * 18 * persp;
-        let y = baseY + w1 + w2;
-
-        // Cursor swell & brightness boost
-        let boost = 0;
-        if (mouse.active) {
-          const dx = x - mouse.x;
-          const dy = y - mouse.y;
-          const dist = Math.sqrt(dx * dx + dy * dy);
-          if (dist < 170) {
-            const f = Math.pow(1 - dist / 170, 2);
-            y -= f * 24;
-            boost = f;
-          }
-        }
-
-        const radius = Math.max(0.6, (0.6 + persp * 2.1) + boost * 1.6);
-        const alpha = Math.min(0.95, (0.08 + persp * 0.42) + boost * 0.5);
-
-        ctx.beginPath();
-        ctx.arc(x, y, radius, 0, Math.PI * 2);
-        ctx.fillStyle = boost > 0.15
-          ? `rgba(216, 180, 254, ${alpha})`
-          : `rgba(139, 92, 246, ${alpha})`;
-        ctx.fill();
-      }
-    }
-    requestAnimationFrame(render);
-  }
-  requestAnimationFrame(render);
-})();
-</script>
 <div class="wrap">
   <header>
     <div class="logo"><b><svg xmlns="http://w3.org" viewBox="0 0 512 512" style="width:28px;height:28px;vertical-align:middle;margin-right:8px;display:inline-block;flex-shrink:0;"><circle cx="256" cy="256" r="248" fill="#0B6E1C"/><text x="256" y="315" font-family="Georgia, serif" font-weight="700" font-size="172" fill="#66FF66" text-anchor="middle">UTO</text></svg>UTO</b> Jobs</div>
@@ -1169,10 +1087,6 @@ window.addEventListener('DOMContentLoaded', () => {
   
   <div style="display:flex;flex-wrap:wrap;gap:0.4rem;"><a class="chip" href="https://uto-jobs.vercel.app/jobs/tech-jobs-in-worldwide-remote.html">Tech Jobs in Worldwide Remote (694)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/databricks-careers.html">Databricks Careers and Jobs (412)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/ai-ml-engineer-jobs.html">AI ML Engineer Jobs (399)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/tech-jobs-in-india.html">Tech Jobs in India (301)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/software-engineer-jobs.html">Software Engineer Jobs (224)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/gitlab-careers.html">Gitlab Careers and Jobs (199)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/ai-ml-engineer-jobs-in-worldwide-remote.html">AI ML Engineer Jobs in Worldwide Remote (98)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/tech-jobs-in-bengaluru.html">Tech Jobs in Bengaluru (83)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/software-engineer-jobs-in-india.html">Software Engineer Jobs in India (81)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/stripe-careers.html">Stripe Careers and Jobs (77)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/ai-ml-engineer-jobs-in-india.html">AI ML Engineer Jobs in India (65)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/backend-developer-jobs.html">Backend Developer Jobs (65)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/devops-cloud-engineer-jobs.html">DevOps Cloud Engineer Jobs (65)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/product-manager-jobs.html">Product Manager Jobs (61)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/anthropic-careers.html">Anthropic Careers and Jobs (59)</a><a class="chip" href="https://uto-jobs.vercel.app/jobs/2026-freshers-internships-jobs.html">2026 Freshers Internships Jobs (51)</a></div>
 </section>
-<script id="uto-home-postings" type="application/ld+json">[{"@context": "https://schema.org", "@type": "JobPosting", "title": "Data Analyst - Qualtrics or Medallia, Python", "description": "Data Analyst - Qualtrics or Medallia, Python at Optum (UP, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Optum"}, "jobLocation": {"@type": "Place", "address": "UP, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Analyst-Data Science", "description": "Analyst-Data Science at American Express (HR, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "American Express"}, "jobLocation": {"@type": "Place", "address": "HR, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "App Developer - iOS & Android", "description": "App Developer - iOS & Android at Softflew Software Services (UP, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Softflew Software Services"}, "jobLocation": {"@type": "Place", "address": "UP, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Senior ASP.NET Developer (.NET Core, MVC, WPF & Power BI)", "description": "Senior ASP.NET Developer (.NET Core, MVC, WPF & Power BI) at Softflew Software Services (UP, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Softflew Software Services"}, "jobLocation": {"@type": "Place", "address": "UP, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Senior QA Engineer \u2013 Manual & Automation Testing", "description": "Senior QA Engineer \u2013 Manual & Automation Testing at Softflew Software Services (UP, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Softflew Software Services"}, "jobLocation": {"@type": "Place", "address": "UP, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "HR Recruiter - RCM Experience", "description": "HR Recruiter - RCM Experience at AE TalentBridge (TN, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "AE TalentBridge"}, "jobLocation": {"@type": "Place", "address": "TN, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Junior placement officer", "description": "Junior placement officer at LSC - Logistics Sector Skill Council (TN, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "LSC - Logistics Sector Skill Council"}, "jobLocation": {"@type": "Place", "address": "TN, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Quality Engineer (QA/QC) \u2013 Port Project, Kochi", "description": "Quality Engineer (QA/QC) \u2013 Port Project, Kochi at Geotech Offshore Structures PVT Ltd (KL, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Geotech Offshore Structures PVT Ltd"}, "jobLocation": {"@type": "Place", "address": "KL, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Software Engineer, Developer Experience - India", "description": "Software Engineer, Developer Experience - India at JumpCloud (KA, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "JumpCloud"}, "jobLocation": {"@type": "Place", "address": "KA, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Software Engineer II - Backend Leaning Fullstack", "description": "Software Engineer II - Backend Leaning Fullstack at Rippling (KA, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Rippling"}, "jobLocation": {"@type": "Place", "address": "KA, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Student Intern", "description": "Student Intern at SLB (MH, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "SLB"}, "jobLocation": {"@type": "Place", "address": "MH, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Junior Full Stack Developer", "description": "Junior Full Stack Developer at Myra Technolabs (GJ, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Myra Technolabs"}, "jobLocation": {"@type": "Place", "address": "GJ, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Assistant Manager - Cybersecurity Operations", "description": "Assistant Manager - Cybersecurity Operations at Tata Communications (TN, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Tata Communications"}, "jobLocation": {"@type": "Place", "address": "TN, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "Java cloud backend developer", "description": "Java cloud backend developer at UST (MH, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "UST"}, "jobLocation": {"@type": "Place", "address": "MH, India"}}, {"@context": "https://schema.org", "@type": "JobPosting", "title": "AES - DE - Generative AI Application Developers", "description": "AES - DE - Generative AI Application Developers at Zensar Technologies (MH, India). Direct company application on UTO Jobs.", "datePosted": "2026-12-22", "validThrough": "2027-01-05", "directApply": true, "hiringOrganization": {"@type": "Organization", "name": "Zensar Technologies"}, "jobLocation": {"@type": "Place", "address": "MH, India"}}]</script>
-
-
-
 <section id="uto-seo-directory" style="max-width:980px;margin:2rem auto;padding:1.25rem;border-top:1px solid #282a2c;font-size:0.85rem;color:#9aa0a6;">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;flex-wrap:wrap;gap:0.5rem;">
     <strong style="color:#e3e3e3;">⚡ Direct-ATS Hiring Directories (322 Tracks • 2,285 Live Jobs)</strong>
