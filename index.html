@@ -133,82 +133,6 @@ dialog input[type=text]{width:100%;padding:9px 12px;border-radius:10px;border:1p
 
 <link rel="preconnect" href="https://gstatic.com" crossorigin>
 
-<style id="uto-google-v2">
-  /* Force Google Search / Gemini Dark Aesthetic across actual elements */
-  html, body {
-    background: #131314 !important;
-    background-image: none !important;
-    color: #e3e3e3 !important;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
-  }
-
-  /* Hide starry background canvas completely for ultra-clean Google look */
-  canvas {
-    display: none !important;
-  }
-
-  /* Top Header */
-  header {
-    background: #131314 !important;
-    border-bottom: 1px solid #282a2c !important;
-    box-shadow: none !important;
-  }
-
-  /* Hero Heading */
-  h1 {
-    font-size: clamp(2.1rem, 4.5vw, 3.25rem) !important;
-    font-weight: 700 !important;
-    letter-spacing: -0.03em !important;
-    color: #ffffff !important;
-  }
-  h1 * {
-    background: linear-gradient(90deg, #8ab4f8, #c58af9, #81c995) !important;
-    -webkit-background-clip: text !important;
-    -webkit-text-fill-color: transparent !important;
-  }
-
-  /* Google Pill Search Bar */
-  input[type="text"], input[type="search"], input:not([type="checkbox"]):not([type="radio"]) {
-    background: #1e1f20 !important;
-    border: 1px solid #3c4043 !important;
-    color: #ffffff !important;
-    border-radius: 999px !important;
-    padding: 14px 22px !important;
-    font-size: 16px !important;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.35) !important;
-  }
-  input:focus {
-    outline: none !important;
-    background: #282a2c !important;
-    border-color: #8ab4f8 !important;
-    box-shadow: 0 4px 14px rgba(138, 180, 248, 0.2) !important;
-  }
-
-  /* Google Blue Primary Buttons (Search & Apply) */
-  button, a[target="_blank"] {
-    border-radius: 999px !important;
-    font-weight: 500 !important;
-    transition: all 0.15s ease !important;
-  }
-
-  /* Dropdowns & Filter Pills */
-  select {
-    background: #1e1f20 !important;
-    border: 1px solid #3c4043 !important;
-    color: #e3e3e3 !important;
-    border-radius: 999px !important;
-    padding: 8px 16px !important;
-  }
-  select:hover {
-    background: #282a2c !important;
-    border-color: #5f6368 !important;
-  }
-
-  /* Cards & Containers (Remove heavy neon borders, use Google Material 3 surfaces) */
-  div[style*="border"], section, article {
-    border-color: #2d2f31 !important;
-  }
-</style>
 <script>
   // Force unregister old Service Worker cache so new UI loads immediately
   if ('serviceWorker' in navigator) {
@@ -337,17 +261,221 @@ select{padding:6px 11px;border-radius:8px;border:1px solid var(--bd);background:
 .star{background:none;border:1px solid var(--bd);border-radius:8px;padding:5px 9px;color:var(--mu);font-size:14px;cursor:pointer}
 .star.on{color:#fbbf24;border-color:rgba(251,191,36,.45)}
 @media(max-width:640px){.card{flex-wrap:wrap;align-items:flex-start}.act{width:100%;justify-content:flex-end;margin-top:6px}}
-/* UTO_DESIGN_POLISH */
-body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,255,.16),transparent 65%),radial-gradient(ellipse 60% 35% at 85% 15%,rgba(94,234,212,.08),transparent 60%);background-attachment:fixed}
-.hero h1{letter-spacing:-0.035em;text-wrap:balance}
-.chip:hover{border-color:rgba(124,156,255,.55);background:rgba(30,41,59,.9);transform:translateY(-1px)}
-.card{backdrop-filter:blur(12px);border-color:rgba(148,163,184,.14)}
-.apply{transition:transform .15s ease,background .15s ease,box-shadow .15s ease}
-.apply:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(94,234,212,.3)}
-@media(max-width:640px){.card{flex-direction:column;gap:12px}.act{flex-direction:row;width:100%;justify-content:space-between;align-items:center}.search input{padding:15px 96px 15px 44px;font-size:15px}}
-/* /UTO_DESIGN_POLISH */
 </style>
 <script src="realtime-stream.js?v=11"></script>
+<style id="uto-modern-ui-v3">
+  :root {
+    --bg-base: #07090f;
+    --bg-surface: rgba(15, 23, 42, 0.68);
+    --bg-surface-hover: rgba(30, 41, 59, 0.85);
+    --border-subtle: rgba(148, 163, 184, 0.14);
+    --border-accent: rgba(99, 102, 241, 0.45);
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --accent-indigo: #818cf8;
+    --accent-emerald: #34d399;
+    --accent-cyan: #38bdf8;
+  }
+
+  html, body {
+    background-color: var(--bg-base) !important;
+    background-image:
+      radial-gradient(ellipse 85% 50% at 50% -15%, rgba(99, 102, 241, 0.22), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 85% 10%, rgba(16, 185, 129, 0.12), transparent 60%),
+      radial-gradient(circle at 15% 40%, rgba(56, 189, 248, 0.06), transparent 50%) !important;
+    background-attachment: fixed !important;
+    color: var(--text-primary) !important;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  canvas#bg {
+    opacity: 0.45 !important;
+    display: block !important;
+  }
+
+  /* Glass Sticky Header */
+  header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 40 !important;
+    background: rgba(7, 9, 15, 0.78) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border-bottom: 1px solid var(--border-subtle) !important;
+    padding: 14px 18px !important;
+    margin: 0 -18px !important;
+    border-radius: 0 0 18px 18px !important;
+  }
+
+  .logo {
+    font-size: 17px !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em !important;
+    color: #ffffff !important;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding: 48px 0 24px !important;
+  }
+  .hero h1 {
+    font-size: clamp(2.25rem, 5.2vw, 3.65rem) !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.04em !important;
+    line-height: 1.08 !important;
+    color: #ffffff !important;
+  }
+  .hero h1 span {
+    background: linear-gradient(110deg, #818cf8 0%, #38bdf8 48%, #34d399 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
+  .hero p {
+    color: var(--text-secondary) !important;
+    font-size: 16px !important;
+    max-width: 600px !important;
+    margin: 12px auto 0 !important;
+  }
+
+  /* Command-Style Search Bar */
+  .search {
+    max-width: 740px !important;
+    margin: 26px auto 0 !important;
+  }
+  .search input {
+    background: rgba(15, 23, 42, 0.85) !important;
+    border: 1px solid rgba(148, 163, 184, 0.22) !important;
+    color: #ffffff !important;
+    border-radius: 16px !important;
+    padding: 17px 118px 17px 50px !important;
+    font-size: 16px !important;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  }
+  .search input:focus {
+    border-color: var(--accent-indigo) !important;
+    box-shadow: 0 0 0 4px rgba(129, 140, 248, 0.18), 0 14px 34px -10px rgba(0, 0, 0, 0.7) !important;
+    background: rgba(15, 23, 42, 0.98) !important;
+  }
+  .search button {
+    border-radius: 12px !important;
+    background: linear-gradient(135deg, #6366f1 0%, #10b981 100%) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    padding: 10px 20px !important;
+    box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35) !important;
+  }
+  .search button:hover {
+    filter: brightness(1.1) !important;
+    transform: translateY(-50%) scale(1.02) !important;
+  }
+
+  /* Filter Pills & Selects */
+  .chip, .btn, .pill {
+    background: var(--bg-surface) !important;
+    border: 1px solid var(--border-subtle) !important;
+    color: #cbd5e1 !important;
+    border-radius: 999px !important;
+    backdrop-filter: blur(10px) !important;
+    transition: all 0.16s ease !important;
+  }
+  .chip:hover, .btn:hover {
+    background: var(--bg-surface-hover) !important;
+    border-color: var(--border-accent) !important;
+    color: #ffffff !important;
+    transform: translateY(-1px) !important;
+  }
+  .chip.on, .btn.on {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.25), rgba(16, 185, 129, 0.2)) !important;
+    border-color: var(--accent-indigo) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 16px rgba(99, 102, 241, 0.2) !important;
+  }
+  select {
+    background: rgba(15, 23, 42, 0.82) !important;
+    border: 1px solid var(--border-subtle) !important;
+    color: #e2e8f0 !important;
+    border-radius: 12px !important;
+    padding: 8px 14px !important;
+    font-size: 13.5px !important;
+  }
+  select:hover {
+    border-color: var(--border-accent) !important;
+  }
+
+  /* Elevated Glass Job Cards */
+  .card {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.78) 0%, rgba(9, 13, 24, 0.88) 100%) !important;
+    border: 1px solid var(--border-subtle) !important;
+    border-radius: 16px !important;
+    padding: 20px !important;
+    margin-bottom: 12px !important;
+    backdrop-filter: blur(12px) !important;
+    box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s ease, box-shadow 0.18s ease !important;
+  }
+  .card:hover {
+    transform: translateY(-2px) !important;
+    border-color: rgba(129, 140, 248, 0.5) !important;
+    box-shadow: 0 12px 32px -6px rgba(99, 102, 241, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  }
+  .card .t {
+    font-size: 16.5px !important;
+    font-weight: 700 !important;
+    color: #f8fafc !important;
+    letter-spacing: -0.01em !important;
+  }
+  .card .m {
+    color: #94a3b8 !important;
+    font-size: 13.5px !important;
+  }
+  .tag {
+    background: rgba(30, 41, 59, 0.85) !important;
+    border: 1px solid rgba(148, 163, 184, 0.12) !important;
+    color: #cbd5e1 !important;
+    font-size: 12px !important;
+    padding: 3px 10px !important;
+  }
+  .tag.lv {
+    background: rgba(99, 102, 241, 0.16) !important;
+    border-color: rgba(129, 140, 248, 0.3) !important;
+    color: #a5b4fc !important;
+  }
+  .tag.rm {
+    background: rgba(16, 185, 129, 0.14) !important;
+    border-color: rgba(52, 211, 153, 0.3) !important;
+    color: #6ee7b7 !important;
+  }
+  .apply {
+    background: #f8fafc !important;
+    color: #090d16 !important;
+    font-weight: 700 !important;
+    border-radius: 12px !important;
+    padding: 9px 18px !important;
+    font-size: 13.5px !important;
+    box-shadow: 0 2px 10px rgba(255, 255, 255, 0.12) !important;
+  }
+  .apply:hover {
+    background: #34d399 !important;
+    color: #04130d !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 20px rgba(52, 211, 153, 0.35) !important;
+  }
+
+  /* Directory & Hub Sections */
+  section[id*="seo"], #india-hubs {
+    border-color: var(--border-subtle) !important;
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding: 32px 0 18px !important; }
+    .card { flex-direction: column !important; gap: 14px !important; padding: 16px !important; }
+    .act { flex-direction: row !important; width: 100% !important; justify-content: space-between !important; align-items: center !important; }
+    .search input { padding: 15px 96px 15px 44px !important; font-size: 15px !important; }
+  }
+</style>
 </head>
 <body>
 <canvas id="uto-wave-canvas"></canvas>
