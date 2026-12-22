@@ -391,7 +391,7 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
 (function() {
   const canvas = document.getElementById("uto-wave-canvas");
   if (!canvas) return;
-  const ctx = canvas ? canvas.getContext('2d') : null; if (!ctx) return;;
+  const ctx = canvas ? (canvas && canvas.getContext ? canvas.getContext('2d') : null) : null; if (!ctx) return;;
   let w, h, dpr;
   let scrollY = window.scrollY || 0;
   let mouse = { x: -9999, y: -9999, active: false };
@@ -638,7 +638,7 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
 <script>
 /* ---------- Star-Drift Sphere background ---------- */
 (function(){
-  const cv=document.getElementById('bg'),cx=cv.getContext('2d');
+  const cv=document.getElementById('bg'),cx=(cv && cv.getContext ? cv.getContext('2d') : null);
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let W,H,D,stars=[],pts=[],tx=0,ty=0,mx=0,my=0,rot=0;
   function init(){
@@ -679,7 +679,7 @@ const LEVELS=[['intern','Intern'],['entry','Fresher / Entry'],['1-2yrs','1–2 y
 const LV_NAME=Object.fromEntries(LEVELS);
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
-let JOBS=[],BYID=new Map(),generated=0,lastCheck=0;
+var JOBS = window.JOBS =[],BYID=new Map(),generated=0,lastCheck=0;
 let saved=store.get('uto_saved',{});
 const F={text:'',hub:'',levels:new Set(),hours:24,country:'',mode:'',category:'',source:'',savedOnly:false};
 let shown=50,freshIds=new Set();
