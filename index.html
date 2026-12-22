@@ -278,14 +278,16 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
     --emerald-bg: #0b533a;
     --emerald-deep: #063524;
     --grid-line: rgba(255, 255, 255, 0.11);
-    --card-glass: rgba(6, 38, 26, 0.82);
-    --card-hover: rgba(4, 28, 19, 0.94);
+    --glass: rgba(6, 38, 26, 0.74);
+    --glass-strong: rgba(5, 31, 21, 0.88);
     --white: #ffffff;
-    --white-soft: rgba(255, 255, 255, 0.85);
-    --white-border: rgba(255, 255, 255, 0.22);
+    --white-soft: rgba(255, 255, 255, 0.84);
+    --border-w: rgba(255, 255, 255, 0.20);
     --spring: cubic-bezier(0.22, 1.35, 0.36, 1);
   }
+
   canvas, #bg { display: none !important; }
+
   html, body {
     background-color: var(--emerald-bg) !important;
     background-image:
@@ -297,15 +299,37 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif !important;
     -webkit-font-smoothing: antialiased;
   }
+
+  /* Override ALL dark navy/slate inline boxes from uto-pro.js / uto-algo.js / visitor bar */
+  #uto-visit-bar, #india-hubs, [style*="#0f172a"], [style*="#1e293b"], [style*="#334155"], .uto-panel, .uto-box {
+    background: var(--glass) !important;
+    backdrop-filter: blur(22px) !important;
+    -webkit-backdrop-filter: blur(22px) !important;
+    border: 1px solid var(--border-w) !important;
+    color: var(--white) !important;
+    box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.28) !important;
+  }
+  #uto-visit-bar *, #india-hubs * {
+    color: var(--white) !important;
+    border-color: var(--border-w) !important;
+  }
+  #uto-visit-bar button, #uto-visit-bar [style*="background:#1e293b"] {
+    background: rgba(255, 255, 255, 0.16) !important;
+    color: #ffffff !important;
+  }
+
+  /* Apple Frosted Top Header */
   header {
     position: sticky !important; top: 0 !important; z-index: 40 !important;
-    background: rgba(6, 38, 26, 0.84) !important;
+    background: rgba(6, 38, 26, 0.80) !important;
     backdrop-filter: blur(24px) !important; -webkit-backdrop-filter: blur(24px) !important;
-    border-bottom: 1px solid var(--white-border) !important;
+    border-bottom: 1px solid var(--border-w) !important;
     padding: 13px 18px !important; margin: 0 -18px !important; border-radius: 0 0 18px 18px !important;
   }
-  .logo, .logo * { color: #ffffff !important; font-weight: 700 !important; }
+  .logo, .logo * { color: #ffffff !important; font-weight: 700 !important; letter-spacing: -0.02em !important; }
   .dot { background: #ffffff !important; box-shadow: 0 0 8px #ffffff !important; }
+
+  /* Hero */
   .hero { padding: 44px 0 20px !important; }
   .hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem) !important; font-weight: 700 !important; letter-spacing: -0.038em !important; color: #ffffff !important; }
   .hero h1 span {
@@ -314,26 +338,32 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
     padding: 2px 15px 5px !important; border-radius: 14px !important; display: inline-block !important;
   }
   .hero p, .bar, .hint, .hint em { color: var(--white-soft) !important; }
+
+  /* Search Input */
   .search input {
-    background: rgba(5, 31, 21, 0.86) !important; border: 1.5px solid rgba(255, 255, 255, 0.28) !important;
+    background: var(--glass-strong) !important; border: 1.5px solid rgba(255, 255, 255, 0.28) !important;
     color: #ffffff !important; border-radius: 16px !important; padding: 16px 116px 16px 48px !important;
   }
   .search input::placeholder { color: rgba(255, 255, 255, 0.62) !important; }
   .search svg { color: #ffffff !important; }
   .search button { border-radius: 11px !important; background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 700 !important; }
+
+  /* Filter Chips & Dropdowns */
   .chip, .btn, .pill, select {
-    background: rgba(6, 38, 26, 0.82) !important; border: 1px solid var(--white-border) !important;
+    background: var(--glass) !important; border: 1px solid var(--border-w) !important;
     color: #ffffff !important; border-radius: 999px !important; font-weight: 500 !important;
   }
   .chip:hover, .btn:hover, select:hover { border-color: #ffffff !important; background: rgba(255, 255, 255, 0.16) !important; }
   .chip.on, .btn.on { background: #ffffff !important; color: var(--emerald-deep) !important; border-color: #ffffff !important; font-weight: 700 !important; }
+
+  /* Job Cards */
   .card {
-    background: var(--card-glass) !important; backdrop-filter: blur(22px) !important;
-    border: 1px solid var(--white-border) !important; border-radius: 18px !important;
+    background: var(--glass-strong) !important; backdrop-filter: blur(22px) !important;
+    border: 1px solid var(--border-w) !important; border-radius: 18px !important;
     padding: 17px 20px !important; margin-bottom: 11px !important;
     transition: transform 0.28s var(--spring), background 0.18s ease, border-color 0.18s ease !important;
   }
-  .card:hover { background: var(--card-hover) !important; border-color: #ffffff !important; transform: translateY(-2px) !important; }
+  .card:hover { background: rgba(4, 26, 18, 0.96) !important; border-color: #ffffff !important; transform: translateY(-2px) !important; }
   .av { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 800 !important; }
   .card .t { font-size: 16.5px !important; font-weight: 600 !important; color: #ffffff !important; }
   .card .m { color: var(--white-soft) !important; }
@@ -341,6 +371,8 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
   .tag.lv, .tag.rm, .tag.new { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 700 !important; }
   .apply { background: #ffffff !important; color: var(--emerald-deep) !important; font-weight: 700 !important; border-radius: 12px !important; }
   .star, .star.on, a { color: #ffffff !important; }
+
+  /* Apple Dynamic Island Notification Pill */
   #uto-apple-notch {
     position: fixed; top: 12px; left: 50%; transform: translateX(-50%) translateY(-90px) scale(0.88);
     z-index: 9999; display: flex; align-items: center; gap: 11px; padding: 9px 14px 9px 10px;
@@ -443,7 +475,7 @@ body{background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(124,156,2
 </script>
 <div class="wrap">
   <header>
-    <div class="logo"><b><svg xmlns="http://w3.org" viewBox="0 0 512 512" style="width:28px;height:28px;vertical-align:middle;margin-right:8px;display:inline-block;flex-shrink:0;"><circle cx="256" cy="256" r="248" fill="#0B6E1C"/><text x="256" y="315" font-family="Georgia, serif" font-weight="700" font-size="172" fill="#66FF66" text-anchor="middle">UTO</text></svg>UTO</b> Jobs</div>
+    <div class="logo"><b><svg xmlns="http://w3.org" viewBox="0 0 512 512" style="width:28px;height:28px;vertical-align:middle;margin-right:8px;display:inline-block;flex-shrink:0;"><circle cx="256" cy="256" r="248" fill="#0B6E1C"/><text x="256" y="315" font-family="Georgia, serif" font-weight="700" font-size="172" fill="#66FF66" text-anchor="middle">UTO</text></svg></b> UTO Jobs</div>
     <div class="right">
       <span class="pill"><i class="dot"></i><span id="live">connecting…</span></span>
       <button class="btn" id="uto-alert-trigger" type="button">🔔 Live Alerts</button>
