@@ -390,51 +390,78 @@
         render();
       }
 
-      // F5: 30-second live pulse across verified 200-OK Greenhouse & Ashby boards
+      // F5: 30-second live pulse (strictly isolated: general companies -> generalJobs, AI labs -> aiJobs ONLY)
       async function runLiveAtsPulse() {
         if (document.hidden || !STATE.generalJobs.length) return;
-        const verifiedTasks = [
-          () => fetch(GH_API + "databricks/jobs").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
-            id: "gh_" + j.id, title: j.title, company: "Databricks", location: (j.location && j.location.name) || "Global",
-            country: /india|bengaluru|bangalore/i.test((j.location && j.location.name) || "") ? "India" : "Global",
-            url: j.absolute_url, posted: j.first_published || "", direct_ats: true,
-            source: "Greenhouse ATS", category: "Data & AI", remote: /remote/i.test((j.location && j.location.name) || ""), live_pulse: true
-          }))),
-          () => fetch(GH_API + "gleanwork/jobs").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
-            id: "gh_" + j.id, title: j.title, company: "Glean", location: (j.location && j.location.name) || "Global",
+        const aiUrlSet = new Set(STATE.aiJobs.map((x) => normUrl(x.url)));
+
+        const generalTasks = [
+          () => fetch(GH_API + "stripe/jobs").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "gh_" + j.id, title: j.title, company: "Stripe", location: (j.location && j.location.name) || "Global",
             country: /india|bengaluru|bangalore/i.test((j.location && j.location.name) || "") ? "India" : "Global",
             url: j.absolute_url, posted: j.first_published || "", direct_ats: true,
             source: "Greenhouse ATS", category: "Engineering", remote: /remote/i.test((j.location && j.location.name) || ""), live_pulse: true
           }))),
+          () => fetch(GH_API + "figma/jobs").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "gh_" + j.id, title: j.title, company: "Figma", location: (j.location && j.location.name) || "Global",
+            country: /india|bengaluru|bangalore/i.test((j.location && j.location.name) || "") ? "India" : "Global",
+            url: j.absolute_url, posted: j.first_published || "", direct_ats: true,
+            source: "Greenhouse ATS", category: "Design", remote: /remote/i.test((j.location && j.location.name) || ""), live_pulse: true
+          }))),
+          () => fetch(AS_API + "linear").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "as_" + j.id, title: j.title, company: "Linear", location: j.location || "Remote",
+            country: "Global", url: j.jobUrl, posted: j.publishedAt || "", direct_ats: true,
+            source: "Ashby ATS", category: "Engineering", remote: Boolean(j.isRemote), live_pulse: true
+          }))),
+        ];
+
+        const aiOnlyTasks = [
           () => fetch(AS_API + "openai").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
             id: "as_" + j.id, title: j.title, company: "OpenAI", location: j.location || "San Francisco",
             country: "Global", url: j.jobUrl, posted: j.publishedAt || "", direct_ats: true,
-            source: "Ashby ATS", category: "Data & AI", remote: Boolean(j.isRemote), live_pulse: true
+            source: "Ashby ATS", ai_track: "Frontier AI & MLOps", remote: Boolean(j.isRemote), live_pulse: true
           }))),
           () => fetch(AS_API + "perplexity").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
             id: "as_" + j.id, title: j.title, company: "Perplexity AI", location: j.location || "San Francisco",
             country: "Global", url: j.jobUrl, posted: j.publishedAt || "", direct_ats: true,
-            source: "Ashby ATS", category: "Data & AI", remote: Boolean(j.isRemote), live_pulse: true
+            source: "Ashby ATS", ai_track: "Frontier AI & MLOps", remote: Boolean(j.isRemote), live_pulse: true
           }))),
         ];
 
-        const results = await Promise.allSettled(verifiedTasks.map((fn) => fn()));
-        let added = 0;
-        for (const r of results) {
+        let changed = false;
+        const genRes = await Promise.allSettled(generalTasks.map((fn) => fn()));
+        for (const r of genRes) {
           if (r.status !== "fulfilled") continue;
           for (const job of r.value) {
             const nu = normUrl(job.url);
-            if (!nu || STATE.seenUrls.has(nu)) continue;
+            if (!nu || STATE.seenUrls.has(nu) || aiUrlSet.has(nu)) continue;
             STATE.seenUrls.add(nu);
             job.first_seen = new Date().toISOString();
             STATE.generalJobs.push(job);
-            added++;
+            if (STATE.tab === "general") changed = true;
           }
         }
-        if (added > 0) {
-          STATE.generalJobs.sort((a, b) => (parseTs(b.posted) || parseTs(b.first_seen || b.discovered_at)) - (parseTs(a.posted) || parseTs(a.first_seen || a.discovered_at)));
-          STATE.liveAdded += added;
+
+        const aiRes = await Promise.allSettled(aiOnlyTasks.map((fn) => fn()));
+        for (const r of aiRes) {
+          if (r.status !== "fulfilled") continue;
+          for (const job of r.value) {
+            const nu = normUrl(job.url);
+            if (!nu || aiUrlSet.has(nu)) continue;
+            aiUrlSet.add(nu);
+            job.first_seen = new Date().toISOString();
+            STATE.aiJobs.push(job);
+            if (STATE.tab === "ai") changed = true;
+          }
+        }
+
+        if (changed) {
+          const target = STATE.tab === "ai" ? STATE.aiJobs : STATE.generalJobs;
+          target.sort((a, b) => (parseTs(b.posted) || parseTs(b.first_seen || b.discovered_at)) - (parseTs(a.posted) || parseTs(a.first_seen || a.discovered_at)));
           render();
+        } else {
+          $("genCountBadge").textContent = String(STATE.generalJobs.length);
+          $("aiCountBadge").textContent = String(STATE.aiJobs.length);
         }
       }
 
