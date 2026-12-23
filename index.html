@@ -380,33 +380,35 @@
         render();
       }
 
-      // F5: 30-second live pulse across Greenhouse, Lever & Ashby with concurrency=4
+      // F5: 30-second live pulse across verified 200-OK Greenhouse & Ashby boards
       async function runLiveAtsPulse() {
         if (document.hidden || !STATE.generalJobs.length) return;
-        const tasks = [
-          () => fetch(GH_API + "razorpay/jobs").then((r) => r.json()).then((d) => (d.jobs || []).map((j) => ({
-            id: "gh_" + j.id, title: j.title, company: "Razorpay", location: (j.location && j.location.name) || "India",
-            country: "India", url: j.absolute_url, posted: j.first_published || "", direct_ats: true,
+        const verifiedTasks = [
+          () => fetch(GH_API + "databricks/jobs").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "gh_" + j.id, title: j.title, company: "Databricks", location: (j.location && j.location.name) || "Global",
+            country: /india|bengaluru|bangalore/i.test((j.location && j.location.name) || "") ? "India" : "Global",
+            url: j.absolute_url, posted: j.first_published || "", direct_ats: true,
+            source: "Greenhouse ATS", category: "Data & AI", remote: /remote/i.test((j.location && j.location.name) || ""), live_pulse: true
+          }))),
+          () => fetch(GH_API + "gleanwork/jobs").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "gh_" + j.id, title: j.title, company: "Glean", location: (j.location && j.location.name) || "Global",
+            country: /india|bengaluru|bangalore/i.test((j.location && j.location.name) || "") ? "India" : "Global",
+            url: j.absolute_url, posted: j.first_published || "", direct_ats: true,
             source: "Greenhouse ATS", category: "Engineering", remote: /remote/i.test((j.location && j.location.name) || ""), live_pulse: true
           }))),
-          () => fetch(LV_API + "mistral?mode=json").then((r) => r.ok ? r.json() : []).then((arr) => (Array.isArray(arr) ? arr : []).map((j) => ({
-            id: "lv_" + j.id, title: j.text, company: "Mistral AI", location: (j.categories && j.categories.location) || "Remote",
-            country: "Global", url: j.hostedUrl, posted: j.createdAt ? new Date(j.createdAt).toISOString() : "", direct_ats: true,
-            source: "Lever ATS", category: "Data & AI", remote: true, live_pulse: true
-          }))),
-          () => fetch(AS_API + "openai").then((r) => r.json()).then((d) => (d.jobs || []).map((j) => ({
+          () => fetch(AS_API + "openai").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
             id: "as_" + j.id, title: j.title, company: "OpenAI", location: j.location || "San Francisco",
             country: "Global", url: j.jobUrl, posted: j.publishedAt || "", direct_ats: true,
             source: "Ashby ATS", category: "Data & AI", remote: Boolean(j.isRemote), live_pulse: true
           }))),
-          () => fetch(AS_API + "perplexity").then((r) => r.json()).then((d) => (d.jobs || []).map((j) => ({
+          () => fetch(AS_API + "perplexity").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
             id: "as_" + j.id, title: j.title, company: "Perplexity AI", location: j.location || "San Francisco",
             country: "Global", url: j.jobUrl, posted: j.publishedAt || "", direct_ats: true,
             source: "Ashby ATS", category: "Data & AI", remote: Boolean(j.isRemote), live_pulse: true
           }))),
         ];
 
-        const results = await Promise.allSettled(tasks.map((fn) => fn()));
+        const results = await Promise.allSettled(verifiedTasks.map((fn) => fn()));
         let added = 0;
         for (const r of results) {
           if (r.status !== "fulfilled") continue;
@@ -415,11 +417,12 @@
             if (!nu || STATE.seenUrls.has(nu)) continue;
             STATE.seenUrls.add(nu);
             job.first_seen = new Date().toISOString();
-            STATE.generalJobs.unshift(job);
+            STATE.generalJobs.push(job);
             added++;
           }
         }
         if (added > 0) {
+          STATE.generalJobs.sort((a, b) => (parseTs(b.posted) || parseTs(b.first_seen || b.discovered_at)) - (parseTs(a.posted) || parseTs(a.first_seen || a.discovered_at)));
           STATE.liveAdded += added;
           render();
         }
