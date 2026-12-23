@@ -415,7 +415,7 @@
       async function loadJobs(isFirst) {
         $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
         let data = null;
-        for (const base of ["./jobs.json", GH_RAW, "./seed_jobs.json"]) {
+        for (const base of [GH_RAW, "./jobs.json", "./seed_jobs.json"]) {
           try {
             const r = await fetch(base + "?t=" + Date.now(), { cache: "no-store" });
             if (r.ok) {
@@ -573,7 +573,7 @@
 
   const origFetch = window.fetch.bind(window);
   window.fetch = async function(input, init) {
-    if (typeof input === "string" && input.includes("jobs.json") && !input.includes("raw." + "githubusercontent.com")) {
+    if (typeof input === "string" && input.includes("jobs.json") && !input.includes("ai_jobs.json") && !input.includes("raw." + "githubusercontent.com")) {
       try {
         const liveUrl = await getLatestRawUrl();
         const res = await origFetch(liveUrl, { cache: "no-store" });
@@ -645,7 +645,7 @@
   const AI_RAW = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/ai_jobs.json";
 
   async function fetchAiJobs() {
-    for (const u of ["./ai_jobs.json", AI_RAW]) {
+    for (const u of [AI_RAW, "./ai_jobs.json"]) {
       try {
         const r = await fetch(u + "?t=" + Date.now(), { cache: "no-store" });
         if (r.ok) {
