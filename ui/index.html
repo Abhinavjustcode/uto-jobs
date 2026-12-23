@@ -248,7 +248,7 @@
   <script>
     (function () {
       const s = String.fromCharCode(47);
-      const GH_RAW = "https:" + s + s + "githubusercontent.com" + s + "Abhinavjustcode" + s + "uto-jobs" + s + "main" + s + "jobs.json";
+      const GH_RAW = "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json/Abhinavjustcode/uto-jobs/main/jobs.json/Abhinavjustcode/uto-jobs/main/jobs.json";
       const HUBS = {
         india: ["india", "bengaluru", "bangalore", "hyderabad", "mumbai", "pune", "delhi", "noida", "gurugram", "gurgaon", "chennai", "kolkata", "lucknow", "kanpur"],
         bengaluru: ["bengaluru", "bangalore"],
@@ -397,7 +397,7 @@
       async function loadJobs(isFirst) {
         $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
         let data = null;
-        for (const base of ["./jobs.json", GH_RAW, "./seed_jobs.json"]) {
+        for (const base of ["./jobs.json", "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json/Abhinavjustcode/uto-jobs/main/jobs.json"]) {
           try {
             const r = await fetch(base + "?t=" + Date.now(), { cache: "no-store" });
             if (r.ok) {

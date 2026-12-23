@@ -1,5 +1,4 @@
 {
-  "$schema": "https://vercel.sh",
   "framework": null,
   "buildCommand": "",
   "outputDirectory": "ui",
