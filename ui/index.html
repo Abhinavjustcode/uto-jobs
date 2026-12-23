@@ -351,7 +351,7 @@
         if (document.hidden && STATE.generalJobs.length) return;
         $("live").textContent = "Syncing…";
         try {
-          const genData = await fetchWithEtag(RAW_BASE + "jobs.json", "general");
+          let genData = null; for (const u of [RAW_BASE + "jobs.json", "./jobs.json"]) { try { genData = await fetchWithEtag(u, "general"); break; } catch (_) {} }
           if (genData) {
             const list = Array.isArray(genData) ? genData : (genData.jobs || []);
             if (list.length) {
@@ -370,7 +370,7 @@
         }
 
         try {
-          const aiData = await fetchWithEtag(RAW_BASE + "ai_jobs.json", "ai");
+          let aiData = null; for (const u of [RAW_BASE + "ai_jobs.json", "./ai_jobs.json"]) { try { aiData = await fetchWithEtag(u, "ai"); break; } catch (_) {} }
           if (aiData) {
             STATE.aiJobs = Array.isArray(aiData) ? aiData : (aiData.jobs || []);
             STATE.aiPlatforms = Array.isArray(aiData.platforms) ? aiData.platforms : [];
