@@ -53,13 +53,13 @@
     <div class="paper-head">
       <div class="kicker">Public Disclosure • Transparency • Contact</div>
       <h1>Public Disclosure &amp; Live Data Architecture</h1>
-      <p class="lead">How UTO Jobs verifies 16+ direct hiring sources every 5 minutes and stays 100% free and unbiased.</p>
+      <p class="lead">How UTO Jobs verifies 16+ direct hiring sources every 10 minutes and stays 100% free and unbiased.</p>
     </div>
     <div class="metrics">
       <div class="metric"><div class="num" id="mJobs">1,937+</div><div class="lbl">Active Verified Roles</div></div>
       <div class="metric"><div class="num" id="mCos">656+</div><div class="lbl">Direct Hiring Companies</div></div>
       <div class="metric"><div class="num" id="mSrcs">16</div><div class="lbl">Distinct Live Sources</div></div>
-      <div class="metric"><div class="num">5 min</div><div class="lbl">Automated Sync Cadence</div></div>
+      <div class="metric"><div class="num">10 min</div><div class="lbl">Automated Sync Cadence</div></div>
     </div>
     <section>
       <h2>1. Official Public Disclosure</h2>
@@ -110,7 +110,7 @@
       const found = document.getElementById("fSource").value.trim();
       const msg = document.getElementById("fMsg").value.trim();
       if (GOOGLE_FORM_URL) window.open(GOOGLE_FORM_URL, "_blank", "noopener");
-      else window.open("https://github.com" + encodeURIComponent("[Suggestion] " + name + " (" + found + ")") + "&body=" + encodeURIComponent(msg), "_blank", "noopener");
+      else window.open(""https://github.com" + encodeURIComponent(title || "UTO Jobs Suggestion") + "&body=" + encodeURIComponent(msg || "");
       document.getElementById("thanksBox").style.display = "block";
       this.reset();
     };

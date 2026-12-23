@@ -242,6 +242,16 @@
 
       function render() {
         $("genCountBadge").textContent = String(STATE.generalJobs.length);
+        document.querySelectorAll("[data-srcpill]").forEach((btn) => {
+          const sp = btn.dataset.srcpill;
+          if (!sp) return;
+          const hasAny = STATE.generalJobs.some((j) => {
+            const s = `${j.source || ""} ${(j.sources || []).join(" ")}`.toLowerCase();
+            return sp === "ATS" ? Boolean(j.direct_ats) : s.includes(sp.toLowerCase());
+          });
+          btn.style.display = hasAny ? "inline-block" : "none";
+        });
+
         $("aiCountBadge").textContent = String(STATE.aiJobs.length);
         $("savedN").textContent = String(STATE.savedIds.size);
 
