@@ -143,7 +143,7 @@
       <div class="right">
         <span class="pill"><i class="dot green"></i><span id="visitCount">1 Live • 4,602 Visits</span></span>
         <span class="pill"><i class="dot"></i><span id="live">Loading jobs…</span></span>
-        <a class="nav-btn" href="https://linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener">Builder LinkedIn ↗</a>
+        <a class="nav-btn" href="https://linkedin.com" target="_blank" rel="noopener">Builder LinkedIn ↗</a>
         <a class="nav-btn love" href="love.html">♥ Love</a>
         <a class="nav-btn" href="trust.html">Disclosure &amp; Suggestions</a>
         <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
@@ -226,7 +226,7 @@
       </div>
       <div style="display:flex;gap:14px;flex-wrap:wrap;">
         <a href="love.html" style="font-weight:700;color:var(--new);text-decoration:underline;">♥ Wall of Love</a>
-        <a href="https://linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;">Built by Abhinav Dwivedi (LinkedIn ↗)</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;">Built by Abhinav Dwivedi (LinkedIn ↗)</a>
         <a href="trust.html" style="font-weight:700;text-decoration:underline;">Public Disclosure &amp; Suggestions →</a>
       </div>
     </section>
@@ -245,11 +245,10 @@
     <span class="notch-pill">Apply ↗</span>
   </div>
 
-  <script src="realtime-stream.js"></script>
   <script>
     (function () {
       const s = String.fromCharCode(47);
-      const GH_RAW = "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json/Abhinavjustcode/uto-jobs/main/jobs.json/Abhinavjustcode/uto-jobs/main/jobs.json";
+      const GH_RAW = "https:" + s + s + "githubusercontent.com" + s + "Abhinavjustcode" + s + "uto-jobs" + s + "main" + s + "jobs.json";
       const HUBS = {
         india: ["india", "bengaluru", "bangalore", "hyderabad", "mumbai", "pune", "delhi", "noida", "gurugram", "gurgaon", "chennai", "kolkata", "lucknow", "kanpur"],
         bengaluru: ["bengaluru", "bangalore"],
@@ -395,106 +394,34 @@
         }).join("");
       }
 
-      
-      async function fetchLiveAtsStream(nowIso) {
-        const feeds = [
-          ["GH", "databricks", "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"],
-          ["GH", "stripe", "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"],
-          ["GH", "anthropic", "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"],
-          ["GH", "razorpay", "https://boards-api.greenhouse.io/v1/boards/razorpay/jobs"],
-          ["GH", "cloudflare", "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"],
-          ["GH", "gitlab", "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs"],
-          ["ASH", "openai", "https://ashbyhq.com/posting-api/job-board/openai"],
-          ["ASH", "perplexity", "https://ashbyhq.com/posting-api/job-board/perplexity"],
-          ["ASH", "linear", "https://ashbyhq.com/posting-api/job-board/linear"],
-          ["ROK", "remoteok", "https://remoteok.com/api"]
-        ];
-        const live = [];
-        await Promise.allSettled(feeds.map(async ([t, slug, u]) => {
-          const ctrl = new AbortController();
-          const tid = setTimeout(() => ctrl.abort(), 3500);
-          try {
-            const r = await fetch(u, { signal: ctrl.signal });
-            clearTimeout(tid);
-            if (!r.ok) return;
-            const d = await r.json();
-            if (t === "GH") {
-              (d.jobs || []).slice(0, 15).forEach(j => live.push({
-                id: "stream-gh-" + j.id, title: j.title, company: slug[0].toUpperCase() + slug.slice(1),
-                location: (j.location && j.location.name) || "Remote",
-                country: /india|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|noida/i.test((j.location && j.location.name) || "") ? "India" : "Global",
-                remote: /remote/i.test((j.location && j.location.name) || ""),
-                level: /senior|staff|lead/i.test(j.title) ? "senior" : (/intern/i.test(j.title) ? "intern" : "mid"),
-                category: "Engineering", source: "Greenhouse Live", url: j.absolute_url,
-                posted: j.updated_at || nowIso, discovered_at: nowIso
-              }));
-            } else if (t === "ASH") {
-              (d.jobs || []).slice(0, 12).forEach(j => live.push({
-                id: "stream-ash-" + j.id, title: j.title, company: slug[0].toUpperCase() + slug.slice(1),
-                location: j.location || "Remote", country: j.isRemote ? "Remote" : "Global",
-                remote: !!j.isRemote, level: /senior/i.test(j.title) ? "senior" : "mid",
-                category: j.department || "Engineering", source: "Ashby Live", url: j.jobUrl,
-                posted: j.publishedAt || nowIso, discovered_at: nowIso
-              }));
-            } else if (t === "ROK" && Array.isArray(d)) {
-              d.slice(1, 20).forEach(j => { if (j && j.url) live.push({
-                id: "stream-rok-" + j.id, title: j.position, company: j.company,
-                location: j.location || "Remote", country: "Remote", remote: true,
-                level: /senior/i.test(j.position) ? "senior" : "mid",
-                category: "Engineering", source: "RemoteOK Live", url: j.url,
-                posted: j.date || nowIso, discovered_at: nowIso
-              }); });
-            }
-          } catch (e) { clearTimeout(tid); }
-        }));
-        return live;
-      }
-
       async function loadJobs(isFirst) {
-        const applyPool = (rawList, genAt) => {
-          ALL_JOBS = [...rawList].sort((a, b) => jobTime(b) - jobTime(a));
-          window.JOBS = ALL_JOBS;
-          const coCount = new Set(ALL_JOBS.map((j) => (j.company || "").toLowerCase()).filter(Boolean)).size;
-          const srcCount = new Set(ALL_JOBS.map((j) => (j.source || "").toLowerCase()).filter(Boolean)).size;
-          $("live").textContent = `${ALL_JOBS.length.toLocaleString()} jobs • ${coCount} companies • ${srcCount} sources`;
-          if (genAt) lastSyncLabel = `Synced ${timeAgo(new Date(genAt).getTime())}`;
-          populateDropdowns();
-          render();
-        };
-
-        // Stage 1: Instant <150ms local paint on first load
-        if (isFirst && !ALL_JOBS.length) {
-          fetch("./seed_jobs.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(sd => {
-            if (sd && !ALL_JOBS.length) {
-              const sjobs = Array.isArray(sd) ? sd : (sd.jobs || []);
-              if (sjobs.length) applyPool(sjobs, sd.generated_at);
+        $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
+        let data = null;
+        for (const base of ["./jobs.json", GH_RAW, "./seed_jobs.json"]) {
+          try {
+            const r = await fetch(base + "?t=" + Date.now(), { cache: "no-store" });
+            if (r.ok) {
+              data = await r.json();
+              break;
             }
-          }).catch(() => {});
+          } catch (e) {}
         }
-
-        // Stage 2: Exact latest commit-SHA jobs.json from GitHub Raw (zero CDN lag)
-        const data = await window.fetchLatestJobsJson();
         if (!data) {
-          if (!ALL_JOBS.length) $("live").textContent = "Offline";
+          $("live").textContent = "Offline";
           return;
         }
-        const baseRaw = Array.isArray(data) ? data : (data.jobs || []);
+        const raw = Array.isArray(data) ? data : (data.jobs || []);
+        ALL_JOBS = [...raw].sort((a, b) => jobTime(b) - jobTime(a));
+        window.JOBS = ALL_JOBS;
+        const coCount = new Set(ALL_JOBS.map((j) => (j.company || "").toLowerCase()).filter(Boolean)).size;
+        const srcCount = new Set(ALL_JOBS.map((j) => (j.source || "").toLowerCase()).filter(Boolean)).size;
+        $("live").textContent = `${ALL_JOBS.length.toLocaleString()} jobs • ${coCount} companies • ${srcCount} sources`;
+        lastSyncLabel = data.generated_at ? `Synced ${timeAgo(new Date(data.generated_at).getTime())}` : "Synced just now";
         nextSyncSec = 60;
-        applyPool(baseRaw, data.generated_at);
+        populateDropdowns();
+        render();
         if (isFirst && ALL_JOBS[0]) showNotch(ALL_JOBS[0]);
-
-        // Stage 3: Non-blocking live 12-board ATS stream merged on top
-        window.fetchZeroLagLive(new Date().toISOString()).then((liveNow) => {
-          if (!liveNow || !liveNow.length) return;
-          const seenUrls = new Set(baseRaw.map((x) => x.url));
-          const fresh = liveNow.filter((x) => x.url && !seenUrls.has(x.url));
-          if (fresh.length) applyPool([...fresh, ...baseRaw], new Date().toISOString());
-        }).catch(() => {});
       }
-
-      
-
-      
 
       // Live Visitor Counter (4,600+ baseline + Abacus global atomic hit)
       (function () {

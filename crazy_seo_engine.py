@@ -6,7 +6,7 @@ OUT_DIR = "jobs"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # 1. Fix any broken generic vercel.app or github.io URLs across index.html, robots.txt, vercel.json
-for fname in ["index.html", "robots.txt", "vercel.json", "build_programmatic_pages.py"]:
+for fname in ["robots.txt", "vercel.json", "build_programmatic_pages.py"]:
     if os.path.exists(fname):
         with open(fname, "r", encoding="utf-8") as f:
             txt = f.read()

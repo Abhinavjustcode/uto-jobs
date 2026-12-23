@@ -1,7 +1,24 @@
 {
   "framework": null,
   "buildCommand": "",
-  "outputDirectory": "ui",
+  "outputDirectory": ".",
   "cleanUrls": true,
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ui/ vercel.json"
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- index.html vercel.json realtime-stream.js uto-pro.js uto-algo.js sw.js",
+  "headers": [
+    {
+      "source": "/jobs.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/jobs.json",
+      "destination": "https://githubusercontent.com"
+    }
+  ]
 }

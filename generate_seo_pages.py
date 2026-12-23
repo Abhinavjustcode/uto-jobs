@@ -127,44 +127,4 @@ with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
 with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n' + "\n".join(sitemap_rows) + "\n</urlset>\n")
 
-# Upgrade index.html with exact https://vercel.app canonical, OpenGraph image, homepage JobPosting schema, and crawlable hub links
-with open("index.html", "r", encoding="utf-8") as f:
-    idx = f.read()
-
-idx = re.sub(r'https://(?:abhinavjustcode\.github\.io/uto-jobs|uto-jobs\.vercel\.app|vercel\.app)/?', SITE + "/", idx)
-idx = idx.replace(SITE + "//", SITE + "/")
-idx = re.sub(r'<meta\s+name="keywords"[^>]*>\s*', '', idx, flags=re.IGNORECASE)
-idx = re.sub(r'<title>.*?</title>', '<title>UTO Jobs — Fresh Direct-ATS Jobs &amp; Internships</title>', idx, count=1, flags=re.DOTALL)
-
-# Inject visible crawlable Directory Footer + Homepage JobPosting JSON-LD so Googlebot indexes live jobs immediately
-home_postings = [{
-    "@context": "https://schema.org",
-    "@type": "JobPosting",
-    "title": j.get("title", "Software Role"),
-    "description": f"{j.get('title')} at {j.get('company')} ({j.get('location')}). Direct company application on UTO Jobs.",
-    "datePosted": today,
-    "validThrough": valid_till,
-    "directApply": True,
-    "hiringOrganization": {"@type": "Organization", "name": j.get("company", "Hiring Company")},
-    "jobLocation": {"@type": "Place", "address": j.get("location", "Remote")}
-} for j in jobs[:15]]
-
-seo_footer = f"""
-<section id="uto-seo-directory" style="max-width:980px;margin:2rem auto;padding:1.25rem;border-top:1px solid #282a2c;font-size:0.85rem;color:#9aa0a6;">
-  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;flex-wrap:wrap;gap:0.5rem;">
-    <strong style="color:#e3e3e3;">⚡ Direct-ATS Hiring Directories ({len(valid_buckets)} Tracks • {len(jobs):,} Live Jobs)</strong>
-    <a href="{SITE}/{OUT_DIR}/index.html" style="color:#8ab4f8;">View Full Directory →</a>
-  </div>
-  <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">{mesh_html}</div>
-</section>
-<script id="uto-home-postings" type="application/ld+json">{json.dumps(home_postings)}</script>
-"""
-
-idx = re.sub(r'<section id="uto-seo-directory".*?</script>\s*', '', idx, flags=re.DOTALL)
-if "</body>" in idx:
-    idx = idx.replace("</body>", seo_footer + "\n</body>", 1)
-
-with open("index.html", "w", encoding="utf-8") as f:
-    f.write(idx)
-
-print(f"✅ Ultimate SEO Deployed: {len(valid_buckets)} pages + Homepage JobPosting Schema + {SITE}/sitemap.xml")
+print(f"✅ SEO Pages Updated Safely (index.html locked)")
