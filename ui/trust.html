@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Public Disclosure, Trust &amp; Suggestions — UTO Jobs</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <style>
+    :root { --bg:#F3EFE6; --surface:#FBF9F4; --hover:#EAE5D9; --line:#CFC8B8; --line-strong:#827B6C; --text:#1A1814; --text-muted:#625C52; --btn-bg:#1A1814; --btn-text:#F3EFE6; --btn-hover:#38342D; --new:#B3321B; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; line-height:1.6; }
+    a { color:inherit; }
+    .wrap { max-width:840px; margin:0 auto; padding:0 20px 80px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:16px 0; border-bottom:1px solid var(--line); }
+    .logo { font-weight:800; font-size:17px; text-decoration:none; }
+    .nav-r { display:flex; gap:8px; }
+    .back { text-decoration:none; font-size:13px; font-weight:600; padding:6px 12px; border:1px solid var(--line-strong); background:var(--surface); border-radius:4px; }
+    .back:hover { background:var(--hover); }
+    .paper-head { padding:36px 0 22px; border-bottom:1px solid var(--line); }
+    .kicker { font-size:12px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--new); margin-bottom:8px; }
+    h1 { font-size:clamp(1.9rem,4.5vw,2.75rem); font-weight:800; letter-spacing:-0.03em; line-height:1.12; }
+    .lead { color:var(--text-muted); font-size:15.5px; margin-top:10px; }
+    .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:22px 0; }
+    .metric { background:var(--surface); border:1px solid var(--line); padding:16px; border-radius:4px; }
+    .metric .num { font-size:26px; font-weight:800; }
+    .metric .lbl { font-size:12.5px; color:var(--text-muted); }
+    section { padding:24px 0; border-bottom:1px solid var(--line); }
+    h2 { font-size:19px; font-weight:700; margin-bottom:10px; }
+    ul { padding-left:20px; font-size:14.5px; }
+    li { margin-bottom:8px; }
+    .disclosure-box { background:var(--surface); border-left:3px solid var(--new); border:1px solid var(--line); border-left-width:3px; padding:16px 18px; border-radius:4px; }
+    table { width:100%; border-collapse:collapse; margin-top:12px; background:var(--surface); border:1px solid var(--line); font-size:14px; }
+    th, td { text-align:left; padding:10px 14px; border-bottom:1px solid var(--line); }
+    th { font-weight:700; background:var(--hover); font-size:12.5px; text-transform:uppercase; }
+    .form-card { background:var(--surface); border:1px solid var(--line-strong); border-radius:4px; padding:20px; margin-top:12px; }
+    .field { margin-bottom:12px; }
+    .field label { display:block; font-size:13px; font-weight:700; margin-bottom:4px; }
+    .field input, .field select, .field textarea { width:100%; background:var(--bg); color:var(--text); border:1px solid var(--line-strong); border-radius:4px; padding:10px 12px; font-size:14px; font-family:inherit; }
+    .field textarea { min-height:90px; }
+    .btn-primary { background:var(--btn-bg); color:var(--btn-text); border:0; font-weight:600; font-size:14px; padding:11px 20px; border-radius:4px; cursor:pointer; }
+    .thanks { display:none; padding:10px 12px; background:var(--hover); border:1px solid var(--line-strong); border-radius:4px; font-size:13.5px; font-weight:600; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="./">UTO Jobs</a>
+      <div class="nav-r">
+        <a class="back" href="love.html" style="color:var(--new);border-color:var(--new);">♥ Love</a>
+        <a class="back" href="./">← Live Jobs</a>
+      </div>
+    </header>
+    <div class="paper-head">
+      <div class="kicker">Public Disclosure • Transparency • Contact</div>
+      <h1>Public Disclosure &amp; Live Data Architecture</h1>
+      <p class="lead">How UTO Jobs verifies 16+ direct hiring sources every 5 minutes and stays 100% free and unbiased.</p>
+    </div>
+    <div class="metrics">
+      <div class="metric"><div class="num" id="mJobs">1,937+</div><div class="lbl">Active Verified Roles</div></div>
+      <div class="metric"><div class="num" id="mCos">656+</div><div class="lbl">Direct Hiring Companies</div></div>
+      <div class="metric"><div class="num" id="mSrcs">16</div><div class="lbl">Distinct Live Sources</div></div>
+      <div class="metric"><div class="num">5 min</div><div class="lbl">Automated Sync Cadence</div></div>
+    </div>
+    <section>
+      <h2>1. Official Public Disclosure</h2>
+      <div class="disclosure-box">
+        <ul>
+          <li><strong>No Paid Ranking:</strong> Companies cannot pay to pin or boost listings. Every role is sorted strictly by recency.</li>
+          <li><strong>Zero Candidate Data Harvesting:</strong> No login required, no resume resale—every <strong>Apply ↗</strong> routes directly to the company ATS.</li>
+          <li><strong>No Recruitment Fees:</strong> 100% free for job seekers. Report any fee-demanding listing below.</li>
+          <li><strong>Open Data:</strong> Inspect <a href="jobs.json" target="_blank"><code>jobs.json</code></a> and <a href="pipeline_health.json" target="_blank"><code>pipeline_health.json</code></a> anytime.</li>
+        </ul>
+      </div>
+    </section>
+    <section id="suggest">
+      <h2>2. Contact &amp; Suggestion Box</h2>
+      <div class="form-card">
+        <form id="utoSuggestForm">
+          <div class="field"><label for="fName">Your Name *</label><input id="fName" required placeholder="e.g., Rahul Sharma" /></div>
+          <div class="field"><label for="fSource">Where did you find UTO Jobs? *</label>
+            <select id="fSource" required>
+              <option value="">Select an option…</option>
+              <option value="LinkedIn">LinkedIn</option>
+              <option value="X / Twitter">X (Twitter)</option>
+              <option value="GitHub">GitHub</option>
+              <option value="Friend / WhatsApp / Telegram">Friend / WhatsApp / Telegram</option>
+              <option value="Google Search">Google Search</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="fMsg">Your Suggestion / Company Board Request *</label><textarea id="fMsg" required placeholder="Share feedback or request a company ATS board…"></textarea></div>
+          <button class="btn-primary" type="submit">Submit Suggestion →</button>
+          <div class="thanks" id="thanksBox">Thank you! Your suggestion has been recorded.</div>
+        </form>
+      </div>
+    </section>
+    <section>
+      <h2>3. Live 16-Source Verification Breakdown</h2>
+      <table>
+        <thead><tr><th>Source / ATS Engine</th><th>Active Roles</th></tr></thead>
+        <tbody id="srcTable"><tr><td>Loading live telemetry…</td><td>—</td></tr></tbody>
+      </table>
+    </section>
+  </div>
+  <script>
+    const GOOGLE_FORM_URL = "";
+    document.getElementById("utoSuggestForm").onsubmit = function(e) {
+      e.preventDefault();
+      const name = document.getElementById("fName").value.trim();
+      const found = document.getElementById("fSource").value.trim();
+      const msg = document.getElementById("fMsg").value.trim();
+      if (GOOGLE_FORM_URL) window.open(GOOGLE_FORM_URL, "_blank", "noopener");
+      else window.open("https://github.com" + encodeURIComponent("[Suggestion] " + name + " (" + found + ")") + "&body=" + encodeURIComponent(msg), "_blank", "noopener");
+      document.getElementById("thanksBox").style.display = "block";
+      this.reset();
+    };
+    (async function(){
+      const u = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/jobs.json?t=" + Date.now();
+      let r = await fetch(u, {cache:"no-store"}).catch(()=>({ok:false}));
+      if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), {cache:"no-store"});
+      if (!r.ok) return;
+      const d = await r.json();
+      const jobs = Array.isArray(d) ? d : (d.jobs || []);
+      const counts = {}, cos = new Set();
+      for (const j of jobs) { const s = j.source || "Direct ATS"; counts[s] = (counts[s]||0)+1; if (j.company) cos.add(j.company.toLowerCase()); }
+      const sorted = Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+      document.getElementById("mJobs").textContent = jobs.length.toLocaleString();
+      document.getElementById("mCos").textContent = cos.size.toLocaleString();
+      document.getElementById("mSrcs").textContent = sorted.length;
+      document.getElementById("srcTable").innerHTML = sorted.map(([n,c]) => `<tr><td><strong>${n}</strong></td><td><strong>${c.toLocaleString()}</strong></td></tr>`).join("");
+    })();
+  </script>
+</body>
+</html>

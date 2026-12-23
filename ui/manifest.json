@@ -1,0 +1,17 @@
+{
+  "name": "UTO Jobs \u2014 Direct ATS & Startup Radar",
+  "short_name": "UTO Jobs",
+  "description": "Real-time direct-apply tech jobs in India & Worldwide. Zero middlemen.",
+  "start_url": "/uto-jobs/",
+  "scope": "/uto-jobs/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

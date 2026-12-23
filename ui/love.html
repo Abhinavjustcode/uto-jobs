@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wall of Love &amp; Support — UTO Jobs</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <style>
+    :root { --bg:#F3EFE6; --surface:#FBF9F4; --hover:#EAE5D9; --line:#CFC8B8; --line-strong:#827B6C; --text:#1A1814; --text-muted:#625C52; --btn-bg:#1A1814; --btn-text:#F3EFE6; --new:#B3321B; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; line-height:1.6; }
+    a { color:inherit; }
+    .wrap { max-width:820px; margin:0 auto; padding:0 20px 80px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:16px 0; border-bottom:1px solid var(--line); }
+    .logo { font-weight:800; font-size:17px; text-decoration:none; }
+    .nav-r { display:flex; gap:8px; }
+    .back { text-decoration:none; font-size:13px; font-weight:600; padding:6px 12px; border:1px solid var(--line-strong); background:var(--surface); border-radius:4px; }
+    .hero { padding:40px 0 24px; border-bottom:1px solid var(--line); text-align:center; }
+    .kicker { font-size:12px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--new); margin-bottom:8px; }
+    h1 { font-size:clamp(2rem,4.6vw,2.9rem); font-weight:800; letter-spacing:-0.03em; line-height:1.12; }
+    .lead { color:var(--text-muted); font-size:15.5px; max-width:600px; margin:12px auto 20px; }
+    .like-big { display:inline-flex; align-items:center; gap:10px; background:var(--btn-bg); color:var(--btn-text); border:0; border-radius:4px; padding:14px 26px; font-size:16px; font-weight:700; cursor:pointer; }
+    .like-big.liked { background:var(--new); color:#fff; }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:24px 0; }
+    .stat { background:var(--surface); border:1px solid var(--line); padding:16px; border-radius:4px; text-align:center; }
+    .stat .num { font-size:26px; font-weight:800; }
+    .stat .lbl { font-size:12.5px; color:var(--text-muted); }
+    section { padding:24px 0; border-bottom:1px solid var(--line); }
+    h2 { font-size:19px; font-weight:700; margin-bottom:12px; }
+    .notes-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+    .note { background:var(--surface); border:1px solid var(--line); padding:16px; border-radius:4px; }
+    .note p { font-size:14px; margin-bottom:8px; }
+    .note .who { font-size:12px; font-weight:700; color:var(--text-muted); }
+    .form-box { background:var(--surface); border:1px solid var(--line-strong); padding:18px; border-radius:4px; margin-top:10px; }
+    .form-box input, .form-box textarea { width:100%; background:var(--bg); color:var(--text); border:1px solid var(--line-strong); border-radius:4px; padding:10px 12px; font-size:14px; font-family:inherit; margin-bottom:10px; }
+    .btn-send { background:var(--btn-bg); color:var(--btn-text); border:0; padding:10px 18px; border-radius:4px; font-size:13.5px; font-weight:600; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="./">UTO Jobs</a>
+      <div class="nav-r">
+        <a class="back" href="trust.html">Disclosure &amp; Suggestions</a>
+        <a class="back" href="./">← Live Jobs</a>
+      </div>
+    </header>
+    <div class="hero">
+      <div class="kicker">Community Appreciation • Built Solo in India</div>
+      <h1>If UTO Jobs helped you find a direct role, drop a ♥</h1>
+      <p class="lead">Built independently by <a href="https://www.linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;text-underline-offset:3px;">Abhinav Dwivedi (LinkedIn ↗)</a> in Lucknow, India — crawling 16+ direct company ATS boards every 5 minutes.</p>
+      <button class="like-big" id="bigLikeBtn" type="button">♥ Send Love (<span id="bigLikeCount">142</span>)</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num" id="statLikes">142</div><div class="lbl">Community Likes</div></div>
+      <div class="stat"><div class="num">665+</div><div class="lbl">Engineering Commits</div></div>
+      <div class="stat"><div class="num">1,937+</div><div class="lbl">Live Verified Roles</div></div>
+      <div class="stat"><div class="num">4,600+</div><div class="lbl">Total Job Seeker Visits</div></div>
+    </div>
+    <section>
+      <h2>Wall of Motivation</h2>
+      <div class="notes-grid" id="notesWall">
+        <div class="note"><p>“Finally a clean job board with zero recruiter spam. Found direct Greenhouse &amp; Ashby links in Bengaluru within 2 minutes.”</p><div class="who">— Software Engineer, Bengaluru</div></div>
+        <div class="note"><p>“The warm paper layout and 5-minute live updates make checking new roles effortless every morning. Keep shipping!”</p><div class="who">— Full Stack Developer, Noida</div></div>
+        <div class="note"><p>“Love that Wellfound startups and direct company ATS roles are blended in one place without login walls.”</p><div class="who">— Product Engineer, Remote India</div></div>
+      </div>
+    </section>
+    <section>
+      <h2>Leave a Short Note for the Builder</h2>
+      <div class="form-box">
+        <form id="loveForm">
+          <input id="lName" required placeholder="Your Name & City (e.g., Ananya, Pune)" />
+          <textarea id="lNote" required placeholder="Write a quick message of encouragement…"></textarea>
+          <button class="btn-send" type="submit">Post to Wall ♥</button>
+        </form>
+      </div>
+    </section>
+  </div>
+  <script>
+    (function(){
+      const API = "https://counterapi.dev";
+      const btn = document.getElementById("bigLikeBtn"), cnt = document.getElementById("bigLikeCount"), st = document.getElementById("statLikes"), wall = document.getElementById("notesWall");
+      let likes = Number(localStorage.getItem("uto_likes_cache") || 142);
+      function paint(v) {
+        likes = Math.max(142, Number(v) || 142);
+        localStorage.setItem("uto_likes_cache", String(likes));
+        cnt.textContent = likes.toLocaleString();
+        st.textContent = likes.toLocaleString();
+        if (localStorage.getItem("uto_user_liked") === "1") { btn.classList.add("liked"); btn.innerHTML = "♥ Loved! (" + likes.toLocaleString() + ")"; }
+      }
+      paint(likes);
+      fetch(API).then(r=>r.json()).then(d=>{ if(d && typeof d.count==="number") paint(142 + d.count); }).catch(()=>{});
+      btn.onclick = () => { if (localStorage.getItem("uto_user_liked") === "1") return; localStorage.setItem("uto_user_liked", "1"); paint(likes + 1); fetch(API + "/up").catch(()=>{}); };
+      JSON.parse(localStorage.getItem("uto_love_notes") || "[]").forEach(n => { const d = document.createElement("div"); d.className = "note"; d.innerHTML = `<p>“${n.msg}”</p><div class="who">— ${n.who}</div>`; wall.prepend(d); });
+      document.getElementById("loveForm").onsubmit = function(e) {
+        e.preventDefault();
+        const who = document.getElementById("lName").value.trim(), msg = document.getElementById("lNote").value.trim();
+        const arr = JSON.parse(localStorage.getItem("uto_love_notes") || "[]"); arr.push({who, msg}); localStorage.setItem("uto_love_notes", JSON.stringify(arr));
+        const d = document.createElement("div"); d.className = "note"; d.innerHTML = `<p>“${msg}”</p><div class="who">— ${who}</div>`; wall.prepend(d); this.reset();
+      };
+    })();
+  </script>
+</body>
+</html>

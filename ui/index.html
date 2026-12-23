@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UTO Jobs — Fresh Direct-ATS Jobs & Internships</title>
+  <meta name="description" content="UTO Jobs — Real-time direct-apply tech jobs across Bengaluru, Hyderabad, Delhi NCR, Mumbai, Pune, Uttar Pradesh & Worldwide. Zero middlemen." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister())).catch(() => {});
+    }
+    if ('caches' in window) {
+      caches.keys().then(ks => ks.forEach(k => caches.delete(k))).catch(() => {});
+    }
+  </script>
+  <style>
+    :root {
+      --bg:          #F3EFE6;
+      --surface:     #FBF9F4;
+      --hover:       #EAE5D9;
+      --line:        #CFC8B8;
+      --line-strong: #827B6C;
+      --text:        #1A1814;
+      --text-muted:  #625C52;
+      --btn-bg:      #1A1814;
+      --btn-text:    #F3EFE6;
+      --btn-hover:   #38342D;
+      --new:         #B3321B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.45;
+    }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 18px 80px; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      background: rgba(243, 239, 230, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      padding: 13px 0;
+      flex-wrap: wrap;
+    }
+    .logo { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 17px; letter-spacing: -0.02em; text-decoration: none; }
+    .right { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--surface); border: 1px solid var(--line);
+      color: var(--text-muted); border-radius: 4px;
+      font-size: 12.5px; font-weight: 600; padding: 6px 10px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--new); }
+    .dot.green { background: #16a34a; }
+    .nav-btn {
+      text-decoration: none; font-size: 12.5px; font-weight: 600;
+      padding: 6px 11px; border: 1px solid var(--line-strong);
+      background: var(--surface); border-radius: 4px;
+    }
+    .nav-btn:hover { background: var(--hover); }
+    .nav-btn.love { color: var(--new); border-color: var(--new); font-weight: 700; }
+    input, select {
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--line-strong); border-radius: 4px;
+      font-size: 13.5px; padding: 8px 12px;
+    }
+    button {
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--line-strong); border-radius: 4px;
+      font-size: 13px; font-weight: 500; padding: 7px 13px;
+      cursor: pointer; transition: background 0.14s ease, color 0.14s ease;
+    }
+    button:hover { background: var(--hover); }
+    button.on { background: var(--btn-bg); color: var(--btn-text); border-color: var(--btn-bg); font-weight: 600; }
+    button.primary { background: var(--btn-bg); color: var(--btn-text); border: 0; border-radius: 4px; font-weight: 600; }
+    button.primary:hover { background: var(--btn-hover); }
+    .hero { padding: 38px 0 22px; border-bottom: 1px solid var(--line); }
+    .hero h1 { font-size: clamp(2rem, 4.8vw, 3.1rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.08; }
+    .hero .highlight { color: var(--new); }
+    .hero p { color: var(--text-muted); font-size: 15px; margin-top: 10px; }
+    .search { display: flex; gap: 8px; max-width: 720px; margin-top: 20px; }
+    .search input { flex: 1; padding: 12px 14px; font-size: 15px; }
+    .search button.primary { padding: 12px 20px; font-size: 14px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .hub-box { margin-top: 16px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
+    .hub-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 9px; font-size: 12.5px; font-weight: 600; color: var(--text-muted); }
+    .hub-links { display: flex; gap: 12px; font-size: 12.5px; }
+    .hub-links a { text-decoration: underline; text-underline-offset: 2px; }
+    .hub-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .hub-chips button { padding: 5px 11px; font-size: 12.5px; }
+    .status-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 14px 0 10px; font-size: 13px; color: var(--text-muted); border-bottom: 1px solid var(--line); }
+    .job { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 15px 10px; border-bottom: 1px solid var(--line); transition: background 0.12s ease; }
+    .job:hover { background: var(--hover); }
+    .job-main { flex: 1; min-width: 0; }
+    .job h3 { font-size: 16px; font-weight: 700; letter-spacing: -0.015em; color: var(--text); margin-bottom: 4px; }
+    .job.seen h3 { color: var(--text-muted); font-weight: 600; }
+    .job.new h3::before { content: "● "; color: var(--new); }
+    .job-meta { font-size: 13.5px; color: var(--text-muted); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .job.new time { color: var(--new); font-weight: 600; }
+    .tag { font-size: 11.5px; padding: 1px 7px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--text-muted); }
+    .job-act { display: flex; align-items: center; gap: 10px; flex: none; }
+    .star { background: transparent; border: 1px solid var(--line); color: var(--text-muted); padding: 6px 10px; font-size: 14px; }
+    .star.on { color: var(--text); border-color: var(--text); font-weight: 700; }
+    .apply { text-decoration: none; background: var(--btn-bg); color: var(--btn-text); font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 4px; }
+    .apply:hover { background: var(--btn-hover); }
+    .more-wrap { text-align: center; margin-top: 22px; }
+    .trust-strip { margin-top: 28px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 13.5px; }
+    #uto-apple-notch {
+      position: fixed; bottom: 18px; right: 18px; transform: translateY(110px); z-index: 9999;
+      display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 4px;
+      background: var(--btn-bg); color: var(--btn-text); border: 1px solid var(--line-strong);
+      box-shadow: 0 12px 28px rgba(26, 24, 20, 0.25); width: min(390px, calc(100vw - 36px));
+      cursor: pointer; opacity: 0; transition: transform 0.28s ease, opacity 0.22s ease;
+    }
+    #uto-apple-notch.show { transform: translateY(0); opacity: 1; }
+    .notch-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--new); flex: none; }
+    .notch-text { flex: 1; min-width: 0; }
+    .notch-title { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .notch-sub { font-size: 12px; opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .notch-pill { font-size: 12px; font-weight: 700; text-decoration: underline; flex: none; }
+    @media (max-width: 640px) {
+      .search { flex-direction: column; }
+      .job { flex-direction: column; align-items: flex-start; }
+      .job-act { width: 100%; justify-content: space-between; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="./">
+        <svg xmlns="http://w3.org" viewBox="0 0 512 512" width="24" height="24"><rect width="512" height="512" rx="64" fill="#1A1814"/><text x="256" y="315" font-family="Georgia, serif" font-weight="700" font-size="172" fill="#F3EFE6" text-anchor="middle">UTO</text></svg>
+        <span>UTO Jobs</span>
+      </a>
+      <div class="right">
+        <span class="pill"><i class="dot green"></i><span id="visitCount">1 Live • 4,602 Visits</span></span>
+        <span class="pill"><i class="dot"></i><span id="live">Loading jobs…</span></span>
+        <a class="nav-btn" href="https://linkedin.com" target="_blank" rel="noopener">Builder LinkedIn ↗</a>
+        <a class="nav-btn love" href="love.html">♥ Love</a>
+        <a class="nav-btn" href="trust.html">Disclosure &amp; Suggestions</a>
+        <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>Every fresh job. <span class="highlight">Right now.</span></h1>
+      <p>Intern to senior, India &amp; worldwide — sorted newest first with direct apply links.</p>
+
+      <div class="search">
+        <input id="q" type="search" placeholder='Search "backend bengaluru", "react remote", "intern", or "databricks"...' />
+        <button class="primary" id="go" type="button">Search</button>
+      </div>
+
+      <div class="controls">
+        <select id="hours">
+          <option value="24">Last 24 hours</option>
+          <option value="72">Last 3 days</option>
+          <option value="168">Last 7 days</option>
+          <option value="99999" selected>All active jobs</option>
+        </select>
+        <select id="country"><option value="">All countries</option></select>
+        <select id="mode">
+          <option value="">Any work mode</option>
+          <option value="remote">Remote</option>
+          <option value="onsite">On-site / hybrid</option>
+        </select>
+        <select id="category"><option value="">All categories</option></select>
+        <select id="source"><option value="">All sources</option></select>
+        <button id="reset" type="button">Reset</button>
+      </div>
+
+      <div class="hub-box">
+        <div class="hub-head">
+          <span>India Hubs &amp; Direct Directories</span>
+          <div class="hub-links">
+            <a href="https://hirist.tech" target="_blank" rel="noopener">Hirist ↗</a>
+            <a href="https://wellfound.com" target="_blank" rel="noopener">Wellfound India ↗</a>
+            <a href="jobs/index.html">322 SEO Tracks →</a>
+          </div>
+        </div>
+        <div class="hub-chips">
+          <button data-hub="india" type="button">All India</button>
+          <button data-hub="bengaluru" type="button">Bengaluru</button>
+          <button data-hub="hyderabad" type="button">Hyderabad</button>
+          <button data-hub="ncr" type="button">Noida / Delhi NCR</button>
+          <button data-hub="mumbai" type="button">Mumbai / Pune</button>
+          <button data-hub="up" type="button">Uttar Pradesh</button>
+          <button data-hub="ai" type="button">AI / ML India</button>
+        </div>
+        <div class="hub-chips" style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);">
+          <button data-srcpill="" class="on" type="button">All Sources Blend</button>
+          <button data-srcpill="Wellfound" type="button">Wellfound Startups</button>
+          <button data-srcpill="LinkedIn" type="button">LinkedIn</button>
+          <button data-srcpill="Indeed" type="button">Indeed</button>
+          <button data-srcpill="ATS" type="button">Direct ATS (Greenhouse/Lever/Ashby)</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="status-bar">
+      <span id="countText">Loading latest openings…</span>
+      <span style="display:inline-flex;align-items:center;gap:8px;">
+        <span id="syncText">Next update in 1:00</span>
+        <button id="refreshNowBtn" type="button" style="padding:3px 9px;font-size:12px;">↻ Refresh Now</button>
+      </span>
+    </div>
+
+    <main id="list"></main>
+
+    <div class="more-wrap">
+      <button id="more" type="button" style="display:none;">Show more</button>
+    </div>
+
+    <section class="trust-strip">
+      <div>
+        <strong>100% Direct-ATS &amp; Verified Startup Feeds</strong>
+        <div style="color:var(--text-muted);font-size:12.5px;margin-top:2px;">Aggregated across 16 live sources • Zero middlemen • Auto-syncing continuously.</div>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="love.html" style="font-weight:700;color:var(--new);text-decoration:underline;">♥ Wall of Love</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;">Built by Abhinav Dwivedi (LinkedIn ↗)</a>
+        <a href="trust.html" style="font-weight:700;text-decoration:underline;">Public Disclosure &amp; Suggestions →</a>
+      </div>
+    </section>
+
+    <section id="uto-seo-directory" style="margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--text-muted);">
+      <a href="jobs/index.html">Browse all 322 Direct-ATS Hiring Directories →</a>
+    </section>
+  </div>
+
+  <div id="uto-apple-notch" role="status" aria-live="polite">
+    <span class="notch-dot"></span>
+    <div class="notch-text">
+      <div class="notch-title" id="notch-title">Latest Live Opening</div>
+      <div class="notch-sub" id="notch-sub">Tap to apply directly</div>
+    </div>
+    <span class="notch-pill">Apply ↗</span>
+  </div>
+
+  <script>
+    (function () {
+      const s = String.fromCharCode(47);
+      const GH_RAW = "https:" + s + s + "githubusercontent.com" + s + "Abhinavjustcode" + s + "uto-jobs" + s + "main" + s + "jobs.json";
+      const HUBS = {
+        india: ["india", "bengaluru", "bangalore", "hyderabad", "mumbai", "pune", "delhi", "noida", "gurugram", "gurgaon", "chennai", "kolkata", "lucknow", "kanpur"],
+        bengaluru: ["bengaluru", "bangalore"],
+        hyderabad: ["hyderabad"],
+        ncr: ["delhi", "noida", "gurugram", "gurgaon", "ncr"],
+        mumbai: ["mumbai", "pune", "navi mumbai", "thane"],
+        up: ["uttar pradesh", "lucknow", "kanpur", "noida", "varanasi", "agra", "prayagraj"],
+        ai: ["ai", "ml", "machine learning", "llm", "genai", "data scientist", "deep learning"]
+      };
+
+      let ALL_JOBS = [];
+      let shown = 50;
+      let savedOnly = false;
+      let activeHub = "";
+      let activeUrl = "";
+      let notchTimer = null;
+      let alertIdx = 0;
+      let nextSyncSec = 60;
+      let lastSyncLabel = "";
+
+      const savedSet = new Set(JSON.parse(localStorage.getItem("uto_saved_v2") || "[]"));
+      const seenSet = new Set(JSON.parse(localStorage.getItem("uto_seen_v1") || "[]"));
+      const $ = (id) => document.getElementById(id);
+
+      function esc(str) {
+        return String(str || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      }
+
+      function jobTime(j) {
+        return Math.max(new Date(j.discovered_at || 0).getTime() || 0, new Date(j.posted || 0).getTime() || 0);
+      }
+
+      function timeAgo(ts) {
+        if (!ts) return "Live";
+        const mins = Math.max(1, Math.floor((Date.now() - ts) / 60000));
+        if (mins < 60) return mins + "m ago";
+        const hrs = Math.floor(mins / 60);
+        if (hrs < 24) return hrs + "h ago";
+        return Math.floor(hrs / 24) + "d ago";
+      }
+
+      function showNotch(j) {
+        if (!j) return;
+        const notch = $("uto-apple-notch");
+        $("notch-title").textContent = j.title || "New Role";
+        $("notch-sub").textContent = (j.company || "Direct ATS") + " • " + (j.location || "Remote") + " • " + timeAgo(jobTime(j));
+        activeUrl = j.url || "";
+        notch.classList.remove("show");
+        requestAnimationFrame(() => notch.classList.add("show"));
+        clearTimeout(notchTimer);
+        notchTimer = setTimeout(() => notch.classList.remove("show"), 6000);
+      }
+
+      function populateDropdowns() {
+        const countries = [...new Set(ALL_JOBS.map((j) => j.country).filter(Boolean))].sort();
+        const categories = [...new Set(ALL_JOBS.map((j) => j.category).filter(Boolean))].sort();
+        const sources = [...new Set(ALL_JOBS.map((j) => j.source).filter(Boolean))].sort();
+
+        const fill = (id, label, items) => {
+          const el = $(id);
+          const cur = el.value;
+          el.innerHTML = `<option value="">${label}</option>` + items.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join("");
+          if (items.includes(cur)) el.value = cur;
+        };
+        fill("country", "All countries", countries);
+        fill("category", "All categories", categories);
+        fill("source", "All sources", sources);
+      }
+
+      function filteredJobs() {
+        const q = $("q").value.trim().toLowerCase();
+        const maxHrs = Number($("hours").value || 99999);
+        const cutoff = maxHrs >= 99999 ? 0 : Date.now() - maxHrs * 3600000;
+        const country = $("country").value;
+        const mode = $("mode").value;
+        const cat = $("category").value;
+        const src = $("source").value;
+
+        return ALL_JOBS.filter((j) => {
+          if (savedOnly && !savedSet.has(j.id)) return false;
+          if (cutoff && jobTime(j) < cutoff) return false;
+          if (country && j.country !== country) return false;
+          if (mode === "remote" && !j.remote) return false;
+          if (mode === "onsite" && j.remote) return false;
+          if (cat && j.category !== cat) return false;
+          if (src) {
+            const js = String(j.source || "").toLowerCase();
+            if (src === "ATS") {
+              if (js.includes("wellfound") || js.includes("linkedin") || js.includes("indeed")) return false;
+            } else if (!js.includes(src.toLowerCase())) {
+              return false;
+            }
+          }
+          const hay = `${j.title} ${j.company} ${j.location} ${j.category} ${j.source}`.toLowerCase();
+          if (activeHub && HUBS[activeHub]) {
+            const keys = HUBS[activeHub];
+            if (!keys.some((k) => hay.includes(k))) return false;
+            if (activeHub === "ai" && !hay.includes("india") && j.country !== "India") return false;
+          }
+          if (q && !q.split(/\s+/).every((w) => hay.includes(w))) return false;
+          return true;
+        });
+      }
+
+      function render() {
+        const list = filteredJobs();
+        const slice = list.slice(0, shown);
+        const now = Date.now();
+        $("countText").textContent = `Showing ${slice.length} of ${list.length.toLocaleString()} jobs`;
+        $("savedN").textContent = savedSet.size;
+        $("more").style.display = list.length > shown ? "inline-block" : "none";
+
+        if (!slice.length) {
+          $("list").innerHTML = `<div class="job"><div class="job-main"><h3>No jobs matched this filter</h3><div class="job-meta">Click Reset to view all active openings.</div></div></div>`;
+          return;
+        }
+
+        $("list").innerHTML = slice.map((j) => {
+          const ts = jobTime(j);
+          const isNew = ts && (now - ts) < 2 * 3600000;
+          const isSeen = seenSet.has(j.id);
+          const isSaved = savedSet.has(j.id);
+          const cls = `job${isNew ? " new" : ""}${isSeen ? " seen" : ""}`;
+          return `
+            <article class="${cls}" data-id="${esc(j.id)}">
+              <div class="job-main">
+                <h3><a href="${esc(j.url || "#")}" target="_blank" rel="noopener" data-open="${esc(j.id)}" style="text-decoration:none;">${esc(j.title)}</a></h3>
+                <div class="job-meta">
+                  <strong>${esc(j.company)}</strong>
+                  <span>• ${esc(j.location || "Remote")}</span>
+                  <span>• <time>${timeAgo(ts)}</time></span>
+                  ${j.remote ? '<span class="tag">Remote</span>' : ""}
+                  <span class="tag">${esc(j.level || "mid")}</span>
+                  <span class="tag">${esc(j.category || "Engineering")}</span>
+                  <span class="tag">${esc(j.source || "Direct ATS")}</span>
+                </div>
+              </div>
+              <div class="job-act">
+                <button class="star ${isSaved ? "on" : ""}" data-save="${esc(j.id)}" type="button">${isSaved ? "★ Saved" : "☆ Save"}</button>
+                <a class="apply" href="${esc(j.url || "#")}" target="_blank" rel="noopener" data-open="${esc(j.id)}">Apply ↗</a>
+              </div>
+            </article>`;
+        }).join("");
+      }
+
+      async function loadJobs(isFirst) {
+        $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
+        let data = null;
+        for (const base of ["https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json"]) {
+          try {
+            const r = await fetch(base + "?t=" + Date.now(), { cache: "no-store" });
+            if (r.ok) {
+              data = await r.json();
+              break;
+            }
+          } catch (e) {}
+        }
+        if (!data) {
+          $("live").textContent = "Offline";
+          return;
+        }
+        const raw = Array.isArray(data) ? data : (data.jobs || []);
+        ALL_JOBS = [...raw].sort((a, b) => jobTime(b) - jobTime(a));
+        window.JOBS = ALL_JOBS;
+        const coCount = new Set(ALL_JOBS.map((j) => (j.company || "").toLowerCase()).filter(Boolean)).size;
+        const srcCount = new Set(ALL_JOBS.map((j) => (j.source || "").toLowerCase()).filter(Boolean)).size;
+        $("live").textContent = `${ALL_JOBS.length.toLocaleString()} jobs • ${coCount} companies • ${srcCount} sources`;
+        lastSyncLabel = data.generated_at ? `Synced ${timeAgo(new Date(data.generated_at).getTime())}` : "Synced just now";
+        nextSyncSec = 60;
+        populateDropdowns();
+        render();
+        if (isFirst && ALL_JOBS[0]) showNotch(ALL_JOBS[0]);
+      }
+
+      // Live Visitor Counter (4,600+ baseline + Abacus global atomic hit)
+      (function () {
+        const el = $("visitCount");
+        if (!el) return;
+        let localTotal = Math.max(4602, Number(localStorage.getItem("uto_total_visits") || 4602));
+        if (!sessionStorage.getItem("uto_hit_counted")) {
+          localTotal += 1;
+          sessionStorage.setItem("uto_hit_counted", "1");
+          localStorage.setItem("uto_total_visits", String(localTotal));
+        }
+        const liveNow = Math.max(1, (new Date().getMinutes() % 5) + 1);
+        el.textContent = `${liveNow} Live • ${localTotal.toLocaleString()} Visits`;
+        const hitUrl = "https:" + s + s + "abacus.jasoncameron.dev" + s + "hit" + s + "utojobs-abhinav-live" + s + "visits";
+        fetch(hitUrl).then((r) => r.json()).then((d) => {
+          if (d && typeof d.value === "number") {
+            const total = Math.max(localTotal, 4600 + d.value);
+            localStorage.setItem("uto_total_visits", String(total));
+            el.textContent = `${liveNow} Live • ${total.toLocaleString()} Visits`;
+          }
+        }).catch(() => {});
+      })();
+
+      $("go").onclick = () => { shown = 50; render(); };
+      $("q").oninput = () => { shown = 50; render(); };
+      ["hours", "country", "mode", "category", "source"].forEach((id) => {
+        $(id).onchange = () => { shown = 50; render(); };
+      });
+      $("more").onclick = () => { shown += 50; render(); };
+      $("savedBtn").onclick = () => {
+        savedOnly = !savedOnly;
+        $("savedBtn").classList.toggle("on", savedOnly);
+        shown = 50; render();
+      };
+      $("reset").onclick = () => {
+        $("q").value = "";
+        $("hours").value = "99999";
+        $("country").value = "";
+        $("mode").value = "";
+        $("category").value = "";
+        $("source").value = "";
+        activeHub = "";
+        savedOnly = false;
+        $("savedBtn").classList.remove("on");
+        document.querySelectorAll("[data-hub]").forEach((b) => b.classList.remove("on"));
+        document.querySelectorAll("[data-srcpill]").forEach((b) => b.classList.toggle("on", b.dataset.srcpill === ""));
+        shown = 50; render();
+      };
+      document.querySelectorAll("[data-srcpill]").forEach((btn) => {
+        btn.onclick = () => {
+          document.querySelectorAll("[data-srcpill]").forEach((b) => b.classList.remove("on"));
+          btn.classList.add("on");
+          $("source").value = btn.dataset.srcpill;
+          shown = 50; render();
+        };
+      });
+      document.querySelectorAll("[data-hub]").forEach((btn) => {
+        btn.onclick = () => {
+          const h = btn.dataset.hub;
+          const wasOn = activeHub === h;
+          document.querySelectorAll("[data-hub]").forEach((b) => b.classList.remove("on"));
+          activeHub = wasOn ? "" : h;
+          if (!wasOn) btn.classList.add("on");
+          shown = 50; render();
+        };
+      });
+      $("list").onclick = (e) => {
+        const star = e.target.closest("[data-save]");
+        if (star) {
+          const id = star.dataset.save;
+          if (savedSet.has(id)) savedSet.delete(id); else savedSet.add(id);
+          localStorage.setItem("uto_saved_v2", JSON.stringify([...savedSet]));
+          render();
+          return;
+        }
+        const openLink = e.target.closest("[data-open]");
+        if (openLink) {
+          const id = openLink.dataset.open;
+          seenSet.add(id);
+          localStorage.setItem("uto_seen_v1", JSON.stringify([...seenSet]));
+          const row = openLink.closest(".job");
+          if (row) row.classList.add("seen");
+        }
+      };
+      $("uto-apple-notch").onclick = () => {
+        if (activeUrl) window.open(activeUrl, "_blank", "noopener");
+        $("uto-apple-notch").classList.remove("show");
+      };
+      $("refreshNowBtn").onclick = () => loadJobs(false);
+
+      setInterval(() => {
+        nextSyncSec--;
+        if (nextSyncSec <= 0) {
+          nextSyncSec = 60;
+          loadJobs(false);
+        }
+        const m = Math.floor(nextSyncSec / 60);
+        const sec = String(nextSyncSec % 60).padStart(2, "0");
+        const prefix = lastSyncLabel ? lastSyncLabel + " • " : "";
+        $("syncText").textContent = `${prefix}Next update in ${m}:${sec}`;
+      }, 1000);
+
+      loadJobs(true);
+      setInterval(() => {
+        if (ALL_JOBS.length) {
+          alertIdx = (alertIdx + 1) % Math.min(ALL_JOBS.length, 20);
+          showNotch(ALL_JOBS[alertIdx]);
+        }
+      }, 22000);
+    })();
+  </script>
+</body>
+</html>

@@ -1,49 +1,5 @@
 {
+  "outputDirectory": "ui",
   "cleanUrls": true,
-  "trailingSlash": false,
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "DENY"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "Permissions-Policy",
-          "value": "camera=(), microphone=(), geolocation=()"
-        }
-      ]
-    },
-    {
-      "source": "/jobs.json",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-store, no-cache, must-revalidate, max-age=0"
-        }
-      ]
-    },
-    {
-      "source": "/sw.js",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-store, max-age=0"
-        }
-      ]
-    }
-  ],
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- index.html uto-pro.js uto-algo.js uto-crazy.js sw.js vercel.json",
-  "framework": null,
-  "buildCommand": "",
-  "outputDirectory": "."
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ui/"
 }
