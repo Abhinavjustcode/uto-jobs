@@ -27,7 +27,7 @@
   "rewrites": [
     {
       "source": "/jobs.json",
-      "destination": "https://githubusercontent.com"
+      "destination": "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json"
     }
   ]
 }
