@@ -20,16 +20,12 @@ GH_BOARDS = [
     ("swiggy", "Swiggy", "India"),
     ("phonepe", "PhonePe", "India"),
     ("databricks", "Databricks", "Global"),
-    ("anthropic", "Anthropic", "Global"),
-    ("scaleai", "Scale AI", "Global"),
     ("stripe", "Stripe", "Global"),
     ("figma", "Figma", "Global"),
     ("gitlab", "GitLab", "Global"),
 ]
 
 ASHBY_BOARDS = [
-    ("openai", "OpenAI", "Global"),
-    ("perplexity", "Perplexity AI", "Global"),
     ("cohere", "Cohere", "Global"),
     ("replit", "Replit", "Global"),
     ("linear", "Linear", "Global"),
