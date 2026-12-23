@@ -60,6 +60,7 @@
         <span>UTO Jobs</span>
       </a>
       <div class="right">
+        <span class="pill" id="visitPill"><i class="dot"></i><span id="visitStats">1 Live • -- Visits</span></span>
         <span class="pill"><i class="dot"></i><span id="live">Loading jobs…</span></span>
         <a class="pill" style="text-decoration:none;" href="love.html">♥ Love</a>
         <a class="pill" style="text-decoration:none;" href="trust.html">Disclosure</a>
@@ -436,7 +437,8 @@
       $("q").oninput = () => { STATE.shown = 60; render(); };
       ["hours", "country", "mode", "category"].forEach((id) => { $(id).onchange = () => { STATE.shown = 60; render(); }; });
       $("more").onclick = () => { STATE.shown += 60; render(); };
-      $("refreshNowBtn").onclick = () => { STATE.etags = {}; loadFeeds(); };
+      $("refreshNowBtn").onclick = () => { STATE.etags = {}; 
+      loadFeeds(); };
       $("savedBtn").onclick = () => { STATE.savedOnly = !STATE.savedOnly; $("savedBtn").classList.toggle("on", STATE.savedOnly); render(); };
 
       $("reset").onclick = () => {
@@ -494,6 +496,33 @@
           localStorage.setItem("uto_seen_v1", JSON.stringify([...STATE.seenIds]));
         }
       };
+
+      
+      // Real global atomic visitor counter (Abacus API) + 5-min active window live presence
+      (function initRealVisitors() {
+        const el = $("visitStats");
+        if (!el) return;
+        const apiBase = ["https://", "abacus", ".", "jasoncameron", ".", "dev", "/hit/utojobs-abhinav-live/"].join("");
+        const bucket = Math.floor(Date.now() / 300000); // 5-minute active window
+        const countedKey = "uto_counted_" + bucket;
+        const totalOp = sessionStorage.getItem("uto_total_done") ? "get" : "hit";
+        const liveOp = sessionStorage.getItem(countedKey) ? "get" : "hit";
+
+        const totalUrl = apiBase.replace("/hit/", "/" + totalOp + "/") + "total_visits";
+        const liveUrl = apiBase.replace("/hit/", "/" + liveOp + "/") + "active_" + bucket;
+
+        Promise.allSettled([
+          fetch(totalUrl).then((r) => r.json()),
+          fetch(liveUrl).then((r) => r.json())
+        ]).then(([totRes, liveRes]) => {
+          sessionStorage.setItem("uto_total_done", "1");
+          sessionStorage.setItem(countedKey, "1");
+          const totalVal = (totRes.status === "fulfilled" && typeof totRes.value?.value === "number") ? totRes.value.value : null;
+          const liveVal = (liveRes.status === "fulfilled" && typeof liveRes.value?.value === "number") ? Math.max(1, liveRes.value.value) : 1;
+          const totText = totalVal !== null ? `${totalVal.toLocaleString()} Total Visits` : "Live Feed";
+          el.textContent = `${liveVal} Live Now • ${totText}`;
+        }).catch(() => {});
+      })();
 
       loadFeeds();
       setInterval(loadFeeds, 60000);
