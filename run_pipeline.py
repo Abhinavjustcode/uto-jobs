@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Phase 1 & 2: Single atomic writer pipeline with shard isolation, honest timestamps, and zero-wipe guards."""
+"""Unified atomic pipeline: runs multi-source scrapers in isolated shards, locks first_seen, and enforces zero-wipe guards."""
 import json
 import os
-import re
 import subprocess
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -19,16 +18,17 @@ HEALTH_FILE = ROOT / "pipeline_health.json"
 MIN_GENERAL_JOBS = 200
 MAX_DROP_RATIO = 0.30
 
-# Isolated scrapers: each runs in its own working directory and writes its own shard
 SOURCES = [
-    ("greenhouse_lever_ashby", ["python3", "sync_jobs.py", "--region", "all"], 90, 7),
-    ("india_ats", ["python3", "india_ats_crawler.py"], 60, 7),
-    ("india_boost", ["python3", "india_discovery_boost.py"], 60, 5),
-    ("wellfound", ["python3", "wellfound_scraper.py"], 60, 7),
-    ("global_dev", ["python3", "global_dev_scraper.py"], 60, 7),
-    ("extra_feeds", ["python3", "extra_feeds.py"], 45, 5),
-    ("turbo_feeds", ["python3", "turbo_feeds.py"], 45, 5),
-    ("ncs_india", ["python3", "fetch_ncs_india.py"], 45, 7),
+    ("fast_pulse", ["python3", "fast_pulse.py"], 45, 14),
+    ("discovery", ["python3", "discovery_engine.py"], 90, 7),
+    ("core_ats", ["python3", "sync_jobs.py", "--region", "all"], 90, 14),
+    ("india_ats", ["python3", "india_ats_crawler.py"], 60, 10),
+    ("india_boost", ["python3", "india_discovery_boost.py"], 60, 7),
+    ("wellfound", ["python3", "wellfound_scraper.py"], 60, 10),
+    ("global_dev", ["python3", "global_dev_scraper.py"], 60, 10),
+    ("extra_feeds", ["python3", "extra_feeds.py"], 45, 7),
+    ("turbo_feeds", ["python3", "turbo_feeds.py"], 45, 7),
+    ("ncs_india", ["python3", "fetch_ncs_india.py"], 45, 10),
 ]
 
 def read_jobs_list(path: Path) -> list:
@@ -44,15 +44,22 @@ def read_jobs_list(path: Path) -> list:
 def atomic_write_json(target: Path, payload: dict) -> None:
     tmp = target.with_suffix(".json.tmp")
     text = json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
-    json.loads(text)  # validate before rename
+    json.loads(text)
     tmp.write_text(text, encoding="utf-8")
     os.replace(tmp, target)
 
-def run_shard(name: str, cmd: list, timeout_sec: int) -> dict:
+def run_shard(name: str, cmd: list, timeout_sec: int, prev_zeros: int) -> dict:
     script = ROOT / cmd[1]
     shard_path = SHARDS_DIR / f"{name}.json"
     if not script.exists():
-        return {"name": name, "status": "missing", "count": len(read_jobs_list(shard_path)), "sec": 0.0}
+        return {"name": name, "status": "missing", "count": len(read_jobs_list(shard_path)), "sec": 0.0, "consecutive_zeros": prev_zeros}
+
+    if name == "fast_pulse":
+        t0 = time.time()
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout_sec, check=False)
+        cnt = len(read_jobs_list(shard_path))
+        cz = 0 if cnt > 0 else prev_zeros + 1
+        return {"name": name, "status": "ok" if res.returncode == 0 else f"exit_{res.returncode}", "count": cnt, "sec": round(time.time() - t0, 2), "consecutive_zeros": cz}
 
     wdir = ROOT / ".tmp_shards" / name
     wdir.mkdir(parents=True, exist_ok=True)
@@ -65,7 +72,6 @@ def run_shard(name: str, cmd: list, timeout_sec: int) -> dict:
             except Exception:
                 pass
 
-    # Seed empty jobs.json in isolated worker dir so script only outputs what it fetches
     (wdir / "jobs.json").write_text('{"jobs":[]}', encoding="utf-8")
     t0 = time.time()
     try:
@@ -74,16 +80,18 @@ def run_shard(name: str, cmd: list, timeout_sec: int) -> dict:
         if items:
             atomic_write_json(shard_path, {"source": name, "updated_at": datetime.now(timezone.utc).isoformat(), "jobs": items})
             status = "ok"
+            cz = 0
         else:
             status = f"empty_kept_prev({res.returncode})"
-        return {"name": name, "status": status, "count": len(read_jobs_list(shard_path)), "sec": round(time.time() - t0, 2)}
+            cz = prev_zeros + 1
+        return {"name": name, "status": status, "count": len(read_jobs_list(shard_path)), "sec": round(time.time() - t0, 2), "consecutive_zeros": cz}
     except subprocess.TimeoutExpired:
         items = read_jobs_list(wdir / "jobs.json")
         if items:
             atomic_write_json(shard_path, {"source": name, "updated_at": datetime.now(timezone.utc).isoformat(), "jobs": items})
-        return {"name": name, "status": "timeout_kept_prev", "count": len(read_jobs_list(shard_path)), "sec": float(timeout_sec)}
+        return {"name": name, "status": "timeout_kept_prev", "count": len(read_jobs_list(shard_path)), "sec": float(timeout_sec), "consecutive_zeros": prev_zeros}
     except Exception as exc:
-        return {"name": name, "status": f"err:{type(exc).__name__}", "count": len(read_jobs_list(shard_path)), "sec": round(time.time() - t0, 2)}
+        return {"name": name, "status": f"err:{type(exc).__name__}", "count": len(read_jobs_list(shard_path)), "sec": round(time.time() - t0, 2), "consecutive_zeros": prev_zeros + 1}
 
 def main():
     t0 = time.time()
@@ -94,6 +102,8 @@ def main():
 
     prev_jobs = read_jobs_list(JOBS_FILE)
     prev_count = len(prev_jobs)
+    prev_health = json.loads(HEALTH_FILE.read_text(encoding="utf-8")) if HEALTH_FILE.exists() else {}
+    prev_zero_map = {w["name"]: int(w.get("consecutive_zeros", 0)) for w in prev_health.get("workers", []) if isinstance(w, dict)}
 
     ledger = load_ledger()
     if not ledger:
@@ -101,11 +111,10 @@ def main():
 
     telemetry = []
     with ThreadPoolExecutor(max_workers=8) as pool:
-        futs = {pool.submit(run_shard, n, c, to): n for n, c, to, _ in SOURCES}
+        futs = {pool.submit(run_shard, n, c, to, prev_zero_map.get(n, 0)): n for n, c, to, _ in SOURCES}
         for fut in as_completed(futs):
             telemetry.append(fut.result())
 
-    # Merge previous jobs + all shards (including optional shards/mac_indeed.json) by normalized URL
     pool_map = {}
     for j in prev_jobs:
         nu = normalize_url(j.get("url", ""))
@@ -120,17 +129,20 @@ def main():
             if nu not in pool_map or len(json.dumps(j)) > len(json.dumps(pool_map[nu])):
                 pool_map[nu] = j
 
-    # Enforce honest first_seen (immutable) and expire >10 day old jobs
-    cutoff_iso = (now - timedelta(days=10)).strftime("%Y-%m-%dT%H:%M:%SZ")
     merged = []
     for nu, j in pool_map.items():
+        real_posted = str(j.get("posted") or "").strip()
         if nu not in ledger:
-            ledger[nu] = str(j.get("first_seen") or j.get("posted") or now_iso)
+            ledger[nu] = real_posted or str(j.get("first_seen") or now_iso)
+        elif real_posted and real_posted < ledger[nu]:
+            ledger[nu] = real_posted
+
         j["first_seen"] = ledger[nu]
         j["discovered_at"] = ledger[nu]
-        # Keep real posted date if present; do not invent now_iso when missing
-        real_posted = str(j.get("posted") or "").strip()
         j["posted"] = real_posted
+
+        max_days = 14 if j.get("direct_ats") else 7
+        cutoff_iso = (now - timedelta(days=max_days)).strftime("%Y-%m-%dT%H:%M:%SZ")
         sort_key = real_posted if real_posted else j["first_seen"]
         if sort_key < cutoff_iso:
             continue
@@ -138,11 +150,15 @@ def main():
 
     merged.sort(key=lambda x: str(x.get("posted") or x.get("first_seen") or ""), reverse=True)
 
-    # Zero-wipe & >30% drop guards
     if len(merged) < MIN_GENERAL_JOBS:
-        raise SystemExit(f"GUARD BLOCKED: Only {len(merged)} jobs (< {MIN_GENERAL_JOBS}). Keeping previous jobs.json intact.")
+        raise SystemExit(f"GUARD BLOCKED: Only {len(merged)} jobs (< {MIN_GENERAL_JOBS}).")
     if prev_count >= MIN_GENERAL_JOBS and len(merged) < int(prev_count * (1.0 - MAX_DROP_RATIO)):
-        raise SystemExit(f"GUARD BLOCKED: Drop from {prev_count} to {len(merged)} exceeds 30% threshold.")
+        raise SystemExit(f"GUARD BLOCKED: Drop from {prev_count} to {len(merged)} exceeds 30%.")
+
+    sources_breakdown = {}
+    for x in merged:
+        s = str(x.get("source") or "Direct ATS")
+        sources_breakdown[s] = sources_breakdown.get(s, 0) + 1
 
     payload = {
         "generated_at": now_iso,
@@ -150,6 +166,7 @@ def main():
         "total": len(merged),
         "count": len(merged),
         "india_count": sum(1 for x in merged if x.get("country") == "India"),
+        "sources": sources_breakdown,
         "jobs": merged,
     }
     atomic_write_json(JOBS_FILE, payload)
@@ -162,11 +179,12 @@ def main():
         "prev_jobs": prev_count,
         "final_jobs": len(merged),
         "india_jobs": payload["india_count"],
+        "sources": sources_breakdown,
         "ledger_size": len(ledger),
         "workers": sorted(telemetry, key=lambda x: x["name"]),
     }
     atomic_write_json(HEALTH_FILE, health)
-    print(f"PIPELINE OK in {health['duration_sec']}s | {len(merged)} jobs ({payload['india_count']} India) | Ledger: {len(ledger)}")
+    print(f"PIPELINE OK in {health['duration_sec']}s | {len(merged)} jobs ({payload['india_count']} India) | Sources: {sources_breakdown}")
 
 if __name__ == "__main__":
     main()

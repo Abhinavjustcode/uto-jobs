@@ -30,7 +30,7 @@ def fetch_extra_jobs():
             t, c, u = (item.get("title") or "").strip(), (item.get("company_name") or "").strip(), (item.get("url") or "").strip()
             loc = (item.get("location") or "Worldwide Remote").strip()
             if t and c and u.startswith("https://"):
-                res.append({"title": t, "company": c, "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": item.get("pub_date") or now_iso, "direct_ats": False, "sources": ["WorkingNomads"], "tags": ["Remote", "WorkingNomads"]})
+                res.append({"title": t, "company": c, "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": item.get("pub_date") or "", "direct_ats": False, "sources": ["WorkingNomads"], "tags": ["Remote", "WorkingNomads"]})
         return res
 
     def src_hn_direct():
@@ -44,7 +44,7 @@ def fetch_extra_jobs():
             u = m.group(1)
             clean = re.sub(r"<[^>]+>", " ", txt).strip()
             comp = clean.split("|")[0][:65].strip() if "|" in clean else clean[:45].strip()
-            res.append({"title": "Software / AI Engineer (YC & HN Direct)", "company": comp or "YC Startup", "location": "Remote / Global", "country": "India" if "india" in clean.lower() else "Global", "url": u, "posted": h.get("created_at") or now_iso, "direct_ats": any(d in u for d in ("greenhouse.io", "lever.co", "ashbyhq.com", "workable.com")), "sources": ["HN Direct"], "tags": ["HN Direct", "Startup"]})
+            res.append({"title": "Software / AI Engineer (YC & HN Direct)", "company": comp or "YC Startup", "location": "Remote / Global", "country": "India" if "india" in clean.lower() else "Global", "url": u, "posted": h.get("created_at") or "", "direct_ats": any(d in u for d in ("greenhouse.io", "lever.co", "ashbyhq.com", "workable.com")), "sources": ["HN Direct"], "tags": ["HN Direct", "Startup"]})
         return res
 
     def src_remotive_dev():
@@ -54,7 +54,7 @@ def fetch_extra_jobs():
             u = (j.get("url") or "").strip()
             loc = (j.get("candidate_required_location") or "Worldwide").strip()
             if u.startswith("https://"):
-                res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": j.get("publication_date") or now_iso, "direct_ats": False, "sources": ["Remotive"], "tags": ["Remote", "Remotive"]})
+                res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": j.get("publication_date") or "", "direct_ats": False, "sources": ["Remotive"], "tags": ["Remote", "Remotive"]})
         return res
 
     def src_remotive_data():
@@ -64,7 +64,7 @@ def fetch_extra_jobs():
             u = (j.get("url") or "").strip()
             loc = (j.get("candidate_required_location") or "Worldwide").strip()
             if u.startswith("https://"):
-                res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": j.get("publication_date") or now_iso, "direct_ats": False, "sources": ["Remotive Data"], "tags": ["Remote", "AI / Data"]})
+                res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": j.get("publication_date") or "", "direct_ats": False, "sources": ["Remotive Data"], "tags": ["Remote", "AI / Data"]})
         return res
 
     def src_arbeitnow():
@@ -80,7 +80,7 @@ def fetch_extra_jobs():
                     u = (j.get("url") or "").strip()
                     loc = (j.get("location") or "Remote").strip()
                     if u.startswith("https://"):
-                        res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["Arbeitnow"], "tags": ["Tech", "Arbeitnow"]})
+                        res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": "", "direct_ats": False, "sources": ["Arbeitnow"], "tags": ["Tech", "Arbeitnow"]})
             except Exception:
                 break
         return res
@@ -90,7 +90,7 @@ def fetch_extra_jobs():
             u = (j.get("url") or "").strip()
             loc = (j.get("location") or "Remote").strip()
             if u.startswith("https://"):
-                res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["Arbeitnow"], "tags": ["Tech", "Arbeitnow"]})
+                res.append({"title": j.get("title", ""), "company": j.get("company_name", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": "", "direct_ats": False, "sources": ["Arbeitnow"], "tags": ["Tech", "Arbeitnow"]})
         return res
 
     def src_jobicy():
@@ -100,7 +100,7 @@ def fetch_extra_jobs():
             u = (j.get("url") or "").strip()
             loc = (j.get("jobGeo") or "Worldwide").strip()
             if u.startswith("https://"):
-                res.append({"title": j.get("jobTitle", ""), "company": j.get("companyName", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": j.get("pubDate") or now_iso, "direct_ats": False, "sources": ["Jobicy"], "tags": ["Remote", "Jobicy"]})
+                res.append({"title": j.get("jobTitle", ""), "company": j.get("companyName", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": j.get("pubDate") or "", "direct_ats": False, "sources": ["Jobicy"], "tags": ["Remote", "Jobicy"]})
         return res
 
     def src_himalayas():
@@ -116,7 +116,7 @@ def fetch_extra_jobs():
                     u = (j.get("applicationLink") or j.get("guid") or "").strip()
                     locs = ", ".join(j.get("locationRestrictions") or []) or "Worldwide Remote"
                     if u.startswith("https://"):
-                        res.append({"title": j.get("title", ""), "company": j.get("companyName", ""), "location": locs, "country": "India" if "india" in locs.lower() else "Global", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["Himalayas"], "tags": ["Remote", "Himalayas"]})
+                        res.append({"title": j.get("title", ""), "company": j.get("companyName", ""), "location": locs, "country": "India" if "india" in locs.lower() else "Global", "url": u, "posted": "", "direct_ats": False, "sources": ["Himalayas"], "tags": ["Remote", "Himalayas"]})
             except Exception:
                 break
         return res
@@ -126,7 +126,7 @@ def fetch_extra_jobs():
             u = (j.get("applicationLink") or j.get("guid") or "").strip()
             locs = ", ".join(j.get("locationRestrictions") or []) or "Worldwide Remote"
             if u.startswith("https://"):
-                res.append({"title": j.get("title", ""), "company": j.get("companyName", ""), "location": locs, "country": "India" if "india" in locs.lower() else "Global", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["Himalayas"], "tags": ["Remote", "Himalayas"]})
+                res.append({"title": j.get("title", ""), "company": j.get("companyName", ""), "location": locs, "country": "India" if "india" in locs.lower() else "Global", "url": u, "posted": "", "direct_ats": False, "sources": ["Himalayas"], "tags": ["Remote", "Himalayas"]})
         return res
 
     def src_remoteok():
@@ -138,7 +138,7 @@ def fetch_extra_jobs():
                     u = (j.get("url") or "").strip()
                     loc = (j.get("location") or "Worldwide Remote").strip()
                     if u.startswith("https://") and j.get("position"):
-                        res.append({"title": j.get("position", ""), "company": j.get("company", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": j.get("date") or now_iso, "direct_ats": False, "sources": ["RemoteOK"], "tags": ["Remote", "RemoteOK"]})
+                        res.append({"title": j.get("position", ""), "company": j.get("company", ""), "location": loc, "country": "India" if "india" in loc.lower() else "Global", "url": u, "posted": j.get("date") or "", "direct_ats": False, "sources": ["RemoteOK"], "tags": ["Remote", "RemoteOK"]})
         return res
 
     def src_wwr_prog():
@@ -150,7 +150,7 @@ def fetch_extra_jobs():
             u = (item.findtext("link") or "").strip()
             comp, title = (raw_t.split(":", 1)[0].strip(), raw_t.split(":", 1)[1].strip()) if ":" in raw_t else ("Remote Tech", raw_t)
             if u.startswith("https://"):
-                res.append({"title": title, "company": comp, "location": "Worldwide Remote", "country": "Global", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["WeWorkRemotely"], "tags": ["Remote", "WWR"]})
+                res.append({"title": title, "company": comp, "location": "Worldwide Remote", "country": "Global", "url": u, "posted": "", "direct_ats": False, "sources": ["WeWorkRemotely"], "tags": ["Remote", "WWR"]})
         return res
 
     def src_wwr_devops():
@@ -162,7 +162,7 @@ def fetch_extra_jobs():
             u = (item.findtext("link") or "").strip()
             comp, title = (raw_t.split(":", 1)[0].strip(), raw_t.split(":", 1)[1].strip()) if ":" in raw_t else ("Remote Cloud", raw_t)
             if u.startswith("https://"):
-                res.append({"title": title, "company": comp, "location": "Worldwide Remote", "country": "Global", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["WeWorkRemotely DevOps"], "tags": ["Remote", "DevOps"]})
+                res.append({"title": title, "company": comp, "location": "Worldwide Remote", "country": "Global", "url": u, "posted": "", "direct_ats": False, "sources": ["WeWorkRemotely DevOps"], "tags": ["Remote", "DevOps"]})
         return res
 
     def src_hasgeek():
@@ -176,7 +176,7 @@ def fetch_extra_jobs():
             u = (link_el.attrib.get("href", "") if link_el is not None else "").strip()
             comp = (entry.findtext("a:author/a:name", default="Indian Startup", namespaces=ns) or "").strip()
             if t and u.startswith("https://"):
-                res.append({"title": t, "company": comp, "location": "Bengaluru / India", "country": "India", "url": u, "posted": now_iso, "direct_ats": False, "sources": ["HasGeek India"], "tags": ["India", "HasGeek"]})
+                res.append({"title": t, "company": comp, "location": "Bengaluru / India", "country": "India", "url": u, "posted": "", "direct_ats": False, "sources": ["HasGeek India"], "tags": ["India", "HasGeek"]})
         return res
 
     def src_landingjobs():
@@ -189,7 +189,7 @@ def fetch_extra_jobs():
                 locs = [l.get("city", "") for l in (j.get("locations") or []) if l.get("city")]
                 loc = ", ".join(locs) or ("Remote" if j.get("remote") else "Europe / Global")
                 if t and u.startswith("https://"):
-                    res.append({"title": t, "company": str(j.get("company_name") or "Tech Co"), "location": loc, "country": "Global", "url": u, "posted": j.get("published_at") or now_iso, "direct_ats": False, "sources": ["Landing.jobs"], "tags": ["Tech", "Global"]})
+                    res.append({"title": t, "company": str(j.get("company_name") or "Tech Co"), "location": loc, "country": "Global", "url": u, "posted": j.get("published_at") or "", "direct_ats": False, "sources": ["Landing.jobs"], "tags": ["Tech", "Global"]})
         return res
 
     providers = [
