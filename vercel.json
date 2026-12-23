@@ -3,10 +3,19 @@
   "buildCommand": "",
   "outputDirectory": ".",
   "cleanUrls": true,
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- index.html vercel.json realtime-stream.js uto-pro.js uto-algo.js sw.js",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- index.html vercel.json sw.js",
   "headers": [
     {
       "source": "/jobs.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
       "headers": [
         {
           "key": "Cache-Control",

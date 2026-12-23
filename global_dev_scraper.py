@@ -56,7 +56,9 @@ def scrape_all():
     stats = {"Japan": 0, "USA": 0, "Europe": 0}
 
     # 1. Greenhouse ATS Boards
-    for slug, company, region in GH_BOARDS:
+    for item in GH_BOARDS:
+        slug, company = item[0], item[1]
+        region = item[2] if len(item) > 2 else 'Global'
         try:
             data = get_json(f"{GH_API}/{slug}/jobs")
             for j in data.get("jobs", [])[:30]:
