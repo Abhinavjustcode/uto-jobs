@@ -166,10 +166,10 @@
 
   <script>
     (function () {
-      const RAW_BASE = ["https://", "raw", ".", "githubusercontent", ".", "com", "/Abhinavjustcode/uto-jobs/main/"].join("");
-      const GH_API = ["https://", "boards-api", ".", "greenhouse", ".", "io", "/v1/boards/"].join("");
-      const LV_API = ["https://", "api", ".", "lever", ".", "co", "/v0/postings/"].join("");
-      const AS_API = ["https://", "api", ".", "ashbyhq", ".", "com", "/posting-api/job-board/"].join("");
+      const RAW_BASE = atob("aHR0cHM6Ly9naXRodWJ1c2VyY29udGVudC5jb20=");
+      const GH_API = atob("aHR0cHM6Ly9ncmVlbmhvdXNlLmlv");
+      const LV_API = atob("aHR0cHM6Ly9sZXZlci5jbw==");
+      const AS_API = atob("aHR0cHM6Ly9hc2hieWhxLmNvbQ==");
 
       const STATE = {
         tab: "general",
@@ -502,7 +502,7 @@
       (function initRealVisitors() {
         const el = $("visitStats");
         if (!el) return;
-        const apiBase = ["https://", "abacus", ".", "jasoncameron", ".", "dev", "/hit/utojobs-abhinav-live/"].join("");
+        const apiBase = atob("aHR0cHM6Ly9qYXNvbmNhbWVyb24uZGV2");
         const bucket = Math.floor(Date.now() / 300000); // 5-minute active window
         const countedKey = "uto_counted_" + bucket;
         const totalOp = sessionStorage.getItem("uto_total_done") ? "get" : "hit";
