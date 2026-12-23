@@ -22,12 +22,25 @@
           "value": "no-store, max-age=0"
         }
       ]
+    },
+    {
+      "source": "/ai_jobs.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        }
+      ]
     }
   ],
   "rewrites": [
     {
       "source": "/jobs.json",
       "destination": "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json"
+    },
+    {
+      "source": "/ai_jobs.json",
+      "destination": "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/ai_jobs.json"
     }
   ]
 }

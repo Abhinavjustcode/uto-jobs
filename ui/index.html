@@ -146,6 +146,7 @@
         <a class="nav-btn" href="https://linkedin.com" target="_blank" rel="noopener">Builder LinkedIn ↗</a>
         <a class="nav-btn love" href="love.html">♥ Love</a>
         <a class="nav-btn" href="trust.html">Disclosure &amp; Suggestions</a>
+        <button id="aiModeBtn" type="button" style="background:#1A1814;color:#F3EFE6;border-color:#1A1814;font-weight:700;">🤖 AI Opportunities</button>
         <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
       </div>
     </header>
@@ -177,7 +178,24 @@
         <button id="reset" type="button">Reset</button>
       </div>
 
-      <div class="hub-box">
+      
+      <div id="aiSectionBanner" style="display:none;margin-top:12px;padding:12px 14px;border:1.5px solid #1A1814;border-radius:10px;background:#EAE4D7;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <div>
+            <strong style="font-size:14px;">🤖 Dedicated AI Opportunities Hub (Isolated Feed — Zero General Blending)</strong>
+            <div style="font-size:12px;opacity:.8;">Hourly RLHF &amp; AI Trainers (Outlier, Mercor, DataAnnotation, Turing, Alignerr, Soul AI) + Frontier AI Labs &amp; India AI</div>
+          </div>
+          <button id="exitAiBtn" type="button" style="font-size:12px;font-weight:700;">← Back to All Jobs</button>
+        </div>
+        <div class="hub-chips" id="aiTrackChips">
+          <button data-aitrack="" class="on" type="button">All AI Roles</button>
+          <button data-aitrack="Hourly RLHF" type="button">⏱ Hourly AI / RLHF</button>
+          <button data-aitrack="India AI Lab" type="button">🇮🇳 India AI Labs</button>
+          <button data-aitrack="Frontier AI & MLOps" type="button">🧠 Frontier Labs &amp; MLOps</button>
+        </div>
+      </div>
+
+      <div class="hub-box" id="generalHubBox">
         <div class="hub-head">
           <span>India Hubs &amp; Direct Directories</span>
           <div class="hub-links">
@@ -618,5 +636,94 @@
   });
 })();
 </script><!-- /UTO-LIVE-BOOST -->
+<!-- UTO-AI-SECTION -->
+<script>
+(function() {
+  let AI_JOBS = [];
+  let aiMode = false;
+  let aiTrack = "";
+  const AI_RAW = "https://" + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/ai_jobs.json";
+
+  async function fetchAiJobs() {
+    for (const u of ["./ai_jobs.json", AI_RAW]) {
+      try {
+        const r = await fetch(u + "?t=" + Date.now(), { cache: "no-store" });
+        if (r.ok) {
+          const d = await r.json();
+          AI_JOBS = Array.isArray(d) ? d : (d.jobs || []);
+          const btn = document.getElementById("aiModeBtn");
+          if (btn && AI_JOBS.length) btn.textContent = `🤖 AI Opportunities (${AI_JOBS.length})`;
+          if (aiMode) renderAiSection();
+          break;
+        }
+      } catch (e) {}
+    }
+  }
+
+  function renderAiSection() {
+    const list = document.getElementById("list");
+    const countText = document.getElementById("countText");
+    if (!list) return;
+    const q = (document.getElementById("q")?.value || "").trim().toLowerCase();
+    const country = document.getElementById("country")?.value || "";
+    const filtered = AI_JOBS.filter((j) => {
+      if (aiTrack && j.ai_track !== aiTrack) return false;
+      if (country && j.country !== country) return false;
+      if (q && !`${j.title} ${j.company} ${j.location} ${j.ai_track}`.toLowerCase().includes(q)) return false;
+      return true;
+    });
+    if (countText) countText.textContent = `Showing ${filtered.length} dedicated AI opportunities (isolated from general feed)`;
+    list.innerHTML = filtered.slice(0, 120).map((j) => `
+      <article class="job ${j.pinned_portal ? "new" : ""}">
+        <div class="job-main">
+          <h3><a href="${j.url}" target="_blank" rel="noopener" style="text-decoration:none;">${j.title}</a></h3>
+          <div class="job-meta">
+            <strong>${j.company}</strong>
+            <span>• ${j.location || "Remote"}</span>
+            <span class="tag" style="background:#1A1814;color:#F3EFE6;">${j.ai_track || "AI"}</span>
+            <span class="tag">${j.country || "Global"}</span>
+            <span class="tag">${j.source || "Direct AI"}</span>
+          </div>
+        </div>
+        <div class="job-act">
+          <a class="apply" href="${j.url}" target="_blank" rel="noopener">Apply Direct ↗</a>
+        </div>
+      </article>
+    `).join("") || '<div style="padding:20px;">No matching AI roles for this filter.</div>';
+  }
+
+  function toggleAiMode(on) {
+    aiMode = on;
+    const banner = document.getElementById("aiSectionBanner");
+    const hub = document.getElementById("generalHubBox");
+    const more = document.getElementById("more");
+    if (banner) banner.style.display = aiMode ? "block" : "none";
+    if (hub) hub.style.display = aiMode ? "none" : "block";
+    if (more && aiMode) more.style.display = "none";
+    if (aiMode) renderAiSection();
+    else if (typeof window.render === "function") window.render();
+  }
+
+  window.addEventListener("DOMContentLoaded", () => {
+    fetchAiJobs();
+    setInterval(fetchAiJobs, 60000);
+    document.getElementById("aiModeBtn")?.addEventListener("click", () => toggleAiMode(!aiMode));
+    document.getElementById("exitAiBtn")?.addEventListener("click", () => toggleAiMode(false));
+    document.querySelectorAll("#aiTrackChips [data-aitrack]").forEach((b) => {
+      b.addEventListener("click", () => {
+        document.querySelectorAll("#aiTrackChips [data-aitrack]").forEach((x) => x.classList.remove("on"));
+        b.classList.add("on");
+        aiTrack = b.dataset.aitrack || "";
+        renderAiSection();
+      });
+    });
+    ["q", "country"].forEach((id) => {
+      document.getElementById(id)?.addEventListener("input", () => { if (aiMode) renderAiSection(); });
+      document.getElementById(id)?.addEventListener("change", () => { if (aiMode) renderAiSection(); });
+    });
+  });
+})();
+</script>
+<!-- /UTO-AI-SECTION -->
 </body>
 </html>
