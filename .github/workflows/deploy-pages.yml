@@ -4,13 +4,15 @@ on:
     branches: ["main"]
     paths:
       - "index.html"
-      - "uto-pro.js"
-      - "uto-algo.js"
-      - "uto-crazy.js"
-      - "realtime-stream.js"
+      - "ui/index.html"
       - "sw.js"
-      - "llms.txt"
-      - "robots.txt"
+      - "love.html"
+      - "trust.html"
+      - "jobs/**"
+      - "sitemap.xml"
+  workflow_run:
+    workflows: ["Unified UTO Jobs Pipeline"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -20,23 +22,20 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
-      - name: Deploy to GitHub Pages
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@v4

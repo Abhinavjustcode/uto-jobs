@@ -87,7 +87,7 @@ for title, slug, items in valid_buckets:
             "@type": "JobPosting",
             "title": it.get("title", "Software Role"),
             "description": f"{it.get('title')} at {it.get('company')} ({it.get('location')}). Direct ATS application on UTO Jobs.",
-            "datePosted": today,
+            "datePosted": (j.get("posted") or j.get("first_seen") or today)[:10],
             "validThrough": valid_till,
             "directApply": True,
             "employmentType": "INTERN" if "intern" in (it.get("level") or "").lower() else "FULL_TIME",
@@ -125,6 +125,6 @@ with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
 </head><body><p><a href="{SITE}/">← UTO Jobs Home</a></p><h1>UTO Jobs Directory ({len(valid_buckets)} Hiring Hubs)</h1><ul>{all_dir}</ul></body></html>""")
 
 with open("sitemap.xml", "w", encoding="utf-8") as f:
-    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n' + "\n".join(sitemap_rows) + "\n</urlset>\n")
+    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(sitemap_rows) + "\n</urlset>\n")
 
 print(f"✅ SEO Pages Updated Safely (index.html locked)")

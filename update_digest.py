@@ -16,7 +16,7 @@ now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 urls = [f"  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>"]
 Path("sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
-    '<urlset xmlns="http://sitemaps.org">\n'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "\n".join(urls) + "\n</urlset>\n",
     encoding="utf-8"
 )
