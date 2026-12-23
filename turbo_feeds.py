@@ -5,8 +5,17 @@ def fetch_json(url):
     with urllib.request.urlopen(req, timeout=6) as r:
         return json.loads(r.read().decode("utf-8"))
 
+def iso_utc(value):
+    """Source publish date as UTC ISO text, or "" when unknown."""
+    try:
+        d = datetime.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=datetime.timezone.utc)
+    return d.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
 def get_crazy_jobs():
-    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     new_jobs = []
     try:
         u1 = "https://remoteok." + "com/api"
@@ -18,8 +27,9 @@ def get_crazy_jobs():
                     "location": item.get("location") or "Worldwide Remote",
                     "country": "India" if "india" in (item.get("location") or "").lower() else "Global",
                     "url": item["url"],
-                    "posted": now,
+                    "posted": iso_utc(item.get("date")),
                     "direct_ats": False,
+                    "source": "RemoteOK",
                     "sources": ["RemoteOK"],
                     "tags": ["Remote", "Turbo"]
                 })
@@ -34,8 +44,9 @@ def get_crazy_jobs():
                 "location": item.get("candidate_required_location") or "Worldwide Remote",
                 "country": "India" if "india" in (item.get("candidate_required_location") or "").lower() else "Global",
                 "url": item["url"],
-                "posted": now,
+                "posted": iso_utc(item.get("publication_date")),
                 "direct_ats": False,
+                "source": "Remotive",
                 "sources": ["Remotive"],
                 "tags": ["Remote", "Turbo"]
             })

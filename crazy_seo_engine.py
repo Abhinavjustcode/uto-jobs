@@ -1,7 +1,7 @@
 import datetime, html, json, os, re
 from collections import defaultdict
 
-REAL_DOMAIN = "https://vercel.app"
+REAL_DOMAIN = "https://uto-jobs.vercel.app"
 OUT_DIR = "jobs"
 os.makedirs(OUT_DIR, exist_ok=True)
 

@@ -110,7 +110,7 @@
       const found = document.getElementById("fSource").value.trim();
       const msg = document.getElementById("fMsg").value.trim();
       if (GOOGLE_FORM_URL) window.open(GOOGLE_FORM_URL, "_blank", "noopener");
-      else window.open(""https://github.com" + encodeURIComponent(title || "UTO Jobs Suggestion") + "&body=" + encodeURIComponent(msg || "");
+      else window.open("https://github.com/Abhinavjustcode/uto-jobs/issues/new?title=" + encodeURIComponent("[Suggestion] " + name + " (" + found + ")") + "&body=" + encodeURIComponent(msg), "_blank", "noopener");
       document.getElementById("thanksBox").style.display = "block";
       this.reset();
     };

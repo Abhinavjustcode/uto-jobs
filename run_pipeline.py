@@ -120,6 +120,9 @@ def main():
     for j in prev_jobs:
         nu = normalize_url(j.get("url", ""))
         if nu:
+            # Saved RemoteOK/Remotive dates were the crawl time, not the publish date.
+            if "remoteok." in nu or "remotive." in nu:
+                j["posted"] = ""
             pool_map[nu] = j
 
     for shard_file in sorted(SHARDS_DIR.glob("*.json")):
@@ -127,7 +130,7 @@ def main():
             nu = normalize_url(j.get("url", ""))
             if not nu:
                 continue
-            if nu not in pool_map or len(json.dumps(j)) > len(json.dumps(pool_map[nu])):
+            if nu not in pool_map or shard_file.stem == "turbo_feeds" or len(json.dumps(j)) > len(json.dumps(pool_map[nu])):
                 pool_map[nu] = j
 
     ai_block_rx = re.compile(r"openai\.com|anthropic\.com|perplexity|harvey|cognition|scaleai|togetherai|snorkelai", re.I)

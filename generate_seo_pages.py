@@ -1,7 +1,7 @@
 import datetime, glob, html, json, os, re
 from collections import defaultdict
 
-SITE = "https://vercel.app"
+SITE = "https://uto-jobs.vercel.app"
 OUT_DIR = "jobs"
 os.makedirs(OUT_DIR, exist_ok=True)
 today = datetime.date.today().isoformat()

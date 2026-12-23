@@ -94,6 +94,9 @@
           <option value="">All countries</option>
           <option value="India">India</option>
           <option value="Global">Global</option>
+          <option value="Europe">Europe</option>
+          <option value="USA">USA</option>
+          <option value="Japan">Japan</option>
         </select>
         <select id="mode">
           <option value="">Any work mode</option>
@@ -309,7 +312,8 @@
 
           if (q) {
             const full = `${j.title} ${j.company} ${j.location} ${j.source || ""} ${j.ai_track || ""}`.toLowerCase();
-            if (!full.includes(q)) return false;
+            const words = (full + (j.remote ? " remote" : "") + " " + (j.category || "")).toLowerCase();
+            if (!q.split(/\s+/).every((w) => words.includes(w))) return false;
           }
           return true;
         });
