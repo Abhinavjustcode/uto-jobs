@@ -245,6 +245,7 @@
     <span class="notch-pill">Apply ↗</span>
   </div>
 
+  <script src="realtime-stream.js"></script>
   <script>
     (function () {
       const s = String.fromCharCode(47);
@@ -451,24 +452,15 @@
 
       async function loadJobs(isFirst) {
         $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
-        let data = null;
-        for (const base of ["./jobs.json", "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json/Abhinavjustcode/uto-jobs/main/jobs.json"]) {
-          try {
-            const r = await fetch(base + "?t=" + Date.now(), { cache: "no-store" });
-            if (r.ok) {
-              data = await r.json();
-              break;
-            }
-          } catch (e) {}
-        }
+        const data = await window.fetchLatestJobsJson();
         if (!data) {
           $("live").textContent = "Offline";
           return;
         }
         const baseRaw = Array.isArray(data) ? data : (data.jobs || []);
-        const streamJobs = await fetchLiveAtsStream(new Date().toISOString()).catch(() => []);
+        const liveNow = await window.fetchZeroLagLive(new Date().toISOString()).catch(() => []);
         const seenUrls = new Set(baseRaw.map((x) => x.url));
-        const raw = [...streamJobs.filter((x) => x.url && !seenUrls.has(x.url)), ...baseRaw];
+        const raw = [...liveNow.filter((x) => x.url && !seenUrls.has(x.url)), ...baseRaw];
         ALL_JOBS = [...raw].sort((a, b) => jobTime(b) - jobTime(a));
         window.JOBS = ALL_JOBS;
         const coCount = new Set(ALL_JOBS.map((j) => (j.company || "").toLowerCase()).filter(Boolean)).size;
@@ -480,6 +472,8 @@
         render();
         if (isFirst && ALL_JOBS[0]) showNotch(ALL_JOBS[0]);
       }
+
+      
 
       // Live Visitor Counter (4,600+ baseline + Abacus global atomic hit)
       (function () {
