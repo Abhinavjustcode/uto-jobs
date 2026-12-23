@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """Unified atomic pipeline: runs multi-source scrapers in isolated shards, locks first_seen, and enforces zero-wipe guards."""
 import json
@@ -129,8 +130,31 @@ def main():
             if nu not in pool_map or len(json.dumps(j)) > len(json.dumps(pool_map[nu])):
                 pool_map[nu] = j
 
+    ai_block_rx = re.compile(r"openai\.com|anthropic\.com|perplexity|harvey|cognition|scaleai|togetherai|snorkelai", re.I)
+    def infer_src(j):
+        s = str(j.get("source") or "").strip()
+        if s and s != "None":
+            return s
+        srcs = [str(x).strip() for x in (j.get("sources") or []) if str(x).strip()]
+        if srcs:
+            return srcs[0]
+        u = str(j.get("url") or "").lower()
+        if "greenhouse.io" in u: return "Greenhouse ATS"
+        if "lever.co" in u: return "Lever ATS"
+        if "ashbyhq.com" in u: return "Ashby ATS"
+        if "wellfound.com" in u: return "Wellfound"
+        if "linkedin.com" in u: return "LinkedIn"
+        if "indeed." in u: return "Indeed"
+        if "himalayas.app" in u: return "Himalayas"
+        if "arbeitnow.com" in u: return "Arbeitnow"
+        if "weworkremotely.com" in u: return "WeWorkRemotely"
+        return "Discovery Feed"
+
     merged = []
     for nu, j in pool_map.items():
+        if ai_block_rx.search(nu):
+            continue
+        j["source"] = infer_src(j)
         real_posted = str(j.get("posted") or "").strip()
         if nu not in ledger:
             ledger[nu] = real_posted or str(j.get("first_seen") or now_iso)
