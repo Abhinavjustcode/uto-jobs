@@ -143,7 +143,7 @@
       <div class="right">
         <span class="pill"><i class="dot green"></i><span id="visitCount">1 Live • 4,602 Visits</span></span>
         <span class="pill"><i class="dot"></i><span id="live">Loading jobs…</span></span>
-        <a class="nav-btn" href="https://linkedin.com" target="_blank" rel="noopener">Builder LinkedIn ↗</a>
+        <a class="nav-btn" href="https://linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener">Builder LinkedIn ↗</a>
         <a class="nav-btn love" href="love.html">♥ Love</a>
         <a class="nav-btn" href="trust.html">Disclosure &amp; Suggestions</a>
         <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
@@ -226,7 +226,7 @@
       </div>
       <div style="display:flex;gap:14px;flex-wrap:wrap;">
         <a href="love.html" style="font-weight:700;color:var(--new);text-decoration:underline;">♥ Wall of Love</a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;">Built by Abhinav Dwivedi (LinkedIn ↗)</a>
+        <a href="https://linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;">Built by Abhinav Dwivedi (LinkedIn ↗)</a>
         <a href="trust.html" style="font-weight:700;text-decoration:underline;">Public Disclosure &amp; Suggestions →</a>
       </div>
     </section>
@@ -397,7 +397,7 @@
       async function loadJobs(isFirst) {
         $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
         let data = null;
-        for (const base of ["https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json"]) {
+        for (const base of ["./jobs.json", GH_RAW, "./seed_jobs.json"]) {
           try {
             const r = await fetch(base + "?t=" + Date.now(), { cache: "no-store" });
             if (r.ok) {
