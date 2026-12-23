@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install -q httpx requests aiohttp beautifulsoup4
+        run: pip install -q httpx requests aiohttp beautifulsoup4 python-jobspy==1.5.0
       - name: Run Fast Pulse, AI Scraper & Atomic Merge
         run: |
           python3 fast_pulse.py
@@ -71,4 +71,9 @@ jobs:
       - name: Start the next run
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run pipeline.yml --repo "$GITHUB_REPOSITORY" --ref main
+        run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run pipeline.yml --repo "$GITHUB_REPOSITORY" --ref main && exit 0
+            sleep 60
+          done
+          exit 1

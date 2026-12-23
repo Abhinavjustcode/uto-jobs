@@ -50,7 +50,7 @@ def parse_posted(v, now):
             d = d if d.tzinfo else d.replace(tzinfo=timezone.utc)
         else:
             x = v if isinstance(v, date) else date.fromisoformat(s[:10])
-            d = datetime(x.year, x.month, x.day, 12, 0, 0, tzinfo=timezone.utc)
+            d = datetime(x.year, x.month, x.day, tzinfo=timezone.utc)
     except Exception:
         return None
     return min(d, now).isoformat()

@@ -29,6 +29,7 @@ SOURCES = [
     ("global_dev", ["python3", "global_dev_scraper.py"], 60, 10),
     ("extra_feeds", ["python3", "extra_feeds.py"], 45, 7),
     ("turbo_feeds", ["python3", "turbo_feeds.py"], 45, 7),
+    ("jobspy_india", ["python3", "jobspy_india.py", "--pairs", "8", "--results", "25"], 150, 3),
     ("ncs_india", ["python3", "fetch_ncs_india.py"], 45, 10),
 ]
 
