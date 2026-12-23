@@ -259,7 +259,7 @@
         ai: ["ai", "ml", "machine learning", "llm", "genai", "data scientist", "deep learning"]
       };
 
-      let ALL_JOBS = [];
+      window.ALL_JOBS = []; let ALL_JOBS = window.ALL_JOBS;
       let shown = 50;
       let savedOnly = false;
       let activeHub = "";
@@ -353,7 +353,7 @@
         });
       }
 
-      function render() {
+      window.render = function render() {
         const list = filteredJobs();
         const slice = list.slice(0, shown);
         const now = Date.now();
@@ -533,17 +533,12 @@
       }, 22000);
     })();
   </script>
-<!-- UTO-LIVE-BOOST -->
-<script>
+<!-- UTO-LIVE-BOOST --><script>
 (function() {
-  const OWNER = "Abhinavjustcode";
-  const REPO = "uto-jobs";
-  const API_COMMIT = ["https://", "github.com", OWNER, "/", REPO, "/commits/main"].join("");
-  const RAW_BASE = ["https://", "githubusercontent.com", OWNER, "/", REPO, "/"].join("");
+  const API_COMMIT = "https://github.com/repos/Abhinavjustcode/uto-jobs/commits/main";
+  const RAW_BASE = "https://githubusercontent.com/Abhinavjustcode/uto-jobs/";
+  let cachedSha = "", shaCheckedAt = 0;
 
-  // Intercept jobs.json fetches to resolve latest commit SHA (0-second CDN cache!)
-  let cachedSha = "";
-  let shaCheckedAt = 0;
   async function getLatestRawUrl() {
     const now = Date.now();
     if (!cachedSha || now - shaCheckedAt > 25000) {
@@ -551,10 +546,7 @@
         const r = await origFetch(API_COMMIT, { headers: { Accept: "application/vnd.github.sha" }, cache: "no-store" });
         if (r.ok) {
           const sha = (await r.text()).trim();
-          if (/^[0-9a-f]{7,40}$/i.test(sha)) {
-            cachedSha = sha;
-            shaCheckedAt = now;
-          }
+          if (/^[0-9a-f]{7,40}$/i.test(sha)) { cachedSha = sha; shaCheckedAt = now; }
         }
       } catch (e) {}
     }
@@ -563,7 +555,7 @@
 
   const origFetch = window.fetch.bind(window);
   window.fetch = async function(input, init) {
-    if (typeof input === "string" && input.includes("jobs.json") && !input.includes("github.com")) {
+    if (typeof input === "string" && input.includes("jobs.json") && !input.includes("githubusercontent.com")) {
       try {
         const liveUrl = await getLatestRawUrl();
         const res = await origFetch(liveUrl, { cache: "no-store" });
@@ -573,17 +565,15 @@
     return origFetch(input, init);
   };
 
-  // Browser-direct live ATS pulse (pulls brand-new openings directly from Greenhouse/Lever/Himalayas)
   async function pullBrowserLiveATS() {
-    const ghBoards = ["razorpay", "cred", "groww", "swiggy", "zomato", "phonepe", "databricks", "anthropic", "stripe", "figma", "openai", "notion", "linear", "vercel", "gitlab", "fivetran"];
+    const boards = ["razorpay","cred","groww","swiggy","zomato","phonepe","databricks","anthropic","stripe","figma","openai","notion","linear","vercel","gitlab","fivetran"];
     const fresh = [];
-    await Promise.allSettled(ghBoards.map(async (slug) => {
+    await Promise.allSettled(boards.map(async (slug) => {
       try {
-        const u = ["https://", "boards-api.greenhouse.io/v1/boards/", slug, "/jobs"].join("");
-        const r = await origFetch(u, { cache: "no-store" });
+        const r = await origFetch("https://boards-api.greenhouse.io/v1/boards/" + slug + "/jobs", { cache: "no-store" });
         if (!r.ok) return;
         const d = await r.json();
-        const cutoff = Date.now() - 3600000; // last 60 mins
+        const cutoff = Date.now() - 3600000;
         for (const j of (d.jobs || [])) {
           const ts = new Date(j.updated_at || 0).getTime();
           if (ts >= cutoff && j.absolute_url && j.title) {
@@ -611,23 +601,22 @@
         }
       } catch (e) {}
     }));
-    if (fresh.length && typeof window.ALL_JOBS !== "undefined" && Array.isArray(window.ALL_JOBS)) {
-      const seenUrls = new Set(window.ALL_JOBS.map((x) => x.url));
-      const brandNew = fresh.filter((x) => !seenUrls.has(x.url));
+    if (fresh.length && Array.isArray(window.ALL_JOBS)) {
+      const seen = new Set(window.ALL_JOBS.map((x) => x.url));
+      const brandNew = fresh.filter((x) => !seen.has(x.url));
       if (brandNew.length) {
         brandNew.sort((a, b) => new Date(b.posted) - new Date(a.posted));
-        window.ALL_JOBS = [...brandNew, ...window.ALL_JOBS];
+        window.ALL_JOBS.unshift(...brandNew);
         if (typeof window.render === "function") window.render();
       }
     }
   }
 
   window.addEventListener("DOMContentLoaded", () => {
-    setTimeout(pullBrowserLiveATS, 800);
+    setTimeout(pullBrowserLiveATS, 600);
     setInterval(pullBrowserLiveATS, 45000);
   });
 })();
-</script>
-<!-- /UTO-LIVE-BOOST -->
+</script><!-- /UTO-LIVE-BOOST -->
 </body>
 </html>
