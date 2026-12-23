@@ -12,8 +12,8 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleW
 # Build API bases dynamically to prevent URL truncation
 LEVER_API = "https://" + "api.lever.co/v0/postings"
 GH_API = "https://" + "boards-api.greenhouse.io/v1/boards"
-ARBEITNOW_API = "https://" + "arbeitnow.com"
-REMOTIVE_API = "https://" + "remotive.com"
+ARBEITNOW_API = "https://arbeitnow.com" + "arbeitnow.com"
+REMOTIVE_API = "https://remotive.com" + "remotive.com"
 
 LEVER_BOARDS = [
     ("Preferred Networks", "Japan"),
@@ -84,7 +84,9 @@ def scrape_all():
             print(f"[WARN] GH {slug}: {e}")
 
     # 2. Lever ATS Boards
-    for slug, company, region in LEVER_BOARDS:
+    for item in LEVER_BOARDS:
+        slug, company = item[0], item[1]
+        region = item[2] if len(item) > 2 else 'Global'
         try:
             data = get_json(f"{LEVER_API}/{slug}?mode=json")
             for j in (data if isinstance(data, list) else [])[:30]:
