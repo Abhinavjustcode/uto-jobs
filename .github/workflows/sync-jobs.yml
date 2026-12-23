@@ -25,23 +25,21 @@ jobs:
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-      - name: Run job sync
+      - name: Run full job & AI sync
         run: |
-          if [ -f finalize_jobs.py ]; then
-            python finalize_jobs.py
-          elif [ -f sync_jobs.py ]; then
-            python sync_jobs.py --region all
-          fi
+          if [ -f sync_jobs.py ]; then python sync_jobs.py --region all || true; fi
+          if [ -f ai_opportunities_scraper.py ]; then python ai_opportunities_scraper.py || true; fi
+          if [ -f finalize_jobs.py ]; then python finalize_jobs.py || true; fi
 
-      - name: Commit & Push only if jobs changed
+      - name: Commit & Push if updated
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@github.com"
-          git add jobs.json
+          git add jobs.json ai_jobs.json last_good/ pipeline_health.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
-            git commit -m "chore: auto-sync jobs.json"
+            git commit -m "chore: cloud auto-sync jobs"
             git pull --rebase origin main
             git push origin main
           else
-            echo "No new jobs found. Skipping push to save Vercel quota."
+            echo "No new jobs found."
           fi
