@@ -158,6 +158,9 @@ def main():
     for nu, j in pool_map.items():
         if ai_block_rx.search(nu):
             continue
+        # Google News search hits (the "X Hiring" feed) are web pages, not job openings.
+        if "news.google." in nu:
+            continue
         j["source"] = infer_src(j)
         real_posted = str(j.get("posted") or "").strip()
         if nu not in ledger:
