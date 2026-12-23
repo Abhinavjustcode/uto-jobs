@@ -394,6 +394,61 @@
         }).join("");
       }
 
+      
+      async function fetchLiveAtsStream(nowIso) {
+        const feeds = [
+          ["GH", "databricks", "https://boards-api.greenhouse.io/v1/boards/databricks/jobs"],
+          ["GH", "stripe", "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"],
+          ["GH", "anthropic", "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"],
+          ["GH", "razorpay", "https://boards-api.greenhouse.io/v1/boards/razorpay/jobs"],
+          ["GH", "cloudflare", "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs"],
+          ["GH", "gitlab", "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs"],
+          ["ASH", "openai", "https://ashbyhq.com/posting-api/job-board/openai"],
+          ["ASH", "perplexity", "https://ashbyhq.com/posting-api/job-board/perplexity"],
+          ["ASH", "linear", "https://ashbyhq.com/posting-api/job-board/linear"],
+          ["ROK", "remoteok", "https://remoteok.com/api"]
+        ];
+        const live = [];
+        await Promise.allSettled(feeds.map(async ([t, slug, u]) => {
+          const ctrl = new AbortController();
+          const tid = setTimeout(() => ctrl.abort(), 3500);
+          try {
+            const r = await fetch(u, { signal: ctrl.signal });
+            clearTimeout(tid);
+            if (!r.ok) return;
+            const d = await r.json();
+            if (t === "GH") {
+              (d.jobs || []).slice(0, 15).forEach(j => live.push({
+                id: "stream-gh-" + j.id, title: j.title, company: slug[0].toUpperCase() + slug.slice(1),
+                location: (j.location && j.location.name) || "Remote",
+                country: /india|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|noida/i.test((j.location && j.location.name) || "") ? "India" : "Global",
+                remote: /remote/i.test((j.location && j.location.name) || ""),
+                level: /senior|staff|lead/i.test(j.title) ? "senior" : (/intern/i.test(j.title) ? "intern" : "mid"),
+                category: "Engineering", source: "Greenhouse Live", url: j.absolute_url,
+                posted: j.updated_at || nowIso, discovered_at: nowIso
+              }));
+            } else if (t === "ASH") {
+              (d.jobs || []).slice(0, 12).forEach(j => live.push({
+                id: "stream-ash-" + j.id, title: j.title, company: slug[0].toUpperCase() + slug.slice(1),
+                location: j.location || "Remote", country: j.isRemote ? "Remote" : "Global",
+                remote: !!j.isRemote, level: /senior/i.test(j.title) ? "senior" : "mid",
+                category: j.department || "Engineering", source: "Ashby Live", url: j.jobUrl,
+                posted: j.publishedAt || nowIso, discovered_at: nowIso
+              }));
+            } else if (t === "ROK" && Array.isArray(d)) {
+              d.slice(1, 20).forEach(j => { if (j && j.url) live.push({
+                id: "stream-rok-" + j.id, title: j.position, company: j.company,
+                location: j.location || "Remote", country: "Remote", remote: true,
+                level: /senior/i.test(j.position) ? "senior" : "mid",
+                category: "Engineering", source: "RemoteOK Live", url: j.url,
+                posted: j.date || nowIso, discovered_at: nowIso
+              }); });
+            }
+          } catch (e) { clearTimeout(tid); }
+        }));
+        return live;
+      }
+
       async function loadJobs(isFirst) {
         $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
         let data = null;
@@ -410,7 +465,10 @@
           $("live").textContent = "Offline";
           return;
         }
-        const raw = Array.isArray(data) ? data : (data.jobs || []);
+        const baseRaw = Array.isArray(data) ? data : (data.jobs || []);
+        const streamJobs = await fetchLiveAtsStream(new Date().toISOString()).catch(() => []);
+        const seenUrls = new Set(baseRaw.map((x) => x.url));
+        const raw = [...streamJobs.filter((x) => x.url && !seenUrls.has(x.url)), ...baseRaw];
         ALL_JOBS = [...raw].sort((a, b) => jobTime(b) - jobTime(a));
         window.JOBS = ALL_JOBS;
         const coCount = new Set(ALL_JOBS.map((j) => (j.company || "").toLowerCase()).filter(Boolean)).size;
