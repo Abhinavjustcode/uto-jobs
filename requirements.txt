@@ -1,4 +1,4 @@
-httpx>=0.27
+httpx>=0.29.0
 # optional, only for --crawl (then run: crawl4ai-setup)
 # crawl4ai
 python-jobspy
