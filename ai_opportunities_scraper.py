@@ -103,7 +103,7 @@ def scrape_gh(board):
     slug, company, default_region = board
     out = []
     try:
-        data = fetch_json(f"https://greenhouse.io{slug}/jobs")
+        data = fetch_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
         for j in data.get("jobs", []):
             title = clean(j.get("title"))
             url = (j.get("absolute_url") or "").strip()
@@ -136,7 +136,7 @@ def scrape_lever(board):
     slug, company, default_region = board
     out = []
     try:
-        data = fetch_json(f"https://lever.co{slug}?mode=json")
+        data = fetch_json(f"https://api.lever.co/v0/postings/{slug}?mode=json")
         for j in (data if isinstance(data, list) else []):
             title = clean(j.get("text"))
             url = (j.get("hostedUrl") or "").strip()
@@ -170,7 +170,7 @@ def scrape_ashby(board):
     slug, company, default_region = board
     out = []
     try:
-        data = fetch_json(f"https://ashbyhq.com{slug}")
+        data = fetch_json(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")
         for j in data.get("jobs", []):
             title = clean(j.get("title"))
             url = (j.get("jobUrl") or j.get("applyUrl") or "").strip()
@@ -202,7 +202,7 @@ def scrape_ashby(board):
 def scrape_aijobs_net():
     out = []
     try:
-        data = fetch_json("https://aijobs.net")
+        data = fetch_json("https://aijobs.net/api/jobs/")
         items = data if isinstance(data, list) else data.get("results", data.get("jobs", []))
         for j in items[:150]:
             title = clean(j.get("title"))
@@ -210,7 +210,7 @@ def scrape_aijobs_net():
             if not title or not url:
                 continue
             if not url.startswith("http"):
-                url = "https://aijobs.net" + url
+                url = "https://aijobs.net/api/jobs/" + url
             company = clean(j.get("company_name") or j.get("company") or "AI Company")
             loc = clean(j.get("location") or "Remote")
             is_india = bool(INDIA_RX.search(f"{loc} {title}"))

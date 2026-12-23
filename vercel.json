@@ -36,11 +36,11 @@
   "rewrites": [
     {
       "source": "/jobs.json",
-      "destination": "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json"
+      "destination": "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json"
     },
     {
       "source": "/ai_jobs.json",
-      "destination": "https://githubusercontent.com/Abhinavjustcode/uto-jobs/main/ai_jobs.json"
+      "destination": "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/ai_jobs.json"
     }
   ]
 }
