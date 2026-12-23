@@ -204,6 +204,13 @@
         return String(u || "").trim().replace(/[?#].*$/, "").replace(/\/+$/, "").toLowerCase();
       }
 
+      function rankTs(j) {
+        const p = parseTs(j.posted);
+        const f = parseTs(j.first_seen || j.discovered_at);
+        const threeDaysAgo = Date.now() - 3 * 86400000;
+        if (p && p < threeDaysAgo) return p;
+        return Math.max(p, f);
+      }
       function parseTs(iso) {
         if (!iso) return 0;
         const t = new Date(iso).getTime();
@@ -457,7 +464,7 @@
 
         if (changed) {
           const target = STATE.tab === "ai" ? STATE.aiJobs : STATE.generalJobs;
-          target.sort((a, b) => (parseTs(b.posted) || parseTs(b.first_seen || b.discovered_at)) - (parseTs(a.posted) || parseTs(a.first_seen || a.discovered_at)));
+          target.sort((a, b) => rankTs(b) - rankTs(a));
           render();
         } else {
           $("genCountBadge").textContent = String(STATE.generalJobs.length);

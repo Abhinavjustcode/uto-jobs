@@ -148,7 +148,15 @@ def main():
             continue
         merged.append(j)
 
-    merged.sort(key=lambda x: str(x.get("posted") or x.get("first_seen") or ""), reverse=True)
+    def freshness_rank(j):
+        p = str(j.get("posted") or "")
+        f = str(j.get("first_seen") or "")
+        # If posted is older than 3 days, rank by posted; otherwise rank by whichever of (posted, first_seen) is newer
+        cutoff_3d = (now - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        if p and p < cutoff_3d:
+            return p
+        return max(p, f)
+    merged.sort(key=freshness_rank, reverse=True)
 
     if len(merged) < MIN_GENERAL_JOBS:
         raise SystemExit(f"GUARD BLOCKED: Only {len(merged)} jobs (< {MIN_GENERAL_JOBS}).")
