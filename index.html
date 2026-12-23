@@ -166,10 +166,10 @@
 
   <script>
     (function () {
-      const RAW_BASE = atob("aHR0cHM6Ly9naXRodWJ1c2VyY29udGVudC5jb20=");
-      const GH_API = atob("aHR0cHM6Ly9ncmVlbmhvdXNlLmlv");
-      const LV_API = atob("aHR0cHM6Ly9sZXZlci5jbw==");
-      const AS_API = atob("aHR0cHM6Ly9hc2hieWhxLmNvbQ==");
+      const RAW_BASE = atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9tYWluLw==");
+      const GH_API = atob("aHR0cHM6Ly9ib2FyZHMtYXBpLmdyZWVuaG91c2UuaW8vdjEvYm9hcmRzLw==");
+      const LV_API = atob("aHR0cHM6Ly9hcGkubGV2ZXIuY28vdjAvcG9zdGluZ3Mv");
+      const AS_API = atob("aHR0cHM6Ly9hcGkuYXNoYnlocS5jb20vcG9zdGluZy1hcGkvam9iLWJvYXJkLw==");
 
       const STATE = {
         tab: "general",
@@ -502,7 +502,7 @@
       (function initRealVisitors() {
         const el = $("visitStats");
         if (!el) return;
-        const apiBase = atob("aHR0cHM6Ly9qYXNvbmNhbWVyb24uZGV2");
+        const apiBase = atob("aHR0cHM6Ly9hYmFjdXMuamFzb25jYW1lcm9uLmRldi9oaXQvdXRvam9icy1hYmhpbmF2LWxpdmUv");
         const bucket = Math.floor(Date.now() / 300000); // 5-minute active window
         const countedKey = "uto_counted_" + bucket;
         const totalOp = sessionStorage.getItem("uto_total_done") ? "get" : "hit";
