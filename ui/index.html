@@ -451,27 +451,48 @@
       }
 
       async function loadJobs(isFirst) {
-        $("live").textContent = isFirst ? "Loading…" : "Refreshing…";
+        const applyPool = (rawList, genAt) => {
+          ALL_JOBS = [...rawList].sort((a, b) => jobTime(b) - jobTime(a));
+          window.JOBS = ALL_JOBS;
+          const coCount = new Set(ALL_JOBS.map((j) => (j.company || "").toLowerCase()).filter(Boolean)).size;
+          const srcCount = new Set(ALL_JOBS.map((j) => (j.source || "").toLowerCase()).filter(Boolean)).size;
+          $("live").textContent = `${ALL_JOBS.length.toLocaleString()} jobs • ${coCount} companies • ${srcCount} sources`;
+          if (genAt) lastSyncLabel = `Synced ${timeAgo(new Date(genAt).getTime())}`;
+          populateDropdowns();
+          render();
+        };
+
+        // Stage 1: Instant <150ms local paint on first load
+        if (isFirst && !ALL_JOBS.length) {
+          fetch("./seed_jobs.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(sd => {
+            if (sd && !ALL_JOBS.length) {
+              const sjobs = Array.isArray(sd) ? sd : (sd.jobs || []);
+              if (sjobs.length) applyPool(sjobs, sd.generated_at);
+            }
+          }).catch(() => {});
+        }
+
+        // Stage 2: Exact latest commit-SHA jobs.json from GitHub Raw (zero CDN lag)
         const data = await window.fetchLatestJobsJson();
         if (!data) {
-          $("live").textContent = "Offline";
+          if (!ALL_JOBS.length) $("live").textContent = "Offline";
           return;
         }
         const baseRaw = Array.isArray(data) ? data : (data.jobs || []);
-        const liveNow = await window.fetchZeroLagLive(new Date().toISOString()).catch(() => []);
-        const seenUrls = new Set(baseRaw.map((x) => x.url));
-        const raw = [...liveNow.filter((x) => x.url && !seenUrls.has(x.url)), ...baseRaw];
-        ALL_JOBS = [...raw].sort((a, b) => jobTime(b) - jobTime(a));
-        window.JOBS = ALL_JOBS;
-        const coCount = new Set(ALL_JOBS.map((j) => (j.company || "").toLowerCase()).filter(Boolean)).size;
-        const srcCount = new Set(ALL_JOBS.map((j) => (j.source || "").toLowerCase()).filter(Boolean)).size;
-        $("live").textContent = `${ALL_JOBS.length.toLocaleString()} jobs • ${coCount} companies • ${srcCount} sources`;
-        lastSyncLabel = data.generated_at ? `Synced ${timeAgo(new Date(data.generated_at).getTime())}` : "Synced just now";
         nextSyncSec = 60;
-        populateDropdowns();
-        render();
+        applyPool(baseRaw, data.generated_at);
         if (isFirst && ALL_JOBS[0]) showNotch(ALL_JOBS[0]);
+
+        // Stage 3: Non-blocking live 12-board ATS stream merged on top
+        window.fetchZeroLagLive(new Date().toISOString()).then((liveNow) => {
+          if (!liveNow || !liveNow.length) return;
+          const seenUrls = new Set(baseRaw.map((x) => x.url));
+          const fresh = liveNow.filter((x) => x.url && !seenUrls.has(x.url));
+          if (fresh.length) applyPool([...fresh, ...baseRaw], new Date().toISOString());
+        }).catch(() => {});
       }
+
+      
 
       
 
