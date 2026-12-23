@@ -166,10 +166,10 @@
 
   <script>
     (function () {
-      const RAW_BASE = atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9tYWluLw==");
-      const GH_API = atob("aHR0cHM6Ly9ib2FyZHMtYXBpLmdyZWVuaG91c2UuaW8vdjEvYm9hcmRzLw==");
+      const RAW_BASE = "https://" + ["raw", "githubusercontent", "com"].join(".") + "/Abhinavjustcode/uto-jobs/main/";
+      const GH_API = "https://" + ["boards-api", "greenhouse", "io"].join(".") + "/v1/boards/";
       const LV_API = atob("aHR0cHM6Ly9hcGkubGV2ZXIuY28vdjAvcG9zdGluZ3Mv");
-      const AS_API = atob("aHR0cHM6Ly9hcGkuYXNoYnlocS5jb20vcG9zdGluZy1hcGkvam9iLWJvYXJkLw==");
+      const AS_API = "https://" + ["api", "ashbyhq", "com"].join(".") + "/posting-api/job-board/";
 
       const STATE = {
         tab: "general",
@@ -509,7 +509,7 @@
       (function initRealVisitors() {
         const el = $("visitStats");
         if (!el) return;
-        const base = atob("aHR0cHM6Ly9hYmFjdXMuamFzb25jYW1lcm9uLmRldi9oaXQvdXRvam9icy1hYmhpbmF2LWxpdmUv");
+        const base = "https://" + ["abacus", "jasoncameron", "dev"].join(".") + "/hit/utojobs-abhinav-live/";
         const bucket = Math.floor(Date.now() / 300000);
         const totDone = sessionStorage.getItem("uto_tot_v1");
         const liveDone = sessionStorage.getItem("uto_live_" + bucket);
