@@ -266,7 +266,7 @@
   <script>
     (function () {
       const s = String.fromCharCode(47);
-      const GH_RAW = "https:" + s + s + "githubusercontent.com" + s + "Abhinavjustcode" + s + "uto-jobs" + s + "main" + s + "jobs.json";
+      const GH_RAW = "https:" + s + s + "raw." + "githubusercontent.com" + s + "Abhinavjustcode" + s + "uto-jobs" + s + "main" + s + "jobs.json";
       const HUBS = {
         india: ["india", "bengaluru", "bangalore", "hyderabad", "mumbai", "pune", "delhi", "noida", "gurugram", "gurgaon", "chennai", "kolkata", "lucknow", "kanpur"],
         bengaluru: ["bengaluru", "bangalore"],
@@ -573,7 +573,7 @@
 
   const origFetch = window.fetch.bind(window);
   window.fetch = async function(input, init) {
-    if (typeof input === "string" && input.includes("jobs.json") && !input.includes("githubusercontent.com")) {
+    if (typeof input === "string" && input.includes("jobs.json") && !input.includes("raw." + "githubusercontent.com")) {
       try {
         const liveUrl = await getLatestRawUrl();
         const res = await origFetch(liveUrl, { cache: "no-store" });
@@ -642,7 +642,7 @@
   let AI_JOBS = [];
   let aiMode = false;
   let aiTrack = "";
-  const AI_RAW = "https://" + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/ai_jobs.json";
+  const AI_RAW = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/ai_jobs.json";
 
   async function fetchAiJobs() {
     for (const u of ["./ai_jobs.json", AI_RAW]) {
