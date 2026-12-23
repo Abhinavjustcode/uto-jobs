@@ -4,15 +4,14 @@ on:
     - cron: "*/10 * * * *"
   workflow_dispatch:
 
-concurrency:
-  group: jobs-writer
-  cancel-in-progress: false
-
 permissions:
   contents: write
 
 jobs:
   sync-data:
+    concurrency:
+      group: jobs-writer
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -53,3 +52,23 @@ jobs:
         env:
           HEALTHCHECK_PING_URL: ${{ secrets.HEALTHCHECK_PING_URL }}
         run: curl -fsS -m 10 --retry 3 "$HEALTHCHECK_PING_URL" >/dev/null
+
+  # GitHub's cron often does not fire, so each run starts the next one.
+  # To stop it: Actions tab > this workflow > Disable workflow.
+  next-run:
+    needs: sync-data
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: pipeline-timer
+      cancel-in-progress: true
+    permissions:
+      actions: write
+    steps:
+      - name: Wait 8 minutes
+        run: sleep 480
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pipeline.yml --repo "$GITHUB_REPOSITORY" --ref main

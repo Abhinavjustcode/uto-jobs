@@ -366,7 +366,7 @@
       async function loadFeeds() {
         $("live").textContent = "Syncing…";
         let genLoaded = false;
-        for (const u of ["./jobs.json?v=" + Math.floor(Date.now() / 60000), atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9tYWluLw==") + "jobs.json?v=" + Math.floor(Date.now() / 60000), "./seed_jobs.json"]) {
+        for (const u of [atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9tYWluLw==") + "jobs.json?v=" + Math.floor(Date.now() / 60000), "./jobs.json?v=" + Math.floor(Date.now() / 60000), "./seed_jobs.json"]) {
           try {
             const genData = await fetchJsonClean(u);
             const list = Array.isArray(genData) ? genData : (genData.jobs || []);
@@ -380,7 +380,7 @@
           } catch (e) {}
         }
 
-        for (const u of ["./ai_jobs.json?v=" + Math.floor(Date.now() / 60000), atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9tYWluLw==") + "ai_jobs.json?v=" + Math.floor(Date.now() / 60000)]) {
+        for (const u of [atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9tYWluLw==") + "ai_jobs.json?v=" + Math.floor(Date.now() / 60000), "./ai_jobs.json?v=" + Math.floor(Date.now() / 60000)]) {
           try {
             const aiData = await fetchJsonClean(u);
             const aList = Array.isArray(aiData) ? aiData : (aiData.jobs || []);
