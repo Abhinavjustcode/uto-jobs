@@ -656,7 +656,7 @@ def _send_webhook_alerts(jobs):
     try:
         if tg_token and tg_chat:
             req = urllib.request.Request(
-                f"https://telegram.org{tg_token}/sendMessage",
+                f"https://api.telegram.org/bot{token}/sendMessage",
                 data=json.dumps({"chat_id": tg_chat, "text": msg}).encode(),
                 headers={"Content-Type": "application/json"}
             )

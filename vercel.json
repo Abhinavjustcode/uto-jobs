@@ -3,7 +3,7 @@
   "buildCommand": "",
   "outputDirectory": ".",
   "cleanUrls": true,
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- index.html vercel.json sw.js",
+  "ignoreCommand": "if [ -n \"$VERCEL_GIT_PREVIOUS_SHA\" ]; then git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- index.html ui/index.html vercel.json sw.js; else git diff --quiet HEAD^ HEAD -- index.html ui/index.html vercel.json sw.js; fi",
   "headers": [
     {
       "source": "/jobs.json",
@@ -15,7 +15,7 @@
       ]
     },
     {
-      "source": "/sw.js",
+      "source": "/ai_jobs.json",
       "headers": [
         {
           "key": "Cache-Control",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "source": "/ai_jobs.json",
+      "source": "/sw.js",
       "headers": [
         {
           "key": "Cache-Control",

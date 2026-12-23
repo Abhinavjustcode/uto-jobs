@@ -1,0 +1,55 @@
+name: Unified UTO Jobs Pipeline
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: jobs-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -q httpx requests aiohttp beautifulsoup4
+      - name: Run Fast Pulse, AI Scraper & Atomic Merge
+        run: |
+          python3 fast_pulse.py
+          python3 ai_opportunities_scraper.py
+          python3 run_pipeline.py
+      - name: Refresh Static SEO Pages
+        continue-on-error: true
+        run: python3 generate_seo_pages.py
+      - name: Commit and Push with Conflict Re-Merge
+        run: |
+          git config user.name "uto-pipeline[bot]"
+          git config user.email "uto-pipeline@github.com"
+          git add jobs.json ai_jobs.json discovered_ledger.json pipeline_health.json last_good/ sitemap.xml jobs/
+          git diff --staged --quiet && exit 0
+          git commit -q -m "chore(data): pipeline sync $(date -u +%H:%M) [skip ci]"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && break
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 run_pipeline.py
+            git add jobs.json ai_jobs.json discovered_ledger.json pipeline_health.json last_good/
+            git commit -q -m "chore(data): re-merged sync $(date -u +%H:%M) [skip ci]" || break
+            sleep 3
+          done
+      - name: External Dead-Man Ping (Optional)
+        if: env.HEALTHCHECK_PING_URL != ''
+        env:
+          HEALTHCHECK_PING_URL: ${{ secrets.HEALTHCHECK_PING_URL }}
+        run: curl -fsS -m 10 --retry 3 "$HEALTHCHECK_PING_URL" >/dev/null

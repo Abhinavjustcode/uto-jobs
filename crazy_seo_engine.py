@@ -125,7 +125,7 @@ for page_title, slug, items in valid_buckets:
             "@type": "JobPosting",
             "title": it.get("title", "Tech Role"),
             "description": f"Apply directly to {it.get('title')} at {it.get('company')} in {it.get('location')}. Verified direct-ATS opening on UTO Jobs.",
-            "datePosted": today,
+            "datePosted": (j.get("posted") or j.get("first_seen") or today)[:10],
             "validThrough": valid_through,
             "directApply": True,
             "employmentType": "INTERN" if "intern" in (it.get("level") or "").lower() else "FULL_TIME",
@@ -222,7 +222,7 @@ with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
     f.write(hub_index)
 
 # 4. Write complete sitemap.xml
-sitemap_xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n' + "\n".join(sitemap_entries) + "\n</urlset>\n"
+sitemap_xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(sitemap_entries) + "\n</urlset>\n"
 with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write(sitemap_xml)
 
