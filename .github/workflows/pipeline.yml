@@ -18,6 +18,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 5
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -41,7 +42,9 @@ jobs:
           for i in 1 2 3 4 5; do
             git push -q origin HEAD:main && break
             git fetch -q origin main
+            cp ai_jobs.json "$RUNNER_TEMP/ai_jobs.json"
             git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/ai_jobs.json" ai_jobs.json
             python3 run_pipeline.py
             git add jobs.json ai_jobs.json discovered_ledger.json pipeline_health.json last_good/
             git commit -q -m "chore(data): re-merged sync $(date -u +%H:%M) [skip ci]" || break
