@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "uto-seo-bot[bot]"
           git config user.email "uto-seo-bot@github.com"
-          git add jobs.json discovered_ledger.json jobs_state.json index.html sitemap.xml README.md jobs/
+          git add jobs.json discovered_ledger.json jobs_state.json sitemap.xml README.md jobs/
           git diff --staged --quiet && exit 0
           git commit -q -m "chore: 3h full ATS & static SEO deploy $(date -u +%H:%M) [skip ci]"
           for i in 1 2 3 4 5; do
@@ -42,7 +42,7 @@ jobs:
             git fetch -q origin main
             git reset -q --soft origin/main
             git reset -q
-            git add jobs.json discovered_ledger.json jobs_state.json index.html sitemap.xml README.md jobs/
+            git add jobs.json discovered_ledger.json jobs_state.json sitemap.xml README.md jobs/
             git commit -q -m "chore: 3h full ATS & static SEO deploy [skip ci]" || exit 0
             sleep 3
           done

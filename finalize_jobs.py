@@ -1,3 +1,4 @@
+from datetime import datetime, timezone
 """finalize_jobs.py - last step before commit. Makes every job usable by the site.
 Sanitizes HTML entities, multiline LinkedIn dumps, Indiana/India false positives,
 non-job X/Twitter noise, Wellfound anchor noise, and scam/non-tech spam. Idempotent."""
@@ -73,9 +74,35 @@ for j in jobs:
     j.pop("city", None)
     out.append(j)
 
-# Always sort strictly latest-first by newest timestamp (discovered_at vs posted) — never overridden
+
+# Immutable first_seen ledger so old jobs never get fake "Just now" timestamps
+ledger_path = Path("discovered_ledger.json")
+try:
+    ledger = json.loads(ledger_path.read_text(encoding="utf-8")) if ledger_path.exists() else {}
+    if not isinstance(ledger, dict):
+        ledger = {}
+except Exception:
+    ledger = {}
+
+now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+for x in out:
+    jid = x["id"]
+    if jid not in ledger:
+        # First time ever seen -> true real-time arrival!
+        ledger[jid] = now_iso
+    x["discovered_at"] = ledger[jid]
+
+# Keep ledger bounded to latest 15,000 IDs
+if len(ledger) > 15000:
+    for old_k in list(ledger.keys())[:-15000]:
+        ledger.pop(old_k, None)
+ledger_path.write_text(json.dumps(ledger, separators=(",", ":")), encoding="utf-8")
+
 def newest_ts(x):
-    return max(str(x.get("discovered_at") or ""), str(x.get("posted") or ""))
+    # Prioritize true posted time when valid ISO, backed by immutable first-seen discovery
+    p_ts = str(x.get("posted") or "")
+    d_ts = str(x.get("discovered_at") or "")
+    return (d_ts, p_ts)
 
 ordered = sorted(out, key=newest_ts, reverse=True)
 

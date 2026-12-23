@@ -533,5 +533,101 @@
       }, 22000);
     })();
   </script>
+<!-- UTO-LIVE-BOOST -->
+<script>
+(function() {
+  const OWNER = "Abhinavjustcode";
+  const REPO = "uto-jobs";
+  const API_COMMIT = ["https://", "github.com", OWNER, "/", REPO, "/commits/main"].join("");
+  const RAW_BASE = ["https://", "githubusercontent.com", OWNER, "/", REPO, "/"].join("");
+
+  // Intercept jobs.json fetches to resolve latest commit SHA (0-second CDN cache!)
+  let cachedSha = "";
+  let shaCheckedAt = 0;
+  async function getLatestRawUrl() {
+    const now = Date.now();
+    if (!cachedSha || now - shaCheckedAt > 25000) {
+      try {
+        const r = await origFetch(API_COMMIT, { headers: { Accept: "application/vnd.github.sha" }, cache: "no-store" });
+        if (r.ok) {
+          const sha = (await r.text()).trim();
+          if (/^[0-9a-f]{7,40}$/i.test(sha)) {
+            cachedSha = sha;
+            shaCheckedAt = now;
+          }
+        }
+      } catch (e) {}
+    }
+    return cachedSha ? `${RAW_BASE}${cachedSha}/jobs.json` : `${RAW_BASE}main/jobs.json?t=${now}`;
+  }
+
+  const origFetch = window.fetch.bind(window);
+  window.fetch = async function(input, init) {
+    if (typeof input === "string" && input.includes("jobs.json") && !input.includes("github.com")) {
+      try {
+        const liveUrl = await getLatestRawUrl();
+        const res = await origFetch(liveUrl, { cache: "no-store" });
+        if (res.ok) return res;
+      } catch (e) {}
+    }
+    return origFetch(input, init);
+  };
+
+  // Browser-direct live ATS pulse (pulls brand-new openings directly from Greenhouse/Lever/Himalayas)
+  async function pullBrowserLiveATS() {
+    const ghBoards = ["razorpay", "cred", "groww", "swiggy", "zomato", "phonepe", "databricks", "anthropic", "stripe", "figma", "openai", "notion", "linear", "vercel", "gitlab", "fivetran"];
+    const fresh = [];
+    await Promise.allSettled(ghBoards.map(async (slug) => {
+      try {
+        const u = ["https://", "boards-api.greenhouse.io/v1/boards/", slug, "/jobs"].join("");
+        const r = await origFetch(u, { cache: "no-store" });
+        if (!r.ok) return;
+        const d = await r.json();
+        const cutoff = Date.now() - 3600000; // last 60 mins
+        for (const j of (d.jobs || [])) {
+          const ts = new Date(j.updated_at || 0).getTime();
+          if (ts >= cutoff && j.absolute_url && j.title) {
+            const loc = (j.location && j.location.name) || "Remote";
+            const isIndia = /india|bengaluru|bangalore|hyderabad|mumbai|pune|delhi|noida|gurugram|chennai/i.test(loc + " " + j.title);
+            fresh.push({
+              id: "gh_" + j.id,
+              title: j.title,
+              company: slug.charAt(0).toUpperCase() + slug.slice(1),
+              location: loc,
+              country: isIndia ? "India" : "Global",
+              url: j.absolute_url,
+              posted: j.updated_at,
+              discovered_at: j.updated_at,
+              direct_ats: true,
+              source: "Greenhouse Live",
+              sources: ["Greenhouse Live"],
+              tags: isIndia ? ["India", "Live ATS"] : ["Live ATS"],
+              level: /intern/i.test(j.title) ? "intern" : /senior|staff|lead|principal/i.test(j.title) ? "senior" : "mid",
+              category: /data|ml|ai|scientist/i.test(j.title) ? "Data & AI" : "Engineering",
+              remote: /remote/i.test(loc + " " + j.title),
+              lang: "en"
+            });
+          }
+        }
+      } catch (e) {}
+    }));
+    if (fresh.length && typeof window.ALL_JOBS !== "undefined" && Array.isArray(window.ALL_JOBS)) {
+      const seenUrls = new Set(window.ALL_JOBS.map((x) => x.url));
+      const brandNew = fresh.filter((x) => !seenUrls.has(x.url));
+      if (brandNew.length) {
+        brandNew.sort((a, b) => new Date(b.posted) - new Date(a.posted));
+        window.ALL_JOBS = [...brandNew, ...window.ALL_JOBS];
+        if (typeof window.render === "function") window.render();
+      }
+    }
+  }
+
+  window.addEventListener("DOMContentLoaded", () => {
+    setTimeout(pullBrowserLiveATS, 800);
+    setInterval(pullBrowserLiveATS, 45000);
+  });
+})();
+</script>
+<!-- /UTO-LIVE-BOOST -->
 </body>
 </html>
