@@ -1,0 +1,407 @@
+{
+ "checked_at": "2026-12-25T20:47:41.996234+00:00",
+ "workday": {
+  "Salesforce": [
+   "salesforce",
+   12,
+   "External_Career_Site"
+  ],
+  "Intel": [
+   "intel",
+   1,
+   "External"
+  ],
+  "Micron": [
+   "micron",
+   1,
+   "External"
+  ],
+  "BlackRock": [
+   "blackrock",
+   1,
+   "BlackRock_Professional"
+  ],
+  "State Street": [
+   "statestreet",
+   1,
+   "Global"
+  ],
+  "Cisco": [
+   "cisco",
+   5,
+   "Cisco_Careers"
+  ],
+  "Maersk": [
+   "maersk",
+   3,
+   "Maersk_Careers"
+  ],
+  "Warner Bros Discovery": [
+   "warnerbros",
+   5,
+   "global"
+  ],
+  "Shell": [
+   "shell",
+   3,
+   "ShellCareers"
+  ],
+  "Unilever": [
+   "unilever",
+   3,
+   "Unilever_Experienced_Professionals"
+  ],
+  "Siemens Healthineers": [
+   "onehealthineers",
+   3,
+   "SHSJB"
+  ]
+ },
+ "no_answer": [
+  "Nvidia",
+  "Adobe",
+  "Target",
+  "Walmart Global Tech",
+  "Mastercard",
+  "PayPal",
+  "Broadcom",
+  "Applied Materials",
+  "AstraZeneca",
+  "Pfizer",
+  "GSK",
+  "Novartis",
+  "Sanofi",
+  "Bristol Myers Squibb",
+  "Boeing",
+  "Lowe's",
+  "Morgan Stanley",
+  "Wells Fargo",
+  "Citi",
+  "Dell",
+  "Fiserv",
+  "Chubb",
+  "Marvell",
+  "Cadence"
+ ],
+ "found": 85,
+ "sample": [
+  [
+   "Amazon",
+   "\u30102029\u5e74\u5352 | \u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7\u3011Construction Manager Intern",
+   "2026-12-25"
+  ],
+  [
+   "Amazon",
+   "Product Manager Technical (PMT) Intern - Summer 2027",
+   "2026-12-24"
+  ],
+  [
+   "Amazon",
+   "2027 WHS Intern",
+   "2026-12-24"
+  ],
+  [
+   "Amazon",
+   "2027 HR Partner Intern - UAE National",
+   "2026-12-24"
+  ],
+  [
+   "Amazon",
+   "2027 Business Analyst Intern - UAE National",
+   "2026-12-24"
+  ],
+  [
+   "Amazon",
+   "Solution Architect Intern",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "AWS Demand Generation Intern",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "WHS Intern",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "WHS Intern",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "WHS Intern",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "Program Manager Intern",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "Instock Manager Intern",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "Financial Analyst Intern",
+   "2026-12-23"
+  ],
+  [
+   "Salesforce",
+   "Summer 2027 Intern- Technical Support",
+   "2026-12-23"
+  ],
+  [
+   "Amazon",
+   "Data Centre Technician - 2027 Internship",
+   "2026-12-22"
+  ],
+  [
+   "Amazon",
+   "Operations Human Resources Partner Intern (6 Months) - 2027",
+   "2026-12-21"
+  ],
+  [
+   "Amazon",
+   "Operations Human Resources Partner Intern (6 Months) - 2027",
+   "2026-12-21"
+  ],
+  [
+   "Amazon",
+   "Retail Vendor Manager Intern, GES Ops Construction-Site",
+   "2026-12-21"
+  ],
+  [
+   "Amazon",
+   "Marketing Intern",
+   "2026-12-21"
+  ],
+  [
+   "Amazon",
+   "Hardware Development Intern - Testing, RIVR",
+   "2026-12-18"
+  ],
+  [
+   "Amazon",
+   "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+   "2026-12-18"
+  ],
+  [
+   "Amazon",
+   "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
+   "2026-12-18"
+  ],
+  [
+   "Amazon",
+   "Sourcing Recruiter Intern DEU2027",
+   "2026-12-17"
+  ],
+  [
+   "Amazon",
+   "Procurement Specialist Intern, Early Career - 2027",
+   "2026-12-17"
+  ],
+  [
+   "Amazon",
+   "2027 Software Dev Engineer Intern - Cairo, Egypt",
+   "2026-12-17"
+  ],
+  [
+   "Amazon",
+   "Software Dev Engineer Internship, Database,  DBS Redshift",
+   "2026-12-17"
+  ],
+  [
+   "Amazon",
+   "Software Dev Engineer Internship, Amazon Linux",
+   "2026-12-17"
+  ],
+  [
+   "Amazon",
+   "Business Developer Intern - 2027 - 6 months",
+   "2026-12-16"
+  ],
+  [
+   "Amazon",
+   "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+   "2026-12-16"
+  ],
+  [
+   "Amazon",
+   "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+   "2026-12-16"
+  ],
+  [
+   "Amazon",
+   "Amazon Intern Program 2027 | AWS Tech",
+   "2026-12-15"
+  ],
+  [
+   "Amazon",
+   "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
+   "2026-12-15"
+  ],
+  [
+   "Amazon",
+   "Software Engineering Intern",
+   "2026-12-15"
+  ],
+  [
+   "Amazon",
+   "Marketing Intern - Fauna Robotics, Summer 2027",
+   "2026-12-14"
+  ],
+  [
+   "Amazon",
+   "SDE I Intern, Amazon University Talent Acquisition",
+   "2026-12-14"
+  ],
+  [
+   "Amazon",
+   "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
+   "2026-12-14"
+  ],
+  [
+   "Amazon",
+   "Data Center Security Intern, Data Center Security",
+   "2026-12-14"
+  ],
+  [
+   "Amazon",
+   "Electronics Engineer Intern, RIVR",
+   "2026-12-14"
+  ],
+  [
+   "Amazon",
+   "Mechanical Engineer Intern, RIVR",
+   "2026-12-14"
+  ],
+  [
+   "Amazon",
+   "Mechanical Engineer Intern, RIVR",
+   "2026-12-14"
+  ],
+  [
+   "Amazon",
+   "Aerospace Manufacturing Engineer Intern - Summer 2027",
+   "2026-12-14"
+  ],
+  [
+   "Amazon",
+   "2027 Software Dev Engineer Intern - Edinburgh",
+   "2026-12-11"
+  ],
+  [
+   "Amazon",
+   "Associate Engagement Manager Intern, AWS Professional Services",
+   "2026-12-11"
+  ],
+  [
+   "Amazon",
+   "Associate Engagement Manager Intern- National Security, AWS Professional Services",
+   "2026-12-11"
+  ],
+  [
+   "Amazon",
+   "Creative Assistant Intern, Prime Video & Amazon MGM Studios \u2013 Summer 2027",
+   "2026-12-11"
+  ],
+  [
+   "Amazon",
+   "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+   "2026-12-11"
+  ],
+  [
+   "Amazon",
+   "Associate Delivery Consultant Intern, Professional Services A2C Delivery 2027",
+   "2026-12-10"
+  ],
+  [
+   "Amazon",
+   "Hardware Development Intern, RIVR",
+   "2026-12-10"
+  ],
+  [
+   "Amazon",
+   "Associate Technical Account Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Hardware Development Intern, RIVR",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Software Engineering Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Software Engineering Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Software Engineering Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Software Engineering Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Software Engineering Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Software Engineering Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Software Engineering Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "2027 Financial Analyst Intern",
+   "2026-12-08"
+  ],
+  [
+   "Amazon",
+   "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+   "2026-12-08"
+  ]
+ ],
+ "log": [
+  "11/35 Workday boards answered",
+  "  Amazon: 83",
+  "  Bosch: 1",
+  "  Visa: 0",
+  "  BlackRock: 0",
+  "  Warner Bros Discovery: 0",
+  "  Cisco: 0",
+  "  Intel: 0",
+  "  State Street: 0",
+  "  Micron: 0",
+  "  Siemens Healthineers: 0",
+  "  Shell: 0",
+  "  Maersk: 0",
+  "  Unilever: 0",
+  "  Salesforce: 1",
+  "GCC internships: 85"
+ ]
+}
