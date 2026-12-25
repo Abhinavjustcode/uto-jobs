@@ -135,6 +135,8 @@ def main():
                 continue
             if nu not in pool_map or shard_file.stem == "turbo_feeds" or len(json.dumps(j)) > len(json.dumps(pool_map[nu])):
                 pool_map[nu] = j
+            elif j.get("skills"):
+                pool_map[nu]["skills"] = j["skills"]
 
     ai_block_rx = re.compile(r"openai\.com|anthropic\.com|perplexity|harvey|cognition|scaleai|togetherai|snorkelai", re.I)
     def infer_src(j):
