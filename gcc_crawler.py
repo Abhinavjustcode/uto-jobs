@@ -110,11 +110,12 @@ def from_workday(item):
 
 
 def from_amazon(_):
-    r = requests.get("https://www.amazon.jobs/en/search.json", params={"base_query": "intern", "country[]": "IND", "result_limit": 100, "sort": "recent"}, headers=UA, timeout=15)
+    r = requests.get("https://www.amazon.jobs/en/search.json", params={"base_query": "intern", "normalized_country_code[]": "IND", "result_limit": 100, "sort": "recent"}, headers=UA, timeout=15)
     r.raise_for_status()
     out = []
     for p in r.json().get("jobs", []):
-        if not INTERN_RX.search(p.get("title", "")):
+        # Check the country on every posting: a filter the site ignores must not let other countries in.
+        if p.get("country_code") != "IND" or not INTERN_RX.search(p.get("title", "")):
             continue
         try:
             day = datetime.strptime(" ".join(p["posted_date"].split()), "%B %d, %Y").strftime("%Y-%m-%dT00:00:00Z")
