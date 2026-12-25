@@ -68,6 +68,29 @@ def find_skills(text):
     return [n for n, rx in SKILLS if rx.search(text)]
 
 
+UNPAID_RX = re.compile(r"\bunpaid (internship|position|role|opportunity)\b|\b(internship|position|role) is unpaid\b|\bstipend\s*[:\-]\s*(unpaid|nil|none)\b", re.I)
+
+
+def pay_info(row, title):
+    """Only what the listing itself says. Never a guess."""
+    def num(v):
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            return None
+        return round(x) if x == x and x > 0 else None
+    out = {}
+    lo, hi = num(row.get("min_amount")), num(row.get("max_amount"))
+    period = str(row.get("interval") or "").lower()
+    if (lo or hi) and period in ("yearly", "monthly", "weekly", "daily", "hourly"):
+        cur = str(row.get("currency") or "")
+        out["salary"] = {"min": lo or hi, "max": hi or lo, "period": period, "currency": "INR" if cur in ("", "nan", "None") else cur}
+        out["pay"] = "paid"
+    elif "unpaid" in title.lower() or UNPAID_RX.search(str(row.get("description") or "")):
+        out["pay"] = "unpaid"
+    return out
+
+
 def row_to_job(row, loc, now):
     title = str(row.get("title") or "").strip()
     url = str(row.get("job_url_direct") or row.get("job_url") or "").strip()
@@ -84,7 +107,7 @@ def row_to_job(row, loc, now):
         raw_loc += ", India"
     jid = hashlib.md5(f"{comp}::{title}::{raw_loc}".lower().encode()).hexdigest()[:16]
     skills = find_skills(f"{title} {row.get('description') or ''}")
-    return {"skills": skills, "id": jid, "title": title, "company": comp, "location": raw_loc, "country": "India",
+    return {**pay_info(row, title), "skills": skills, "id": jid, "title": title, "company": comp, "location": raw_loc, "country": "India",
             "remote": bool(row.get("is_remote")) or "remote" in f"{title} {raw_loc}".lower(),
             "level": map_level(title), "category": map_cat(title), "source": "Indeed India",
             "sources": ["Indeed India"], "url": url, "posted": posted,
