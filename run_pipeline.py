@@ -23,7 +23,7 @@ MAX_AGE_HOURS = 24
 SOURCES = [
     ("fast_pulse", ["python3", "fast_pulse.py"], 45, 14),
     ("discovery", ["python3", "discovery_engine.py"], 90, 7),
-    ("core_ats", ["python3", "sync_jobs.py", "--region", "all"], 240, 14),
+    ("core_ats", ["python3", "sync_jobs.py", "--region", "all"], 90, 14),
     ("india_ats", ["python3", "india_ats_crawler.py"], 60, 10),
     ("india_boost", ["python3", "india_discovery_boost.py"], 60, 7),
     ("wellfound", ["python3", "wellfound_scraper.py"], 60, 10),
