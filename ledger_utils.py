@@ -101,5 +101,8 @@ def is_recent(job: dict, hours: int) -> bool:
             continue
         if when.tzinfo is None:
             when = when.replace(tzinfo=timezone.utc)
+        # Some sites give only the day (stored as midnight). Count such a job from the end of that day.
+        if "T00:00:00" in raw:
+            when += timedelta(hours=24)
         return datetime.now(timezone.utc) - when <= timedelta(hours=hours)
     return False

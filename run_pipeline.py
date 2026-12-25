@@ -18,12 +18,12 @@ HEALTH_FILE = ROOT / "pipeline_health.json"
 
 MIN_GENERAL_JOBS = 200
 MAX_DROP_RATIO = 0.30
-MAX_AGE_HOURS = 72
+MAX_AGE_HOURS = 24
 
 SOURCES = [
     ("fast_pulse", ["python3", "fast_pulse.py"], 45, 14),
     ("discovery", ["python3", "discovery_engine.py"], 90, 7),
-    ("core_ats", ["python3", "sync_jobs.py", "--region", "all"], 90, 14),
+    ("core_ats", ["python3", "sync_jobs.py", "--region", "all"], 240, 14),
     ("india_ats", ["python3", "india_ats_crawler.py"], 60, 10),
     ("india_boost", ["python3", "india_discovery_boost.py"], 60, 7),
     ("wellfound", ["python3", "wellfound_scraper.py"], 60, 10),
@@ -89,7 +89,10 @@ def run_shard(name: str, cmd: list, timeout_sec: int, prev_zeros: int) -> dict:
         else:
             status = f"empty_kept_prev({res.returncode})"
             cz = prev_zeros + 1
-        return {"name": name, "status": status, "count": len(read_jobs_list(shard_path)), "sec": round(time.time() - t0, 2), "consecutive_zeros": cz}
+        info = {"name": name, "status": status, "count": len(read_jobs_list(shard_path)), "sec": round(time.time() - t0, 2), "consecutive_zeros": cz}
+        if not items:
+            info["log"] = (res.stdout[-400:] + res.stderr[-600:]).strip()
+        return info
     except subprocess.TimeoutExpired:
         items = read_jobs_list(wdir / "jobs.json")
         if items:

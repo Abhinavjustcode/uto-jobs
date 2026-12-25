@@ -511,7 +511,7 @@
           for (const job of r.value) {
             const nu = normUrl(job.url);
             if (!nu || STATE.seenUrls.has(nu) || aiUrlSet.has(nu)) continue;
-            if (!(Date.now() - Date.parse(job.posted) <= 72 * 3600000)) continue;
+            if (!(Date.now() - Date.parse(job.posted) <= 24 * 3600000)) continue;
             STATE.seenUrls.add(nu);
             job.first_seen = new Date().toISOString();
             STATE.generalJobs.push(job);
@@ -641,7 +641,11 @@
         });
       })();
       loadFeeds();
-      setInterval(loadFeeds, 60000);
+      // The data changes about every 5 minutes. Skip hidden tabs and catch up when the tab is opened again.
+      let lastLoad = Date.now();
+      const reload = () => { if (!document.hidden && Date.now() - lastLoad >= 300000) { lastLoad = Date.now(); loadFeeds(); } };
+      setInterval(reload, 60000);
+      document.addEventListener("visibilitychange", reload);
       setTimeout(runLiveAtsPulse, 2000);
       setInterval(runLiveAtsPulse, 30000);
     })();
