@@ -156,8 +156,10 @@ def probe():
         return company, None
     with ThreadPoolExecutor(8) as pool:
         results = list(pool.map(one, CANDIDATES.items()))
-    ok = {c: g for c, g in results if g}
-    REGISTRY.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "workday": ok, "no_answer": [c for c, g in results if not g]}, indent=2) + "\n")
+    # A portal that skips one check is not dropped: keep what answered before.
+    before = json.loads(REGISTRY.read_text())["workday"] if REGISTRY.exists() else {}
+    ok = {**before, **{c: g for c, g in results if g}}
+    REGISTRY.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "workday": ok, "no_answer": [c for c, _ in results if c not in ok]}, indent=2) + "\n")
     print(f"{len(ok)}/{len(CANDIDATES)} Workday boards answered")
 
 
