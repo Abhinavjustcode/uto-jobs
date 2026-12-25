@@ -33,6 +33,7 @@ SOURCES = [
     ("jobspy_india", ["python3", "jobspy_india.py", "--pairs", "8", "--results", "25"], 150, 3),
     ("ncs_india", ["python3", "fetch_ncs_india.py"], 45, 10),
     ("gcc_careers", ["python3", "gcc_crawler.py"], 90, 7),
+    ("salary_feeds", ["python3", "salary_feeds.py"], 75, 7),
 ]
 
 def read_jobs_list(path: Path) -> list:
