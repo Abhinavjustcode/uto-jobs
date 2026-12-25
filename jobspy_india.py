@@ -56,6 +56,18 @@ def parse_posted(v, now):
     return min(d, now).isoformat()
 
 
+SKILLS = [(n, re.compile(rx, re.I)) for n, rx in (
+    ("HTML", r"\bhtml5?\b"), ("CSS", r"\bcss3?\b"), ("JavaScript", r"\bjava ?script\b|\bjs\b"),
+    ("React", r"\breact(\.?js)?\b(?! native)"), ("Spring Boot", r"\bspring ?boot\b"), ("Java", r"\bjava\b(?! ?script)"),
+    ("DSA", r"\bdsa\b|data structures"), ("Python", r"\bpython\b"), ("NumPy", r"\bnumpy\b"), ("Pandas", r"\bpandas\b"),
+    ("Excel", r"\b(ms|microsoft|advanced) excel\b|\bExcel\b(?! (in|at)\b)"), ("Google Sheets", r"google sheets?"),
+    ("Tableau", r"\btableau\b"))]
+
+
+def find_skills(text):
+    return [n for n, rx in SKILLS if rx.search(text)]
+
+
 def row_to_job(row, loc, now):
     title = str(row.get("title") or "").strip()
     url = str(row.get("job_url_direct") or row.get("job_url") or "").strip()
@@ -71,7 +83,8 @@ def row_to_job(row, loc, now):
     if "india" not in raw_loc.lower():
         raw_loc += ", India"
     jid = hashlib.md5(f"{comp}::{title}::{raw_loc}".lower().encode()).hexdigest()[:16]
-    return {"id": jid, "title": title, "company": comp, "location": raw_loc, "country": "India",
+    skills = find_skills(f"{title} {row.get('description') or ''}")
+    return {"skills": skills, "id": jid, "title": title, "company": comp, "location": raw_loc, "country": "India",
             "remote": bool(row.get("is_remote")) or "remote" in f"{title} {raw_loc}".lower(),
             "level": map_level(title), "category": map_cat(title), "source": "Indeed India",
             "sources": ["Indeed India"], "url": url, "posted": posted,

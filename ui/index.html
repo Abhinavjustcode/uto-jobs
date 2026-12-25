@@ -142,6 +142,14 @@
       </div>
     </section>
 
+    <div class="hub-box">
+      <div class="hub-chips">
+        <button id="skillBtn" type="button">🎯 My Skills</button>
+        <button id="gccBtn" type="button">🏢 GCC in India</button>
+      </div>
+      <div id="pickNote" style="display:none;font-size:12px;color:var(--muted);margin-top:8px;"></div>
+    </div>
+
     <div class="status-bar">
       <span id="countText">Loading latest openings…</span>
       <span style="display:inline-flex;align-items:center;gap:8px;">
@@ -279,8 +287,16 @@
         const category = $("category").value;
         const now = Date.now();
 
+        const notes = [];
+        if (STATE.mySkills) notes.push("My Skills: HTML, CSS, JavaScript, React, Java, Spring Boot, DSA, Python, NumPy, Pandas, Excel, Google Sheets, Tableau. Matches the job title or listed skills; senior and manager roles are hidden.");
+        if (STATE.gcc) notes.push('India jobs at Global Capability Centres. Company list from <a href="https://gccjournal.in/insights/list-of-global-capability-centers-gcc-in-india/" target="_blank" rel="noopener noreferrer">GCC Journal</a>.');
+        $("pickNote").innerHTML = notes.join("<br>");
+        $("pickNote").style.display = notes.length ? "block" : "none";
+
         const filtered = baseList.filter((j) => {
           if (STATE.savedOnly && !STATE.savedIds.has(j.id)) return false;
+          if (STATE.mySkills && !matchesMySkills(j)) return false;
+          if (STATE.gcc && !(j.country === "India" && GCC_RX.test(String(j.company || "").trim()))) return false;
           if (country && j.country !== country) return false;
           if (mode === "remote" && !j.remote) return false;
           if (mode === "onsite" && j.remote) return false;
@@ -346,6 +362,7 @@
                   ${j.live_pulse ? '<span class="tag live">LIVE ATS</span>' : ""}
                   ${j.remote ? '<span class="tag">Remote</span>' : ""}
                   <span class="tag">${esc(badge)}</span>
+                  ${(j.skills || []).slice(0, 4).map((k) => `<span class="tag">${esc(k)}</span>`).join("")}
                   <span class="tag">${esc(j.source || "Direct ATS")}</span>
                 </div>
               </div>
@@ -356,6 +373,15 @@
             </article>`;
         }).join("");
       }
+
+      const SKILL_RX = /\b(html5?|css3?|javascript|react(\.?js)?|spring ?boot|java|dsa|data structures|python|numpy|pandas|excel|google sheets?|tableau)\b|\b(front[- ]?end|full[- ]?stack|web developer|ui developer|software (engineer|developer)|sde|data analyst|business analyst|mis (executive|analyst))\b/i;
+      const TOO_SENIOR_RX = /\b(senior|sr\.?|staff|principal|lead|manager|architect|director|head)\b/i;
+      function matchesMySkills(j) {
+        const title = String(j.title || "");
+        if (TOO_SENIOR_RX.test(title) || j.level === "senior" || j.level === "staff") return false;
+        return Boolean((j.skills || []).length) || SKILL_RX.test(title);
+      }
+      const GCC_RX = /^(microsoft|amazon|aws|sap|intel|target|bosch|rolls[- ]royce|wells fargo|citi(group|bank|corp)?|vanguard|mcdonald|dazn|astrazeneca|dai-?ichi|hsbc|mercedes|barclays|eaton|medtronic|icertis|volkswagen|standard chartered|walmart|ford|freshworks|caterpillar|m2p|american express|amex|s&p global|gartner|daikin|carlsberg|jp ?morgan|morgan stanley|deutsche bank|ubs|bse|wpp|infineon|damac|trimble|elgi)\b/i;
 
       async function fetchJsonClean(url) {
         const r = await fetch(url);
@@ -486,11 +512,14 @@
       $("more").onclick = () => { STATE.shown += 60; render(); };
       $("refreshNowBtn").onclick = () => { STATE.etags = {}; 
       loadFeeds(); };
+      $("skillBtn").onclick = () => { STATE.mySkills = !STATE.mySkills; $("skillBtn").classList.toggle("on", STATE.mySkills); STATE.shown = 60; render(); };
+      $("gccBtn").onclick = () => { STATE.gcc = !STATE.gcc; $("gccBtn").classList.toggle("on", STATE.gcc); STATE.shown = 60; render(); };
       $("savedBtn").onclick = () => { STATE.savedOnly = !STATE.savedOnly; $("savedBtn").classList.toggle("on", STATE.savedOnly); render(); };
 
       $("reset").onclick = () => {
         $("q").value = ""; $("hours").value = "999999"; $("country").value = ""; $("mode").value = ""; $("category").value = "";
         STATE.hub = ""; STATE.sourcePill = ""; STATE.aiTrack = ""; STATE.savedOnly = false; STATE.shown = 60;
+        STATE.mySkills = false; STATE.gcc = false; $("skillBtn").classList.remove("on"); $("gccBtn").classList.remove("on");
         $("savedBtn").classList.remove("on");
         document.querySelectorAll("[data-hub]").forEach((b) => b.classList.toggle("on", b.dataset.hub === ""));
         document.querySelectorAll("[data-srcpill]").forEach((b) => b.classList.toggle("on", b.dataset.srcpill === ""));
