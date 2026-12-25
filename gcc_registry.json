@@ -1,74 +1,42 @@
 {
- "checked_at": "2026-12-25T20:49:40.108621+00:00",
+ "checked_at": "2026-12-25T20:50:26.366772+00:00",
  "workday": {
-  "Nvidia": [
-   "nvidia",
-   5,
-   "NVIDIAExternalCareerSite"
-  ],
   "Salesforce": [
    "salesforce",
    12,
    "External_Career_Site"
   ],
-  "Adobe": [
-   "adobe",
+  "Morgan Stanley": [
+   "ms",
    5,
-   "external_experienced"
-  ],
-  "Target": [
-   "target",
-   5,
-   "targetcareers"
-  ],
-  "Micron": [
-   "micron",
-   1,
    "External"
-  ],
-  "Broadcom": [
-   "broadcom",
-   1,
-   "External_Career"
-  ],
-  "Novartis": [
-   "novartis",
-   3,
-   "Novartis_Careers"
-  ],
-  "Bristol Myers Squibb": [
-   "bristolmyerssquibb",
-   5,
-   "BMS"
-  ],
-  "Lowe's": [
-   "lowes",
-   5,
-   "LWS_External_CS"
-  ],
-  "Cisco": [
-   "cisco",
-   5,
-   "Cisco_Careers"
   ]
  },
  "no_answer": [
+  "Nvidia",
+  "Adobe",
+  "Target",
   "Walmart Global Tech",
   "Mastercard",
   "PayPal",
   "Intel",
+  "Micron",
+  "Broadcom",
   "Applied Materials",
   "BlackRock",
   "AstraZeneca",
   "Pfizer",
   "GSK",
+  "Novartis",
   "Sanofi",
+  "Bristol Myers Squibb",
   "Boeing",
+  "Lowe's",
   "State Street",
-  "Morgan Stanley",
   "Wells Fargo",
   "Citi",
   "Dell",
+  "Cisco",
   "Maersk",
   "Fiserv",
   "Chubb",
@@ -108,19 +76,11 @@
   ]
  ],
  "log": [
-  "10/35 Workday boards answered",
+  "2/35 Workday boards answered",
   "  Amazon: 3",
   "  Bosch: 1",
   "  Visa: 0",
-  "  Adobe: 0",
-  "  Bristol Myers Squibb: 0",
-  "  Nvidia: 0",
-  "  Micron: 0",
-  "  Broadcom: 0",
-  "  Target: 0",
-  "  Lowe's: 0",
-  "  Cisco: 0",
-  "  Novartis: 0",
+  "  Morgan Stanley: 0",
   "  Salesforce: 1",
   "GCC internships: 5"
  ]
