@@ -75,6 +75,7 @@
       <div class="tabs">
         <button id="tabGeneral" class="tab-btn active" type="button">All Jobs (<span id="genCountBadge">0</span>)</button>
         <button id="tabAi" class="tab-btn" type="button">🤖 AI Opportunities (<span id="aiCountBadge">0</span>)</button>
+        <button id="tabIntern" class="tab-btn" type="button">🎓 Internships (<span id="internCountBadge">0</span>)</button>
       </div>
 
       <div class="search">
@@ -132,6 +133,17 @@
         </div>
       </div>
 
+      <div id="internPills" class="hub-box" style="display:none;">
+        <div class="hub-chips">
+          <button data-icity="" class="on" type="button">All Locations</button>
+          <button data-icity="pune" type="button">Pune</button>
+          <button data-icity="noida" type="button">Noida</button>
+          <button data-icity="lucknow" type="button">Lucknow</button>
+          <button data-icity="bengaluru" type="button">Bengaluru</button>
+          <button data-icity="india" type="button">All India</button>
+        </div>
+      </div>
+
       <div id="aiPills" class="hub-box" style="display:none;">
         <div class="hub-chips">
           <button data-aitrack="" class="on" type="button">All AI Roles</button>
@@ -146,7 +158,6 @@
       <div class="hub-chips">
         <button id="skillBtn" type="button">🎯 My Skills</button>
         <button id="gccBtn" type="button">🏢 GCC in India</button>
-        <button id="internBtn" type="button">🎓 Internships</button>
         <button id="paidBtn" type="button">💰 Paid only</button>
       </div>
       <div id="pickNote" style="display:none;font-size:12px;color:var(--muted);margin-top:8px;"></div>
@@ -194,6 +205,7 @@
         seenIds: new Set(JSON.parse(localStorage.getItem("uto_seen_v1") || "[]")),
         savedOnly: false,
         hub: "",
+        city: "",
         sourcePill: "",
         aiTrack: "",
         shown: 60,
@@ -281,7 +293,12 @@
         $("aiPills").style.display = STATE.tab === "ai" ? "block" : "none";
         renderPlatforms();
 
-        const baseList = STATE.tab === "ai" ? STATE.aiJobs : STATE.generalJobs;
+        const interns = STATE.generalJobs.concat(STATE.aiJobs).filter(isIntern);
+        interns.sort((a, b) => rankTs(b) - rankTs(a));
+        $("internCountBadge").textContent = String(interns.length);
+        $("tabIntern").classList.toggle("active", STATE.tab === "intern");
+        $("internPills").style.display = STATE.tab === "intern" ? "block" : "none";
+        const baseList = STATE.tab === "ai" ? STATE.aiJobs : STATE.tab === "intern" ? interns : STATE.generalJobs;
         const q = ($("q").value || "").trim().toLowerCase();
         const maxHrs = Number($("hours").value || 999999);
         const country = $("country").value;
@@ -292,7 +309,6 @@
         const notes = [];
         if (STATE.mySkills) notes.push("My Skills: HTML, CSS, JavaScript, React, Java, Spring Boot, DSA, Python, NumPy, Pandas, Excel, Google Sheets, Tableau. Matches the job title or listed skills; senior and manager roles are hidden.");
         if (STATE.gcc) notes.push('India jobs at Global Capability Centres. Company list from <a href="https://gccjournal.in/insights/list-of-global-capability-centers-gcc-in-india/" target="_blank" rel="noopener noreferrer">GCC Journal</a>.');
-        if (STATE.intern) notes.push("Internships, trainee and apprentice openings.");
         if (STATE.paid) notes.push("Only listings that state a salary or stipend. Many paid jobs do not state one, so they are hidden here.");
         $("pickNote").innerHTML = notes.join("<br>");
         $("pickNote").style.display = notes.length ? "block" : "none";
@@ -300,7 +316,6 @@
         const filtered = baseList.filter((j) => {
           if (STATE.savedOnly && !STATE.savedIds.has(j.id)) return false;
           if (STATE.mySkills && !matchesMySkills(j)) return false;
-          if (STATE.intern && !isIntern(j)) return false;
           if (STATE.paid && !j.salary) return false;
           if (STATE.gcc && !(j.country === "India" && GCC_RX.test(String(j.company || "").trim()))) return false;
           if (country && j.country !== country) return false;
@@ -328,6 +343,10 @@
               if (STATE.sourcePill === "LinkedIn" && !srcStr.includes("linkedin")) return false;
               if (STATE.sourcePill === "Indeed" && !srcStr.includes("indeed")) return false;
             }
+          } else if (STATE.tab === "intern") {
+            const where = `${j.location} ${j.title}`.toLowerCase();
+            if (STATE.city === "india" && j.country !== "India") return false;
+            if (STATE.city && STATE.city !== "india" && !CITY_RX[STATE.city].test(where)) return false;
           } else {
             if (STATE.aiTrack && j.ai_track !== STATE.aiTrack) return false;
           }
@@ -341,7 +360,7 @@
         });
 
         const slice = filtered.slice(0, STATE.shown);
-        const label = STATE.tab === "ai" ? "dedicated AI roles" : "active jobs";
+        const label = STATE.tab === "ai" ? "dedicated AI roles" : STATE.tab === "intern" ? "internships" : "active jobs";
         $("countText").textContent = `Showing ${slice.length} of ${filtered.length} ${label}`;
         $("more").style.display = filtered.length > STATE.shown ? "inline-block" : "none";
 
@@ -391,6 +410,7 @@
       }
       const GCC_RX = /^(microsoft|amazon|aws|sap|intel|target|bosch|rolls[- ]royce|wells fargo|citi(group|bank|corp)?|vanguard|mcdonald|dazn|astrazeneca|dai-?ichi|hsbc|mercedes|barclays|eaton|medtronic|icertis|volkswagen|standard chartered|walmart|ford|freshworks|caterpillar|m2p|american express|amex|s&p global|gartner|daikin|carlsberg|jp ?morgan|morgan stanley|deutsche bank|ubs|bse|wpp|infineon|damac|trimble|elgi)\b/i;
 
+      const CITY_RX = { pune: /\bpune\b/, noida: /\bnoida\b/, lucknow: /\blucknow\b/, bengaluru: /\b(bengaluru|bangalore)\b/ };
       const INTERN_RX = /\b(intern|interns|internship|trainee|apprentice(ship)?)\b/i;
       function isIntern(j) { return j.level === "intern" || INTERN_RX.test(String(j.title || "")); }
       const PER = { yearly: "year", monthly: "month", weekly: "week", daily: "day", hourly: "hour" };
@@ -553,14 +573,20 @@
       loadFeeds(); };
       $("skillBtn").onclick = () => { STATE.mySkills = !STATE.mySkills; $("skillBtn").classList.toggle("on", STATE.mySkills); STATE.shown = 60; render(); };
       $("gccBtn").onclick = () => { STATE.gcc = !STATE.gcc; $("gccBtn").classList.toggle("on", STATE.gcc); STATE.shown = 60; render(); };
-      $("internBtn").onclick = () => { STATE.intern = !STATE.intern; $("internBtn").classList.toggle("on", STATE.intern); STATE.shown = 60; render(); };
+      $("tabIntern").onclick = () => { STATE.tab = "intern"; STATE.shown = 60; render(); };
+      document.querySelectorAll("[data-icity]").forEach((b) => {
+        b.onclick = () => {
+          document.querySelectorAll("[data-icity]").forEach((x) => x.classList.toggle("on", x === b));
+          STATE.city = b.dataset.icity; STATE.shown = 60; render();
+        };
+      });
       $("paidBtn").onclick = () => { STATE.paid = !STATE.paid; $("paidBtn").classList.toggle("on", STATE.paid); STATE.shown = 60; render(); };
       $("savedBtn").onclick = () => { STATE.savedOnly = !STATE.savedOnly; $("savedBtn").classList.toggle("on", STATE.savedOnly); render(); };
 
       $("reset").onclick = () => {
         $("q").value = ""; $("hours").value = "999999"; $("country").value = ""; $("mode").value = ""; $("category").value = "";
         STATE.hub = ""; STATE.sourcePill = ""; STATE.aiTrack = ""; STATE.savedOnly = false; STATE.shown = 60;
-        STATE.mySkills = false; STATE.gcc = false; STATE.intern = false; STATE.paid = false; $("internBtn").classList.remove("on"); $("paidBtn").classList.remove("on"); $("skillBtn").classList.remove("on"); $("gccBtn").classList.remove("on");
+        STATE.mySkills = false; STATE.gcc = false; STATE.city = ""; document.querySelectorAll("[data-icity]").forEach((b) => b.classList.toggle("on", b.dataset.icity === "")); STATE.paid = false; $("paidBtn").classList.remove("on"); $("skillBtn").classList.remove("on"); $("gccBtn").classList.remove("on");
         $("savedBtn").classList.remove("on");
         document.querySelectorAll("[data-hub]").forEach((b) => b.classList.toggle("on", b.dataset.hub === ""));
         document.querySelectorAll("[data-srcpill]").forEach((b) => b.classList.toggle("on", b.dataset.srcpill === ""));
