@@ -1,0 +1,30 @@
+name: GCC portal check
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Probe portals
+        run: |
+          cp jobs.json "$RUNNER_TEMP/jobs.json"
+          python3 gcc_crawler.py --probe | tee gcc_probe.log
+          mv gcc_found.json "$RUNNER_TEMP/found.json"
+          cp "$RUNNER_TEMP/jobs.json" jobs.json
+          python3 -c "import json,os;t=os.environ['RUNNER_TEMP'];d=json.load(open('gcc_registry.json'));j=json.load(open(t+'/found.json'))['jobs'];d['found']=len(j);d['sample']=[[x['company'],x['title'],x['posted'][:10]] for x in sorted(j,key=lambda x:x['posted'],reverse=True)[:60]];d['log']=open('gcc_probe.log').read().splitlines();json.dump(d,open('gcc_registry.json','w'),indent=1)"
+          git config user.name "uto-pipeline[bot]"
+          git config user.email "uto-pipeline@github.com"
+          git add gcc_registry.json
+          git commit -qm "chore(gcc): record which career portals answer"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
