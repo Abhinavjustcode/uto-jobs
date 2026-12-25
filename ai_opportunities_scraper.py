@@ -9,11 +9,12 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
-from ledger_utils import load_ledger, normalize_url, save_ledger_atomic
+from ledger_utils import is_recent, load_ledger, normalize_url, save_ledger_atomic
 
 OUT_FILE = Path("ai_jobs.json")
 LAST_GOOD_AI = Path("last_good/ai_jobs.json")
 MIN_AI_JOBS = 50
+MAX_AGE_DAYS = 30
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0 Safari/537.36"
 
 # Verified ATS boards (checked against live endpoints)
@@ -178,7 +179,7 @@ def main():
             except Exception as exc:
                 table_rows.append(("unknown", "unknown", "", 0, f"TIMEOUT:{type(exc).__name__}"))
 
-    items = sorted(dedup.values(), key=lambda x: str(x.get("posted") or x.get("first_seen") or ""), reverse=True)
+    items = sorted((j for j in dedup.values() if is_recent(j, MAX_AGE_DAYS * 24)), key=lambda x: str(x.get("posted") or x.get("first_seen") or ""), reverse=True)
 
     print("\n| Company | ATS | Verified API URL | Jobs | Status |")
     print("|---|---|---|---|---|")

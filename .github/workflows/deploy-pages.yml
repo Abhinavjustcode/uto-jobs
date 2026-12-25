@@ -33,6 +33,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Add the latest data files
+        run: |
+          if git fetch -q --depth 1 origin data; then
+            for f in jobs.json ai_jobs.json pipeline_health.json; do git show "FETCH_HEAD:$f" > "$f"; done
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

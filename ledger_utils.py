@@ -86,3 +86,20 @@ if __name__ == "__main__":
     rebuilt = rebuild_first_seen_from_git(120)
     save_ledger_atomic(rebuilt)
     print(f"LEDGER REBUILT: {len(rebuilt)} unique normalized URLs preserved")
+
+
+def is_recent(job: dict, hours: int) -> bool:
+    """True if the job was posted (or, with no publish date, first seen) within `hours`."""
+    from datetime import datetime, timedelta, timezone
+    for key in ("posted", "first_seen"):
+        raw = str(job.get(key) or "").strip()
+        if not raw:
+            continue
+        try:
+            when = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=timezone.utc)
+        return datetime.now(timezone.utc) - when <= timedelta(hours=hours)
+    return False

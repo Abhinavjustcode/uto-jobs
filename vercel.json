@@ -35,11 +35,20 @@
   "rewrites": [
     {
       "source": "/jobs.json",
-      "destination": "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json"
+      "destination": "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/data/jobs.json"
     },
     {
       "source": "/ai_jobs.json",
-      "destination": "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/ai_jobs.json"
+      "destination": "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/data/ai_jobs.json"
+    },
+    {
+      "source": "/pipeline_health.json",
+      "destination": "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/data/pipeline_health.json"
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "data": false
+    }
+  }
 }

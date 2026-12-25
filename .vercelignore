@@ -1,0 +1,17 @@
+# Keep each deployment small. The data files are served live from the data branch (see vercel.json).
+/jobs.json
+/ai_jobs.json
+/pipeline_health.json
+/discovered_ledger.json
+/jobs_state.json
+/slug_report.json
+/seed_jobs.json
+/jobs.india_ats.json
+/last_good
+/shards
+/ui
+/tests
+/scripts
+*.py
+*.log
+*.sh

@@ -8,7 +8,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from ledger_utils import load_ledger, normalize_url, rebuild_first_seen_from_git, save_ledger_atomic
+from ledger_utils import is_recent, load_ledger, normalize_url, rebuild_first_seen_from_git, save_ledger_atomic
 
 ROOT = Path(".")
 SHARDS_DIR = ROOT / "shards"
@@ -18,6 +18,7 @@ HEALTH_FILE = ROOT / "pipeline_health.json"
 
 MIN_GENERAL_JOBS = 200
 MAX_DROP_RATIO = 0.30
+MAX_AGE_HOURS = 72
 
 SOURCES = [
     ("fast_pulse", ["python3", "fast_pulse.py"], 45, 14),
@@ -103,7 +104,8 @@ def main():
     now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
 
     prev_jobs = read_jobs_list(JOBS_FILE)
-    prev_count = len(prev_jobs)
+    # Compare like with like: jobs that have simply aged out are not a "drop".
+    prev_count = sum(1 for j in prev_jobs if is_recent(j, MAX_AGE_HOURS))
     prev_health = json.loads(HEALTH_FILE.read_text(encoding="utf-8")) if HEALTH_FILE.exists() else {}
     prev_zero_map = {w["name"]: int(w.get("consecutive_zeros", 0)) for w in prev_health.get("workers", []) if isinstance(w, dict)}
 
@@ -172,10 +174,7 @@ def main():
         j["discovered_at"] = ledger[nu]
         j["posted"] = real_posted
 
-        max_days = 14 if j.get("direct_ats") else 7
-        cutoff_iso = (now - timedelta(days=max_days)).strftime("%Y-%m-%dT%H:%M:%SZ")
-        sort_key = real_posted if real_posted else j["first_seen"]
-        if sort_key < cutoff_iso:
+        if not is_recent(j, MAX_AGE_HOURS):
             continue
         merged.append(j)
 
