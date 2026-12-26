@@ -23,15 +23,21 @@ MAX_AGE_HOURS = 24
 SOURCES = [
     ("fast_pulse", ["python3", "fast_pulse.py"], 45, 14),
     ("discovery", ["python3", "discovery_engine.py"], 90, 7),
-    ("core_ats", ["python3", "sync_jobs.py", "--region", "all"], 90, 14),
-    ("india_ats", ["python3", "india_ats_crawler.py"], 60, 10),
-    ("india_boost", ["python3", "india_discovery_boost.py"], 60, 7),
-    ("wellfound", ["python3", "wellfound_scraper.py"], 60, 10),
+    # core_ats: discovery probing is batch-limited (--discover-batch) and its
+    # discovered.json cache is persisted on the data branch; without that it
+    # probed ~1,960 companies x 3 slugs x 5 ATS every run and always timed
+    # out at 90s before fetching a single job.
+    ("core_ats", ["python3", "sync_jobs.py", "--region", "all", "--discover-batch", "100"], 240, 14),
+    # india_ats writes jobs.india_ats.json unless --merge is passed; the shard
+    # reader only reads jobs.json, so without --merge it was empty for 926 runs.
+    ("india_ats", ["python3", "india_ats_crawler.py", "--merge"], 60, 10),
+    # Removed as standalone workers (926 consecutive zero runs each): they are
+    # libraries used inside sync_jobs.py (india_discovery_boost, extra_feeds),
+    # a print-only script (fetch_ncs_india), or need playwright which CI does
+    # not install (wellfound). They never wrote jobs.json.
     ("global_dev", ["python3", "global_dev_scraper.py"], 60, 10),
-    ("extra_feeds", ["python3", "extra_feeds.py"], 45, 7),
     ("turbo_feeds", ["python3", "turbo_feeds.py"], 45, 7),
     ("jobspy_india", ["python3", "jobspy_india.py", "--pairs", "8", "--results", "25"], 150, 3),
-    ("ncs_india", ["python3", "fetch_ncs_india.py"], 45, 10),
     ("gcc_careers", ["python3", "gcc_crawler.py"], 90, 7),
     ("company_boards", ["python3", "yc_crawler.py"], 200, 7),
     ("own_careers", ["python3", "own_crawler.py"], 75, 7),
@@ -71,7 +77,13 @@ def run_shard(name: str, cmd: list, timeout_sec: int, prev_zeros: int) -> dict:
 
     wdir = ROOT / ".tmp_shards" / name
     wdir.mkdir(parents=True, exist_ok=True)
-    for rf in list(ROOT.glob("*.py")) + ["india_companies.txt", "jobs_state.json"]:
+    # discovered.json / companies.json / ats_boards.json must be visible inside
+    # the shard dir too; discovered.json is a symlink so probe results written
+    # by the worker land back in ROOT and get persisted to the data branch.
+    if not (ROOT / "discovered.json").exists():
+        (ROOT / "discovered.json").write_text('{"live":{},"miss":{}}', encoding="utf-8")
+    for rf in list(ROOT.glob("*.py")) + ["india_companies.txt", "jobs_state.json",
+                                         "discovered.json", "companies.json", "ats_boards.json"]:
         src = ROOT / rf if isinstance(rf, str) else rf
         dst = wdir / src.name
         if src.exists() and not dst.exists():
