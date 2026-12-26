@@ -104,3 +104,15 @@ html[data-sky="night"] ::placeholder { color:#97a0b8; }
 .meteor.big { height:3px; }
 .meteor.big::before { width:9px; height:9px; top:-3px; box-shadow:0 0 24px 9px rgba(255,214,150,.85); }
 @keyframes meteor { 0% { opacity:0; translate:0 0; } 15% { opacity:1; } 80% { opacity:.8; } 100% { opacity:0; translate:-60vw 32vw; } }
+
+/* ---- love, trust and extract pages name their colours differently ---- */
+:root { --surface:var(--card); --hover:var(--pill); --line-strong:var(--line); --text:var(--ink); --text-muted:var(--muted); --btn-bg:#0071e3; --btn-hover:#0066cc; --btn-text:#fff; }
+:is(.note,.metric,.form-box,.form-card,.disclosure-box,.stats .stat,table) { border-radius:18px !important; box-shadow:var(--shine); -webkit-backdrop-filter:blur(14px) saturate(170%); backdrop-filter:blur(14px) saturate(170%); }
+table { overflow:hidden; }
+.back { border-radius:999px !important; }
+:is(.like-big,.btn-send,.btn-primary,.box button:not(.sec)) { background:#0071e3 !important; color:#fff !important; border-radius:999px !important; }
+.like-big.liked { background:#d9364f !important; }
+.field :is(input,select,textarea), .form-box :is(input,textarea), .box :is(input,select) { border-radius:14px; }
+html[data-sky="night"] :is(.field,.form-box,.box) :is(input,select,textarea) { background:rgba(255,255,255,.1); color:var(--ink); }
+/* sun and moon stay in the margin, never behind the middle of a heading */
+.sky-orb { width:46px; height:46px; margin:-23px 0 0 -23px; opacity:.85; }

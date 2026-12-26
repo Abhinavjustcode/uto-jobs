@@ -36,8 +36,8 @@ if (matchMedia("(hover: hover)").matches && !matchMedia("(prefers-reduced-motion
     const night = sky === "night";
     let t = (((h - (night ? 18 : 6)) % 24) + 24) % 24 / 12;
     if (t > 1) t = 0.5; // button forced the other half of the day: park it in the middle
-    orb.style.left = `${8 + t * 84}%`;
-    orb.style.top = `${40 - Math.sin(t * Math.PI) * 20}%`;
+    orb.style.left = "calc(100% - 44px)";
+    orb.style.top = `${48 - Math.sin(t * Math.PI) * 30}%`;
     btn.textContent = LABEL[mode];
     btn.title = "Sky: " + mode;
   }
