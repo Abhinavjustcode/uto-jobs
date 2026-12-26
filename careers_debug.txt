@@ -1,0 +1,3 @@
+200 105900 https://www.scaler.com/careers/
+scaler: 6 -> ['Entrepreneur in Residence(EIR) - GTM', 'Performance & Brand Art Director', 'Social Media Manager', 'Tax Manager', 'Program Manager/Sr. Program Manager', 'Remote Instructor- Python']
+acciojob: PermissionError robots.txt disallows https://acciojob.keka.com/careers/

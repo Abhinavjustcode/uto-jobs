@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T10:41:08.293067+00:00",
+ "checked_at": "2026-12-26T10:53:16.886892+00:00",
  "workday": {
   "Salesforce": [
    "salesforce",
@@ -60,6 +60,11 @@
    "ms",
    5,
    "External"
+  ],
+  "Fiserv": [
+   "fiserv",
+   5,
+   "EXT"
   ]
  },
  "no_answer": [
@@ -82,13 +87,17 @@
   "Wells Fargo",
   "Citi",
   "Dell",
-  "Fiserv",
   "Chubb",
   "Marvell",
   "Cadence"
  ],
- "found": 5,
+ "found": 6,
  "sample": [
+  [
+   "Maersk",
+   "Customer Experience Intern (3 Months)",
+   "2026-12-25"
+  ],
   [
    "Salesforce",
    "Summer 2027 Intern- Technical Support",
@@ -116,22 +125,23 @@
   ]
  ],
  "log": [
-  "12/35 Workday boards answered",
+  "13/35 Workday boards answered",
   "  Amazon: 3",
   "  Bosch: 1",
   "  Visa: 0",
-  "  Warner Bros Discovery: 0",
-  "  Micron: 0",
-  "  BlackRock: 0",
   "  Intel: 0",
   "  Cisco: 0",
+  "  BlackRock: 0",
   "  State Street: 0",
+  "  Micron: 0",
   "  Morgan Stanley: 0",
-  "  Maersk: 0",
+  "  Fiserv: 0",
   "  Shell: 0",
+  "  Warner Bros Discovery: 0",
   "  Unilever: 0",
+  "  Maersk: 1",
   "  Siemens Healthineers: 0",
   "  Salesforce: 1",
-  "GCC internships: 5"
+  "GCC internships: 6"
  ]
 }

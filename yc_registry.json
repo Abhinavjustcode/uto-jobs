@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T10:41:36.039350+00:00",
+ "checked_at": "2026-12-26T10:53:28.613112+00:00",
  "boards": {
   "OpenAI": [
    "ashby",
@@ -213,7 +213,6 @@
   "Nabla Bio",
   "Bland AI",
   "Heart Aerospace",
-  "Diode Computers",
-  "InterviewBit"
+  "Diode Computers"
  ]
 }
