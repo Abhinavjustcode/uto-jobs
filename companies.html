@@ -20,7 +20,7 @@
     .bar input { flex:1; min-width:220px; }
     .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:10px; }
     .box { padding:12px 14px; text-decoration:none; display:block; }
-    .box b { display:block; } .box span { font-size:11.5px; color:var(--muted); }
+    .box b { display:block; overflow-wrap:anywhere; } .bar select { flex:0 1 auto; } button.box { font:inherit; text-align:left; cursor:pointer; color:inherit; } .box span { font-size:11.5px; color:var(--muted); }
     #more { margin-top:14px; padding:10px 18px; cursor:pointer; }
     footer { margin-top:26px; font-size:12px; color:var(--muted); }
   </style>
@@ -30,11 +30,14 @@
 <body>
   <div class="wrap">
     <header><a class="logo" href="index.html">UTO Jobs</a><div class="right"><a class="back" href="index.html">← Live Jobs</a></div></header>
-    <h1>Companies &amp; career pages</h1>
+    <h1>Companies &amp; their open jobs</h1>
     <p class="lead" id="lead">Loading…</p>
     <div class="bar">
       <input id="q" type="search" placeholder="Search a company…">
       <select id="src"><option value="">All lists</option></select>
+      <select id="view"><option value="jobs">All open jobs</option><option value="companies">Companies</option></select>
+      <select id="city"><option value="">India + remote</option><option value="bengaluru|bangalore">Bengaluru</option><option value="pune">Pune</option><option value="noida">Noida</option><option value="lucknow">Lucknow</option><option value="hyderabad">Hyderabad</option><option value="gurugram|gurgaon|delhi">Gurugram / Delhi</option><option value="remote">Remote</option></select>
+      <select id="kind"><option value="">All roles</option><option value="\b(intern|internship|trainee|apprentice)\b">Internships</option><option value="\b(intern|internship|trainee|graduate|fresher|entry|associate|junior|sde.?1|engineer i)\b">Fresher friendly</option></select>
     </div>
     <div class="grid" id="grid"></div>
     <button id="more" type="button" hidden>Show more</button>
@@ -44,22 +47,52 @@
     (async () => {
       const $ = (id) => document.getElementById(id);
       const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-      let all = [], shown = 120;
+      let all = [], jobs = [], updated = "", shown = 120;
+      const DATA = "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/company-data/company_jobs.json";
       try { all = (await (await fetch("companies.json")).json()).companies; } catch { $("lead").textContent = "Could not load the list. Please refresh."; return; }
+      try { const d = await (await fetch(DATA, { cache: "no-store" })).json(); jobs = d.jobs; updated = d.updated_at; }
+      catch { $("view").value = "companies"; }
       const lists = [...new Set(all.flatMap((c) => c.lists))].sort();
+      const listsOf = new Map(all.map((c) => [c.name, c.lists]));
+      const open = new Map(); jobs.forEach((j) => open.set(j.c, (open.get(j.c) || 0) + 1));
+      all.sort((a, b) => (open.get(b.name) || 0) - (open.get(a.name) || 0) || b.lists.length - a.lists.length);
       $("src").innerHTML += lists.map((l) => `<option>${esc(l)}</option>`).join("");
       $("credits").innerHTML = "Company names and links come from these community lists on GitHub: " +
         lists.map((l) => `<a href="https://github.com/${esc(l)}" target="_blank" rel="noopener noreferrer">${esc(l)}</a>`).join(", ") +
-        ". Listing here does not mean a company is hiring today; check its own page.";
+        ". Jobs are read from each company's own hiring board; companies with a custom portal show only their career link.";
+      const safeUrl = (u) => /^https?:\/\//i.test(u);
+      const jobCard = (j) => safeUrl(j.u) ? `<a class="box" href="${esc(j.u)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.t)} ↗</b><span>${esc(j.c)} · ${esc(j.l)}${j.p ? " · " + esc(j.p) : ""}</span></a>` : "";
       function draw() {
-        const q = $("q").value.trim().toLowerCase(), src = $("src").value;
-        const hits = all.filter((c) => (!q || c.name.toLowerCase().includes(q)) && (!src || c.lists.includes(src)));
-        $("lead").textContent = `${hits.length} companies. Those found in more than one list come first.`;
-        $("grid").innerHTML = hits.slice(0, shown).map((c) => /^https?:\/\//i.test(c.url) ?
-          `<a class="box" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(c.name)} ↗</b><span>${c.lists.length > 1 ? `In ${c.lists.length} lists` : esc(c.lists[0].split("/")[1])}</span></a>` : "").join("");
-        $("more").hidden = hits.length <= shown;
+        const q = $("q").value.trim().toLowerCase(), src = $("src").value, asJobs = $("view").value === "jobs";
+        $("city").hidden = $("kind").hidden = !asJobs;
+        let html, total;
+        if (asJobs) {
+          const city = $("city").value && new RegExp($("city").value, "i"), kind = $("kind").value && new RegExp($("kind").value, "i");
+          const hits = jobs.filter((j) => (!q || `${j.t} ${j.c}`.toLowerCase().includes(q)) && (!city || city.test(j.l)) &&
+            (!kind || kind.test(j.t)) && (!src || (listsOf.get(j.c) || []).includes(src)));
+          total = hits.length;
+          $("lead").textContent = `${total} open jobs right now. Newest first. Checked ${new Date(updated).toLocaleString()}.`;
+          html = hits.slice(0, shown).map(jobCard).join("");
+        } else {
+          const hits = all.filter((c) => (!q || c.name.toLowerCase().includes(q)) && (!src || c.lists.includes(src)));
+          total = hits.length;
+          $("lead").textContent = `${total} companies. Those with open jobs come first.`;
+          html = hits.slice(0, shown).map((c) => {
+            const n = open.get(c.name);
+            const sub = c.lists.length > 1 ? `In ${c.lists.length} lists` : esc(c.lists[0].split("/")[1]);
+            if (n) return `<button type="button" class="box" data-co="${esc(c.name)}"><b>${esc(c.name)}</b><span>${n} open jobs · ${sub}</span></button>`;
+            return safeUrl(c.url) ? `<a class="box" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(c.name)} ↗</b><span>Career page · ${sub}</span></a>` : "";
+          }).join("");
+        }
+        $("grid").innerHTML = html;
+        $("more").hidden = total <= shown;
       }
-      $("q").oninput = $("src").onchange = () => { shown = 120; draw(); };
+      $("grid").onclick = (e) => {
+        const b = e.target.closest("[data-co]");
+        if (!b) return;
+        $("q").value = b.dataset.co; $("view").value = "jobs"; shown = 120; draw(); scrollTo({ top: 0 });
+      };
+      $("q").oninput = $("src").onchange = $("view").onchange = $("city").onchange = $("kind").onchange = () => { shown = 120; draw(); };
       $("more").onclick = () => { shown += 120; draw(); };
       draw();
     })();

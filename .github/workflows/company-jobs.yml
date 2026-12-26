@@ -1,0 +1,39 @@
+name: Company jobs
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    concurrency:
+      group: company-jobs
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Load the cached board list
+        run: |
+          if git fetch -q --depth 1 origin company-data; then git show FETCH_HEAD:company_boards.json > company_boards.json || rm -f company_boards.json; fi
+      - run: python3 company_jobs.py
+      # One commit, replaced each time. Its vercel.json turns deployments off for the branch.
+      - name: Publish
+        run: |
+          git config user.name "uto-pipeline[bot]"
+          git config user.email "uto-pipeline@github.com"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/data.index"
+          git add -f company_jobs.json company_boards.json
+          blob=$(echo '{"git":{"deploymentEnabled":false}}' | git hash-object -w --stdin)
+          git update-index --add --cacheinfo "100644,$blob,vercel.json"
+          commit=$(git commit-tree "$(git write-tree)" -m "data: company jobs $(date -u +%F\ %H:%M) [skip ci]")
+          git push -qf origin "$commit:refs/heads/company-data"

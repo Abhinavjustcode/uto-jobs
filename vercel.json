@@ -48,7 +48,8 @@
   ],
   "git": {
     "deploymentEnabled": {
-      "data": false
+      "data": false,
+      "company-data": false
     }
   }
 }
