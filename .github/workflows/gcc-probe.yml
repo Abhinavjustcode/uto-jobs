@@ -25,7 +25,10 @@ jobs:
           git config user.name "uto-pipeline[bot]"
           git config user.email "uto-pipeline@github.com"
           python3 yc_crawler.py --probe
-          git add gcc_registry.json yc_registry.json
+          cp jobs.json "$RUNNER_TEMP/jobs.json"
+          python3 own_crawler.py --probe > careers_debug.txt
+          cp "$RUNNER_TEMP/jobs.json" jobs.json
+          git add gcc_registry.json yc_registry.json careers_debug.txt
           git commit -qm "chore(gcc): record which career portals answer"
           git pull -q --rebase origin main
           git push -q origin HEAD:main

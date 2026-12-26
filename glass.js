@@ -123,9 +123,29 @@ if (matchMedia("(hover: hover)").matches && !matchMedia("(prefers-reduced-motion
   if (!calm) setInterval(() => {
     if (document.hidden) return;
     const night = document.documentElement.dataset.sky === "night";
+    if (night) return; // the meteor shower below covers the night
     const f = el("div", night ? "shoot" : "bird", night ? "" : "🕊️");
     f.style.top = `${6 + Math.random() * 30}%`;
     document.body.appendChild(f);
     setTimeout(() => f.remove(), 9000);
   }, 11000);
+})();
+
+// Night sky: a steady stream of shooting stars, with a big meteor now and then.
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let n = 0;
+  setInterval(() => {
+    const sky = document.documentElement.dataset.sky;
+    if (document.hidden || (sky !== "night" && sky !== "dusk") || document.querySelectorAll(".meteor").length > 7) return;
+    const m = document.createElement("div");
+    const big = ++n % 7 === 0;
+    m.className = big ? "meteor big" : "meteor";
+    m.style.left = `${20 + Math.random() * 100}%`;
+    m.style.top = `${-5 + Math.random() * 55}%`;
+    m.style.width = `${big ? 260 : 70 + Math.random() * 110}px`;
+    m.style.animationDuration = `${big ? 2.2 : 0.8 + Math.random() * 0.9}s`;
+    document.body.appendChild(m);
+    m.addEventListener("animationend", () => m.remove());
+  }, 650);
 })();

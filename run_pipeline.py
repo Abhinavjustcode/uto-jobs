@@ -34,6 +34,7 @@ SOURCES = [
     ("ncs_india", ["python3", "fetch_ncs_india.py"], 45, 10),
     ("gcc_careers", ["python3", "gcc_crawler.py"], 90, 7),
     ("company_boards", ["python3", "yc_crawler.py"], 90, 7),
+    ("own_careers", ["python3", "own_crawler.py"], 75, 7),
     ("salary_feeds", ["python3", "salary_feeds.py"], 75, 7),
 ]
 

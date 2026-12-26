@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Openings from the own career boards (Greenhouse, Lever, Ashby) of YC's top companies, plus Scaler.
+"""Openings from the own career boards (Greenhouse, Lever, Ashby) of YC's top companies.
 
 `--probe` finds each company's board and saves it to yc_registry.json.
 A normal run writes openings from the last 48 hours to jobs.json, once an hour.
@@ -20,7 +20,7 @@ Benchling Faire Zepto Vanta AfterQuery Checkr Astranis Hightouch Angle_Health Po
 Hubble_Network Eight_Sleep Model_ML May_Mobility PostHog Tractian Deepgram HappyRobot Alpaca Substack Reducto OneChronos
 Firecrawl BioRender Juicebox Candid_Health Taktile Rescale Tennr AssemblyAI Infisical Canary_Technologies Encord Greptile
 Astro_Mechanica Ollama Aspora David_AI RevenueCat Nabla_Bio Stepful Vapi Bland_AI Heart_Aerospace Mintlify Sygaldry_Technologies
-Diode_Computers Solve_Intelligence Atum_Works Scaler InterviewBit""".split()
+Diode_Computers Solve_Intelligence Atum_Works""".split()
 
 
 def get(url):
