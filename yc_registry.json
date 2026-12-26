@@ -1,0 +1,223 @@
+{
+ "checked_at": "2026-12-26T10:41:36.039350+00:00",
+ "boards": {
+  "OpenAI": [
+   "ashby",
+   "openai"
+  ],
+  "Stripe": [
+   "greenhouse",
+   "stripe"
+  ],
+  "Kalshi": [
+   "ashby",
+   "kalshi"
+  ],
+  "Supabase": [
+   "ashby",
+   "supabase"
+  ],
+  "Replit": [
+   "ashby",
+   "replit"
+  ],
+  "Gusto": [
+   "greenhouse",
+   "gusto"
+  ],
+  "Legora": [
+   "ashby",
+   "legora"
+  ],
+  "Flexport": [
+   "greenhouse",
+   "flexport"
+  ],
+  "Benchling": [
+   "ashby",
+   "benchling"
+  ],
+  "Faire": [
+   "greenhouse",
+   "faire"
+  ],
+  "Vanta": [
+   "ashby",
+   "vanta"
+  ],
+  "AfterQuery": [
+   "ashby",
+   "afterquery"
+  ],
+  "Checkr": [
+   "greenhouse",
+   "checkr"
+  ],
+  "Astranis": [
+   "greenhouse",
+   "astranis"
+  ],
+  "Hightouch": [
+   "ashby",
+   "hightouch"
+  ],
+  "Angle Health": [
+   "ashby",
+   "anglehealth"
+  ],
+  "Onebrief": [
+   "ashby",
+   "onebrief"
+  ],
+  "TRM Labs": [
+   "ashby",
+   "trm-labs"
+  ],
+  "Hubble Network": [
+   "greenhouse",
+   "hubblenetwork"
+  ],
+  "Eight Sleep": [
+   "ashby",
+   "eightsleep"
+  ],
+  "May Mobility": [
+   "greenhouse",
+   "maymobility"
+  ],
+  "PostHog": [
+   "ashby",
+   "posthog"
+  ],
+  "Deepgram": [
+   "ashby",
+   "deepgram"
+  ],
+  "Alpaca": [
+   "greenhouse",
+   "alpaca"
+  ],
+  "Substack": [
+   "ashby",
+   "substack"
+  ],
+  "Reducto": [
+   "ashby",
+   "reducto"
+  ],
+  "OneChronos": [
+   "ashby",
+   "onechronos"
+  ],
+  "Firecrawl": [
+   "ashby",
+   "firecrawl"
+  ],
+  "Juicebox": [
+   "ashby",
+   "juicebox"
+  ],
+  "Candid Health": [
+   "ashby",
+   "candidhealth"
+  ],
+  "Taktile": [
+   "ashby",
+   "taktile"
+  ],
+  "Rescale": [
+   "ashby",
+   "rescale"
+  ],
+  "Tennr": [
+   "ashby",
+   "tennr"
+  ],
+  "AssemblyAI": [
+   "greenhouse",
+   "assemblyai"
+  ],
+  "Infisical": [
+   "ashby",
+   "infisical"
+  ],
+  "Canary Technologies": [
+   "lever",
+   "canarytechnologies"
+  ],
+  "Encord": [
+   "ashby",
+   "encord"
+  ],
+  "Greptile": [
+   "ashby",
+   "greptile"
+  ],
+  "Astro Mechanica": [
+   "ashby",
+   "astro-mechanica"
+  ],
+  "Ollama": [
+   "ashby",
+   "ollama"
+  ],
+  "David AI": [
+   "ashby",
+   "david-ai"
+  ],
+  "RevenueCat": [
+   "ashby",
+   "revenuecat"
+  ],
+  "Stepful": [
+   "ashby",
+   "stepful"
+  ],
+  "Vapi": [
+   "ashby",
+   "vapi"
+  ],
+  "Mintlify": [
+   "ashby",
+   "mintlify"
+  ],
+  "Sygaldry Technologies": [
+   "ashby",
+   "sygaldry-technologies"
+  ],
+  "Solve Intelligence": [
+   "ashby",
+   "solveintelligence"
+  ],
+  "Atum Works": [
+   "ashby",
+   "atumworks"
+  ],
+  "Scaler": [
+   "ashby",
+   "scaler"
+  ]
+ },
+ "no_board_found": [
+  "Whatnot",
+  "Rippling",
+  "Deel",
+  "Helion Energy",
+  "Stoke Space",
+  "Flock Safety",
+  "Zepto",
+  "Podium",
+  "Starcloud",
+  "Solugen",
+  "Model ML",
+  "Tractian",
+  "HappyRobot",
+  "BioRender",
+  "Aspora",
+  "Nabla Bio",
+  "Bland AI",
+  "Heart Aerospace",
+  "Diode Computers",
+  "InterviewBit"
+ ]
+}
