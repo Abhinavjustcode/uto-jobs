@@ -52,6 +52,21 @@
       try { all = (await (await fetch("companies.json")).json()).companies; } catch { $("lead").textContent = "Could not load the list. Please refresh."; return; }
       try { const d = await (await fetch(DATA, { cache: "no-store" })).json(); jobs = d.jobs; updated = d.updated_at; }
       catch { $("view").value = "companies"; }
+      // Add what the main feed already found (LinkedIn, Indeed and others) for these companies.
+      const plain = (s) => String(s).toLowerCase().replace(/\b(inc|llc|ltd|limited|pvt|private|corp|corporation|co|india|technologies|technology|labs|software)\b/g, " ").replace(/[^a-z0-9]/g, "");
+      try {
+        const feed = await (await fetch("https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/data/jobs.json", { cache: "no-store" })).json();
+        const names = new Map(all.map((c) => [plain(c.name), c.name]));
+        const seen = new Set(jobs.flatMap((j) => [j.u, plain(j.c) + "|" + j.t.toLowerCase()]));
+        for (const f of feed.jobs || []) {
+          const c = names.get(plain(f.company || ""));
+          const key = plain(c || "") + "|" + String(f.title).toLowerCase();
+          if (!c || seen.has(f.url) || seen.has(key) || !(f.country === "India" || /^remote$/i.test(f.location || ""))) continue;
+          seen.add(f.url); seen.add(key);
+          jobs.push({ c, t: f.title, l: f.location || "India", u: f.url, p: String(f.posted || "").slice(0, 10), v: f.source });
+        }
+        jobs.sort((a, b) => b.p.localeCompare(a.p));
+      } catch { /* the company boards alone still show */ }
       const lists = [...new Set(all.flatMap((c) => c.lists))].sort();
       const listsOf = new Map(all.map((c) => [c.name, c.lists]));
       const open = new Map(); jobs.forEach((j) => open.set(j.c, (open.get(j.c) || 0) + 1));
@@ -59,9 +74,9 @@
       $("src").innerHTML += lists.map((l) => `<option>${esc(l)}</option>`).join("");
       $("credits").innerHTML = "Company names and links come from these community lists on GitHub: " +
         lists.map((l) => `<a href="https://github.com/${esc(l)}" target="_blank" rel="noopener noreferrer">${esc(l)}</a>`).join(", ") +
-        ". Jobs are read from each company's own hiring board; companies with a custom portal show only their career link.";
+        ". Jobs come from each company's own hiring board; where marked “via”, from that job site.";
       const safeUrl = (u) => /^https?:\/\//i.test(u);
-      const jobCard = (j) => safeUrl(j.u) ? `<a class="box" href="${esc(j.u)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.t)} ↗</b><span>${esc(j.c)} · ${esc(j.l)}${j.p ? " · " + esc(j.p) : ""}</span></a>` : "";
+      const jobCard = (j) => safeUrl(j.u) ? `<a class="box" href="${esc(j.u)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.t)} ↗</b><span>${esc(j.c)} · ${esc(j.l)}${j.p ? " · " + esc(j.p) : ""}${j.v ? " · via " + esc(j.v) : ""}</span></a>` : "";
       function draw() {
         const q = $("q").value.trim().toLowerCase(), src = $("src").value, asJobs = $("view").value === "jobs";
         $("city").hidden = $("kind").hidden = !asJobs;
@@ -81,7 +96,8 @@
             const n = open.get(c.name);
             const sub = c.lists.length > 1 ? `In ${c.lists.length} lists` : esc(c.lists[0].split("/")[1]);
             if (n) return `<button type="button" class="box" data-co="${esc(c.name)}"><b>${esc(c.name)}</b><span>${n} open jobs · ${sub}</span></button>`;
-            return safeUrl(c.url) ? `<a class="box" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(c.name)} ↗</b><span>Career page · ${sub}</span></a>` : "";
+            const li = `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(c.name)}&location=India`;
+            return safeUrl(c.url) ? `<div class="box"><b>${esc(c.name)}</b><span><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Career page ↗</a> · <a href="${li}" target="_blank" rel="noopener noreferrer">LinkedIn jobs ↗</a></span></div>` : "";
           }).join("");
         }
         $("grid").innerHTML = html;

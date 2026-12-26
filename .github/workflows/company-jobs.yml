@@ -21,10 +21,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -q requests
+      - run: pip install -q requests python-jobspy==1.5.0
       - name: Load the cached board list
         run: |
-          if git fetch -q --depth 1 origin company-data; then git show FETCH_HEAD:company_boards.json > company_boards.json || rm -f company_boards.json; fi
+          if git fetch -q --depth 1 origin company-data; then
+            git show FETCH_HEAD:company_indeed.json > company_indeed.json || rm -f company_indeed.json
+          fi
       - run: python3 company_jobs.py
       # One commit, replaced each time. Its vercel.json turns deployments off for the branch.
       - name: Publish
@@ -33,6 +35,7 @@ jobs:
           git config user.email "uto-pipeline@github.com"
           export GIT_INDEX_FILE="$RUNNER_TEMP/data.index"
           git add -f company_jobs.json company_boards.json
+          if [ -f company_indeed.json ]; then git add -f company_indeed.json; fi
           blob=$(echo '{"git":{"deploymentEnabled":false}}' | git hash-object -w --stdin)
           git update-index --add --cacheinfo "100644,$blob,vercel.json"
           commit=$(git commit-tree "$(git write-tree)" -m "data: company jobs $(date -u +%F\ %H:%M) [skip ci]")

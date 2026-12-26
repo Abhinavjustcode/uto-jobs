@@ -14,10 +14,14 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 
-from yc_crawler import INDIA_RX, UA, listings
+from yc_crawler import INDIA_RX, UA, iso, listings
 
 HERE = Path(__file__).resolve().parent
 CACHE = Path("company_boards.json")
+INDEED = Path("company_indeed.json")
+# Portals whose address is known but not visible in a career page's HTML.
+KNOWN = {"Amazon": ["amazon", "IND"], "JP Morgan": ["oracle", "jpmc.fa.oraclecloud.com|CX_1001"], "Oracle": ["oracle", "eeho.fa.us2.oraclecloud.com|CX_45001"]}
+SUFFIX_RX = re.compile(r"\b(inc|llc|ltd|limited|pvt|private|corp|corporation|co|india|technologies|technology|labs|software)\b")
 ELSEWHERE_OK = re.compile(r"^\W*(remote|fully remote|worldwide|anywhere|global|apac|asia)(\W+(remote|global|worldwide|anywhere|apac|asia))*\W*$", re.I)
 PATTERNS = [
     ("greenhouse", r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?([A-Za-z0-9_-]+)"),
@@ -25,9 +29,12 @@ PATTERNS = [
     ("lever", r"jobs\.lever\.co/([A-Za-z0-9_-]+)"),
     ("ashby", r"jobs\.ashbyhq\.com/([A-Za-z0-9_.-]+)"),
     ("smartrecruiters", r"(?:careers|jobs)\.smartrecruiters\.com/([A-Za-z0-9_-]+)"),
+    ("workable", r"apply\.workable\.com/([A-Za-z0-9_-]+)"),
+    ("recruitee", r"([a-z0-9-]+)\.recruitee\.com"),
+    ("oracle", r"([a-z0-9.-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[A-Za-z-]+/sites/([A-Za-z0-9_-]+)"),
     ("workday", r"([a-z0-9-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)"),
 ]
-NOT_SLUGS = {"embed", "js", "v1", "wday", "api", "static", "assets", "favicon"}
+NOT_SLUGS = {"embed", "js", "v1", "wday", "api", "static", "assets", "favicon", "www", "blog", "app", "help", "support"}
 
 
 def norm(text):
@@ -39,7 +46,7 @@ def find_in(text):
         for m in re.finditer(pattern, text):
             if m.group(1).lower() in NOT_SLUGS:
                 continue
-            return [kind, "|".join(m.groups()) if kind == "workday" else m.group(1)]
+            return [kind, "|".join(m.groups())]
     return None
 
 
@@ -50,6 +57,8 @@ def fetch(url):
 
 def resolve(company):
     name, url = company["name"], company["url"]
+    if name in KNOWN:
+        return KNOWN[name]
     board = find_in(url)
     if board:
         return board
@@ -83,7 +92,7 @@ def resolve(company):
 
 def smartrecruiters(slug):
     out = []
-    for offset in range(0, 500, 100):
+    for offset in range(0, 1500, 100):
         r = requests.get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings", params={"limit": 100, "offset": offset, "country": "in"}, headers=UA, timeout=15)
         r.raise_for_status()
         rows = r.json().get("content", [])
@@ -114,11 +123,90 @@ def workday(slug):
     return out
 
 
+def workable(slug):
+    r = requests.get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}", headers=UA, timeout=15)
+    r.raise_for_status()
+    return [(j.get("title"), ", ".join(x for x in (j.get("city"), j.get("country")) if x), j.get("url"), j.get("published_on", "")) for j in r.json().get("jobs", [])]
+
+
+def recruitee(slug):
+    r = requests.get(f"https://{slug}.recruitee.com/api/offers/", headers=UA, timeout=15)
+    r.raise_for_status()
+    return [(j.get("title"), j.get("location"), j.get("careers_url"), (j.get("published_at") or "")[:10]) for j in r.json().get("offers", [])]
+
+
+def oracle(slug):
+    host, site = slug.split("|")
+    out = []
+    for offset in range(0, 1000, 100):
+        r = requests.get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations"
+                         f"&finder=findReqs;siteNumber={site},limit=100,offset={offset},keyword=India,sortBy=POSTING_DATES_DESC", headers=UA, timeout=25)
+        r.raise_for_status()
+        rows = (r.json().get("items") or [{}])[0].get("requisitionList", [])
+        out += [(p.get("Title"), p.get("PrimaryLocation"), f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{p.get('Id')}", p.get("PostedDate", "")) for p in rows]
+        if len(rows) < 100:
+            break
+    return out
+
+
+def amazon(_):
+    out = []
+    for offset in range(0, 2000, 100):
+        r = requests.get("https://www.amazon.jobs/en/search.json", params={"normalized_country_code[]": "IND", "result_limit": 100, "offset": offset, "sort": "recent"}, headers=UA, timeout=20)
+        r.raise_for_status()
+        rows = r.json().get("jobs", [])
+        for p in rows:
+            if p.get("country_code") != "IND":
+                continue
+            try:
+                day = datetime.strptime(" ".join(p["posted_date"].split()), "%B %d, %Y").strftime("%Y-%m-%d")
+            except (KeyError, ValueError):
+                day = ""
+            out.append((p.get("title"), p.get("normalized_location") or "India", "https://www.amazon.jobs" + p.get("job_path", ""), day))
+        if len(rows) < 100:
+            break
+    return out
+
+
+READERS = {"workday": workday, "smartrecruiters": smartrecruiters, "workable": workable, "recruitee": recruitee, "oracle": oracle, "amazon": amazon}
+
+
+def plain_name(text):
+    return norm(SUFFIX_RX.sub(" ", text.lower()))
+
+
+def from_indeed(name):
+    """India openings of the last two weeks that Indeed lists under exactly this company."""
+    try:
+        from jobspy import scrape_jobs
+        df = scrape_jobs(site_name=["indeed"], search_term=f'"{name}"', location="India", country_indeed="India", results_wanted=50, hours_old=336)
+        want = plain_name(name)
+        return [{"c": name, "t": str(r["title"]).strip(), "l": str(r.get("location") or "India"), "u": str(r["job_url"]),
+                 "p": str(r.get("date_posted") or "")[:10].replace("nan", "").replace("None", ""), "v": "Indeed"}
+                for r in df.to_dict("records") if want and plain_name(str(r.get("company"))) == want]
+    except Exception:
+        return []
+
+
+def indeed_jobs(names):
+    """Searched every six hours; the result is reused in between."""
+    old = json.loads(INDEED.read_text()) if INDEED.exists() else {}
+    if old.get("checked_at", "") > (datetime.now(timezone.utc) - timedelta(hours=6)).isoformat():
+        return old["jobs"]
+    with ThreadPoolExecutor(8) as pool:
+        jobs = [j for found in pool.map(from_indeed, names) for j in found]
+    print(f"indeed: searched {len(names)} companies, {len(jobs)} openings")
+    if jobs:
+        INDEED.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "jobs": jobs}, ensure_ascii=False))
+    return jobs or old.get("jobs", [])
+
+
 def openings(item):
     name, (kind, slug) = item
     try:
-        rows = workday(slug) if kind == "workday" else smartrecruiters(slug) if kind == "smartrecruiters" else listings(kind, slug) or []
-    except Exception:
+        rows = READERS[kind](slug) if kind in READERS else listings(kind, slug) or []
+    except Exception as exc:
+        print(f"  {name} ({kind}): {type(exc).__name__}")
         return []
     return [{"c": name, "t": t.strip(), "l": (loc or "").strip(), "u": url, "p": (posted or "")[:10]}
             for t, loc, url, posted in rows if t and url and (INDIA_RX.search(loc or "") or ELSEWHERE_OK.match(loc or ""))]
@@ -137,6 +225,7 @@ def main():
         for file, key in (("yc_registry.json", "boards"), ("gcc_registry.json", "workday")):
             for name, b in json.loads((HERE / file).read_text()).get(key, {}).items():
                 boards.setdefault(name, b if key == "boards" else ["workday", f"{b[0]}|wd{b[1]}|{b[2]}"])
+        boards.update(KNOWN)
         CACHE.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "boards": boards}, indent=1))
     # Two list entries can point at one board; read each board once.
     unique = {}
@@ -144,6 +233,9 @@ def main():
         unique.setdefault((board[0], board[1].lower()), (name, board))
     with ThreadPoolExecutor(16) as pool:
         jobs = [j for found in pool.map(openings, unique.values()) for j in found]
+    covered = {j["c"] for j in jobs}
+    jobs += indeed_jobs([c["name"] for c in companies if c["name"] not in covered])
+    print({k: sum(1 for j in jobs if boards.get(j["c"], [""])[0] == k and "v" not in j) for k in {b[0] for b in boards.values()}})
     jobs.sort(key=lambda j: j["p"], reverse=True)
     print(f"companies {len(companies)} | boards found {len(unique)} | companies with openings {len({j['c'] for j in jobs})} | openings {len(jobs)}")
     assert jobs, "no openings at all: keeping the published file"
