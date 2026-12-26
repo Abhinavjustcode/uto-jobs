@@ -50,3 +50,82 @@ if (matchMedia("(hover: hover)").matches && !matchMedia("(prefers-reduced-motion
   setInterval(paint, 60000);
   document.addEventListener("visibilitychange", paint);
 })();
+
+// Signs of life, all driven by what is really on the page.
+(() => {
+  const list = document.getElementById("list");
+  const hero = document.querySelector(".hero");
+  if (!list || !hero) return;
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const el = (tag, cls, text) => { const n = document.createElement(tag); n.className = cls; if (text) n.textContent = text; return n; };
+
+  const h = new Date().getHours();
+  const hello = h >= 5 && h < 12 ? "Good morning" : h >= 12 && h < 17 ? "Good afternoon" : h >= 17 && h < 22 ? "Good evening" : "Burning the midnight oil";
+  hero.prepend(el("div", "hello", `${hello} 👋`));
+
+  // A ticker of the newest cards in the list.
+  const ticker = el("a", "ticker hub-box");
+  ticker.target = "_blank";
+  ticker.rel = "noopener noreferrer";
+  const dot = el("span", "beat");
+  const line = el("span", "tick-line");
+  ticker.append(dot, line);
+  hero.after(ticker);
+  let i = 0;
+  function tick() {
+    if (document.hidden) return;
+    const cards = [...list.querySelectorAll(".job")].slice(0, 12);
+    ticker.hidden = !cards.length;
+    if (!cards.length) return;
+    const card = cards[i++ % cards.length];
+    const title = card.querySelector("h3")?.textContent.trim() || "";
+    const company = card.querySelector(".job-meta strong")?.textContent.trim() || "";
+    const apply = card.querySelector("a.apply");
+    if (apply) ticker.href = apply.href;
+    line.textContent = `${title} · ${company}`;
+    line.classList.remove("in");
+    void line.offsetWidth;
+    line.classList.add("in");
+  }
+  setInterval(tick, 3500);
+
+  // Count badges roll to their value, and a note appears when the total grows.
+  const badge = document.getElementById("genCountBadge");
+  let last = 0, rolling = false;
+  function toast(text) {
+    const t = el("div", "toast", text);
+    document.body.appendChild(t);
+    setTimeout(() => t.remove(), 5000);
+  }
+  if (badge) {
+    new MutationObserver(() => {
+      if (rolling) return;
+      const now = Number(badge.textContent) || 0;
+      if (!now || now === last) return;
+      const from = last;
+      last = now;
+      if (from && now > from) toast(`✨ ${now - from} new job${now - from > 1 ? "s" : ""} just arrived`);
+      if (calm || from) return;
+      rolling = true;
+      const start = performance.now();
+      const step = (t) => {
+        const k = Math.min(1, (t - start) / 900);
+        badge.textContent = Math.round(now * (1 - Math.pow(1 - k, 3)));
+        if (k < 1) requestAnimationFrame(step);
+        else setTimeout(() => { rolling = false; }, 0);
+      };
+      requestAnimationFrame(step);
+    }).observe(badge, { childList: true, characterData: true, subtree: true });
+  }
+  new MutationObserver((_, o) => { if (list.querySelector(".job")) { tick(); o.disconnect(); } }).observe(list, { childList: true });
+
+  // Now and then: a bird by day, a shooting star by night.
+  if (!calm) setInterval(() => {
+    if (document.hidden) return;
+    const night = document.documentElement.dataset.sky === "night";
+    const f = el("div", night ? "shoot" : "bird", night ? "" : "🕊️");
+    f.style.top = `${6 + Math.random() * 30}%`;
+    document.body.appendChild(f);
+    setTimeout(() => f.remove(), 9000);
+  }, 11000);
+})();
