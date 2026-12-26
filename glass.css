@@ -58,3 +58,27 @@ header, .hero, .tabs, .search, .controls, .hub-box, .status-bar { animation:rise
   .job:hover { box-shadow:var(--shine), 0 18px 40px rgba(31,72,120,.16); } }
 @media (max-width:640px) { header { position:relative; top:0; } .job { -webkit-backdrop-filter:blur(8px) saturate(160%); backdrop-filter:blur(8px) saturate(160%); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; } }
+
+/* ---- live sky: the phase is set on <html> by glass.js from the viewer's clock ---- */
+.sky-orb { position:fixed; z-index:-1; width:74px; height:74px; margin:-37px 0 0 -37px; border-radius:50%; pointer-events:none; transition:left 1s, top 1s;
+  background:radial-gradient(circle at 38% 36%,#fffdf2,#ffe08a 55%,#ffc95c); box-shadow:0 0 50px 18px rgba(255,214,110,.55); }
+html[data-sky="dawn"] body::before { background:linear-gradient(180deg,#8fa8dd 0%,#c9b4dc 30%,#f7c6b4 62%,#fde8cf 100%); }
+html[data-sky="dusk"] body::before { background:linear-gradient(180deg,#5d6bb0 0%,#a77fb4 34%,#ef9a86 66%,#fbd3a4 100%); }
+html[data-sky="dusk"] { --muted:#3d3540; }
+html[data-sky="night"] { --bg:#0b1224; --card:rgba(30,42,70,.5); --ink:#f5f5f7; --muted:#b6bdd0; --line:rgba(255,255,255,.14); --pill:rgba(255,255,255,.08); --new:#4aa8ff; --accent:#2e9e6c; --blue:#4aa8ff;
+  --shine:inset 0 1px 0 rgba(255,255,255,.18), 0 10px 30px rgba(0,0,0,.35); background:#0b1224; color-scheme:dark; }
+html[data-sky="night"] body::before { background:linear-gradient(180deg,#070b1a 0%,#0f1a38 45%,#1d2a52 80%,#2b3560 100%); }
+/* stars in place of clouds */
+html[data-sky="night"] body::after { animation:twinkle 5s ease-in-out infinite alternate; background-size:310px 270px; background-image:
+  radial-gradient(1.6px 1.6px at 20px 30px,#fff,transparent), radial-gradient(1px 1px at 140px 80px,#dfe8ff,transparent), radial-gradient(1.3px 1.3px at 250px 40px,#fff,transparent),
+  radial-gradient(1px 1px at 70px 170px,#fff,transparent), radial-gradient(1.7px 1.7px at 200px 200px,#cfe0ff,transparent), radial-gradient(1px 1px at 290px 150px,#fff,transparent),
+  radial-gradient(1.2px 1.2px at 110px 240px,#fff,transparent); }
+@keyframes twinkle { from { opacity:.55; } to { opacity:1; } }
+html[data-sky="night"] .sky-orb { background:radial-gradient(circle at 34% 34%,#ffffff,#dbe4f5 55%,#b9c6e2); box-shadow:0 0 40px 10px rgba(190,210,255,.35); }
+html[data-sky="night"] .job, html[data-sky="night"] .plat-card { background:linear-gradient(135deg,rgba(62,80,122,.55),rgba(26,36,64,.45) 55%,rgba(46,60,98,.5)) !important; }
+html[data-sky="night"] :is(.pill,button,select,input,textarea) { background:rgba(255,255,255,.1); box-shadow:inset 0 1px 0 rgba(255,255,255,.14); color:var(--ink); }
+html[data-sky="night"] .tag { background:rgba(255,255,255,.12) !important; border-color:rgba(255,255,255,.14); color:var(--ink); }
+html[data-sky="night"] .tag.live { background:var(--accent) !important; }
+html[data-sky="night"] option { background:#1a2442; color:#f5f5f7; }
+html[data-sky="night"] :is(.job,.hub-box,header,.plat-card)::after { background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(170,200,255,.2),transparent 62%); }
+html[data-sky="night"] ::placeholder { color:#97a0b8; }
