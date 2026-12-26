@@ -19,7 +19,7 @@ jobs:
         with:
           fetch-depth: 5
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Load current data from the data branch
