@@ -12,6 +12,9 @@ from pathlib import Path
 import requests
 
 REGISTRY = Path(__file__).resolve().parent / "yc_registry.json"
+# Boards linked from the licensed GitHub lists. From these only India openings and early-career roles are kept.
+HARVESTED = Path(__file__).resolve().parent / "ats_boards.json"
+EARLY_RX = re.compile(r"\b(intern|internship|trainee|apprentice|new grad|graduate|entry[- ]level|fresher)\b", re.I)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; UTOJobs/1.0; +https://github.com/Abhinavjustcode/uto-jobs)"}
 INDIA_RX = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|pune|chennai|mumbai|gurugram|gurgaon|noida|delhi|lucknow)\b", re.I)
 # Short everyday names (Atlas, Zip, Giga, Slash...) are left out: their board address could belong to someone else.
@@ -90,6 +93,12 @@ def crawl():
 
     with ThreadPoolExecutor(6) as pool:
         jobs = [j for found in pool.map(one, boards.items()) for j in found]
+    harvested = json.loads(HARVESTED.read_text())["boards"] if HARVESTED.exists() else []
+    known = {slug.lower() for _, slug in boards.values()}
+    extra = [(slug.replace("-", " ").title(), (kind, slug)) for kind, slug in harvested if slug not in known]
+    with ThreadPoolExecutor(24) as pool:
+        for found in pool.map(one, extra):
+            jobs += [dict(j, tags=["GitHub list"]) for j in found if j["country"] == "India" or EARLY_RX.search(j["title"])]
     Path("jobs.json").write_text(json.dumps({"jobs": jobs}))
     print(f"company boards: {len(jobs)} openings from the last 48h")
 

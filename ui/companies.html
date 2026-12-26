@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Companies hiring · UTO Jobs</title>
+  <meta name="description" content="Company career pages gathered from community lists on GitHub.">
+  <style>
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif; line-height:1.5; }
+    .wrap { max-width:960px; margin:0 auto; padding:0 16px 60px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px 16px; margin-top:8px; }
+    a { color:inherit; }
+    .logo { font-weight:800; text-decoration:none; }
+    .back { text-decoration:none; font-size:13px; font-weight:600; padding:6px 12px; border:1px solid var(--line); }
+    h1 { font-size:clamp(1.7rem,4vw,2.4rem); margin:22px 0 6px; }
+    .lead { color:var(--muted); font-size:14px; margin-bottom:14px; }
+    input, select { padding:10px 14px; font-size:14px; max-width:100%; min-width:0; }
+    .bar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
+    .bar input { flex:1; min-width:220px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:10px; }
+    .box { padding:12px 14px; text-decoration:none; display:block; }
+    .box b { display:block; } .box span { font-size:11.5px; color:var(--muted); }
+    #more { margin-top:14px; padding:10px 18px; cursor:pointer; }
+    footer { margin-top:26px; font-size:12px; color:var(--muted); }
+  </style>
+  <link rel="stylesheet" href="glass.css">
+  <script src="glass.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="logo" href="index.html">UTO Jobs</a><div class="right"><a class="back" href="index.html">← Live Jobs</a></div></header>
+    <h1>Companies &amp; career pages</h1>
+    <p class="lead" id="lead">Loading…</p>
+    <div class="bar">
+      <input id="q" type="search" placeholder="Search a company…">
+      <select id="src"><option value="">All lists</option></select>
+    </div>
+    <div class="grid" id="grid"></div>
+    <button id="more" type="button" hidden>Show more</button>
+    <footer id="credits"></footer>
+  </div>
+  <script>
+    (async () => {
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      let all = [], shown = 120;
+      try { all = (await (await fetch("companies.json")).json()).companies; } catch { $("lead").textContent = "Could not load the list. Please refresh."; return; }
+      const lists = [...new Set(all.flatMap((c) => c.lists))].sort();
+      $("src").innerHTML += lists.map((l) => `<option>${esc(l)}</option>`).join("");
+      $("credits").innerHTML = "Company names and links come from these community lists on GitHub: " +
+        lists.map((l) => `<a href="https://github.com/${esc(l)}" target="_blank" rel="noopener noreferrer">${esc(l)}</a>`).join(", ") +
+        ". Listing here does not mean a company is hiring today; check its own page.";
+      function draw() {
+        const q = $("q").value.trim().toLowerCase(), src = $("src").value;
+        const hits = all.filter((c) => (!q || c.name.toLowerCase().includes(q)) && (!src || c.lists.includes(src)));
+        $("lead").textContent = `${hits.length} companies. Those found in more than one list come first.`;
+        $("grid").innerHTML = hits.slice(0, shown).map((c) => /^https?:\/\//i.test(c.url) ?
+          `<a class="box" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(c.name)} ↗</b><span>${c.lists.length > 1 ? `In ${c.lists.length} lists` : esc(c.lists[0].split("/")[1])}</span></a>` : "").join("");
+        $("more").hidden = hits.length <= shown;
+      }
+      $("q").oninput = $("src").onchange = () => { shown = 120; draw(); };
+      $("more").onclick = () => { shown += 120; draw(); };
+      draw();
+    })();
+  </script>
+</body>
+</html>

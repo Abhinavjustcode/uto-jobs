@@ -65,6 +65,291 @@
    "fiserv",
    5,
    "EXT"
+  ],
+  "Globalhr": [
+   "globalhr",
+   5,
+   "rec_rtx_ext_gateway"
+  ],
+  "Nvidia": [
+   "nvidia",
+   5,
+   "NVIDIAExternalCareerSite"
+  ],
+  "Generalmotors": [
+   "generalmotors",
+   5,
+   "Careers_GM"
+  ],
+  "Psu": [
+   "psu",
+   1,
+   "PSU_Staff"
+  ],
+  "Hpe": [
+   "hpe",
+   5,
+   "jobsathpe"
+  ],
+  "Rbc": [
+   "rbc",
+   3,
+   "RBCEARLYTALENT1"
+  ],
+  "Gehc": [
+   "gehc",
+   5,
+   "GEHC_ExternalSite"
+  ],
+  "Marvell": [
+   "marvell",
+   1,
+   "MarvellCareers"
+  ],
+  "Bah": [
+   "bah",
+   1,
+   "bah_jobs"
+  ],
+  "Ngc": [
+   "ngc",
+   1,
+   "Northrop_Grumman_External_Site"
+  ],
+  "Analogdevices": [
+   "analogdevices",
+   1,
+   "External"
+  ],
+  "Jj": [
+   "jj",
+   5,
+   "JJ"
+  ],
+  "Motorolasolutions": [
+   "motorolasolutions",
+   5,
+   "Careers"
+  ],
+  "Leidos": [
+   "leidos",
+   5,
+   "External"
+  ],
+  "Ciena": [
+   "ciena",
+   5,
+   "Careers"
+  ],
+  "Asml": [
+   "asml",
+   3,
+   "asmlext1"
+  ],
+  "Globalfoundries": [
+   "globalfoundries",
+   1,
+   "External"
+  ],
+  "Caci": [
+   "caci",
+   1,
+   "external"
+  ],
+  "Td": [
+   "td",
+   3,
+   "TD_Bank_Careers"
+  ],
+  "Kla": [
+   "kla",
+   1,
+   "UR"
+  ],
+  "Roche": [
+   "roche",
+   3,
+   "ROG-A2O-GENE"
+  ],
+  "Bmo": [
+   "bmo",
+   3,
+   "Privileged"
+  ],
+  "Leonardocompany": [
+   "leonardocompany",
+   3,
+   "LeonardoCareerSite"
+  ],
+  "Aero": [
+   "aero",
+   5,
+   "external"
+  ],
+  "Nrel": [
+   "nrel",
+   5,
+   "NLR"
+  ],
+  "Brunswick": [
+   "brunswick",
+   1,
+   "search"
+  ],
+  "Utaustin": [
+   "utaustin",
+   1,
+   "utstudent"
+  ],
+  "Fmr": [
+   "fmr",
+   1,
+   "targeted"
+  ],
+  "Alliance": [
+   "alliance",
+   3,
+   "nissanjobs"
+  ],
+  "Sunlife": [
+   "sunlife",
+   3,
+   "Campus"
+  ],
+  "Aptiv": [
+   "aptiv",
+   5,
+   "aptiv_careers"
+  ],
+  "Avav": [
+   "avav",
+   1,
+   "avav"
+  ],
+  "Rb": [
+   "rb",
+   5,
+   "FRS"
+  ],
+  "Pg": [
+   "pg",
+   5,
+   "1000"
+  ],
+  "Capitalone": [
+   "capitalone",
+   12,
+   "Capital_One"
+  ],
+  "Philips": [
+   "philips",
+   3,
+   "jobs-and-careers"
+  ],
+  "Xcelenergy": [
+   "xcelenergy",
+   1,
+   "External"
+  ],
+  "Manulife": [
+   "manulife",
+   3,
+   "MFCJH_Jobs"
+  ],
+  "Amgen": [
+   "amgen",
+   1,
+   "careers"
+  ],
+  "Tmobile": [
+   "tmobile",
+   1,
+   "External"
+  ],
+  "Oshkoshcorporation": [
+   "oshkoshcorporation",
+   5,
+   "Oshkosh"
+  ],
+  "Amat": [
+   "amat",
+   1,
+   "External"
+  ],
+  "Tencent": [
+   "tencent",
+   1,
+   "Tencent_Careers"
+  ],
+  "Hitachi": [
+   "hitachi",
+   1,
+   "hitachi"
+  ],
+  "Symbotic": [
+   "symbotic",
+   504,
+   "Symbotic"
+  ],
+  "Barclays": [
+   "barclays",
+   3,
+   "External_Career_Site_Barclays"
+  ],
+  "Draper": [
+   "draper",
+   5,
+   "Draper_Careers"
+  ],
+  "Ag": [
+   "ag",
+   3,
+   "Airbus"
+  ],
+  "Cibc": [
+   "cibc",
+   3,
+   "campus"
+  ],
+  "Altera": [
+   "altera",
+   1,
+   "altera"
+  ],
+  "Msd": [
+   "msd",
+   5,
+   "searchjobs"
+  ],
+  "Gdit": [
+   "gdit",
+   5,
+   "gdit_earlytalent"
+  ],
+  "Semtech": [
+   "semtech",
+   1,
+   "SemtechCareers"
+  ],
+  "Geaerospace": [
+   "geaerospace",
+   5,
+   "ge_externalsite"
+  ],
+  "Abb": [
+   "abb",
+   3,
+   "external_career_page"
+  ],
+  "Cae": [
+   "cae",
+   3,
+   "career"
+  ],
+  "Moog": [
+   "moog",
+   5,
+   "moog_external_career_site"
   ]
  },
  "no_answer": [

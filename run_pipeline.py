@@ -33,8 +33,9 @@ SOURCES = [
     ("jobspy_india", ["python3", "jobspy_india.py", "--pairs", "8", "--results", "25"], 150, 3),
     ("ncs_india", ["python3", "fetch_ncs_india.py"], 45, 10),
     ("gcc_careers", ["python3", "gcc_crawler.py"], 90, 7),
-    ("company_boards", ["python3", "yc_crawler.py"], 90, 7),
+    ("company_boards", ["python3", "yc_crawler.py"], 200, 7),
     ("own_careers", ["python3", "own_crawler.py"], 75, 7),
+    ("github_lists", ["python3", "gh_lists.py"], 100, 7),
     ("salary_feeds", ["python3", "salary_feeds.py"], 75, 7),
 ]
 
