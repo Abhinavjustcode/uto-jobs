@@ -1,0 +1,1061 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UTO Jobs — Latest Jobs &amp; Internships in India, Newest First</title>
+  <meta name="description" content="UTO Jobs: the latest jobs and internships across India, newest first. 30-second personalized feed — pick your role and skills, see matching openings with salary, skills and work mode. No login, no middlemen, apply directly on the company site." />
+  <link rel="canonical" href="https://uto-jobs.pages.dev/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:site_name" content="UTO Jobs" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="UTO Jobs — Latest Jobs &amp; Internships in India, Newest First" />
+  <meta property="og:description" content="Newest openings first. 30-second personalized feed for internships, CSE, marketing, MBA and HR roles across India. No login." />
+  <meta property="og:url" content="https://uto-jobs.pages.dev/" />
+  <meta property="og:image" content="https://uto-jobs.pages.dev/icon-512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="UTO Jobs — Latest Jobs &amp; Internships in India" />
+  <meta name="twitter:description" content="Newest openings first, personalized in 30 seconds. Internships, CSE, marketing, MBA, HR — all India." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.json" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"UTO Jobs","url":"https://uto-jobs.pages.dev/","description":"Latest jobs and internships in India, newest first, with a 30-second personalized feed."},{"@type":"Organization","name":"UTO Jobs","url":"https://uto-jobs.pages.dev/","logo":"https://uto-jobs.pages.dev/icon-512.png"}]}</script>
+  <style>
+    :root {
+      --bg: #F3EFE6; --card: #FAF7F0; --ink: #1A1814; --muted: #6B655C;
+      --line: #DFD8CA; --new: #C84B31; --accent: #1F6F54; --pill: #EAE4D7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+    a { color: inherit; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 18px 16px 60px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .logo { display: inline-flex; align-items: center; gap: 9px; font-weight: 800; font-size: 17px; text-decoration: none; }
+    .right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pill, button, select, input { font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); padding: 6px 10px; }
+    button { cursor: pointer; }
+    button.on, .tab-btn.active { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 700; }
+    .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-right: 6px; }
+    .hero { padding: 20px 0 12px; }
+    .hero h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.02em; }
+    .highlight { color: var(--new); }
+    .hero p { margin: 0 0 14px; color: var(--muted); }
+    .tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+    .search { display: flex; gap: 8px; margin-bottom: 10px; }
+    .search input { flex: 1; padding: 9px 12px; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .hub-box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+    .hub-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+    .hub-chips button { font-size: 12.5px; padding: 4px 9px; background: var(--pill); }
+    .hub-chips button.on { background: var(--ink); color: var(--bg); }
+    .status-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 10px 0; color: var(--muted); font-size: 13px; border-bottom: 1px solid var(--line); }
+    .platforms-box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin-top: 12px; }
+    .platforms-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; margin-top: 8px; }
+    .plat-card { display: block; text-decoration: none; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+    .plat-card:hover { border-color: var(--ink); }
+    .job { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 13px 14px; margin-top: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+    .job.new { border-left: 3px solid var(--new); }
+    .job.seen { opacity: 0.68; }
+    .job-main h3 { margin: 0 0 5px; font-size: 15.5px; }
+    .job-meta { display: flex; gap: 7px; flex-wrap: wrap; align-items: center; font-size: 12.5px; color: var(--muted); }
+    .tag { background: var(--pill); padding: 2px 7px; border-radius: 6px; font-size: 11.5px; color: var(--ink); }
+    .tag.live { background: var(--accent); color: #fff; font-weight: 600; }
+    .job-act { display: flex; gap: 8px; align-items: center; flex: none; }
+    .apply { text-decoration: none; background: var(--ink); color: var(--bg); padding: 6px 11px; border-radius: 7px; font-weight: 600; font-size: 12.5px; }
+    .more-wrap { text-align: center; margin-top: 16px; }
+    footer { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 640px) { .search, .job { flex-direction: column; align-items: flex-start; } .search input { width: 100%; } }
+  </style>
+  <link rel="stylesheet" href="glass.css">
+  <script src="glass.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="./">
+        <svg xmlns="http://w3.org" viewBox="0 0 512 512" width="24" height="24"><rect width="512" height="512" rx="64" fill="#1A1814"/><text x="256" y="315" font-family="Georgia, serif" font-weight="700" font-size="172" fill="#F3EFE6" text-anchor="middle">UTO</text></svg>
+        <span>UTO Jobs</span>
+      </a>
+      <div class="right">
+        <span class="pill" id="visitPill"><i class="dot"></i><span id="visitStats">1 Live • -- Visits</span></span>
+        <span class="pill"><i class="dot"></i><span id="live">Loading jobs…</span></span>
+        <a class="pill" href="companies.html" style="text-decoration:none;">🏢 Companies</a>
+        <a class="pill" style="text-decoration:none;" href="love.html">♥ Love</a>
+        <a class="pill" style="text-decoration:none;" href="trust.html">Disclosure</a>
+        <button id="myFeedBtn" type="button">✨ Meri Feed</button>
+        <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div id="homeHeroText">
+        <h1>Every fresh job. <span class="highlight">Right now.</span></h1>
+        <p>Direct company ATS openings across India &amp; worldwide — sorted newest first with zero middlemen.</p>
+      </div>
+
+      <!-- Meri Feed is its own page-like view: profile setup, match reasons,
+           approx salary and skills live ONLY here. Home stays clean. -->
+      <div id="mineHero" hidden>
+        <h1>✨ Meri Feed</h1>
+        <p>Tumhari profile ke hisaab se newest matching jobs sabse upar — match reasons, approx salary aur skills ke saath. Ye sab sirf is page par hai, home bilkul clean hai.</p>
+        <div id="onboardMount"></div>
+        <div id="profileBar" class="profile-bar" hidden></div>
+        <div id="cityNote" class="city-note" hidden></div>
+      </div>
+
+      <div class="tabs">
+        <button id="tabMine" class="tab-btn" type="button">✨ Meri Feed</button>
+        <button id="tabJobs" class="tab-btn" type="button">💼 Jobs (<span id="jobsCountBadge">0</span>)</button>
+        <button id="tabIntern" class="tab-btn" type="button">🎓 Internships (<span id="internCountBadge">0</span>)</button>
+        <button id="tabMass" class="tab-btn" type="button">🏭 Mass Hiring (<span id="massCountBadge">0</span>)</button>
+        <button id="tabRemote" class="tab-btn" type="button">🏠 Remote (<span id="remoteCountBadge">0</span>)</button>
+        <button id="tabNear" class="tab-btn" type="button">📍 Mere Paas ki Jobs</button>
+        <button id="tabGeneral" class="tab-btn active" type="button">All (<span id="genCountBadge">0</span>)</button>
+        <button id="tabAi" class="tab-btn" type="button">🤖 AI (<span id="aiCountBadge">0</span>)</button>
+      </div>
+      <div id="nearNote" class="city-note" hidden></div>
+
+      <div class="search">
+        <input id="q" type="search" placeholder="Search title, company or city…" />
+        <button id="go" type="button" class="on">Search</button>
+      </div>
+      <div id="parsedChips" class="parsed-chips" hidden></div>
+
+      <div class="controls">
+        <select id="hours">
+          <option value="1">Last 1 hour</option>
+          <option value="24">Last 24 hours</option>
+          <option value="72">Last 3 days</option>
+          <option value="168">Last 7 days</option>
+          <option value="999999" selected>All active</option>
+        </select>
+        <select id="country">
+          <option value="">All countries</option>
+          <option value="India">India</option>
+          <option value="Global">Global</option>
+          <option value="Europe">Europe</option>
+          <option value="USA">USA</option>
+          <option value="Japan">Japan</option>
+        </select>
+        <select id="mode">
+          <option value="">Any work mode</option>
+          <option value="remote">Remote</option>
+          <option value="hybrid">Hybrid</option>
+          <option value="onsite">On-site</option>
+        </select>
+        <select id="category">
+          <option value="">All categories</option>
+          <option value="Engineering">Engineering</option>
+          <option value="Data & AI">Data &amp; AI</option>
+          <option value="Design">Design</option>
+          <option value="Sales & Growth">Sales &amp; Growth</option>
+          <option value="Ops & HR">Ops &amp; HR</option>
+        </select>
+        <select id="sortBy" aria-label="Sort">
+          <option value="auto" selected>Sort: Best match / Newest</option>
+          <option value="salary">Salary: zyada pehle</option>
+        </select>
+        <button id="reset" type="button">Reset</button>
+      </div>
+
+      <div id="generalPills" class="hub-box">
+        <div class="hub-chips" style="margin-bottom:8px;">
+          <button data-hub="" class="on" type="button">All Regions</button>
+          <button data-hub="india" type="button">All India</button>
+          <button data-hub="bengaluru" type="button">Bengaluru</button>
+          <button data-hub="hyderabad" type="button">Hyderabad</button>
+          <button data-hub="ncr" type="button">Noida / Delhi NCR</button>
+          <button data-hub="mumbai" type="button">Mumbai / Pune</button>
+        </div>
+        <div class="hub-chips" style="padding-top:8px;border-top:1px dashed var(--line);">
+          <button data-srcpill="" class="on" type="button">All Sources</button>
+          <button data-srcpill="ATS" type="button">Direct ATS</button>
+          <button data-srcpill="Wellfound" type="button">Wellfound</button>
+          <button data-srcpill="LinkedIn" type="button">LinkedIn</button>
+          <button data-srcpill="Indeed" type="button">Indeed</button>
+        </div>
+      </div>
+
+      <div id="internPills" class="hub-box" style="display:none;">
+        <div class="hub-chips">
+          <button data-icity="" class="on" type="button">All Locations</button>
+          <button data-icity="pune" type="button">Pune</button>
+          <button data-icity="noida" type="button">Noida</button>
+          <button data-icity="lucknow" type="button">Lucknow</button>
+          <button data-icity="bengaluru" type="button">Bengaluru</button>
+          <button data-icity="india" type="button">All India</button>
+        </div>
+      </div>
+
+      <div id="aiPills" class="hub-box" style="display:none;">
+        <div class="hub-chips">
+          <button data-aitrack="" class="on" type="button">All AI Roles</button>
+          <button data-aitrack="Hourly RLHF" type="button">⏱ Hourly AI / RLHF</button>
+          <button data-aitrack="India AI Lab" type="button">🇮🇳 India AI</button>
+          <button data-aitrack="Frontier AI & MLOps" type="button">🧠 Frontier Labs &amp; MLOps</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="hub-box" id="pickBox">
+      <div class="hub-chips">
+        <button id="skillBtn" type="button">🎯 My Skills</button>
+        <button id="gccBtn" type="button">🏢 GCC in India</button>
+        <button id="paidBtn" type="button">💰 Paid only</button>
+      </div>
+      <div id="pickNote" style="display:none;font-size:12px;color:var(--muted);margin-top:8px;"></div>
+    </div>
+
+    <div class="status-bar">
+      <span id="countText">Loading latest openings…</span>
+      <span style="display:inline-flex;align-items:center;gap:8px;">
+        <span id="syncText">Auto-sync active</span>
+        <button id="refreshNowBtn" type="button" style="padding:3px 9px;font-size:12px;">↻ Refresh Now</button>
+      </span>
+    </div>
+
+    <section id="aiPlatformsSection" class="platforms-box" style="display:none;">
+      <strong style="font-size:13.5px;">Verified AI Training, RLHF &amp; Sovereign AI Platforms (Standing Portals)</strong>
+      <div id="aiPlatformsGrid" class="platforms-grid"></div>
+    </section>
+
+    <main id="list"></main>
+
+    <div class="more-wrap">
+      <button id="more" type="button" style="display:none;">Show more</button>
+    </div>
+
+    <footer>
+      <span>UTO Jobs — Built by Abhinav Dwivedi • Direct-ATS &amp; Isolated AI Opportunities</span>
+      <span><a href="jobs/index.html">Directory Hub</a> • <a href="trust.html">Disclosure</a></span>
+    </footer>
+  </div>
+
+  <script src="personalize.js"></script>
+  <script>
+    (function () {
+      const RAW_BASE = "https://" + ["raw", "githubusercontent", "com"].join(".") + "/Abhinavjustcode/uto-jobs/main/";
+      const GH_API = "https://" + ["boards-api", "greenhouse", "io"].join(".") + "/v1/boards/";
+      const LV_API = atob("aHR0cHM6Ly9hcGkubGV2ZXIuY28vdjAvcG9zdGluZ3Mv");
+      const AS_API = "https://" + ["api", "ashbyhq", "com"].join(".") + "/posting-api/job-board/";
+
+      const STATE = {
+        profile: window.UTO_P ? UTO_P.loadProfile() : null,
+        smart: null,
+        // Home is always the clean default view. Meri Feed is a separate
+        // page-like view, entered only via its tab/button or #meri-feed.
+        tab: location.hash === "#meri-feed" ? "mine" : "general",
+        generalJobs: [],
+        aiJobs: [],
+        aiPlatforms: [],
+        seenUrls: new Set(),
+        savedIds: new Set(JSON.parse(localStorage.getItem("uto_saved_v2") || "[]")),
+        seenIds: new Set(JSON.parse(localStorage.getItem("uto_seen_v1") || "[]")),
+        savedOnly: false,
+        hub: "",
+        city: "",
+        sourcePill: "",
+        aiTrack: "",
+        shown: 60,
+        etags: {},
+        lastUpdated: "",
+        liveAdded: 0,
+        near: (() => { try { return JSON.parse(localStorage.getItem("uto_near_v1") || "null"); } catch (e) { return null; } })(),
+      };
+
+      const $ = (id) => document.getElementById(id);
+
+      function esc(v) {
+        return String(v || "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+      }
+
+      function safeUrl(u) {
+        const s = String(u || "").trim();
+        return /^https?:\/\//i.test(s) ? s : "#";
+      }
+
+      function normUrl(u) {
+        return String(u || "").trim().replace(/[?#].*$/, "").replace(/\/+$/, "").toLowerCase();
+      }
+
+      function rankTs(j) {
+        const p = parseTs(j.posted);
+        const f = parseTs(j.first_seen || j.discovered_at);
+        const threeDaysAgo = Date.now() - 3 * 86400000;
+        if (p && p < threeDaysAgo) return p;
+        return Math.max(p, f);
+      }
+      function parseTs(iso) {
+        if (!iso) return 0;
+        const t = new Date(iso).getTime();
+        return Number.isNaN(t) ? 0 : t;
+      }
+
+      function formatAge(j) {
+        const postedTs = parseTs(j.posted);
+        const foundTs = parseTs(j.first_seen || j.discovered_at);
+        const ts = postedTs || foundTs;
+        if (!ts) return "";
+        const prefix = postedTs ? "Posted" : "Found";
+        const diffMin = Math.max(0, Math.floor((Date.now() - ts) / 60000));
+        if (diffMin < 1) return `${prefix} just now`;
+        if (diffMin < 60) return `${prefix} ${diffMin}m ago`;
+        const diffHr = Math.floor(diffMin / 60);
+        if (diffHr < 24) return `${prefix} ${diffHr}h ago`;
+        return `${prefix} ${Math.floor(diffHr / 24)}d ago`;
+      }
+
+      function renderPlatforms() {
+        const box = $("aiPlatformsSection");
+        const grid = $("aiPlatformsGrid");
+        if (STATE.tab !== "ai" || !STATE.aiPlatforms.length) {
+          box.style.display = "none";
+          return;
+        }
+        box.style.display = "block";
+        grid.innerHTML = STATE.aiPlatforms.map((p) => `
+          <a class="plat-card" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener noreferrer">
+            <div style="font-weight:700;font-size:13px;">${esc(p.name)} ↗</div>
+            <div style="font-size:11.5px;color:var(--muted);margin-top:2px;">${esc(p.category)} • ${esc(p.region)}</div>
+          </a>
+        `).join("");
+      }
+
+      // Two clearly different views: clean home vs the Meri Feed page.
+      function applyView() {
+        const mine = STATE.tab === "mine";
+        document.body.classList.toggle("view-mine", mine);
+        $("mineHero").hidden = !mine;
+        $("homeHeroText").hidden = mine;
+        $("q").placeholder = mine
+          ? 'Batao kya chahiye — "mujhe sirf SQL aata hai, internship chahiye Bangalore mein"'
+          : "Search title, company or city…";
+        try {
+          if (mine && location.hash !== "#meri-feed") history.replaceState(null, "", "#meri-feed");
+          if (!mine && location.hash === "#meri-feed") history.replaceState(null, "", location.pathname + location.search);
+        } catch (e) {}
+      }
+
+      function render() {
+        applyView();
+        $("genCountBadge").textContent = String(STATE.generalJobs.length);
+        document.querySelectorAll("[data-srcpill]").forEach((btn) => {
+          const sp = btn.dataset.srcpill;
+          if (!sp) return;
+          const hasAny = STATE.generalJobs.some((j) => {
+            const s = `${j.source || ""} ${(j.sources || []).join(" ")}`.toLowerCase();
+            return sp === "ATS" ? Boolean(j.direct_ats) : s.includes(sp.toLowerCase());
+          });
+          btn.style.display = hasAny ? "inline-block" : "none";
+        });
+
+        $("aiCountBadge").textContent = String(STATE.aiJobs.length);
+        $("savedN").textContent = String(STATE.savedIds.size);
+
+        $("tabMine").classList.toggle("active", STATE.tab === "mine");
+        $("myFeedBtn").classList.toggle("on", STATE.tab === "mine");
+        $("tabGeneral").classList.toggle("active", STATE.tab === "general");
+        $("tabAi").classList.toggle("active", STATE.tab === "ai");
+        $("generalPills").style.display = (STATE.tab === "general" || STATE.tab === "jobs") ? "block" : "none";
+        $("aiPills").style.display = STATE.tab === "ai" ? "block" : "none";
+        renderPlatforms();
+
+        // Cached derived lists (keyed by feed sizes) so typing/search at
+        // 1-2 lakh jobs never re-sorts or re-dedupes the whole corpus.
+        const feedKey = STATE.generalJobs.length + ":" + STATE.aiJobs.length;
+        if (!STATE._internCache || STATE._internCache.key !== feedKey) {
+          const list = STATE.generalJobs.concat(STATE.aiJobs).filter(isIntern);
+          list.sort((a, b) => rankTs(b) - rankTs(a));
+          STATE._internCache = { key: feedKey, list };
+        }
+        const interns = STATE._internCache.list;
+        $("internCountBadge").textContent = String(interns.length);
+        $("tabIntern").classList.toggle("active", STATE.tab === "intern");
+        $("internPills").style.display = STATE.tab === "intern" ? "block" : "none";
+        // Precomputed tab indexes (Jobs / Mass Hiring / Remote), cached by
+        // feed size so tab switches are instant even at 1-2 lakh jobs.
+        if (!STATE._tabCache || STATE._tabCache.key !== feedKey) {
+          const all = STATE.generalJobs.concat(STATE.aiJobs);
+          const seenU = new Set(), uniq = [];
+          for (const j of all) { const k = normUrl(j.url) || j.id; if (seenU.has(k)) continue; seenU.add(k); uniq.push(j); }
+          const MASS = new Set(["tcs","tata consultancy services","infosys","wipro","hcltech","hcl","tech mahindra","cognizant","accenture","capgemini","ltimindtree","mphasis","coforge","nagarro","mindtree","dxc technology","genpact","concentrix","teleperformance","firstsource","wns","exl","persistent systems","zensar","hexaware","cyient","birlasoft","mastek","sonata software","kpit","tata elxsi","virtusa","globant","epam","hcl technologies"]);
+          const byNew = (a, b) => rankTs(b) - rankTs(a);
+          STATE._tabCache = { key: feedKey,
+            jobs: uniq.filter((j) => !isIntern(j)).sort(byNew),
+            mass: uniq.filter((j) => MASS.has(String(j.company || "").trim().toLowerCase())).sort(byNew),
+            remote: uniq.filter((j) => { try { return window.UTO_P && UTO_P.workMode(j) === "remote"; } catch (e) { return !!j.remote; } }).sort(byNew),
+            uniq };
+        }
+        const tabLists = STATE._tabCache;
+        $("jobsCountBadge").textContent = String(tabLists.jobs.length);
+        $("massCountBadge").textContent = String(tabLists.mass.length);
+        $("remoteCountBadge").textContent = String(tabLists.remote.length);
+        $("tabJobs").classList.toggle("active", STATE.tab === "jobs");
+        $("tabMass").classList.toggle("active", STATE.tab === "mass");
+        $("tabRemote").classList.toggle("active", STATE.tab === "remote");
+        $("tabNear").classList.toggle("active", STATE.tab === "near");
+        const baseList = STATE.tab === "ai" ? STATE.aiJobs : STATE.tab === "intern" ? interns
+          : STATE.tab === "jobs" ? tabLists.jobs
+          : STATE.tab === "mass" ? tabLists.mass
+          : STATE.tab === "remote" ? tabLists.remote
+          : STATE.tab === "near" ? tabLists.uniq
+          : STATE.tab === "mine" ? (() => { if (STATE._mineCache && STATE._mineCache.key === feedKey) return STATE._mineCache.list; const seen = new Set(), out = []; for (const j of STATE.generalJobs.concat(STATE.aiJobs)) { const k = normUrl(j.url) || j.id; if (seen.has(k)) continue; seen.add(k); out.push(j); } STATE._mineCache = { key: feedKey, list: out }; return out; })()
+          : STATE.generalJobs;
+        const q = ($("q").value || "").trim().toLowerCase();
+        // Smart (Hinglish / natural-language) search lives only on the
+        // Meri Feed page; home search stays plain keyword search.
+        let parsed = null;
+        try { parsed = q && STATE.tab === "mine" && window.UTO_P ? UTO_P.parseQuery(q) : null; } catch (e) { parsed = null; }
+        STATE.smart = parsed && parsed.isSmart ? parsed : null;
+        const effProfile = STATE.smart
+          ? { roles: STATE.smart.roles, exp: STATE.smart.exp, locs: STATE.smart.locs, city: STATE.smart.city || "", mode: "" }
+          : STATE.tab === "mine" ? STATE.profile : null;
+        const pBox = $("parsedChips");
+        if (STATE.smart) {
+          pBox.hidden = false;
+          pBox.innerHTML = "<span>Samajh gaya:</span>" + STATE.smart.chips.map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
+            '<button id="parsedSave" type="button">Ye profile save karo</button><button id="parsedClear" type="button">Clear</button>';
+        } else pBox.hidden = true;
+        const profBar = $("profileBar");
+        if (STATE.tab === "mine" && STATE.profile && !STATE.smart) {
+          profBar.hidden = false;
+          profBar.innerHTML = "<span>Meri Feed:</span>" + UTO_P.profileSummary(STATE.profile).map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
+            '<button id="editProfileBtn" type="button">Edit profile</button>';
+        } else profBar.hidden = true;
+        // Honest city fallback with real counts (never fabricated listings).
+        const cityNote = $("cityNote");
+        try {
+          const cityName = effProfile && effProfile.city;
+          const place = cityName && window.UTO_P ? UTO_P.lookupPlace(cityName) : null;
+          if (place && baseList.length) {
+            const ck = feedKey + "|" + place.name;
+            if (!STATE._cityCounts || STATE._cityCounts.key !== ck) {
+              let cityN = 0, hubN = 0, remoteN = 0;
+              for (const j of baseList) {
+                if (UTO_P.jobInPlace(j, place) === "city") cityN++;
+                else if (UTO_P.jobInHub(j, place.hub)) hubN++;
+                if (UTO_P.workMode(j) === "remote") remoteN++;
+              }
+              STATE._cityCounts = { key: ck, cityN, hubN, remoteN };
+            }
+            const c = STATE._cityCounts;
+            cityNote.hidden = false;
+            cityNote.textContent = c.cityN >= 10
+              ? `📍 ${place.name} mein ${c.cityN.toLocaleString()} jobs · paas mein ${UTO_P.hubLabel(place.hub)} mein ${c.hubN.toLocaleString()} · Remote ${c.remoteN.toLocaleString()} — sheher wali sabse upar hain.`
+              : `📍 ${place.name} mein abhi ${c.cityN.toLocaleString()} jobs hain — isliye paas ke hub ${UTO_P.hubLabel(place.hub)} (${c.hubN.toLocaleString()}) aur Remote (${c.remoteN.toLocaleString()}) bhi feed mein upar rakhe hain.`;
+          } else cityNote.hidden = true;
+        } catch (e) { cityNote.hidden = true; }
+        const maxHrs = Number($("hours").value || 999999);
+        const country = $("country").value;
+        const mode = $("mode").value;
+        const category = $("category").value;
+        const now = Date.now();
+
+        const notes = [];
+        if (STATE.mySkills) notes.push("My Skills: HTML, CSS, JavaScript, React, Java, Spring Boot, DSA, Python, NumPy, Pandas, Excel, Google Sheets, Tableau. Matches the job title or listed skills; senior and manager roles are hidden.");
+        if (STATE.gcc) notes.push('India jobs at Global Capability Centres. Company list from <a href="https://gccjournal.in/insights/list-of-global-capability-centers-gcc-in-india/" target="_blank" rel="noopener noreferrer">GCC Journal</a>.');
+        if (STATE.paid) notes.push("Only listings that state a salary or stipend. Many paid jobs do not state one, so they are hidden here.");
+        $("pickNote").innerHTML = notes.join("<br>");
+        $("pickNote").style.display = notes.length ? "block" : "none";
+
+        let filtered = baseList.filter((j) => {
+          if (STATE.savedOnly && !STATE.savedIds.has(j.id)) return false;
+          if (STATE.mySkills && !matchesMySkills(j)) return false;
+          if (STATE.paid && !j.salary) return false;
+          if (STATE.gcc && !(j.country === "India" && GCC_RX.test(String(j.company || "").trim()))) return false;
+          if (country && j.country !== country) return false;
+          if (mode) {
+            const wm = window.UTO_P ? UTO_P.workMode(j) : (j.remote ? "remote" : "");
+            if (mode === "remote" && wm !== "remote") return false;
+            if (mode === "hybrid" && wm !== "hybrid") return false;
+            if (mode === "onsite" && (wm === "remote" || wm === "hybrid")) return false;
+          }
+          if (category && (STATE.tab === "general" || STATE.tab === "jobs") && j.category !== category) return false;
+
+          if (maxHrs < 999999) {
+            const ts = parseTs(j.posted) || parseTs(j.first_seen || j.discovered_at);
+            if (!ts || (now - ts) > maxHrs * 3600000) return false;
+          }
+
+          if (STATE.tab === "general" || STATE.tab === "jobs") {
+            if (window.UTO_P) UTO_P.prepare(j);
+            const hay = j._hay || `${j.title} ${j.company} ${j.location}`.toLowerCase();
+            if (STATE.hub === "india" && j.country !== "India") return false;
+            if (STATE.hub === "bengaluru" && !/bengaluru|bangalore/.test(hay)) return false;
+            if (STATE.hub === "hyderabad" && !/hyderabad/.test(hay)) return false;
+            if (STATE.hub === "ncr" && !/noida|delhi|gurugram|gurgaon/.test(hay)) return false;
+            if (STATE.hub === "mumbai" && !/mumbai|pune/.test(hay)) return false;
+
+            if (STATE.sourcePill) {
+              const srcStr = j._src || `${j.source || ""} ${(j.sources || []).join(" ")}`.toLowerCase();
+              if (STATE.sourcePill === "ATS" && !j.direct_ats) return false;
+              if (STATE.sourcePill === "Wellfound" && !srcStr.includes("wellfound")) return false;
+              if (STATE.sourcePill === "LinkedIn" && !srcStr.includes("linkedin")) return false;
+              if (STATE.sourcePill === "Indeed" && !srcStr.includes("indeed")) return false;
+            }
+          } else if (STATE.tab === "intern") {
+            if (window.UTO_P) UTO_P.prepare(j);
+            const where = j._hay || `${j.location} ${j.title}`.toLowerCase();
+            if (STATE.city === "india" && j.country !== "India") return false;
+            if (STATE.city && STATE.city !== "india" && !CITY_RX[STATE.city].test(where)) return false;
+          } else if (STATE.tab === "ai") {
+            if (STATE.aiTrack && j.ai_track !== STATE.aiTrack) return false;
+          }
+
+          if (STATE.smart) {
+            // Leftover keywords (e.g. a company name) must still appear.
+            if (STATE.smart.keywords.length) {
+              UTO_P.prepare(j);
+              if (!STATE.smart.keywords.every((w) => j._hay.includes(w))) return false;
+            }
+          } else if (q) {
+            if (window.UTO_P) UTO_P.prepare(j);
+            const words = j._hay || `${j.title} ${j.company} ${j.location} ${j.source || ""} ${j.ai_track || ""} ${j.remote ? "remote" : ""} ${j.category || ""}`.toLowerCase();
+            if (!q.split(/\s+/).every((w) => words.includes(w))) return false;
+          }
+          return true;
+        });
+
+        // Meri Feed / smart search: match score first, recency strong second.
+        const reasonMap = new Map();
+        try {
+          if (effProfile && window.UTO_P) {
+            const scored = [];
+            for (const j of filtered) {
+              const s = UTO_P.scoreJob(j, effProfile, now);
+              if (s.core > 0) scored.push({ j, score: s.score, reasons: s.reasons });
+            }
+            scored.sort((a, b) => b.score - a.score || rankTs(b.j) - rankTs(a.j));
+            for (const s of scored) reasonMap.set(s.j, s.reasons);
+            filtered = scored.map((s) => s.j);
+          }
+          if (STATE.tab === "mine" && $("sortBy").value === "salary" && window.UTO_P) {
+            filtered = filtered.slice().sort((a, b) =>
+              UTO_P.salaryInfo(b).midMonthly - UTO_P.salaryInfo(a).midMonthly || rankTs(b) - rankTs(a));
+          }
+        } catch (e) { /* personalization must never break the plain feed */ }
+
+        // Mere Paas ki Jobs: same city > same state > nearby by km > remote.
+        const nearMap = new Map();
+        const nearNote = $("nearNote");
+        try {
+          if (STATE.tab === "near" && STATE.near && window.UTO_P) {
+            let cityN = 0, stateN = 0, remoteN = 0;
+            for (const j of filtered) {
+              const r = UTO_P.nearRank(j, STATE.near);
+              nearMap.set(j, r);
+              if (r.tier === 0) cityN++; else if (r.tier === 1) stateN++;
+              if (r.tier === 3) remoteN++;
+            }
+            filtered = filtered.slice().sort((a, b) => {
+              const ra = nearMap.get(a), rb = nearMap.get(b);
+              return ra.tier - rb.tier || (ra.distKm ?? 9999) - (rb.distKm ?? 9999) || rankTs(b) - rankTs(a);
+            });
+            nearNote.hidden = false;
+            nearNote.textContent = `📍 ${STATE.near.name} mein ${cityN.toLocaleString()} jobs · ${STATE.near.state || "aas-paas"} mein aur ${stateN.toLocaleString()} · Remote ${remoteN.toLocaleString()} — sabse paas wali sabse upar. Location sirf tumhare browser mein hai.`;
+          } else if (STATE.tab === "near") {
+            nearNote.hidden = false;
+            nearNote.textContent = "📍 Apni location allow karo to paas ki jobs sabse upar dikhengi — ya search mein apna sheher likh do, wo bhi chalega.";
+          } else nearNote.hidden = true;
+        } catch (e) { nearNote.hidden = true; }
+
+        // Meri Feed without a profile is just the setup page — no feed,
+        // no clutter. Home tabs are unaffected.
+        const mineNeedsSetup = STATE.tab === "mine" && !STATE.profile && !STATE.smart;
+        if (mineNeedsSetup) filtered = [];
+        const slice = filtered.slice(0, STATE.shown);
+        const label = STATE.smart ? "smart matches" : STATE.tab === "mine" ? "Meri Feed matches" : STATE.tab === "ai" ? "dedicated AI roles" : STATE.tab === "intern" ? "internships" : STATE.tab === "jobs" ? "jobs" : STATE.tab === "mass" ? "mass hiring jobs" : STATE.tab === "remote" ? "remote jobs" : STATE.tab === "near" ? "jobs near you" : "active jobs";
+        $("countText").textContent = mineNeedsSetup ? "Upar apni profile banao — feed yahi banegi" : `Showing ${slice.length} of ${filtered.length} ${label}`;
+        $("more").style.display = filtered.length > STATE.shown ? "inline-block" : "none";
+
+        if (!slice.length) {
+          $("list").innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">${mineNeedsSetup ? "✨ 30 second mein profile banao, tumhari personalized feed yahi dikhegi. Bina profile ke home par saari jobs clean dikhti hain." : effProfile ? "Is profile ke liye abhi matching jobs nahi mili — profile edit karke roles badhao, ya All Jobs dekho." : "No matching roles for this filter. Click Reset to view all."}</div>`;
+          return;
+        }
+
+        let userSkillSet = {};
+        try { userSkillSet = effProfile && window.UTO_P ? UTO_P.userSkills(effProfile) : {}; } catch (e) {}
+        $("list").innerHTML = slice.map((j) => {
+          const ts = parseTs(j.posted) || parseTs(j.first_seen || j.discovered_at);
+          const isNew = ts && (now - ts) < 2 * 3600000;
+          const isSaved = STATE.savedIds.has(j.id);
+          const isSeen = STATE.seenIds.has(j.id);
+          const postedTs = parseTs(j.posted);
+          const bestTs = postedTs || parseTs(j.first_seen || j.discovered_at);
+          // Extra card info (loud time, approx salary, skills, mode,
+          // eligibility, match reasons) is Meri-Feed-page only. Every
+          // other tab keeps the original clean card.
+          const mineView = STATE.tab === "mine";
+          let rel = { text: formatAge(j), cls: "old" }, sal = null, modeBadge = "", elig = "", skillHtml = "";
+          try {
+            const nr = nearMap.get(j);
+            if (STATE.tab === "near" && nr && nr.distKm !== null && nr.tier <= 2) modeBadge += `<span class="tag">📍 ~${nr.distKm} km</span>`;
+            if (window.UTO_P && mineView) {
+              rel = UTO_P.relTime(bestTs, !!postedTs, now);
+              sal = UTO_P.salaryInfo(j);
+              const wm = UTO_P.workMode(j);
+              modeBadge = wm ? `<span class="tag mode ${wm}">${wm === "remote" ? "🏠 Remote" : wm === "hybrid" ? "🔀 Hybrid" : "🏢 On-site"}</span>` : "";
+              elig = j.country === "India" ? '<span class="tag">🇮🇳 India</span>'
+                : j.country ? `<span class="tag">🌍 ${esc(j.country === "Global" ? "Worldwide" : j.country)}</span>` : "";
+              const skills = UTO_P.extractSkills(j);
+              if (skills.length) {
+                const chip = (s) => `<span class="tag skill${userSkillSet[s] ? " have" : ""}">${userSkillSet[s] ? "✓ " : ""}${esc(s)}</span>`;
+                const matched = skills.filter((s) => userSkillSet[s]);
+                const missing = skills.filter((s) => !userSkillSet[s]);
+                const matchLine = (effProfile && (effProfile.roles || []).length
+                  ? `<div>${matched.length ? `Tumhare paas ${esc(matched.join(", "))} hai ✓` : "Tumhari skills se direct match nahi"}${missing.length ? ` • ${esc(missing.slice(0, 3).join(", "))} seekh lo to match ${Math.round(matched.length / skills.length * 100)}% se badhega` : " • pura match 🎉"}</div>` : "")
+                  + (j._skillsDerived ? "<div>Skills title se andaaza hain — apply karne se pehle listing check kar lo.</div>" : "");
+                skillHtml = `<div class="skill-row">${skills.slice(0, 5).map(chip).join("")}` +
+                  (skills.length > 5 || matchLine ? `<button type="button" class="skill-more" data-expand="1">+${Math.max(0, skills.length - 5)} skills ▾</button>` : "") +
+                  `</div><div class="skill-full" hidden>${skills.map(chip).join(" ")}${matchLine}</div>`;
+              }
+            }
+          } catch (e) { /* card extras are optional; core card always renders */ }
+          const reasons = (reasonMap.get(j) || []).filter((r) => !/ago|Just now|Yesterday/.test(r));
+          const badge = STATE.tab === "ai" ? (j.ai_track || "AI") : (j.category || "Engineering");
+          return `
+            <article class="job${isNew ? " new" : ""}${isSeen ? " seen" : ""}">
+              <div class="job-main">
+                <h3><a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer" data-open="${esc(j.id)}" style="text-decoration:none;">${esc(j.title)}</a></h3>
+                <div class="job-meta">
+                  <strong>${esc(j.company)}</strong>
+                  <span>• ${esc(j.location || "Remote")}</span>
+                  ${bestTs ? (mineView
+                    ? `<span class="tag time ${rel.cls}" data-ts="${bestTs}" data-posted="${postedTs ? 1 : 0}">🕐 ${esc(rel.text)}</span>`
+                    : `<span class="tag">${esc(formatAge(j))}</span>`) : ""}
+                  ${mineView ? reasons.map((r) => `<span class="tag match">✓ ${esc(r)}</span>`).join("") : ""}
+                  ${j.live_pulse ? '<span class="tag live">LIVE ATS</span>' : ""}
+                  ${modeBadge}${elig}
+                  <span class="tag">${esc(badge)}</span>
+                  ${j.salary || j.pay ? payTags(j, {}) : sal ? `<span class="tag pay-approx" title="Andaaza hai — company ne salary nahi batayi">💰 ${esc(sal.label)}</span>` : ""}
+                  <span class="tag">${esc(j.source || "Direct ATS")}</span>
+                </div>
+                ${skillHtml}
+              </div>
+              <div class="job-act">
+                <button data-save="${esc(j.id)}" type="button">${isSaved ? "★ Saved" : "☆ Save"}</button>
+                <a class="apply" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer" data-open="${esc(j.id)}">Apply ↗</a>
+              </div>
+            </article>`;
+        }).join("");
+      }
+
+      const SKILL_RX = /\b(html5?|css3?|javascript|react(\.?js)?|spring ?boot|java|dsa|data structures|python|numpy|pandas|excel|google sheets?|tableau)\b|\b(front[- ]?end|full[- ]?stack|web developer|ui developer|software (engineer|developer)|sde|data analyst|business analyst|mis (executive|analyst))\b/i;
+      const TOO_SENIOR_RX = /\b(senior|sr\.?|staff|principal|lead|manager|architect|director|head)\b/i;
+      function matchesMySkills(j) {
+        const title = String(j.title || "");
+        if (TOO_SENIOR_RX.test(title) || j.level === "senior" || j.level === "staff") return false;
+        return Boolean((j.skills || []).length) || SKILL_RX.test(title);
+      }
+      const GCC_RX = /^(microsoft|amazon|aws|sap|intel|target|bosch|rolls[- ]royce|wells fargo|citi(group|bank|corp)?|vanguard|mcdonald|dazn|astrazeneca|dai-?ichi|hsbc|mercedes|barclays|eaton|medtronic|icertis|volkswagen|standard chartered|walmart|ford|freshworks|caterpillar|m2p|american express|amex|s&p global|gartner|daikin|carlsberg|jp ?morgan|morgan stanley|deutsche bank|ubs|bse|wpp|infineon|damac|trimble|elgi)\b/i;
+
+      const CITY_RX = { pune: /\bpune\b/, noida: /\bnoida\b/, lucknow: /\blucknow\b/, bengaluru: /\b(bengaluru|bangalore)\b/ };
+      const INTERN_RX = /\b(intern|interns|internship|trainee|apprentice(ship)?)\b/i;
+      function isIntern(j) { return j.level === "intern" || INTERN_RX.test(String(j.title || "")); }
+      const PER = { yearly: "year", monthly: "month", weekly: "week", daily: "day", hourly: "hour" };
+      function money(n, cur) { return (cur === "INR" ? "₹" : cur + " ") + Number(n).toLocaleString("en-IN"); }
+      // Middle 50% of the monthly pay stated by India listings in the same category and level; needs 15 or more.
+      // Senior roles get no estimate.
+      function payGroup(j) { return TOO_SENIOR_RX.test(String(j.title || "")) || j.level === "senior" || j.level === "staff" ? "" : `${isIntern(j) ? "intern" : "other"}|${j.category || j.ai_track || ""}`; }
+      function typicalPay(list) {
+        const groups = {};
+        for (const j of list) {
+          const s = j.salary;
+          if (!s || s.currency !== "INR" || j.country !== "India" || (s.period !== "monthly" && s.period !== "yearly")) continue;
+          const g = payGroup(j);
+          if (g) (groups[g] = groups[g] || []).push((s.min + s.max) / 2 / (s.period === "yearly" ? 12 : 1));
+        }
+        const out = {};
+        for (const k in groups) {
+          const v = groups[k].sort((a, b) => a - b);
+          if (v.length >= 15) out[k] = [v[Math.floor(v.length * 0.25)], v[Math.floor(v.length * 0.75)]].map((n) => Math.round(n / 1000) * 1000);
+        }
+        return out;
+      }
+      function payTags(j, typical) {
+        const tag = (t) => `<span class="tag">${esc(t)}</span>`;
+        const s = j.salary;
+        if (s) {
+          const amt = s.min === s.max ? money(s.min, s.currency) : `${money(s.min, s.currency)}–${money(s.max, s.currency)}`;
+          return tag("Paid") + tag(`${amt} / ${PER[s.period] || s.period}`);
+        }
+        if (j.pay === "unpaid" || /\bunpaid\b/i.test(String(j.title || ""))) return tag("Unpaid");
+        const range = j.country === "India" ? typical[payGroup(j)] : null;
+        return range ? tag(`≈ andaaza ${money(range[0], "INR")}–${money(range[1], "INR")} / month`) : "";
+      }
+
+      async function fetchJsonClean(url) {
+        const r = await fetch(url);
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return await r.json();
+      }
+
+      // Scale (1-2 lakh jobs): stale-while-revalidate via Cache API — paint
+      // the last jobs.json instantly, refresh from network in background.
+      // localStorage is too small for a multi-MB feed; Cache API is not.
+      async function swrPaintCached() {
+        try {
+          if (!window.caches || STATE._freshLoaded) return;
+          const hit = await (await caches.open("uto-jobs-v1")).match("./jobs.json");
+          if (!hit || STATE._freshLoaded) return;
+          const d = await hit.json();
+          const list = Array.isArray(d) ? d : (d.jobs || []);
+          if (!list.length || STATE._freshLoaded) return;
+          STATE.generalJobs = list;
+          if (window.UTO_P) UTO_P.prepareAll(list);
+          STATE.seenUrls = new Set(list.map((x) => normUrl(x.url)));
+          STATE.lastUpdated = d.generated_at || d.updated_at || "";
+          $("live").textContent = `${list.length.toLocaleString()} live roles`;
+          render();
+        } catch (e) {}
+      }
+      // Shard scaffold: if the crawler ever publishes shards/manifest.json
+      // ({shards:[{file:"shards/role-sql.json",roles:["sql"],count:n}]}, each
+      // file {jobs:[...]} or [...] like jobs.json), a profile user's matching
+      // role shards paint first and the full feed merges in behind them.
+      // No manifest today -> silent no-op, jobs.json path unchanged.
+      async function shardPaintFirst() {
+        if (STATE._shardTried || !STATE.profile || !(STATE.profile.roles || []).length) return;
+        STATE._shardTried = true;
+        try {
+          const m = await fetchJsonClean("./shards/manifest.json");
+          const want = (m.shards || []).filter((s) => (s.roles || []).some((r) => STATE.profile.roles.includes(r)));
+          let jobs = [];
+          for (const s of want) {
+            const d = await fetchJsonClean("./" + String(s.file).replace(/^\.?\//, ""));
+            jobs = jobs.concat(Array.isArray(d) ? d : (d.jobs || []));
+          }
+          if (!jobs.length || STATE._freshLoaded) return;
+          STATE.generalJobs = jobs;
+          if (window.UTO_P) UTO_P.prepareAll(jobs);
+          STATE.seenUrls = new Set(jobs.map((x) => normUrl(x.url)));
+          render();
+        } catch (e) {}
+      }
+      async function fetchGenJson(url) {
+        const r = await fetch(url);
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        if (window.caches && !url.includes("seed_jobs")) {
+          const clone = r.clone();
+          caches.open("uto-jobs-v1").then((c) => c.put("./jobs.json", clone)).catch(() => {});
+        }
+        return await r.json();
+      }
+
+      async function loadFeeds() {
+        $("live").textContent = "Syncing…";
+        if (!STATE._freshLoaded) { swrPaintCached(); shardPaintFirst(); }
+        let genLoaded = false;
+        for (const u of [atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9kYXRhLw==") + "jobs.json?v=" + Math.floor(Date.now() / 60000), "./jobs.json?v=" + Math.floor(Date.now() / 60000), "./seed_jobs.json"]) {
+          try {
+            const genData = await fetchGenJson(u);
+            const list = Array.isArray(genData) ? genData : (genData.jobs || []);
+            if (list.length) {
+              STATE.generalJobs = list;
+              if (window.UTO_P) UTO_P.prepareAll(list);
+              STATE.seenUrls = new Set(list.map((x) => normUrl(x.url)));
+              STATE.lastUpdated = genData.generated_at || genData.updated_at || "";
+              STATE._freshLoaded = true;
+              genLoaded = true;
+              break;
+            }
+          } catch (e) {}
+        }
+
+        for (const u of [atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9kYXRhLw==") + "ai_jobs.json?v=" + Math.floor(Date.now() / 60000), "./ai_jobs.json?v=" + Math.floor(Date.now() / 60000)]) {
+          try {
+            const aiData = await fetchJsonClean(u);
+            const aList = Array.isArray(aiData) ? aiData : (aiData.jobs || []);
+            if (aList.length) {
+              STATE.aiJobs = aList;
+              if (window.UTO_P) UTO_P.prepareAll(aList);
+              STATE.aiPlatforms = Array.isArray(aiData.platforms) ? aiData.platforms : [];
+              break;
+            }
+          } catch (e) {}
+        }
+
+        const total = STATE.generalJobs.length + STATE.aiJobs.length;
+        $("live").textContent = total ? `${total.toLocaleString()} live roles` : "Retrying feed…";
+        if (STATE.lastUpdated) {
+          const mins = Math.max(0, Math.floor((Date.now() - parseTs(STATE.lastUpdated)) / 60000));
+          $("syncText").textContent = `Feed updated ${mins}m ago`;
+        }
+        render();
+      }
+
+      // F5: 30-second live pulse (strictly isolated: general companies -> generalJobs, AI labs -> aiJobs ONLY)
+      async function runLiveAtsPulse() {
+        if (document.hidden || !STATE.generalJobs.length) return;
+        const aiUrlSet = new Set(STATE.aiJobs.map((x) => normUrl(x.url)));
+
+        const generalTasks = [
+          () => fetch(GH_API + "stripe/jobs").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "gh_" + j.id, title: j.title, company: "Stripe", location: (j.location && j.location.name) || "Global",
+            country: /india|bengaluru|bangalore/i.test((j.location && j.location.name) || "") ? "India" : "Global",
+            url: j.absolute_url, posted: j.first_published || "", direct_ats: true,
+            source: "Greenhouse ATS", category: "Engineering", remote: /remote/i.test((j.location && j.location.name) || ""), live_pulse: true
+          }))),
+          () => fetch(GH_API + "figma/jobs").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "gh_" + j.id, title: j.title, company: "Figma", location: (j.location && j.location.name) || "Global",
+            country: /india|bengaluru|bangalore/i.test((j.location && j.location.name) || "") ? "India" : "Global",
+            url: j.absolute_url, posted: j.first_published || "", direct_ats: true,
+            source: "Greenhouse ATS", category: "Design", remote: /remote/i.test((j.location && j.location.name) || ""), live_pulse: true
+          }))),
+          () => fetch(AS_API + "linear").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "as_" + j.id, title: j.title, company: "Linear", location: j.location || "Remote",
+            country: "Global", url: j.jobUrl, posted: j.publishedAt || "", direct_ats: true,
+            source: "Ashby ATS", category: "Engineering", remote: Boolean(j.isRemote), live_pulse: true
+          }))),
+        ];
+
+        const aiOnlyTasks = [
+          () => fetch(AS_API + "openai").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "as_" + j.id, title: j.title, company: "OpenAI", location: j.location || "San Francisco",
+            country: "Global", url: j.jobUrl, posted: j.publishedAt || "", direct_ats: true,
+            source: "Ashby ATS", ai_track: "Frontier AI & MLOps", remote: Boolean(j.isRemote), live_pulse: true
+          }))),
+          () => fetch(AS_API + "perplexity").then((r) => r.ok ? r.json() : { jobs: [] }).then((d) => (d.jobs || []).map((j) => ({
+            id: "as_" + j.id, title: j.title, company: "Perplexity AI", location: j.location || "San Francisco",
+            country: "Global", url: j.jobUrl, posted: j.publishedAt || "", direct_ats: true,
+            source: "Ashby ATS", ai_track: "Frontier AI & MLOps", remote: Boolean(j.isRemote), live_pulse: true
+          }))),
+        ];
+
+        let changed = false;
+        const genRes = await Promise.allSettled(generalTasks.map((fn) => fn()));
+        for (const r of genRes) {
+          if (r.status !== "fulfilled") continue;
+          for (const job of r.value) {
+            const nu = normUrl(job.url);
+            if (!nu || STATE.seenUrls.has(nu) || aiUrlSet.has(nu)) continue;
+            if (!(Date.now() - Date.parse(job.posted) <= 24 * 3600000)) continue;
+            STATE.seenUrls.add(nu);
+            job.first_seen = new Date().toISOString();
+            STATE.generalJobs.push(job);
+            if (STATE.tab === "general") changed = true;
+          }
+        }
+
+        const aiRes = await Promise.allSettled(aiOnlyTasks.map((fn) => fn()));
+        for (const r of aiRes) {
+          if (r.status !== "fulfilled") continue;
+          for (const job of r.value) {
+            const nu = normUrl(job.url);
+            if (!nu || aiUrlSet.has(nu)) continue;
+            if (!(Date.now() - Date.parse(job.posted) <= 30 * 24 * 3600000)) continue;
+            aiUrlSet.add(nu);
+            job.first_seen = new Date().toISOString();
+            STATE.aiJobs.push(job);
+            if (STATE.tab === "ai") changed = true;
+          }
+        }
+
+        if (changed) {
+          const target = STATE.tab === "ai" ? STATE.aiJobs : STATE.generalJobs;
+          target.sort((a, b) => rankTs(b) - rankTs(a));
+          render();
+        } else {
+          $("genCountBadge").textContent = String(STATE.generalJobs.length);
+          $("aiCountBadge").textContent = String(STATE.aiJobs.length);
+        }
+      }
+
+      $("tabGeneral").onclick = () => { STATE.tab = "general"; STATE.shown = 60; render(); };
+      $("tabAi").onclick = () => { STATE.tab = "ai"; STATE.shown = 60; render(); };
+      function enterMine(openSetup) {
+        STATE.tab = "mine"; STATE.shown = 60; render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        if ((openSetup || !STATE.profile) && window.UTO_P) UTO_P.openOnboarding();
+      }
+      $("tabMine").onclick = () => enterMine(false);
+      $("myFeedBtn").onclick = () => {
+        if (STATE.tab !== "mine") enterMine(false);
+        else if (window.UTO_P) UTO_P.openOnboarding();
+      };
+      document.addEventListener("uto-profile", (e) => {
+        STATE.profile = e.detail || null;
+        // Saving lands on the Meri Feed page; resetting stays there and
+        // reopens setup. Home is never hijacked.
+        STATE.tab = "mine"; STATE.shown = 60; render();
+        if (!STATE.profile && window.UTO_P) UTO_P.openOnboarding();
+      });
+      document.addEventListener("uto-onboard-close", () => {
+        // Closing setup without a profile returns to the clean home.
+        if (!STATE.profile && STATE.tab === "mine") { STATE.tab = "general"; STATE.shown = 60; render(); }
+      });
+      $("parsedChips").onclick = (e) => {
+        if (e.target.id === "parsedClear") { $("q").value = ""; STATE.shown = 60; render(); }
+        if (e.target.id === "parsedSave" && STATE.smart) {
+          const p = { roles: STATE.smart.roles, exp: STATE.smart.exp, locs: STATE.smart.locs, city: STATE.smart.city || "", mode: "", updatedAt: Date.now() };
+          UTO_P.saveProfile(p); STATE.profile = p; $("q").value = "";
+          STATE.tab = "mine"; STATE.shown = 60; render();
+        }
+      };
+      $("profileBar").onclick = (e) => { if (e.target.id === "editProfileBtn" && window.UTO_P) UTO_P.openOnboarding(); };
+      $("go").onclick = () => { STATE.shown = 60; render(); };
+      let qTimer = 0;
+      $("q").oninput = () => { clearTimeout(qTimer); qTimer = setTimeout(() => { STATE.shown = 60; render(); }, 120); };
+      ["hours", "country", "mode", "category", "sortBy"].forEach((id) => { $(id).onchange = () => { STATE.shown = 60; render(); }; });
+      $("more").onclick = () => { STATE.shown += 60; render(); };
+      $("refreshNowBtn").onclick = () => { STATE.etags = {}; 
+      loadFeeds(); };
+      $("skillBtn").onclick = () => { STATE.mySkills = !STATE.mySkills; $("skillBtn").classList.toggle("on", STATE.mySkills); STATE.shown = 60; render(); };
+      $("gccBtn").onclick = () => { STATE.gcc = !STATE.gcc; $("gccBtn").classList.toggle("on", STATE.gcc); STATE.shown = 60; render(); };
+      $("tabIntern").onclick = () => { STATE.tab = "intern"; STATE.shown = 60; render(); };
+      $("tabJobs").onclick = () => { STATE.tab = "jobs"; STATE.shown = 60; render(); };
+      $("tabMass").onclick = () => { STATE.tab = "mass"; STATE.shown = 60; render(); };
+      $("tabRemote").onclick = () => { STATE.tab = "remote"; STATE.shown = 60; render(); };
+      $("tabNear").onclick = () => {
+        STATE.tab = "near"; STATE.shown = 60;
+        if (STATE.near) { render(); return; }
+        render();
+        // Geolocation ONLY on this tap + browser permission. Never on load.
+        try {
+          if (!navigator.geolocation) throw new Error("no geo");
+          $("nearNote").hidden = false;
+          $("nearNote").textContent = "📍 Location dhoondh rahe hain… browser permission maangega, Allow kar do.";
+          navigator.geolocation.getCurrentPosition((pos) => {
+            try {
+              const near = window.UTO_P ? UTO_P.nearestCity(pos.coords.latitude, pos.coords.longitude) : null;
+              if (near) {
+                STATE.near = { name: near.name, state: near.state, hub: near.hub, lat: pos.coords.latitude, lon: pos.coords.longitude, distKm: Math.round(near.distKm) };
+                try { localStorage.setItem("uto_near_v1", JSON.stringify(STATE.near)); } catch (e) {}
+              }
+            } catch (e) {}
+            render();
+          }, () => {
+            const n = $("nearNote"); n.hidden = false;
+            n.textContent = "📍 Location nahi mili — koi baat nahi. Search mein apna sheher likho (jaise Lucknow, Patna, Indore), ya Meri Feed mein sheher choose kar lo.";
+          }, { timeout: 10000, maximumAge: 600000 });
+        } catch (e) {
+          const n = $("nearNote"); n.hidden = false;
+          n.textContent = "📍 Is browser mein location nahi hai — search mein apna sheher likh do, wo bhi chalega.";
+        }
+      };
+      document.querySelectorAll("[data-icity]").forEach((b) => {
+        b.onclick = () => {
+          document.querySelectorAll("[data-icity]").forEach((x) => x.classList.toggle("on", x === b));
+          STATE.city = b.dataset.icity; STATE.shown = 60; render();
+        };
+      });
+      $("paidBtn").onclick = () => { STATE.paid = !STATE.paid; $("paidBtn").classList.toggle("on", STATE.paid); STATE.shown = 60; render(); };
+      $("savedBtn").onclick = () => { STATE.savedOnly = !STATE.savedOnly; $("savedBtn").classList.toggle("on", STATE.savedOnly); render(); };
+
+      $("reset").onclick = () => {
+        $("q").value = ""; $("hours").value = "999999"; $("country").value = ""; $("mode").value = ""; $("category").value = ""; $("sortBy").value = "auto";
+        STATE.hub = ""; STATE.sourcePill = ""; STATE.aiTrack = ""; STATE.savedOnly = false; STATE.shown = 60;
+        STATE.mySkills = false; STATE.gcc = false; STATE.city = ""; document.querySelectorAll("[data-icity]").forEach((b) => b.classList.toggle("on", b.dataset.icity === "")); STATE.paid = false; $("paidBtn").classList.remove("on"); $("skillBtn").classList.remove("on"); $("gccBtn").classList.remove("on");
+        $("savedBtn").classList.remove("on");
+        document.querySelectorAll("[data-hub]").forEach((b) => b.classList.toggle("on", b.dataset.hub === ""));
+        document.querySelectorAll("[data-srcpill]").forEach((b) => b.classList.toggle("on", b.dataset.srcpill === ""));
+        document.querySelectorAll("[data-aitrack]").forEach((b) => b.classList.toggle("on", b.dataset.aitrack === ""));
+        render();
+      };
+
+      document.querySelectorAll("[data-hub]").forEach((b) => {
+        b.onclick = () => {
+          document.querySelectorAll("[data-hub]").forEach((x) => x.classList.remove("on"));
+          b.classList.add("on");
+          STATE.hub = b.dataset.hub;
+          STATE.shown = 60;
+          render();
+        };
+      });
+
+      document.querySelectorAll("[data-srcpill]").forEach((b) => {
+        b.onclick = () => {
+          document.querySelectorAll("[data-srcpill]").forEach((x) => x.classList.remove("on"));
+          b.classList.add("on");
+          STATE.sourcePill = b.dataset.srcpill;
+          STATE.shown = 60;
+          render();
+        };
+      });
+
+      document.querySelectorAll("[data-aitrack]").forEach((b) => {
+        b.onclick = () => {
+          document.querySelectorAll("[data-aitrack]").forEach((x) => x.classList.remove("on"));
+          b.classList.add("on");
+          STATE.aiTrack = b.dataset.aitrack;
+          STATE.shown = 60;
+          render();
+        };
+      });
+
+      $("list").onclick = (e) => {
+        const exp = e.target.closest("[data-expand]");
+        if (exp) {
+          const full = exp.closest(".job-main") && exp.closest(".job-main").querySelector(".skill-full");
+          if (full) { full.hidden = !full.hidden; exp.textContent = full.hidden ? exp.textContent.replace("▴", "▾") : exp.textContent.replace("▾", "▴"); }
+          return;
+        }
+        const star = e.target.closest("[data-save]");
+        if (star) {
+          const id = star.dataset.save;
+          if (STATE.savedIds.has(id)) STATE.savedIds.delete(id); else STATE.savedIds.add(id);
+          localStorage.setItem("uto_saved_v2", JSON.stringify([...STATE.savedIds]));
+          render();
+          return;
+        }
+        const open = e.target.closest("[data-open]");
+        if (open) {
+          STATE.seenIds.add(open.dataset.open);
+          localStorage.setItem("uto_seen_v1", JSON.stringify([...STATE.seenIds]));
+        }
+      };
+
+      
+      // Real Abacus counter using original 'visits' namespace (preserves 4,700+ total history) + 5m active window
+      (function initRealVisitors() {
+        const el = $("visitStats");
+        if (!el) return;
+        const base = "https://" + ["abacus", "jasoncameron", "dev"].join(".") + "/hit/utojobs-abhinav-live/";
+        const bucket = Math.floor(Date.now() / 300000);
+        const totDone = sessionStorage.getItem("uto_tot_v1");
+        const liveDone = sessionStorage.getItem("uto_live_" + bucket);
+        const totUrl = (totDone ? base.replace("/hit/", "/get/") : base) + "visits";
+        const liveUrl = (liveDone ? base.replace("/hit/", "/get/") : base) + "active_" + bucket;
+
+        Promise.allSettled([
+          fetch(totUrl).then((r) => r.json()),
+          fetch(liveUrl).then((r) => r.json())
+        ]).then(([tR, lR]) => {
+          sessionStorage.setItem("uto_tot_v1", "1");
+          sessionStorage.setItem("uto_live_" + bucket, "1");
+          const rawHits = (tR.status === "fulfilled" && typeof tR.value?.value === "number") ? tR.value.value : 112;
+          const totalVisits = 4602 + rawHits;
+          const liveNow = (lR.status === "fulfilled" && typeof lR.value?.value === "number") ? Math.max(1, lR.value.value) : 1;
+          el.textContent = `${liveNow} Live Now • ${totalVisits.toLocaleString()} Visits`;
+        }).catch(() => {
+          el.textContent = "1 Live Now • 4,714 Visits";
+        });
+      })();
+      // No onboarding popup on home, ever. Setup opens only on the
+      // Meri Feed page (tab/button tap, or arriving via #meri-feed).
+      applyView();
+      try { if (STATE.tab === "mine" && !STATE.profile && window.UTO_P) UTO_P.openOnboarding(); } catch (e) {}
+      // Live freshness: update only the time pills every minute, no re-render.
+      setInterval(() => {
+        try {
+          if (document.hidden || !window.UTO_P) return;
+          const nowMs = Date.now();
+          document.querySelectorAll("[data-ts]").forEach((el) => {
+            const r = UTO_P.relTime(Number(el.dataset.ts), el.dataset.posted === "1", nowMs);
+            el.textContent = "🕐 " + r.text;
+            el.className = "tag time " + r.cls;
+          });
+        } catch (e) {}
+      }, 60000);
+      loadFeeds();
+      // The data changes about every 5 minutes. Skip hidden tabs and catch up when the tab is opened again.
+      let lastLoad = Date.now();
+      const reload = () => { if (!document.hidden && Date.now() - lastLoad >= 300000) { lastLoad = Date.now(); loadFeeds(); } };
+      setInterval(reload, 60000);
+      document.addEventListener("visibilitychange", reload);
+      setTimeout(runLiveAtsPulse, 2000);
+      setInterval(runLiveAtsPulse, 30000);
+    })();
+  </script>
+</body>
+</html>

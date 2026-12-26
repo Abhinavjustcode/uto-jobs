@@ -737,6 +737,7 @@
     function close(dismiss) {
       cardEl.hidden = true;
       if (dismiss && !loadProfile()) { try { localStorage.setItem(DISMISS_KEY, "1"); } catch (e) {} }
+      document.dispatchEvent(new CustomEvent("uto-onboard-close"));
     }
     cardEl.querySelector("#onboardClose").onclick = function () { close(true); };
     cardEl.querySelector("#onboardLater").onclick = function () { close(true); };
@@ -779,10 +780,9 @@
   }
 
   function maybeShowOnboarding() {
-    if (loadProfile()) return;
-    var dismissed = false;
-    try { dismissed = !!localStorage.getItem(DISMISS_KEY); } catch (e) {}
-    if (!dismissed) openOnboarding();
+    // Deliberately a no-op: home stays clean, no first-visit popup.
+    // Setup opens only from the Meri Feed page via openOnboarding().
+    return;
   }
 
   window.UTO_P = {
