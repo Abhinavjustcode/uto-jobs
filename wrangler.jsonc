@@ -1,0 +1,6 @@
+// Cloudflare Workers static site: "bash build_site.sh" fills dist/, "npx wrangler deploy" publishes it.
+{
+  "name": "uto-jobs",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+}
