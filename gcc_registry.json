@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T10:53:16.886892+00:00",
+ "checked_at": "2026-12-26T15:42:41.849098+00:00",
  "workday": {
   "Salesforce": [
    "salesforce",
@@ -353,7 +353,6 @@
   ]
  },
  "no_answer": [
-  "Nvidia",
   "Adobe",
   "Target",
   "Walmart Global Tech",
@@ -373,20 +372,29 @@
   "Citi",
   "Dell",
   "Chubb",
-  "Marvell",
   "Cadence"
  ],
- "found": 6,
+ "found": 11,
  "sample": [
-  [
-   "Maersk",
-   "Customer Experience Intern (3 Months)",
-   "2026-12-25"
-  ],
   [
    "Salesforce",
    "Summer 2027 Intern- Technical Support",
    "2026-12-23"
+  ],
+  [
+   "Symbotic",
+   "Intern- Software Engineer",
+   "2026-12-22"
+  ],
+  [
+   "Symbotic",
+   "Intern - PhD, Physical AI Engineering",
+   "2026-12-17"
+  ],
+  [
+   "Symbotic",
+   "Intern- Automation Maintenance Technician",
+   "2026-12-15"
   ],
   [
    "Amazon",
@@ -397,6 +405,21 @@
    "Amazon",
    "Data Center Security Intern, Data Center Security",
    "2026-12-14"
+  ],
+  [
+   "Symbotic",
+   "Intern- Buyer",
+   "2026-12-14"
+  ],
+  [
+   "Symbotic",
+   "Intern- Customer Success",
+   "2026-12-14"
+  ],
+  [
+   "Symbotic",
+   "Intern- Bot Controls",
+   "2026-12-08"
   ],
   [
    "Bosch",
@@ -410,23 +433,80 @@
   ]
  ],
  "log": [
-  "13/35 Workday boards answered",
+  "70/35 Workday boards answered",
   "  Amazon: 3",
   "  Bosch: 1",
   "  Visa: 0",
-  "  Intel: 0",
-  "  Cisco: 0",
-  "  BlackRock: 0",
   "  State Street: 0",
-  "  Micron: 0",
-  "  Morgan Stanley: 0",
-  "  Fiserv: 0",
-  "  Shell: 0",
+  "  BlackRock: 0",
+  "  Intel: 0",
   "  Warner Bros Discovery: 0",
-  "  Unilever: 0",
-  "  Maersk: 1",
+  "  Micron: 0",
+  "  Cisco: 0",
+  "  Morgan Stanley: 0",
+  "  Globalhr: 0",
+  "  Fiserv: 0",
+  "  Nvidia: 0",
+  "  Generalmotors: 0",
+  "  Psu: 0",
+  "  Hpe: 0",
+  "  Gehc: 0",
+  "  Marvell: 0",
+  "  Bah: 0",
+  "  Ngc: 0",
+  "  Jj: 0",
+  "  Analogdevices: 0",
+  "  Motorolasolutions: 0",
+  "  Leidos: 0",
+  "  Ciena: 0",
+  "  Globalfoundries: 0",
+  "  Caci: 0",
+  "  Maersk: 0",
+  "  Shell: 0",
   "  Siemens Healthineers: 0",
+  "  Kla: 0",
+  "  Unilever: 0",
+  "  Aero: 0",
+  "  Nrel: 0",
+  "  Rbc: 0",
+  "  Brunswick: 0",
+  "  Utaustin: 0",
+  "  Fmr: 0",
+  "  Asml: 0",
+  "  Aptiv: 0",
+  "  Avav: 0",
+  "  Rb: 0",
+  "  Td: 0",
+  "  Pg: 0",
+  "  Roche: 0",
+  "  Leonardocompany: 0",
+  "  Bmo: 0",
+  "  Xcelenergy: 0",
+  "  Tmobile: 0",
+  "  Amgen: 0",
+  "  Oshkoshcorporation: 0",
+  "  Amat: 0",
+  "  Alliance: 0",
+  "  Tencent: 0",
+  "  Hitachi: 0",
+  "  Sunlife: 0",
+  "  Draper: 0",
+  "  Capitalone: 0",
+  "  Altera: 0",
+  "  Msd: 0",
+  "  Gdit: 0",
+  "  Semtech: 0",
+  "  Philips: 0",
+  "  Geaerospace: 0",
+  "  Symbotic: 6",
+  "  Moog: 0",
+  "  Manulife: 0",
+  "  Barclays: 0",
+  "  Ag: 0",
+  "  Cibc: 0",
+  "  Abb: 0",
+  "  Cae: 0",
   "  Salesforce: 1",
-  "GCC internships: 6"
+  "GCC internships: 11"
  ]
 }
