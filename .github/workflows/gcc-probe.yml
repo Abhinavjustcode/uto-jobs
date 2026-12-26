@@ -24,7 +24,8 @@ jobs:
           python3 -c "import json,os;t=os.environ['RUNNER_TEMP'];d=json.load(open('gcc_registry.json'));j=json.load(open(t+'/found.json'))['jobs'];d['found']=len(j);d['sample']=[[x['company'],x['title'],x['posted'][:10]] for x in sorted(j,key=lambda x:x['posted'],reverse=True)[:60]];d['log']=open('gcc_probe.log').read().splitlines();json.dump(d,open('gcc_registry.json','w'),indent=1)"
           git config user.name "uto-pipeline[bot]"
           git config user.email "uto-pipeline@github.com"
-          git add gcc_registry.json
+          python3 yc_crawler.py --probe
+          git add gcc_registry.json yc_registry.json
           git commit -qm "chore(gcc): record which career portals answer"
           git pull -q --rebase origin main
           git push -q origin HEAD:main

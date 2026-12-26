@@ -51,6 +51,7 @@
     footer { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 12.5px; color: var(--muted); }
     @media (max-width: 640px) { .search, .job { flex-direction: column; align-items: flex-start; } .search input { width: 100%; } }
   </style>
+  <link rel="stylesheet" href="glass.css">
 </head>
 <body>
   <div class="wrap">
@@ -415,13 +416,16 @@
       function isIntern(j) { return j.level === "intern" || INTERN_RX.test(String(j.title || "")); }
       const PER = { yearly: "year", monthly: "month", weekly: "week", daily: "day", hourly: "hour" };
       function money(n, cur) { return (cur === "INR" ? "₹" : cur + " ") + Number(n).toLocaleString("en-IN"); }
-      // Middle 50% of the monthly pay stated by similar India listings; shown only with 15 or more of them.
+      // Middle 50% of the monthly pay stated by India listings in the same category and level; needs 15 or more.
+      // Senior roles get no estimate.
+      function payGroup(j) { return TOO_SENIOR_RX.test(String(j.title || "")) || j.level === "senior" || j.level === "staff" ? "" : `${isIntern(j) ? "intern" : "other"}|${j.category || j.ai_track || ""}`; }
       function typicalPay(list) {
-        const groups = { intern: [], other: [] };
+        const groups = {};
         for (const j of list) {
           const s = j.salary;
           if (!s || s.currency !== "INR" || j.country !== "India" || (s.period !== "monthly" && s.period !== "yearly")) continue;
-          groups[isIntern(j) ? "intern" : "other"].push((s.min + s.max) / 2 / (s.period === "yearly" ? 12 : 1));
+          const g = payGroup(j);
+          if (g) (groups[g] = groups[g] || []).push((s.min + s.max) / 2 / (s.period === "yearly" ? 12 : 1));
         }
         const out = {};
         for (const k in groups) {
@@ -438,7 +442,7 @@
           return tag("Paid") + tag(`${amt} / ${PER[s.period] || s.period}`);
         }
         if (j.pay === "unpaid" || /\bunpaid\b/i.test(String(j.title || ""))) return tag("Unpaid");
-        const range = j.country === "India" ? typical[isIntern(j) ? "intern" : "other"] : null;
+        const range = j.country === "India" ? typical[payGroup(j)] : null;
         return range ? tag(`≈ andaaza ${money(range[0], "INR")}–${money(range[1], "INR")} / month`) : "";
       }
 

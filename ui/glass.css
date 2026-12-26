@@ -1,0 +1,32 @@
+/* Glass look and sky background, shared by all pages. Plain CSS: no library, no images. */
+:root { --bg:#dcebfa; --card:rgba(255,255,255,.55); --ink:#10233a; --muted:#47607c; --line:rgba(255,255,255,.75); --pill:rgba(255,255,255,.5); --new:#d9503a; --accent:#14795a;
+  --shine: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -1px 0 rgba(255,255,255,.35), 0 8px 28px rgba(31,72,120,.13); }
+html { background:#bcd9f7; }
+body { background:transparent !important; color:var(--ink); min-height:100vh; }
+body::before, body::after { content:""; position:fixed; inset:-8vh -12vw; z-index:-1; pointer-events:none; }
+body::before { background:linear-gradient(180deg,#7fb4ee 0%,#aed2f6 34%,#d8ebfc 68%,#fbf1ea 100%); z-index:-2; }
+body::after { background:
+  radial-gradient(22vw 9vw at 16% 18%,rgba(255,255,255,.95),transparent 68%), radial-gradient(14vw 8vw at 26% 15%,rgba(255,255,255,.9),transparent 70%),
+  radial-gradient(26vw 10vw at 80% 30%,rgba(255,255,255,.9),transparent 68%), radial-gradient(15vw 9vw at 72% 26%,rgba(255,255,255,.85),transparent 70%),
+  radial-gradient(34vw 12vw at 38% 72%,rgba(255,255,255,.8),transparent 70%), radial-gradient(30vw 13vw at 90% 90%,rgba(255,255,255,.85),transparent 70%),
+  radial-gradient(28vw 11vw at 4% 94%,rgba(255,255,255,.8),transparent 70%);
+  animation:drift 70s ease-in-out infinite alternate; }
+@keyframes drift { from { transform:translate3d(-3vw,0,0); } to { transform:translate3d(3vw,0,0); } }
+.hub-box, .platforms-box, .status-bar, header, .card, .box { background:var(--card) !important; border:1px solid var(--line) !important; border-radius:20px !important; box-shadow:var(--shine);
+  -webkit-backdrop-filter:blur(18px) saturate(170%); backdrop-filter:blur(18px) saturate(170%); }
+header { padding:10px 16px !important; }
+.status-bar { padding:8px 14px !important; margin-top:10px; }
+/* Job cards skip the live blur on purpose: dozens of blurred layers make phones stutter. */
+.job, .plat-card { background:linear-gradient(135deg,rgba(255,255,255,.78),rgba(255,255,255,.52)) !important; border:1px solid var(--line) !important; border-radius:20px !important; box-shadow:var(--shine); transition:transform .18s ease; }
+.job:hover, .plat-card:hover { transform:translateY(-2px); }
+.job.new { border-left:4px solid var(--new) !important; }
+.pill, button, select, input, textarea { background:rgba(255,255,255,.55); border:1px solid var(--line); border-radius:999px; box-shadow:inset 0 1px 0 #fff, 0 2px 8px rgba(31,72,120,.1); color:var(--ink); }
+textarea { border-radius:16px; }
+.hub-chips button { background:rgba(255,255,255,.5); }
+button.on, .tab-btn.active, .hub-chips button.on, .apply { background:linear-gradient(180deg,rgba(35,70,112,.94),rgba(14,34,60,.94)) !important; color:#fff !important; border-color:rgba(255,255,255,.35) !important; box-shadow:inset 0 1px 0 rgba(255,255,255,.35), 0 6px 16px rgba(14,34,60,.25); }
+.apply { border-radius:999px !important; }
+.tag { background:rgba(255,255,255,.65) !important; border:1px solid rgba(255,255,255,.85); border-radius:999px; }
+.tag.live { background:var(--accent) !important; }
+footer { border-top-color:var(--line) !important; }
+@media (prefers-reduced-transparency: reduce) { .hub-box,.platforms-box,.status-bar,header,.card,.box,.job,.plat-card { background:#fff !important; -webkit-backdrop-filter:none; backdrop-filter:none; } }
+@media (prefers-reduced-motion: reduce) { body::after { animation:none; } .job,.plat-card { transition:none; } }
