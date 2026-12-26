@@ -1,7 +1,13 @@
-# UTO Jobs — Live Direct-ATS & AI Opportunities Directory
-- Primary URL: https://vercel.app
-- Mirror URL: https://github.io
-- Updated (UTC): 2026-12-23T06:43:00Z
-- Active General Jobs: 2349 (162 in India, 654 remote)
-- Isolated AI Opportunities: 3442 roles across Frontier AI Labs, Indian AI Labs & Hourly RLHF Platforms
-- Feeds: /jobs.json (general), /ai_jobs.json (AI-only)
+# UTO Jobs — Real-Time Global & India Direct-ATS Job Aggregator
+> Live directory of 2138+ verified software engineering, AI/ML, product, and startup jobs (112 in India, 0 remote) with direct company ATS apply links.
+
+## Canonical Endpoints
+- Live Job Board: https://uto-jobs.vercel.app/
+- Live JSON Feed: https://uto-jobs.vercel.app/jobs.json
+- XML Sitemap: https://uto-jobs.vercel.app/sitemap.xml
+
+## Core Features
+- Real-time direct-ATS job aggregation across Greenhouse, Lever, Ashby, SmartRecruiters, Workable, and Wellfound.
+- Instant filtering by role track (Engineering, Data & AI, Design, Sales & Growth, Ops & HR), experience level (Intern, Entry, 1-2yrs, Mid, Senior, Staff), country, and remote mode.
+
+- Creator & Maintainer: Abhinav Dwivedi (https://www.linkedin.com/in/abhinav-dwivedi777/)
