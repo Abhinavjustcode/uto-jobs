@@ -25,6 +25,8 @@
     button.sec { background:var(--surface); color:var(--text); border:1px solid var(--line-strong); }
     .stat { font-size:14px; font-weight:600; margin-top:10px; color:var(--text-muted); }
   </style>
+  <link rel="stylesheet" href="glass.css">
+  <script src="glass.js" defer></script>
 </head>
 <body>
   <div class="wrap">
@@ -45,14 +47,14 @@
       <div class="row">
         <button id="dlCsv" type="button">Download Filtered CSV ↓</button>
         <button id="dlJson" class="sec" type="button">Download Filtered JSON ↓</button>
-        <a class="back" href="https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;">Raw Feed API ↗</a>
+        <a class="back" href="https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/data/jobs.json" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;">Raw Feed API ↗</a>
       </div>
       <div class="stat" id="st">Loading live dataset…</div>
     </div>
   </div>
   <script>
     (async function(){
-      const u = "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/main/jobs.json" + Date.now();
+      const u = "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/data/jobs.json" + Date.now();
       let r = await fetch(u, {cache:"no-store"}).catch(()=>({ok:false}));
       if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), {cache:"no-store"});
       if (!r.ok) { document.getElementById("st").textContent = "Unable to load feed."; return; }

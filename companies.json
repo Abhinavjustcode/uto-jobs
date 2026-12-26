@@ -342,15 +342,6 @@
 ]
 },
 {
-"name": "Freshworks",
-"url": "https://www.freshworks.com/company/life-at-freshworks/careers/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM",
-"mdrayan001/100-Companies-15LPA-India",
-"KushalVijay/250CompanyList"
-]
-},
-{
 "name": "Github",
 "url": "https://github.com/about/careers",
 "lists": [
@@ -732,14 +723,6 @@
 ]
 },
 {
-"name": "CASA Retail AI",
-"url": "https://casaretail.ai/careers#openingsSection",
-"lists": [
-"KushalVijay/250CompanyList",
-"nawabsahab16/List_OF_Companies"
-]
-},
-{
 "name": "Celigo",
 "url": "https://www.celigo.com/company/careers/",
 "lists": [
@@ -897,14 +880,6 @@
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM",
 "KushalVijay/250CompanyList"
-]
-},
-{
-"name": "Harness",
-"url": "https://jobs.lever.co/harness",
-"lists": [
-"KushalVijay/250CompanyList",
-"nawabsahab16/List_OF_Companies"
 ]
 },
 {
@@ -1092,14 +1067,6 @@
 ]
 },
 {
-"name": "nurture.farm",
-"url": "https://nurture.farm/join-us/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM",
-"nawabsahab16/List_OF_Companies"
-]
-},
-{
 "name": "Observe.ai",
 "url": "https://www.observe.ai/careers#section-current-openings",
 "lists": [
@@ -1252,14 +1219,6 @@
 ]
 },
 {
-"name": "tower research capital",
-"url": "https://www.tower-research.com/positions",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM",
-"KushalVijay/250CompanyList"
-]
-},
-{
 "name": "Twilio",
 "url": "https://www.twilio.com/company/jobs",
 "lists": [
@@ -1273,14 +1232,6 @@
 "lists": [
 "mdrayan001/100-Companies-15LPA-India",
 "KushalVijay/250CompanyList"
-]
-},
-{
-"name": "Upstox",
-"url": "https://jobs.lever.co/upstox",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM",
-"mdrayan001/100-Companies-15LPA-India"
 ]
 },
 {
@@ -1321,14 +1272,6 @@
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM",
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Zeta",
-"url": "https://careers.zeta.tech/work-with-us/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM",
-"mdrayan001/100-Companies-15LPA-India"
 ]
 },
 {
@@ -1435,13 +1378,6 @@
 "url": "https://abnormal.ai",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Abstract",
-"url": "https://angel.co/company/abstract/jobs",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -1571,13 +1507,6 @@
 ]
 },
 {
-"name": "Aforeserve Automation",
-"url": "http://www.aforesight.io",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "AFSA Internships (USA Focus)",
 "url": "http://www.afsa.org/labor-management-internships",
 "lists": [
@@ -1589,13 +1518,6 @@
 "url": "https://bit.ly/4AAorsq",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Agile Solutions",
-"url": "http://agilesolutions.com/careers-2/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -1718,13 +1640,6 @@
 ]
 },
 {
-"name": "Alibaba Summer of Code",
-"url": "https://developer.aliyun.com/special/summerofcode2019en",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "Aligned",
 "url": "https://www.getaligned.com",
 "lists": [
@@ -1809,13 +1724,6 @@
 ]
 },
 {
-"name": "amFOSS Developer Challenge(amDeC)",
-"url": "https://amdec.amfoss.in/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "Amgen Scholars Program",
 "url": "https://amgenscholars.com/",
 "lists": [
@@ -1890,13 +1798,6 @@
 "url": "https://www.instahyre.com/jobs-at-apna/",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "AppAchhi",
-"url": "http://www.appachhi.com",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -2138,13 +2039,6 @@
 ]
 },
 {
-"name": "ASTRON Summer Student Programme",
-"url": "https://old.astron.nl/astronomy-group/astronjive-summer-student-programme",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "ATAI LABS PVT. LTD.",
 "url": "https://www.atai.ai/",
 "lists": [
@@ -2243,20 +2137,6 @@
 ]
 },
 {
-"name": "Avail finance",
-"url": "https://availfinance.in/opportunities/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Avalara",
-"url": "https://www.avalara.com/us/en/about/jobs/job-openings.html",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Avataar",
 "url": "https://avataar.ai",
 "lists": [
@@ -2296,13 +2176,6 @@
 "url": "https://lnkd.in/gDngnknV",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Bajaj Finserv",
-"url": "https://jobs.bajajfinserv.in/",
-"lists": [
-"mdrayan001/100-Companies-15LPA-India"
 ]
 },
 {
@@ -2383,13 +2256,6 @@
 ]
 },
 {
-"name": "Bellatrix Aerospace",
-"url": "http://www.bellatrixaerospace.com/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Benchmark",
 "url": "https://benchmarkit.zohorecruit.com/jobs/Careers",
 "lists": [
@@ -2415,13 +2281,6 @@
 "url": "https://www.bewgle.com",
 "lists": [
 "rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "Bidgely",
-"url": "https://www.bidgely.com/bidgely-career-opportunities/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -2460,13 +2319,6 @@
 ]
 },
 {
-"name": "bitdefender",
-"url": "https://www.bitdefender.com/company/job-opportunities/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "bitly",
 "url": "https://bitly.com/pages/careers",
 "lists": [
@@ -2495,13 +2347,6 @@
 ]
 },
 {
-"name": "BlackBuck",
-"url": "https://www.blackbuck.com/careers.php",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Blackwall",
 "url": "https://www.linkedin.com/company/blackwall-solutions/",
 "lists": [
@@ -2525,13 +2370,6 @@
 {
 "name": "Bloomberg LP",
 "url": "https://careers.bloomberg.com/job/search",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "BlueJeans",
-"url": "https://www.bluejeans.com/careers",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
 ]
@@ -2579,13 +2417,6 @@
 ]
 },
 {
-"name": "Booking.com",
-"url": "https://jobs.booking.com/careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "BookMyShow",
 "url": "https://in.bookmyshow.com/careers/job-listing",
 "lists": [
@@ -2628,13 +2459,6 @@
 ]
 },
 {
-"name": "Bounce",
-"url": "https://careers-bounce.peoplestrong.com/portal/job/joblist",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Bountiful Open Source Summer- BOSS",
 "url": "https://lab.codingblocks.com/boss",
 "lists": [
@@ -2644,13 +2468,6 @@
 {
 "name": "Box",
 "url": "https://www.box.com/en-in/careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Brahmastra Aerospace",
-"url": "https://www.brahmastraspace.org/career",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
 ]
@@ -2709,13 +2526,6 @@
 "url": "https://www.cadence.com/en_US/home/company/careers.html",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Caltech SURF Program",
-"url": "https://sfp.caltech.edu/programs/surf/application_information",
-"lists": [
-"VikashPR/Global-Internship-List"
 ]
 },
 {
@@ -2929,13 +2739,6 @@
 ]
 },
 {
-"name": "CLAP Research",
-"url": "http://www.clapresearch.com",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "Classplus",
 "url": "https://www.linkedin.com/jobs/classplus-jobs/?originalSubdomain=in",
 "lists": [
@@ -2954,13 +2757,6 @@
 "url": "https://clearglass.com/careers/",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "ClearTax",
-"url": "https://cleartax.in/careers",
-"lists": [
-"mdrayan001/100-Companies-15LPA-India"
 ]
 },
 {
@@ -3020,31 +2816,10 @@
 ]
 },
 {
-"name": "CMU ECE Summer Internship",
-"url": "https://www.ece.cmu.edu/academics/bs-in-ece/summer-internship.html",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "CNIO Summer Training Programme",
 "url": "https://www.cnio.es/en/education-and-career-development/career-development-programmes/undergraduate-students/",
 "lists": [
 "VikashPR/Global-Internship-List"
-]
-},
-{
-"name": "Codemantra",
-"url": "https://codemantra.com/careers/",
-"lists": [
-"nawabsahab16/List_OF_Companies"
-]
-},
-{
-"name": "Codenation innovation labs",
-"url": "http://codenation.co.in/hiringprocess.html",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -3066,13 +2841,6 @@
 "url": "https://www.linkedin.com/jobs/coding-ninjas-jobs/?originalSubdomain=in",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Coeo Labs",
-"url": "http://www.coeo.in",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -3118,13 +2886,6 @@
 ]
 },
 {
-"name": "CoinSwitch",
-"url": "https://coinswitch.co/careers",
-"lists": [
-"mdrayan001/100-Companies-15LPA-India"
-]
-},
-{
 "name": "Coinswitch kuber",
 "url": "https://recruiterflow.com/coinswitch/jobs",
 "lists": [
@@ -3143,20 +2904,6 @@
 "url": "https://www.cometchat.com/",
 "lists": [
 "rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "Commvault",
-"url": "https://careers.commvault.com/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Commvault Systems Pvt LTD",
-"url": "https://careers.commvault.com/us/en",
-"lists": [
-"nawabsahab16/List_OF_Companies"
 ]
 },
 {
@@ -3377,13 +3124,6 @@
 ]
 },
 {
-"name": "Cyclops Medtech",
-"url": "http://www.cyclopsmedtech.com",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "CynLr",
 "url": "http://www.cynlr.com",
 "lists": [
@@ -3416,20 +3156,6 @@
 "url": "https://careers.dailyhunt.com/#!/",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Darius Knight Solutions",
-"url": "http://0ML.ai",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "Darwin Digitech Pvt. Ltd.",
-"url": "http://www.PhysioAI.care",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -3491,13 +3217,6 @@
 {
 "name": "DataONE Summer Internship Programme",
 "url": "https://www.dataone.org/internships",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
-"name": "DAWOC",
-"url": "https://dawoc.herokuapp.com/",
 "lists": [
 "this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
 ]
@@ -3615,13 +3334,6 @@
 ]
 },
 {
-"name": "DevScript Winter of Code",
-"url": "https://devscript.org/woc/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "DheeYantra Research Labs",
 "url": "http://www.dheeyantra.com",
 "lists": [
@@ -3629,24 +3341,10 @@
 ]
 },
 {
-"name": "Dhruva Space",
-"url": "https://angel.co/company/dhruvaspace",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Dialpad",
 "url": "https://www.dialpad.com/careers/",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "DigiPhyNFT Private Limited",
-"url": "https://www.digiphynft.com/",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -3804,13 +3502,6 @@
 ]
 },
 {
-"name": "Dropbox",
-"url": "https://www.dropbox.com/jobs",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Druva",
 "url": "https://www.druva.com/about/careers/",
 "lists": [
@@ -3836,20 +3527,6 @@
 "url": "https://lnkd.in/gUjT2cmw",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Dukaan",
-"url": "https://angel.co/company/dukaan-app/jobs",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Duke ECE SURP",
-"url": "https://ece.duke.edu/undergrad/reu",
-"lists": [
-"VikashPR/Global-Internship-List"
 ]
 },
 {
@@ -3895,13 +3572,6 @@
 ]
 },
 {
-"name": "Earthanalytics India",
-"url": "https://www.earthanalytics.in/",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "EarthID",
 "url": "https://myearth.id",
 "lists": [
@@ -3918,13 +3588,6 @@
 {
 "name": "Eder labs",
 "url": "http://www.eder.io",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "EdgeNeural AI",
-"url": "https://www.edgeneural.ai/enap/",
 "lists": [
 "rshetye/AwesomeIndiaStartups"
 ]
@@ -4028,13 +3691,6 @@
 ]
 },
 {
-"name": "Envestnet Yoodlee",
-"url": "https://www.yodlee.com/oceania/india-careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Epam",
 "url": "https://www.epam.com/",
 "lists": [
@@ -4112,13 +3768,6 @@
 ]
 },
 {
-"name": "Eugenie Technologies",
-"url": "http://www.eugenie.ai",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "Euphotic Labs",
 "url": "https://www.youtube.com/watch?v=LoRSxm0mmjE&t=3s;",
 "lists": [
@@ -4182,13 +3831,6 @@
 ]
 },
 {
-"name": "EyeROV",
-"url": "https://www.eyerov.com/careers/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "F5",
 "url": "https://www.f5.com/company/careers/",
 "lists": [
@@ -4221,13 +3863,6 @@
 "url": "https://fampay.in/careers",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "FAREPORTAL",
-"url": "https://www.fareportal.com/careers/",
-"lists": [
-"nawabsahab16/List_OF_Companies"
 ]
 },
 {
@@ -4469,13 +4104,6 @@
 ]
 },
 {
-"name": "Galileo",
-"url": "https://www.rungalileo.io",
-"lists": [
-"vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
 "name": "Gallatin AI",
 "url": "https://www.linkedin.com/company/gallatinai/",
 "lists": [
@@ -4508,20 +4136,6 @@
 "url": "https://codein.withgoogle.com/archive/",
 "lists": [
 "this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
-"name": "GE",
-"url": "https://www.ge.com/in/careers/opportunities",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "GE Healthcare",
-"url": "https://jobs.gecareers.com/healthcare/global/en",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -4574,24 +4188,10 @@
 ]
 },
 {
-"name": "GIFT Internship (POSTECH)",
-"url": "http://gift.postech.ac.kr/sub2_3.php",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "Girlscript Summer of Code",
 "url": "http://gssoc.tech/",
 "lists": [
 "this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
-"name": "GIST Global Internship Program (GIP)",
-"url": "https://www.gist.ac.kr/en/html/sub07/0702.html",
-"lists": [
-"VikashPR/Global-Internship-List"
 ]
 },
 {
@@ -4648,13 +4248,6 @@
 "url": "https://careers.godaddy.com/",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "GoDhiyo Solutions",
-"url": "http://dhiyo.ai",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -4826,13 +4419,6 @@
 ]
 },
 {
-"name": "HackSquad",
-"url": "https://www.hacksquad.dev/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "Hacktoberfest",
 "url": "https://hacktoberfest.digitalocean.com/",
 "lists": [
@@ -4910,20 +4496,6 @@
 ]
 },
 {
-"name": "Hashnode",
-"url": "https://careers.hashnode.com/jobs",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "HaystackAnalytics",
-"url": "http://www.haystackanalytics.in",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "HBO",
 "url": "https://warnermediacareers.com/hbo-jobs",
 "lists": [
@@ -4984,20 +4556,6 @@
 "url": "https://hennge.com/global/gip.html",
 "lists": [
 "VikashPR/Global-Internship-List"
-]
-},
-{
-"name": "HERE",
-"url": "https://www.here.com/careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Hewlett Packard Enterprise",
-"url": "https://jobs.hp.com/search-results/",
-"lists": [
-"nawabsahab16/List_OF_Companies"
 ]
 },
 {
@@ -5068,13 +4626,6 @@
 "url": "https://careers.honeywell.com/",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Horus Intellisys",
-"url": "http://www.horus-isys.com",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -5169,20 +4720,6 @@
 ]
 },
 {
-"name": "ICFOSS",
-"url": "https://icfoss.in/event/invitation-for-interns-0",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
-"name": "ICFOSS Fellowship Programme",
-"url": "https://icfoss.in/index.php/event/foss-innovation-fellowship-programme",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "ICICI Bank",
 "url": "https://www.icicicareers.com/",
 "lists": [
@@ -5253,22 +4790,8 @@
 ]
 },
 {
-"name": "IIIT Hyderabad (SERC SRIP)",
-"url": "https://serc.iiit.ac.in/srip/",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "IIRS-ISRO Internship",
 "url": "https://www.iirs.gov.in/externalprojects/internship",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
-"name": "IISc Bangalore (CeNSE Summer Program)",
-"url": "http://www.cense.iisc.ac.in/content/summer-program",
 "lists": [
 "VikashPR/Global-Internship-List"
 ]
@@ -5309,20 +4832,6 @@
 ]
 },
 {
-"name": "IIT Bombay Research Internship",
-"url": "https://www.iitb.ac.in/en/education/research-internship",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
-"name": "IIT Gandhinagar SRIP",
-"url": "https://sites.iitgn.ac.in/srip/",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "IIT Goa",
 "url": "https://www.iitgoa.ac.in/INTERN/form.php",
 "lists": [
@@ -5358,13 +4867,6 @@
 ]
 },
 {
-"name": "IIT Madras Summer Fellowship",
-"url": "https://sfp.iitm.ac.in/",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "IIT Mandi ExSReP",
 "url": "http://oas.iitmandi.ac.in/externalportal/",
 "lists": [
@@ -5372,22 +4874,8 @@
 ]
 },
 {
-"name": "IIT Palakkad SURP",
-"url": "https://sun.iitpkd.ac.in/",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "IIT Roorkee SPARK",
 "url": "http://spark.iitr.ac.in/",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
-"name": "IIT Ropar",
-"url": "http://onlineportal.iitrpr.ac.in/summer-internship-2020",
 "lists": [
 "VikashPR/Global-Internship-List"
 ]
@@ -5407,20 +4895,6 @@
 ]
 },
 {
-"name": "Impact Analytics",
-"url": "https://www.impactanalytics.co/join-us/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "In-Med Prognostics",
-"url": "https://in-medprognostics.com/",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "incident.io",
 "url": "https://incident.io",
 "lists": [
@@ -5432,13 +4906,6 @@
 "url": "https://careers.indiamart.com/",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Indian Institute of Astrophysics (IIA)",
-"url": "https://www.iiap.res.in/summer_school/?q=HOME",
-"lists": [
-"VikashPR/Global-Internship-List"
 ]
 },
 {
@@ -5589,20 +5056,6 @@
 ]
 },
 {
-"name": "ISRO",
-"url": "https://www.isro.gov.in/careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "ISRO Respond Programme",
-"url": "https://www.isro.gov.in/research-and-academia-interface/internships-projects-training",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "IST Austria ISTernship",
 "url": "https://phd.pages.ist.ac.at/isternship/",
 "lists": [
@@ -5645,13 +5098,6 @@
 ]
 },
 {
-"name": "JGEC Winter of Code",
-"url": "https://jwoc.tech/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "Jidoka Technologies",
 "url": "https://jidoka-tech.com/",
 "lists": [
@@ -5659,24 +5105,10 @@
 ]
 },
 {
-"name": "JIIT Month of Code(JMOC)",
-"url": "http://jmoc.jodc.tech/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "JM Financial",
 "url": "https://jmfl.com/careers",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "JNCASR Summer Research Fellowships",
-"url": "https://www.jncasr.ac.in/academic/fandextension/srfp",
-"lists": [
-"VikashPR/Global-Internship-List"
 ]
 },
 {
@@ -5736,13 +5168,6 @@
 ]
 },
 {
-"name": "Jupiter money",
-"url": "https://jobs.lever.co/jupiter",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "JYA INFOTTECH",
 "url": "https://www.jyainfottech.com",
 "lists": [
@@ -5752,13 +5177,6 @@
 {
 "name": "JyoSH AI Solutions Pvt Ltd",
 "url": "https://jyoshrobot.com/",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "KALEIDEO SPACE SYSTEMS",
-"url": "https://satsure.co/kaleidEO.html",
 "lists": [
 "rshetye/AwesomeIndiaStartups"
 ]
@@ -6058,24 +5476,10 @@
 ]
 },
 {
-"name": "Level AI",
-"url": "https://thelevel.ai/career/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "LFN Mentorship Program",
 "url": "https://wiki.lfnetworking.org/display/LN/LFN+Mentorship+Program#space-menu-link-content",
 "lists": [
 "this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
-"name": "Licious",
-"url": "https://www.careers.in/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -6237,13 +5641,6 @@
 "url": "https://magicbricks.impl.openings.co/magicbricks/jobslist",
 "lists": [
 "mdrayan001/100-Companies-15LPA-India"
-]
-},
-{
-"name": "Magicpin",
-"url": "https://magicpin.darwinbox.in/ms/candidate/careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -6485,13 +5882,6 @@
 ]
 },
 {
-"name": "Modaviti E-Marketing",
-"url": "https://www.orbo.ai;",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "Molbio Diagnostics",
 "url": "https://www.molbiodiagnostics.com/career.php",
 "lists": [
@@ -6646,13 +6036,6 @@
 ]
 },
 {
-"name": "Netmeds",
-"url": "https://netmeds.darwinbox.in/ms/candidate/careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Netomi",
 "url": "https://www.linkedin.com/company/netomi/",
 "lists": [
@@ -6709,13 +6092,6 @@
 ]
 },
 {
-"name": "Ninjacart",
-"url": "https://ninjacart.in/careers/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Niral Networks",
 "url": "https://niralnetworks.com/",
 "lists": [
@@ -6732,13 +6108,6 @@
 {
 "name": "NITI Aayog Internship Scheme",
 "url": "https://niti.gov.in/internship",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
-"name": "NITIE Mumbai Summer Internship",
-"url": "https://www.nitie.edu/index.php/en/component/content/458?task=view",
 "lists": [
 "VikashPR/Global-Internship-List"
 ]
@@ -6814,24 +6183,10 @@
 ]
 },
 {
-"name": "nTalents (Ehunch Research Labs)",
-"url": "http://nTalents.ai",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "NTHU Summer Internship Program",
 "url": "http://eng-en.site.nthu.edu.tw/p/412-1060-3215.php",
 "lists": [
 "VikashPR/Global-Internship-List"
-]
-},
-{
-"name": "Nube Technologies",
-"url": "http://www.nubetech.co",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -6856,13 +6211,6 @@
 ]
 },
 {
-"name": "Obvious",
-"url": "https://obvious.in/careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Ocrolus",
 "url": "https://www.ocrolus.com/careers/",
 "lists": [
@@ -6874,13 +6222,6 @@
 "url": "https://www.oecd.org/careers/internship-programme/",
 "lists": [
 "VikashPR/Global-Internship-List"
-]
-},
-{
-"name": "OfBusiness",
-"url": "https://careers.ofbusiness.com/",
-"lists": [
-"nawabsahab16/List_OF_Companies"
 ]
 },
 {
@@ -6912,13 +6253,6 @@
 ]
 },
 {
-"name": "Oneplus",
-"url": "https://www.oneplus.com/global/careers",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Onward Assist",
 "url": "http://www.onwardhealth.ai",
 "lists": [
@@ -6935,13 +6269,6 @@
 {
 "name": "Open Summer of Code",
 "url": "https://summerofcode.be/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
-"name": "OpenCode IIITA",
-"url": "https://opencodeiiita.github.io/",
 "lists": [
 "this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
 ]
@@ -7010,24 +6337,10 @@
 ]
 },
 {
-"name": "OSS World Challenge",
-"url": "https://www.oss.kr/en_oss_world_challenage",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "Outreach",
 "url": "https://outreach.io",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Outreachy",
-"url": "https://www.gnome.org/outreachy/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
 ]
 },
 {
@@ -7070,13 +6383,6 @@
 "url": "https://param.network",
 "lists": [
 "rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "Park+",
-"url": "https://parkplus.io/we-are-hiring#hiring",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -7367,13 +6673,6 @@
 ]
 },
 {
-"name": "Prodapt",
-"url": "https://www.prodapt.com/en/careers/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Profound",
 "url": "https://tryprofound.com",
 "lists": [
@@ -7392,20 +6691,6 @@
 "url": "https://prophaze.com",
 "lists": [
 "rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "Protegrity",
-"url": "https://jobs.lever.co/protegrity?location=Bengaluru",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Providence",
-"url": "https://www.providence.in/careers.html",
-"lists": [
-"nawabsahab16/List_OF_Companies"
 ]
 },
 {
@@ -7528,13 +6813,6 @@
 ]
 },
 {
-"name": "QuickSell",
-"url": "https://www.linkedin.com/company/quicksell/jobs/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "QuNu Labs",
 "url": "http://www.qunulabs.in",
 "lists": [
@@ -7553,13 +6831,6 @@
 "url": "https://qure.ai",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Radare Summer of Code",
-"url": "http://rada.re/r/rsoc.html",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
 ]
 },
 {
@@ -7633,13 +6904,6 @@
 ]
 },
 {
-"name": "Reelo",
-"url": "https://angel.co/company/reelohq",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Reflection AI",
 "url": "https://bit.ly/4t6YM8q",
 "lists": [
@@ -7682,13 +6946,6 @@
 ]
 },
 {
-"name": "Reprise",
-"url": "https://www.getreprise.com/careers/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Resolve AI",
 "url": "https://resolve.ai",
 "lists": [
@@ -7728,13 +6985,6 @@
 "url": "https://richpanel.applytojob.com/apply",
 "lists": [
 "nawabsahab16/List_OF_Companies"
-]
-},
-{
-"name": "Rightbot Technologies Inc",
-"url": "https://rightbot.com",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -7829,13 +7079,6 @@
 ]
 },
 {
-"name": "Saarthi.ai",
-"url": "http://Saarthi.ai",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "Saavan",
 "url": "https://www.jiosaavn.com/corporate/jobs",
 "lists": [
@@ -7917,13 +7160,6 @@
 "url": "https://sanity.io",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Sanscript Autumn of Open Source",
-"url": "https://aos.sanscript.tech/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
 ]
 },
 {
@@ -8050,20 +7286,6 @@
 "url": "https://semgrep.dev",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "SendinBlue",
-"url": "https://jobs.sendinblue.com/en",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Senseforth AI Research",
-"url": "http://www.senseforth.ai",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
 ]
 },
 {
@@ -8214,13 +7436,6 @@
 ]
 },
 {
-"name": "Sixth Sensor Technology",
-"url": "http://www.sixthsensor.in",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "Skild",
 "url": "https://bit.ly/3UUbgDJ",
 "lists": [
@@ -8230,13 +7445,6 @@
 {
 "name": "SkillVertex",
 "url": "https://www.linkedin.com/jobs/search/?f_C=75860188&geoId=92000000",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Skyroot Aerospace",
-"url": "https://skyroot.in/join/",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
 ]
@@ -8326,13 +7534,6 @@
 ]
 },
 {
-"name": "SOCIS",
-"url": "https://socis.esa.int/",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "Socket",
 "url": "https://socket.dev",
 "lists": [
@@ -8396,13 +7597,6 @@
 ]
 },
 {
-"name": "SPIKE @ UNIST",
-"url": "https://spike.unist.ac.kr:10449/02_learn/learn03.php",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "Spiko",
 "url": "https://www.linkedin.com/company/spiko-tech/",
 "lists": [
@@ -8463,13 +7657,6 @@
 "url": "https://creditnirvana.ai/",
 "lists": [
 "rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "Steradian Semiconductors Pvt Ltd",
-"url": "https://jobs.renesas.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_country=&optionsFacetsDD_customfield1=&optionsFacetsDD_customfield3=",
-"lists": [
-"nawabsahab16/List_OF_Companies"
 ]
 },
 {
@@ -8641,20 +7828,6 @@
 ]
 },
 {
-"name": "TATA Advanced Sysytems Ltd",
-"url": "https://www.tataadvancedsystems.com/careers.php",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Tata Digital",
-"url": "https://jobs.tatadigital.com/",
-"lists": [
-"mdrayan001/100-Companies-15LPA-India"
-]
-},
-{
 "name": "TATA nexarc",
 "url": "https://www.tatanexarc.com/careers/",
 "lists": [
@@ -8683,13 +7856,6 @@
 ]
 },
 {
-"name": "Technion Summer in Entrepreneurship",
-"url": "https://int.technion.ac.il/academic-programs/short-term-programs/summer-program/",
-"lists": [
-"VikashPR/Global-Internship-List"
-]
-},
-{
 "name": "Teckost IT Services Pvt Ltd",
 "url": "https://www.teckost.com",
 "lists": [
@@ -8715,13 +7881,6 @@
 "url": "https://tekion.com/careers",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "Tekion India Private limited",
-"url": "https://tekion.com/job-openings/united-states/all",
-"lists": [
-"nawabsahab16/List_OF_Companies"
 ]
 },
 {
@@ -8858,13 +8017,6 @@
 ]
 },
 {
-"name": "Topcoder",
-"url": "https://www.topcoder.com/company/jobs/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "TOR Summer of Privacy",
 "url": "https://trac.torproject.org/projects/tor/wiki/org/TorSoP",
 "lists": [
@@ -8977,13 +8129,6 @@
 ]
 },
 {
-"name": "Tweag I/O Summer Internship",
-"url": "https://www.tweag.io/posts/2019-03-11-internships.html",
-"lists": [
-"this-vishalsingh/Open-Source-Internship-Programs-and-OFFCampus-opportunities"
-]
-},
-{
 "name": "Twitter",
 "url": "https://careers.twitter.com/",
 "lists": [
@@ -9040,13 +8185,6 @@
 ]
 },
 {
-"name": "Uncanny Vision",
-"url": "http://www.uncannyvision.com",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "UNDP Internship Programme",
 "url": "https://www.undp.org/careers/internships",
 "lists": [
@@ -9086,13 +8224,6 @@
 "url": "https://jobs.unisys.com/us/en",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
-"name": "University of Tokyo Amgen Scholars",
-"url": "http://www.amgenscholars.com/japan-program",
-"lists": [
-"VikashPR/Global-Internship-List"
 ]
 },
 {
@@ -9184,13 +8315,6 @@
 "url": "https://www.linkedin.com/company/valerie-health/",
 "lists": [
 "vinitshahdeo/awesome-ai-startups-hiring"
-]
-},
-{
-"name": "Valuefy",
-"url": "https://valuefy-solutions.breezy.hr/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {
@@ -9495,13 +8619,6 @@
 ]
 },
 {
-"name": "Wundrsight",
-"url": "https://wundrsight.com/",
-"lists": [
-"rshetye/AwesomeIndiaStartups"
-]
-},
-{
 "name": "Xapo Bank",
 "url": "https://lnkd.in/gzYAJ3z9",
 "lists": [
@@ -9600,13 +8717,6 @@
 ]
 },
 {
-"name": "Zepto",
-"url": "https://zeptonow.openings.co/#!/#openpositions",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
-]
-},
-{
 "name": "Zest",
 "url": "http://www.zestiot.com",
 "lists": [
@@ -9632,13 +8742,6 @@
 "url": "http://www.ziroh.com",
 "lists": [
 "rshetye/AwesomeIndiaStartups"
-]
-},
-{
-"name": "ZivaMe",
-"url": "https://careers.zivame.com/",
-"lists": [
-"Kaustubh-Natuskar/moreThanFAANGM"
 ]
 },
 {

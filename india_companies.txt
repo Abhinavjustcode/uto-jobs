@@ -1290,3 +1290,724 @@ Rakuten India
 Mercari India
 PayPay India
 Line Yahoo India
+
+# Mass Hiring (added 2026-12-26)
+HCL Technologies
+Newgen Software
+Oracle Financial Services Software
+Intellect Design Arena
+Infinite Computer Solutions
+Datamatics Global Services
+Teleperformance India
+Concentrix India
+TaskUs India
+TTEC India
+Alorica India
+Hinduja Global Solutions
+Allsec Technologies
+eClerx Services
+IGT Solutions
+EPAM Systems India
+Grant Thornton Bharat
+TheMathCompany
+Sigmoid Analytics
+Brillio
+CitiusTech
+Omega Healthcare
+Access Healthcare
+Carelon Global Solutions
+Indegene
+Axtria
+Evalueserve
+SG Analytics
+Acuity Knowledge Partners
+CareEdge Ratings
+Dun and Bradstreet India
+NielsenIQ India
+Kantar India
+Ipsos India
+Eviden India
+Kyndryl India
+Lenovo India
+Cloud Software Group India
+Veritas India
+SailPoint India
+CyberArk India
+Booking.com India
+Expedia Group India
+Agoda India
+Yatra Online
+TBO Tek
+RateGain Travel Technologies
+Hotelogix
+AxisRooms
+IDS Next
+eZee Technosys
+Simplotel
+Treebo Hotels
+StayVista
+Quest Global
+Axiscades Technologies
+Centum Electronics
+Data Patterns India
+Paras Defence and Space Technologies
+Astra Microwave Products
+Avantel
+MTAR Technologies
+Bharat Dynamics
+Bharat Electronics
+Hindustan Aeronautics
+Mazagon Dock Shipbuilders
+Garden Reach Shipbuilders and Engineers
+Cochin Shipyard
+BEML
+Rail Vikas Nigam
+IRCON International
+RITES
+Container Corporation of India
+Indian Railway Finance Corporation
+RailTel Corporation of India
+Delhi Metro Rail Corporation
+Bangalore Metro Rail Corporation
+Chennai Metro Rail
+Hyderabad Metro Rail
+Kochi Metro Rail
+Happiest Minds Technologies
+ITC Infotech
+Persistent India
+GlobalLogic
+EPAM India
+Grant Thornton
+BDO
+ZS Associates India
+MathCo
+Brillio Technologies
+Synechron
+Sagility
+Optum
+Carelon
+Cotiviti
+
+# Regional SaaS and IT Services (added 2026-12-26)
+GUVI
+GUVI Geek Network
+Aspire Systems
+Agilysys India
+Sutherland India
+Sutherland Global Services
+Indium Software
+MulticoreWare India
+Prodapt Solutions
+Servion Global Solutions
+HTC Global Services
+Vuram Technology Solutions
+OrangeScape Technologies
+HappyFox
+Hippo Video
+Everstage
+Rocketlane
+Spendflo
+Zuper
+SurveySparrow
+Paperflite
+Recruiterflow
+Gofrugal Technologies
+GalaxEye Space
+The ePlane Company
+Space Zone India
+Face Prep
+Skill-Lync
+Vivriti Capital
+Northern Arc Capital
+Dvara KGFS
+Hyundai Motor India
+Renault Nissan Automotive India
+Daimler India Commercial Vehicles
+Caterpillar India
+Komatsu India
+JCB India
+Cummins India
+Kirloskar Brothers
+Afcons Infrastructure
+Tata Projects
+Shapoorji Pallonji
+KEC International
+Kalpataru Projects International
+Sterlite Power
+Polycab India
+KEI Industries
+Havells India
+Crompton Greaves Consumer Electricals
+Bajaj Electricals
+Orient Electric
+V-Guard Industries
+Symphony Limited
+Blue Star
+Voltas
+Daikin India
+Mitsubishi Electric India
+Hitachi India
+LG Electronics India
+Samsung India
+Whirlpool India
+Godrej Appliances
+IFB Industries
+TTK Prestige
+Hawkins Cookers
+Stovekraft
+Wonderchef
+Borosil
+La Opala RG
+Cello World
+Signify India
+Syska
+Halonix Technologies
+Surya Roshni
+Dr Agarwals Eye Hospital
+Kauvery Hospital
+MGM Healthcare
+SIMS Hospital
+MIOT International
+Sankara Nethralaya
+Aravind Eye Hospital
+Apollo Hospitals Enterprise
+Equitas Small Finance Bank
+Ujjivan Small Finance Bank
+Fincare Small Finance Bank
+Jana Small Finance Bank
+Utkarsh Small Finance Bank
+ESAF Small Finance Bank
+Suryoday Small Finance Bank
+Capital Small Finance Bank
+Unity Small Finance Bank
+Shivalik Small Finance Bank
+Tamilnad Mercantile Bank
+Karur Vysya Bank
+City Union Bank
+Lakshmi Vilas Bank
+Dhanlaxmi Bank
+South Indian Bank
+CSB Bank
+Karnataka Bank
+Repco Home Finance
+Can Fin Homes
+LIC Housing Finance
+PNB Housing Finance
+Hinduja Leyland Finance
+Sundaram Finance
+Cholamandalam Investment and Finance Company
+TVS Credit Services
+Tata Capital
+Hero FinCorp
+Poonawalla Fincorp
+Manappuram Finance
+IIFL Finance
+Edelweiss Financial Services
+Motilal Oswal Financial Services
+Sharekhan
+Geojit Financial Services
+Choice Broking
+Ventura Securities
+SMC Global Securities
+Anand Rathi Wealth
+Emkay Global Financial Services
+Ambit Capital
+Avendus Capital
+Ramco Cements
+The Ramco Cements
+India Cements
+Chettinad Cement
+Dalmia Bharat
+UltraTech Cement
+Ambuja Cements
+ACC Limited
+Shree Cement
+JK Cement
+Birla Corporation
+Prism Johnson
+Orient Cement
+Star Cement
+Nuvoco Vistas Corporation
+JK Lakshmi Cement
+Mangalam Cement
+Sagar Cements
+KCP Limited
+Deccan Cements
+Anjani Portland Cement
+Panyam Cements
+Bharathi Cement
+Penna Cement Industries
+My Home Industries
+Wonder Cement
+Chennai Petroleum Corporation
+Mangalore Refinery and Petrochemicals
+Hindustan Petroleum Corporation
+Bharat Petroleum Corporation
+Indian Oil Corporation
+Oil and Natural Gas Corporation
+GAIL India
+Steel Authority of India
+NMDC Limited
+Vedanta Limited
+Jindal Steel and Power
+ArcelorMittal Nippon Steel India
+National Aluminium Company
+Hindustan Copper
+
+# Startups Hiring (added 2026-12-26)
+Appsmith
+ToolJet
+DronaHQ
+Appwrite
+Clerk
+WorkOS
+Stytch
+Frontegg
+Descope
+Polygon Labs
+Chainlink Labs
+ConsenSys India
+OpenZeppelin
+Tenderly
+Eigen Labs
+Celestia Labs
+Mysten Labs
+Ava Labs
+Protocol Labs
+The Graph
+Livepeer
+Hivemapper
+WeatherXM
+DIMO
+Grass
+Nexus Labs
+Gensyn
+Prime Intellect
+Render Network
+Akash Network
+io.net
+Aethir
+Nosana
+Fluence Labs
+Golem Network
+iExec
+Phala Network
+Oasis Labs
+Aztec Labs
+StarkWare
+Matter Labs
+Scroll
+Offchain Labs
+Sky Mavis
+Yield Guild Games
+IndiGG
+Kratos Studios
+Lysto
+Stan
+FanCraze
+Rario
+JetSynthesys
+Krafton India
+Riot Games India
+Ubisoft India
+Electronic Arts India
+Zynga India
+PlaySimple Games
+Octro
+Gameskraft
+PokerBaazi
+Adda52
+RummyCircle
+My11Circle
+Howzat
+FanFight
+BalleBaazi
+MyTeam11
+PlayerzPot
+Vision11
+Gamezy
+Gametion
+BetterPlace
+Vahan
+Awign Enterprises
+Gigforce
+Taskmo
+PickMyWork
+Housejoy
+IndiaMART
+TradeIndia
+Industrybuying
+ApnaKlub
+AgroStar
+BharatAgri
+Manastu Space
+InspeCity
+Digantara
+Astrogate Labs
+KaleidEO
+Omspace Rocket and Exploration
+Ethereal Exploration Guild
+TakeMe2Space
+OrbitAID Aerospace
+FarMart
+SuperZop
+Kirana Club
+Arya.ag
+Ergos
+StarAgri
+Origo Commodities
+BotLab Dynamics
+Nanoclean Global
+Chakr Innovation
+Noccarc Robotics
+Addverb Technologies
+GreyOrange
+Unbox Robotics
+Vecmocon Technologies
+Kazam EV
+Hero Electric
+Okinawa Autotech
+Greaves Electric Mobility
+Matter Motor Works
+River Mobility
+Bounce Infinity
+Yulu Bikes
+Bolt Earth
+Numocity Technologies
+ION Energy
+Chara Technologies
+Devic Earth
+Praan
+Airth
+Carbon Clean India
+GPS Renewables
+BiofuelCircle
+TruAlt Bioenergy
+Praj Industries
+Airbound
+Aerem
+Aisle
+Jupiter Money
+Open Financial Technologies
+BillDesk
+CCAvenue
+Instamojo
+Easebuzz
+Freecharge
+PayNearby
+Spice Money
+Fino Payments Bank
+Airtel Payments Bank
+India Post Payments Bank
+Jio Payments Bank
+NSDL Payments Bank
+Finvu
+OneMoney
+SignDesk
+Digio
+Fyle
+PagarBook
+SalaryBox
+Pocket HRMS
+HROne
+factoHR
+Qandle
+Empxtrack
+MyBillBook
+Swipe
+DotPe
+Petpooja
+Posist Technologies
+UrbanPiper
+Thrive
+Freight Tiger
+
+# Indian Tech (added 2026-12-26)
+ValueFirst Digital Media
+Karix Mobile
+ACL Mobile
+RailTel
+Power Grid Corporation of India
+NTPC Limited
+Adani Ports and Special Economic Zone
+Torrent Power
+CESC Limited
+NHPC Limited
+SJVN Limited
+REC Limited
+Power Finance Corporation
+Indian Renewable Energy Development Agency
+HUDCO
+National Housing Bank
+Small Industries Development Bank of India
+Export-Import Bank of India
+NABARD
+Life Insurance Corporation of India
+General Insurance Corporation of India
+New India Assurance
+United India Insurance
+National Insurance Company
+Oriental Insurance Company
+HDFC Life Insurance
+SBI Life Insurance
+ICICI Prudential Life Insurance
+Max Life Insurance
+Kotak Mahindra Life Insurance
+Aditya Birla Sun Life Insurance
+Bajaj Allianz Life Insurance
+Tata AIA Life Insurance
+PNB MetLife India
+Canara HSBC Life Insurance
+Star Health and Allied Insurance
+Niva Bupa Health Insurance
+Care Health Insurance
+ManipalCigna Health Insurance
+Acko General Insurance
+ICICI Lombard General Insurance
+HDFC ERGO General Insurance
+Bajaj Allianz General Insurance
+Tata AIG General Insurance
+SBI General Insurance
+Reliance General Insurance
+Cholamandalam MS General Insurance
+Future Generali India Insurance
+Liberty General Insurance
+Magma HDI General Insurance
+Raheja QBE General Insurance
+Royal Sundaram General Insurance
+Shriram General Insurance
+Universal Sompo General Insurance
+Zuno General Insurance
+Edelweiss General Insurance
+Navi General Insurance
+Kotak Mahindra General Insurance
+Bank of India
+Central Bank of India
+Indian Bank
+Indian Overseas Bank
+Bank of Maharashtra
+Punjab and Sind Bank
+UCO Bank
+Jammu and Kashmir Bank
+Nainital Bank
+North East Small Finance Bank
+Paytm Payments Bank
+IIFL Securities
+Axis Securities
+SBI Securities
+Geojit
+SMC Global
+Bonanza Portfolio
+Marwadi Shares and Finance
+Nirmal Bang Securities
+Arihant Capital Markets
+Anand Rathi
+Emkay Global
+Prabhudas Lilladher
+Systematix Corporate Services
+Dolat Capital
+Ambit
+Avendus
+IIFL Wealth Management
+360 One Wealth
+Nuvama Wealth Management
+Choice International
+5paisa Capital
+Mahindra and Mahindra Financial Services
+Cholamandalam Investment and Finance
+TVS Credit
+Tata Motors Finance
+Bright Money
+Zeta India
+Spine HR
+sumHR
+Beehive HRMS
+Saral PayPack
+TaxBuddy
+Quicko
+Upstox Securities
+Angel Broking
+Motilal Oswal Financial
+Sharekhan Limited
+Edelweiss Broking
+Geojit Financial
+Choice Broking Limited
+Ventura Securities Limited
+SMC Global Securities Limited
+Bonanza Portfolio Limited
+Nirmal Bang
+Arihant Capital
+Anand Rathi Shares and Stock Brokers
+Emkay Global Financial
+Prabhudas Lilladher Private Limited
+Systematix Group
+Dolat Capital Market
+JM Financial Limited
+IIFL Finance Limited
+Tata Capital Limited
+Bajaj Finance Limited
+Shriram Finance Limited
+Cholamandalam Investment
+Hero FinCorp Limited
+Poonawalla Fincorp Limited
+Aditya Birla Capital Limited
+L&T Finance Limited
+Tata Motors Finance Limited
+Hinduja Leyland Finance Limited
+Sundaram Finance Limited
+Shriram City Union Finance
+Manappuram Finance Limited
+Muthoot Finance Limited
+IIFL Gold Loan
+CAMSfinserv
+Sahamati Foundation
+Physics Wallah
+Doubtnut
+Khan Academy India
+Codingal
+BrightChamps
+Camp K12
+Udayy
+Qin1
+PlanetSpark
+Embibe
+Gradeup
+PracticeMock
+ixamBee
+Bankersadda
+Career Power
+KD Campus
+Vision IAS
+Drishti IAS
+Rau IAS
+Forum IAS
+Insights IAS
+Next IAS
+Vajiram and Ravi
+Shankar IAS Academy
+Officers IAS Academy
+CodeChef
+Scaler Academy
+PrepInsta
+Talent Battle
+MyPerfectice
+Cocubes
+eLitmus
+Aspiring Minds
+SHL India
+HirePro
+Aster DM Healthcare
+Sir Ganga Ram Hospital
+BLK-Max Super Speciality Hospital
+Indraprastha Apollo Hospitals
+AIIMS Delhi
+PGIMER Chandigarh
+CMC Vellore
+JIPMER Puducherry
+NIMHANS Bengaluru
+Tata Memorial Hospital
+Rajiv Gandhi Cancer Institute
+HCG Cancer Centre
+Apollo Proton Cancer Centre
+LV Prasad Eye Institute
+Sankara Eye Hospital
+Narayana Nethralaya
+Centre for Sight
+Eye-Q Vision
+ASG Eye Hospitals
+Dr Shroff Charity Eye Hospital
+Vasan Eye Care
+Agarwal Eye Hospital
+GOQii
+Apollo Pharmacy
+MedPlus
+Wellness Forever
+Guardian Pharmacy
+Frank Ross Pharmacy
+SastaSundar
+Myra Medicines
+PlatinumRx
+Zeno Health
+Generic Aadhaar
+Lybrate
+DocPrime
+HealthAssure
+Plum Insurance
+Kenko Health
+Kenko India
+Ajio
+Shop101
+News18 India
+Times Internet
+Bennett Coleman and Company
+HT Media
+Indian Express Group
+The Hindu Group
+Deccan Herald
+Dainik Bhaskar Group
+Dainik Jagran
+Amar Ujala
+Punjab Kesari
+Lokmat Media
+Sakal Media Group
+Anandabazar Patrika
+ABP Group
+Eenadu Group
+Sakshi Media
+Deccan Chronicle
+The New Indian Express
+Malayala Manorama
+Mathrubhumi
+Dinamalar
+Dinathanthi
+Vikatan Group
+Kumudam
+Kalki
+Kungumam
+Indian Express India
+The Hindu India
+Dainik Bhaskar India
+Lokmat India
+Sakal India
+ABP India
+Eenadu India
+Sakshi India
+New Indian Express India
+Vikatan India
+Walmart India
+Reliance Retail
+DMart
+Avenue Supermarts
+Vishal Mega Mart
+V-Mart Retail
+Baazar Style Retail
+Citykart
+Spencers Retail
+Natures Basket
+Foodhall
+Meatigo
+TenderCuts
+FreshMenu
+EatFit
+Curefoods
+Rebel Foods
+Wow Momo
+Biryani By Kilo
+Behrouz Biryani
+Faasos
+Oven Story
+Box8
+InnerChef
+EatSure
+Kitchens Centre
+Bigspoon
+EatClub
+Biryani Blues
+Ammi Biryani
+Meghana Foods
+Paradise Food Court
+Bawarchi
+Karachi Bakery
+Niloufer Cafe
+V-Mart India
+Spencers India

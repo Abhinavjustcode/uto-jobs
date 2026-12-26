@@ -40,6 +40,8 @@
     .btn-primary { background:var(--btn-bg); color:var(--btn-text); border:0; font-weight:600; font-size:14px; padding:11px 20px; border-radius:4px; cursor:pointer; }
     .thanks { display:none; padding:10px 12px; background:var(--hover); border:1px solid var(--line-strong); border-radius:4px; font-size:13.5px; font-weight:600; margin-top:10px; }
   </style>
+  <link rel="stylesheet" href="glass.css">
+  <script src="glass.js" defer></script>
 </head>
 <body>
   <div class="wrap">
@@ -53,13 +55,13 @@
     <div class="paper-head">
       <div class="kicker">Public Disclosure • Transparency • Contact</div>
       <h1>Public Disclosure &amp; Live Data Architecture</h1>
-      <p class="lead">How UTO Jobs verifies 16+ direct hiring sources every 5 minutes and stays 100% free and unbiased.</p>
+      <p class="lead">How UTO Jobs verifies 16+ direct hiring sources every 10 minutes and stays 100% free and unbiased.</p>
     </div>
     <div class="metrics">
       <div class="metric"><div class="num" id="mJobs">1,937+</div><div class="lbl">Active Verified Roles</div></div>
       <div class="metric"><div class="num" id="mCos">656+</div><div class="lbl">Direct Hiring Companies</div></div>
       <div class="metric"><div class="num" id="mSrcs">16</div><div class="lbl">Distinct Live Sources</div></div>
-      <div class="metric"><div class="num">5 min</div><div class="lbl">Automated Sync Cadence</div></div>
+      <div class="metric"><div class="num">10 min</div><div class="lbl">Automated Sync Cadence</div></div>
     </div>
     <section>
       <h2>1. Official Public Disclosure</h2>
@@ -110,12 +112,12 @@
       const found = document.getElementById("fSource").value.trim();
       const msg = document.getElementById("fMsg").value.trim();
       if (GOOGLE_FORM_URL) window.open(GOOGLE_FORM_URL, "_blank", "noopener");
-      else window.open("https://github.com" + encodeURIComponent("[Suggestion] " + name + " (" + found + ")") + "&body=" + encodeURIComponent(msg), "_blank", "noopener");
+      else window.open("https://github.com/Abhinavjustcode/uto-jobs/issues/new?title=" + encodeURIComponent("[Suggestion] " + name + " (" + found + ")") + "&body=" + encodeURIComponent(msg), "_blank", "noopener");
       document.getElementById("thanksBox").style.display = "block";
       this.reset();
     };
     (async function(){
-      const u = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/main/jobs.json?t=" + Date.now();
+      const u = "https://" + "raw." + "githubusercontent.com" + "/Abhinavjustcode/uto-jobs/data/jobs.json?t=" + Date.now();
       let r = await fetch(u, {cache:"no-store"}).catch(()=>({ok:false}));
       if (!r.ok) r = await fetch("./jobs.json?t=" + Date.now(), {cache:"no-store"});
       if (!r.ok) return;

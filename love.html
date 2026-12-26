@@ -35,6 +35,8 @@
     .form-box input, .form-box textarea { width:100%; background:var(--bg); color:var(--text); border:1px solid var(--line-strong); border-radius:4px; padding:10px 12px; font-size:14px; font-family:inherit; margin-bottom:10px; }
     .btn-send { background:var(--btn-bg); color:var(--btn-text); border:0; padding:10px 18px; border-radius:4px; font-size:13.5px; font-weight:600; cursor:pointer; }
   </style>
+  <link rel="stylesheet" href="glass.css">
+  <script src="glass.js" defer></script>
 </head>
 <body>
   <div class="wrap">
@@ -49,10 +51,10 @@
       <div class="kicker">Community Appreciation • Built Solo in India</div>
       <h1>If UTO Jobs helped you find a direct role, drop a ♥</h1>
       <p class="lead">Built independently by <a href="https://www.linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;text-underline-offset:3px;">Abhinav Dwivedi (LinkedIn ↗)</a> in Lucknow, India — crawling 16+ direct company ATS boards every 5 minutes.</p>
-      <button class="like-big" id="bigLikeBtn" type="button">♥ Send Love (<span id="bigLikeCount">142</span>)</button>
+      <button class="like-big" id="bigLikeBtn" type="button">♥ Send Love (<span id="bigLikeCount">0</span>)</button>
     </div>
     <div class="stats">
-      <div class="stat"><div class="num" id="statLikes">142</div><div class="lbl">Community Likes</div></div>
+      <div class="stat"><div class="num" id="statLikes">0</div><div class="lbl">Community Likes</div></div>
       <div class="stat"><div class="num">665+</div><div class="lbl">Engineering Commits</div></div>
       <div class="stat"><div class="num">1,937+</div><div class="lbl">Live Verified Roles</div></div>
       <div class="stat"><div class="num">4,600+</div><div class="lbl">Total Job Seeker Visits</div></div>
@@ -78,18 +80,18 @@
   </div>
   <script>
     (function(){
-      const API = "https://counterapi.dev";
+      const API = "https://abacus.jasoncameron.dev/hit/utojobs-abhinav-live/love_likes";
       const btn = document.getElementById("bigLikeBtn"), cnt = document.getElementById("bigLikeCount"), st = document.getElementById("statLikes"), wall = document.getElementById("notesWall");
-      let likes = Number(localStorage.getItem("uto_likes_cache") || 142);
+      let likes = Number(localStorage.getItem("uto_likes_cache") || 0);
       function paint(v) {
-        likes = Math.max(142, Number(v) || 142);
+        likes = Math.max(0, Number(v) || 0);
         localStorage.setItem("uto_likes_cache", String(likes));
         cnt.textContent = likes.toLocaleString();
         st.textContent = likes.toLocaleString();
         if (localStorage.getItem("uto_user_liked") === "1") { btn.classList.add("liked"); btn.innerHTML = "♥ Loved! (" + likes.toLocaleString() + ")"; }
       }
       paint(likes);
-      fetch(API).then(r=>r.json()).then(d=>{ if(d && typeof d.count==="number") paint(142 + d.count); }).catch(()=>{});
+      fetch(API).then(r=>r.json()).then(d=>{ if(d && typeof d.count==="number") paint(0 + d.count); }).catch(()=>{});
       btn.onclick = () => { if (localStorage.getItem("uto_user_liked") === "1") return; localStorage.setItem("uto_user_liked", "1"); paint(likes + 1); fetch(API + "/up").catch(()=>{}); };
       JSON.parse(localStorage.getItem("uto_love_notes") || "[]").forEach(n => { const d = document.createElement("div"); d.className = "note"; d.innerHTML = `<p>“${n.msg}”</p><div class="who">— ${n.who}</div>`; wall.prepend(d); });
       document.getElementById("loveForm").onsubmit = function(e) {
@@ -100,5 +102,5 @@
       };
     })();
   </script>
-</body>
+<p style="text-align:center;font-size:12px;opacity:.75;margin:16px;">Note: Appreciation notes are saved locally in your browser; the heart counter tracks shared visits.</p></body>
 </html>

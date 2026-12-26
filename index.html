@@ -3,8 +3,23 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>UTO Jobs — Fresh Direct-ATS Jobs &amp; AI Opportunities</title>
-  <link rel="canonical" href="https://vercel.app" />
+  <title>UTO Jobs — Latest Jobs &amp; Internships in India, Newest First</title>
+  <meta name="description" content="UTO Jobs: the latest jobs and internships across India, newest first. 30-second personalized feed — pick your role and skills, see matching openings with salary, skills and work mode. No login, no middlemen, apply directly on the company site." />
+  <link rel="canonical" href="https://uto-jobs.pages.dev/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:site_name" content="UTO Jobs" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="UTO Jobs — Latest Jobs &amp; Internships in India, Newest First" />
+  <meta property="og:description" content="Newest openings first. 30-second personalized feed for internships, CSE, marketing, MBA and HR roles across India. No login." />
+  <meta property="og:url" content="https://uto-jobs.pages.dev/" />
+  <meta property="og:image" content="https://uto-jobs.pages.dev/icon-512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="UTO Jobs — Latest Jobs &amp; Internships in India" />
+  <meta name="twitter:description" content="Newest openings first, personalized in 30 seconds. Internships, CSE, marketing, MBA, HR — all India." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.json" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"UTO Jobs","url":"https://uto-jobs.pages.dev/","description":"Latest jobs and internships in India, newest first, with a 30-second personalized feed."},{"@type":"Organization","name":"UTO Jobs","url":"https://uto-jobs.pages.dev/","logo":"https://uto-jobs.pages.dev/icon-512.png"}]}</script>
   <style>
     :root {
       --bg: #F3EFE6; --card: #FAF7F0; --ink: #1A1814; --muted: #6B655C;
@@ -67,6 +82,7 @@
         <a class="pill" href="companies.html" style="text-decoration:none;">🏢 Companies</a>
         <a class="pill" style="text-decoration:none;" href="love.html">♥ Love</a>
         <a class="pill" style="text-decoration:none;" href="trust.html">Disclosure</a>
+        <button id="myFeedBtn" type="button">✨ Meri Feed</button>
         <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
       </div>
     </header>
@@ -75,16 +91,27 @@
       <h1>Every fresh job. <span class="highlight">Right now.</span></h1>
       <p>Direct company ATS openings across India &amp; worldwide — sorted newest first with zero middlemen.</p>
 
+      <div id="onboardMount"></div>
+
       <div class="tabs">
-        <button id="tabGeneral" class="tab-btn active" type="button">All Jobs (<span id="genCountBadge">0</span>)</button>
-        <button id="tabAi" class="tab-btn" type="button">🤖 AI Opportunities (<span id="aiCountBadge">0</span>)</button>
+        <button id="tabMine" class="tab-btn" type="button">✨ Meri Feed</button>
+        <button id="tabJobs" class="tab-btn" type="button">💼 Jobs (<span id="jobsCountBadge">0</span>)</button>
         <button id="tabIntern" class="tab-btn" type="button">🎓 Internships (<span id="internCountBadge">0</span>)</button>
+        <button id="tabMass" class="tab-btn" type="button">🏭 Mass Hiring (<span id="massCountBadge">0</span>)</button>
+        <button id="tabRemote" class="tab-btn" type="button">🏠 Remote (<span id="remoteCountBadge">0</span>)</button>
+        <button id="tabNear" class="tab-btn" type="button">📍 Mere Paas ki Jobs</button>
+        <button id="tabGeneral" class="tab-btn active" type="button">All (<span id="genCountBadge">0</span>)</button>
+        <button id="tabAi" class="tab-btn" type="button">🤖 AI (<span id="aiCountBadge">0</span>)</button>
       </div>
+      <div id="nearNote" class="city-note" hidden></div>
 
       <div class="search">
-        <input id="q" type="search" placeholder='Search title, company, stack, or city (e.g. "backend bengaluru", "intern", "openai")...' />
+        <input id="q" type="search" placeholder='Batao kya chahiye — "mujhe sirf SQL aata hai, internship chahiye Bangalore mein" — ya title/company/city search karo' />
         <button id="go" type="button" class="on">Search</button>
       </div>
+      <div id="parsedChips" class="parsed-chips" hidden></div>
+      <div id="profileBar" class="profile-bar" hidden></div>
+      <div id="cityNote" class="city-note" hidden></div>
 
       <div class="controls">
         <select id="hours">
@@ -105,7 +132,8 @@
         <select id="mode">
           <option value="">Any work mode</option>
           <option value="remote">Remote</option>
-          <option value="onsite">On-site / hybrid</option>
+          <option value="hybrid">Hybrid</option>
+          <option value="onsite">On-site</option>
         </select>
         <select id="category">
           <option value="">All categories</option>
@@ -114,6 +142,10 @@
           <option value="Design">Design</option>
           <option value="Sales & Growth">Sales &amp; Growth</option>
           <option value="Ops & HR">Ops &amp; HR</option>
+        </select>
+        <select id="sortBy" aria-label="Sort">
+          <option value="auto" selected>Sort: Best match / Newest</option>
+          <option value="salary">Salary: zyada pehle</option>
         </select>
         <button id="reset" type="button">Reset</button>
       </div>
@@ -191,6 +223,7 @@
     </footer>
   </div>
 
+  <script src="personalize.js"></script>
   <script>
     (function () {
       const RAW_BASE = "https://" + ["raw", "githubusercontent", "com"].join(".") + "/Abhinavjustcode/uto-jobs/main/";
@@ -199,7 +232,9 @@
       const AS_API = "https://" + ["api", "ashbyhq", "com"].join(".") + "/posting-api/job-board/";
 
       const STATE = {
-        tab: "general",
+        profile: window.UTO_P ? UTO_P.loadProfile() : null,
+        smart: null,
+        tab: window.UTO_P && UTO_P.loadProfile() ? "mine" : "general",
         generalJobs: [],
         aiJobs: [],
         aiPlatforms: [],
@@ -215,6 +250,7 @@
         etags: {},
         lastUpdated: "",
         liveAdded: 0,
+        near: (() => { try { return JSON.parse(localStorage.getItem("uto_near_v1") || "null"); } catch (e) { return null; } })(),
       };
 
       const $ = (id) => document.getElementById(id);
@@ -290,19 +326,98 @@
         $("aiCountBadge").textContent = String(STATE.aiJobs.length);
         $("savedN").textContent = String(STATE.savedIds.size);
 
+        $("tabMine").classList.toggle("active", STATE.tab === "mine");
+        $("myFeedBtn").classList.toggle("on", STATE.tab === "mine");
         $("tabGeneral").classList.toggle("active", STATE.tab === "general");
         $("tabAi").classList.toggle("active", STATE.tab === "ai");
-        $("generalPills").style.display = STATE.tab === "general" ? "block" : "none";
+        $("generalPills").style.display = (STATE.tab === "general" || STATE.tab === "jobs") ? "block" : "none";
         $("aiPills").style.display = STATE.tab === "ai" ? "block" : "none";
         renderPlatforms();
 
-        const interns = STATE.generalJobs.concat(STATE.aiJobs).filter(isIntern);
-        interns.sort((a, b) => rankTs(b) - rankTs(a));
+        // Cached derived lists (keyed by feed sizes) so typing/search at
+        // 1-2 lakh jobs never re-sorts or re-dedupes the whole corpus.
+        const feedKey = STATE.generalJobs.length + ":" + STATE.aiJobs.length;
+        if (!STATE._internCache || STATE._internCache.key !== feedKey) {
+          const list = STATE.generalJobs.concat(STATE.aiJobs).filter(isIntern);
+          list.sort((a, b) => rankTs(b) - rankTs(a));
+          STATE._internCache = { key: feedKey, list };
+        }
+        const interns = STATE._internCache.list;
         $("internCountBadge").textContent = String(interns.length);
         $("tabIntern").classList.toggle("active", STATE.tab === "intern");
         $("internPills").style.display = STATE.tab === "intern" ? "block" : "none";
-        const baseList = STATE.tab === "ai" ? STATE.aiJobs : STATE.tab === "intern" ? interns : STATE.generalJobs;
+        // Precomputed tab indexes (Jobs / Mass Hiring / Remote), cached by
+        // feed size so tab switches are instant even at 1-2 lakh jobs.
+        if (!STATE._tabCache || STATE._tabCache.key !== feedKey) {
+          const all = STATE.generalJobs.concat(STATE.aiJobs);
+          const seenU = new Set(), uniq = [];
+          for (const j of all) { const k = normUrl(j.url) || j.id; if (seenU.has(k)) continue; seenU.add(k); uniq.push(j); }
+          const MASS = new Set(["tcs","tata consultancy services","infosys","wipro","hcltech","hcl","tech mahindra","cognizant","accenture","capgemini","ltimindtree","mphasis","coforge","nagarro","mindtree","dxc technology","genpact","concentrix","teleperformance","firstsource","wns","exl","persistent systems","zensar","hexaware","cyient","birlasoft","mastek","sonata software","kpit","tata elxsi","virtusa","globant","epam","hcl technologies"]);
+          const byNew = (a, b) => rankTs(b) - rankTs(a);
+          STATE._tabCache = { key: feedKey,
+            jobs: uniq.filter((j) => !isIntern(j)).sort(byNew),
+            mass: uniq.filter((j) => MASS.has(String(j.company || "").trim().toLowerCase())).sort(byNew),
+            remote: uniq.filter((j) => { try { return window.UTO_P && UTO_P.workMode(j) === "remote"; } catch (e) { return !!j.remote; } }).sort(byNew),
+            uniq };
+        }
+        const tabLists = STATE._tabCache;
+        $("jobsCountBadge").textContent = String(tabLists.jobs.length);
+        $("massCountBadge").textContent = String(tabLists.mass.length);
+        $("remoteCountBadge").textContent = String(tabLists.remote.length);
+        $("tabJobs").classList.toggle("active", STATE.tab === "jobs");
+        $("tabMass").classList.toggle("active", STATE.tab === "mass");
+        $("tabRemote").classList.toggle("active", STATE.tab === "remote");
+        $("tabNear").classList.toggle("active", STATE.tab === "near");
+        const baseList = STATE.tab === "ai" ? STATE.aiJobs : STATE.tab === "intern" ? interns
+          : STATE.tab === "jobs" ? tabLists.jobs
+          : STATE.tab === "mass" ? tabLists.mass
+          : STATE.tab === "remote" ? tabLists.remote
+          : STATE.tab === "near" ? tabLists.uniq
+          : STATE.tab === "mine" ? (() => { if (STATE._mineCache && STATE._mineCache.key === feedKey) return STATE._mineCache.list; const seen = new Set(), out = []; for (const j of STATE.generalJobs.concat(STATE.aiJobs)) { const k = normUrl(j.url) || j.id; if (seen.has(k)) continue; seen.add(k); out.push(j); } STATE._mineCache = { key: feedKey, list: out }; return out; })()
+          : STATE.generalJobs;
         const q = ($("q").value || "").trim().toLowerCase();
+        // Smart (Hinglish / natural-language) search: parse intent, rank by it.
+        let parsed = null;
+        try { parsed = q && window.UTO_P ? UTO_P.parseQuery(q) : null; } catch (e) { parsed = null; }
+        STATE.smart = parsed && parsed.isSmart ? parsed : null;
+        const effProfile = STATE.smart
+          ? { roles: STATE.smart.roles, exp: STATE.smart.exp, locs: STATE.smart.locs, city: STATE.smart.city || "", mode: "" }
+          : STATE.tab === "mine" ? STATE.profile : null;
+        const pBox = $("parsedChips");
+        if (STATE.smart) {
+          pBox.hidden = false;
+          pBox.innerHTML = "<span>Samajh gaya:</span>" + STATE.smart.chips.map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
+            '<button id="parsedSave" type="button">Ye profile save karo</button><button id="parsedClear" type="button">Clear</button>';
+        } else pBox.hidden = true;
+        const profBar = $("profileBar");
+        if (STATE.tab === "mine" && STATE.profile && !STATE.smart) {
+          profBar.hidden = false;
+          profBar.innerHTML = "<span>Meri Feed:</span>" + UTO_P.profileSummary(STATE.profile).map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
+            '<button id="editProfileBtn" type="button">Edit profile</button>';
+        } else profBar.hidden = true;
+        // Honest city fallback with real counts (never fabricated listings).
+        const cityNote = $("cityNote");
+        try {
+          const cityName = effProfile && effProfile.city;
+          const place = cityName && window.UTO_P ? UTO_P.lookupPlace(cityName) : null;
+          if (place && baseList.length) {
+            const ck = feedKey + "|" + place.name;
+            if (!STATE._cityCounts || STATE._cityCounts.key !== ck) {
+              let cityN = 0, hubN = 0, remoteN = 0;
+              for (const j of baseList) {
+                if (UTO_P.jobInPlace(j, place) === "city") cityN++;
+                else if (UTO_P.jobInHub(j, place.hub)) hubN++;
+                if (UTO_P.workMode(j) === "remote") remoteN++;
+              }
+              STATE._cityCounts = { key: ck, cityN, hubN, remoteN };
+            }
+            const c = STATE._cityCounts;
+            cityNote.hidden = false;
+            cityNote.textContent = c.cityN >= 10
+              ? `📍 ${place.name} mein ${c.cityN.toLocaleString()} jobs · paas mein ${UTO_P.hubLabel(place.hub)} mein ${c.hubN.toLocaleString()} · Remote ${c.remoteN.toLocaleString()} — sheher wali sabse upar hain.`
+              : `📍 ${place.name} mein abhi ${c.cityN.toLocaleString()} jobs hain — isliye paas ke hub ${UTO_P.hubLabel(place.hub)} (${c.hubN.toLocaleString()}) aur Remote (${c.remoteN.toLocaleString()}) bhi feed mein upar rakhe hain.`;
+          } else cityNote.hidden = true;
+        } catch (e) { cityNote.hidden = true; }
         const maxHrs = Number($("hours").value || 999999);
         const country = $("country").value;
         const mode = $("mode").value;
@@ -316,23 +431,28 @@
         $("pickNote").innerHTML = notes.join("<br>");
         $("pickNote").style.display = notes.length ? "block" : "none";
 
-        const filtered = baseList.filter((j) => {
+        let filtered = baseList.filter((j) => {
           if (STATE.savedOnly && !STATE.savedIds.has(j.id)) return false;
           if (STATE.mySkills && !matchesMySkills(j)) return false;
           if (STATE.paid && !j.salary) return false;
           if (STATE.gcc && !(j.country === "India" && GCC_RX.test(String(j.company || "").trim()))) return false;
           if (country && j.country !== country) return false;
-          if (mode === "remote" && !j.remote) return false;
-          if (mode === "onsite" && j.remote) return false;
-          if (category && STATE.tab === "general" && j.category !== category) return false;
+          if (mode) {
+            const wm = window.UTO_P ? UTO_P.workMode(j) : (j.remote ? "remote" : "");
+            if (mode === "remote" && wm !== "remote") return false;
+            if (mode === "hybrid" && wm !== "hybrid") return false;
+            if (mode === "onsite" && (wm === "remote" || wm === "hybrid")) return false;
+          }
+          if (category && (STATE.tab === "general" || STATE.tab === "jobs") && j.category !== category) return false;
 
           if (maxHrs < 999999) {
             const ts = parseTs(j.posted) || parseTs(j.first_seen || j.discovered_at);
             if (!ts || (now - ts) > maxHrs * 3600000) return false;
           }
 
-          if (STATE.tab === "general") {
-            const hay = `${j.title} ${j.company} ${j.location}`.toLowerCase();
+          if (STATE.tab === "general" || STATE.tab === "jobs") {
+            if (window.UTO_P) UTO_P.prepare(j);
+            const hay = j._hay || `${j.title} ${j.company} ${j.location}`.toLowerCase();
             if (STATE.hub === "india" && j.country !== "India") return false;
             if (STATE.hub === "bengaluru" && !/bengaluru|bangalore/.test(hay)) return false;
             if (STATE.hub === "hyderabad" && !/hyderabad/.test(hay)) return false;
@@ -340,45 +460,123 @@
             if (STATE.hub === "mumbai" && !/mumbai|pune/.test(hay)) return false;
 
             if (STATE.sourcePill) {
-              const srcStr = `${j.source || ""} ${(j.sources || []).join(" ")}`.toLowerCase();
+              const srcStr = j._src || `${j.source || ""} ${(j.sources || []).join(" ")}`.toLowerCase();
               if (STATE.sourcePill === "ATS" && !j.direct_ats) return false;
               if (STATE.sourcePill === "Wellfound" && !srcStr.includes("wellfound")) return false;
               if (STATE.sourcePill === "LinkedIn" && !srcStr.includes("linkedin")) return false;
               if (STATE.sourcePill === "Indeed" && !srcStr.includes("indeed")) return false;
             }
           } else if (STATE.tab === "intern") {
-            const where = `${j.location} ${j.title}`.toLowerCase();
+            if (window.UTO_P) UTO_P.prepare(j);
+            const where = j._hay || `${j.location} ${j.title}`.toLowerCase();
             if (STATE.city === "india" && j.country !== "India") return false;
             if (STATE.city && STATE.city !== "india" && !CITY_RX[STATE.city].test(where)) return false;
-          } else {
+          } else if (STATE.tab === "ai") {
             if (STATE.aiTrack && j.ai_track !== STATE.aiTrack) return false;
           }
 
-          if (q) {
-            const full = `${j.title} ${j.company} ${j.location} ${j.source || ""} ${j.ai_track || ""}`.toLowerCase();
-            const words = (full + (j.remote ? " remote" : "") + " " + (j.category || "")).toLowerCase();
+          if (STATE.smart) {
+            // Leftover keywords (e.g. a company name) must still appear.
+            if (STATE.smart.keywords.length) {
+              UTO_P.prepare(j);
+              if (!STATE.smart.keywords.every((w) => j._hay.includes(w))) return false;
+            }
+          } else if (q) {
+            if (window.UTO_P) UTO_P.prepare(j);
+            const words = j._hay || `${j.title} ${j.company} ${j.location} ${j.source || ""} ${j.ai_track || ""} ${j.remote ? "remote" : ""} ${j.category || ""}`.toLowerCase();
             if (!q.split(/\s+/).every((w) => words.includes(w))) return false;
           }
           return true;
         });
 
+        // Meri Feed / smart search: match score first, recency strong second.
+        const reasonMap = new Map();
+        try {
+          if (effProfile && window.UTO_P) {
+            const scored = [];
+            for (const j of filtered) {
+              const s = UTO_P.scoreJob(j, effProfile, now);
+              if (s.core > 0) scored.push({ j, score: s.score, reasons: s.reasons });
+            }
+            scored.sort((a, b) => b.score - a.score || rankTs(b.j) - rankTs(a.j));
+            for (const s of scored) reasonMap.set(s.j, s.reasons);
+            filtered = scored.map((s) => s.j);
+          }
+          if ($("sortBy").value === "salary" && window.UTO_P) {
+            filtered = filtered.slice().sort((a, b) =>
+              UTO_P.salaryInfo(b).midMonthly - UTO_P.salaryInfo(a).midMonthly || rankTs(b) - rankTs(a));
+          }
+        } catch (e) { /* personalization must never break the plain feed */ }
+
+        // Mere Paas ki Jobs: same city > same state > nearby by km > remote.
+        const nearMap = new Map();
+        const nearNote = $("nearNote");
+        try {
+          if (STATE.tab === "near" && STATE.near && window.UTO_P) {
+            let cityN = 0, stateN = 0, remoteN = 0;
+            for (const j of filtered) {
+              const r = UTO_P.nearRank(j, STATE.near);
+              nearMap.set(j, r);
+              if (r.tier === 0) cityN++; else if (r.tier === 1) stateN++;
+              if (r.tier === 3) remoteN++;
+            }
+            filtered = filtered.slice().sort((a, b) => {
+              const ra = nearMap.get(a), rb = nearMap.get(b);
+              return ra.tier - rb.tier || (ra.distKm ?? 9999) - (rb.distKm ?? 9999) || rankTs(b) - rankTs(a);
+            });
+            nearNote.hidden = false;
+            nearNote.textContent = `📍 ${STATE.near.name} mein ${cityN.toLocaleString()} jobs · ${STATE.near.state || "aas-paas"} mein aur ${stateN.toLocaleString()} · Remote ${remoteN.toLocaleString()} — sabse paas wali sabse upar. Location sirf tumhare browser mein hai.`;
+          } else if (STATE.tab === "near") {
+            nearNote.hidden = false;
+            nearNote.textContent = "📍 Apni location allow karo to paas ki jobs sabse upar dikhengi — ya search mein apna sheher likh do, wo bhi chalega.";
+          } else nearNote.hidden = true;
+        } catch (e) { nearNote.hidden = true; }
+
         const slice = filtered.slice(0, STATE.shown);
-        const label = STATE.tab === "ai" ? "dedicated AI roles" : STATE.tab === "intern" ? "internships" : "active jobs";
+        const label = STATE.smart ? "smart matches" : STATE.tab === "mine" ? "Meri Feed matches" : STATE.tab === "ai" ? "dedicated AI roles" : STATE.tab === "intern" ? "internships" : STATE.tab === "jobs" ? "jobs" : STATE.tab === "mass" ? "mass hiring jobs" : STATE.tab === "remote" ? "remote jobs" : STATE.tab === "near" ? "jobs near you" : "active jobs";
         $("countText").textContent = `Showing ${slice.length} of ${filtered.length} ${label}`;
         $("more").style.display = filtered.length > STATE.shown ? "inline-block" : "none";
 
         if (!slice.length) {
-          $("list").innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">No matching roles for this filter. Click Reset to view all.</div>`;
+          $("list").innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">${effProfile ? "Is profile ke liye abhi matching jobs nahi mili — profile edit karke roles badhao, ya All Jobs dekho." : "No matching roles for this filter. Click Reset to view all."}</div>`;
           return;
         }
 
-        const typical = typicalPay(baseList);
+        let userSkillSet = {};
+        try { userSkillSet = effProfile && window.UTO_P ? UTO_P.userSkills(effProfile) : {}; } catch (e) {}
         $("list").innerHTML = slice.map((j) => {
           const ts = parseTs(j.posted) || parseTs(j.first_seen || j.discovered_at);
           const isNew = ts && (now - ts) < 2 * 3600000;
           const isSaved = STATE.savedIds.has(j.id);
           const isSeen = STATE.seenIds.has(j.id);
-          const ageStr = formatAge(j);
+          const postedTs = parseTs(j.posted);
+          const bestTs = postedTs || parseTs(j.first_seen || j.discovered_at);
+          let rel = { text: formatAge(j), cls: "old" }, sal = null, modeBadge = "", elig = "", skillHtml = "";
+          try {
+            if (window.UTO_P) {
+              rel = UTO_P.relTime(bestTs, !!postedTs, now);
+              sal = UTO_P.salaryInfo(j);
+              const wm = UTO_P.workMode(j);
+              modeBadge = wm ? `<span class="tag mode ${wm}">${wm === "remote" ? "🏠 Remote" : wm === "hybrid" ? "🔀 Hybrid" : "🏢 On-site"}</span>` : "";
+              const nr = nearMap.get(j);
+              if (nr && nr.distKm !== null && nr.tier <= 2) modeBadge += `<span class="tag">📍 ~${nr.distKm} km</span>`;
+              elig = j.country === "India" ? '<span class="tag">🇮🇳 India</span>'
+                : j.country ? `<span class="tag">🌍 ${esc(j.country === "Global" ? "Worldwide" : j.country)}</span>` : "";
+              const skills = UTO_P.extractSkills(j);
+              if (skills.length) {
+                const chip = (s) => `<span class="tag skill${userSkillSet[s] ? " have" : ""}">${userSkillSet[s] ? "✓ " : ""}${esc(s)}</span>`;
+                const matched = skills.filter((s) => userSkillSet[s]);
+                const missing = skills.filter((s) => !userSkillSet[s]);
+                const matchLine = (effProfile && (effProfile.roles || []).length
+                  ? `<div>${matched.length ? `Tumhare paas ${esc(matched.join(", "))} hai ✓` : "Tumhari skills se direct match nahi"}${missing.length ? ` • ${esc(missing.slice(0, 3).join(", "))} seekh lo to match ${Math.round(matched.length / skills.length * 100)}% se badhega` : " • pura match 🎉"}</div>` : "")
+                  + (j._skillsDerived ? "<div>Skills title se andaaza hain — apply karne se pehle listing check kar lo.</div>" : "");
+                skillHtml = `<div class="skill-row">${skills.slice(0, 5).map(chip).join("")}` +
+                  (skills.length > 5 || matchLine ? `<button type="button" class="skill-more" data-expand="1">+${Math.max(0, skills.length - 5)} skills ▾</button>` : "") +
+                  `</div><div class="skill-full" hidden>${skills.map(chip).join(" ")}${matchLine}</div>`;
+              }
+            }
+          } catch (e) { /* card extras are optional; core card always renders */ }
+          const reasons = (reasonMap.get(j) || []).filter((r) => !/ago|Just now|Yesterday/.test(r));
           const badge = STATE.tab === "ai" ? (j.ai_track || "AI") : (j.category || "Engineering");
           return `
             <article class="job${isNew ? " new" : ""}${isSeen ? " seen" : ""}">
@@ -387,14 +585,15 @@
                 <div class="job-meta">
                   <strong>${esc(j.company)}</strong>
                   <span>• ${esc(j.location || "Remote")}</span>
-                  ${ageStr ? `<span>• <time>${esc(ageStr)}</time></span>` : ""}
+                  ${bestTs ? `<span class="tag time ${rel.cls}" data-ts="${bestTs}" data-posted="${postedTs ? 1 : 0}">🕐 ${esc(rel.text)}</span>` : ""}
+                  ${reasons.map((r) => `<span class="tag match">✓ ${esc(r)}</span>`).join("")}
                   ${j.live_pulse ? '<span class="tag live">LIVE ATS</span>' : ""}
-                  ${j.remote ? '<span class="tag">Remote</span>' : ""}
+                  ${modeBadge}${elig}
                   <span class="tag">${esc(badge)}</span>
-                  ${payTags(j, typical)}
-                  ${(j.skills || []).slice(0, 4).map((k) => `<span class="tag">${esc(k)}</span>`).join("")}
+                  ${j.salary || j.pay ? payTags(j, {}) : sal ? `<span class="tag pay-approx" title="Andaaza hai — company ne salary nahi batayi">💰 ${esc(sal.label)}</span>` : ""}
                   <span class="tag">${esc(j.source || "Direct ATS")}</span>
                 </div>
+                ${skillHtml}
               </div>
               <div class="job-act">
                 <button data-save="${esc(j.id)}" type="button">${isSaved ? "★ Saved" : "☆ Save"}</button>
@@ -454,17 +653,72 @@
         return await r.json();
       }
 
+      // Scale (1-2 lakh jobs): stale-while-revalidate via Cache API — paint
+      // the last jobs.json instantly, refresh from network in background.
+      // localStorage is too small for a multi-MB feed; Cache API is not.
+      async function swrPaintCached() {
+        try {
+          if (!window.caches || STATE._freshLoaded) return;
+          const hit = await (await caches.open("uto-jobs-v1")).match("./jobs.json");
+          if (!hit || STATE._freshLoaded) return;
+          const d = await hit.json();
+          const list = Array.isArray(d) ? d : (d.jobs || []);
+          if (!list.length || STATE._freshLoaded) return;
+          STATE.generalJobs = list;
+          if (window.UTO_P) UTO_P.prepareAll(list);
+          STATE.seenUrls = new Set(list.map((x) => normUrl(x.url)));
+          STATE.lastUpdated = d.generated_at || d.updated_at || "";
+          $("live").textContent = `${list.length.toLocaleString()} live roles`;
+          render();
+        } catch (e) {}
+      }
+      // Shard scaffold: if the crawler ever publishes shards/manifest.json
+      // ({shards:[{file:"shards/role-sql.json",roles:["sql"],count:n}]}, each
+      // file {jobs:[...]} or [...] like jobs.json), a profile user's matching
+      // role shards paint first and the full feed merges in behind them.
+      // No manifest today -> silent no-op, jobs.json path unchanged.
+      async function shardPaintFirst() {
+        if (STATE._shardTried || !STATE.profile || !(STATE.profile.roles || []).length) return;
+        STATE._shardTried = true;
+        try {
+          const m = await fetchJsonClean("./shards/manifest.json");
+          const want = (m.shards || []).filter((s) => (s.roles || []).some((r) => STATE.profile.roles.includes(r)));
+          let jobs = [];
+          for (const s of want) {
+            const d = await fetchJsonClean("./" + String(s.file).replace(/^\.?\//, ""));
+            jobs = jobs.concat(Array.isArray(d) ? d : (d.jobs || []));
+          }
+          if (!jobs.length || STATE._freshLoaded) return;
+          STATE.generalJobs = jobs;
+          if (window.UTO_P) UTO_P.prepareAll(jobs);
+          STATE.seenUrls = new Set(jobs.map((x) => normUrl(x.url)));
+          render();
+        } catch (e) {}
+      }
+      async function fetchGenJson(url) {
+        const r = await fetch(url);
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        if (window.caches && !url.includes("seed_jobs")) {
+          const clone = r.clone();
+          caches.open("uto-jobs-v1").then((c) => c.put("./jobs.json", clone)).catch(() => {});
+        }
+        return await r.json();
+      }
+
       async function loadFeeds() {
         $("live").textContent = "Syncing…";
+        if (!STATE._freshLoaded) { swrPaintCached(); shardPaintFirst(); }
         let genLoaded = false;
         for (const u of [atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9kYXRhLw==") + "jobs.json?v=" + Math.floor(Date.now() / 60000), "./jobs.json?v=" + Math.floor(Date.now() / 60000), "./seed_jobs.json"]) {
           try {
-            const genData = await fetchJsonClean(u);
+            const genData = await fetchGenJson(u);
             const list = Array.isArray(genData) ? genData : (genData.jobs || []);
             if (list.length) {
               STATE.generalJobs = list;
+              if (window.UTO_P) UTO_P.prepareAll(list);
               STATE.seenUrls = new Set(list.map((x) => normUrl(x.url)));
               STATE.lastUpdated = genData.generated_at || genData.updated_at || "";
+              STATE._freshLoaded = true;
               genLoaded = true;
               break;
             }
@@ -477,6 +731,7 @@
             const aList = Array.isArray(aiData) ? aiData : (aiData.jobs || []);
             if (aList.length) {
               STATE.aiJobs = aList;
+              if (window.UTO_P) UTO_P.prepareAll(aList);
               STATE.aiPlatforms = Array.isArray(aiData.platforms) ? aiData.platforms : [];
               break;
             }
@@ -571,15 +826,68 @@
 
       $("tabGeneral").onclick = () => { STATE.tab = "general"; STATE.shown = 60; render(); };
       $("tabAi").onclick = () => { STATE.tab = "ai"; STATE.shown = 60; render(); };
+      $("tabMine").onclick = () => {
+        if (!STATE.profile) { if (window.UTO_P) UTO_P.openOnboarding(); return; }
+        STATE.tab = "mine"; STATE.shown = 60; render();
+      };
+      $("myFeedBtn").onclick = () => {
+        if (STATE.profile && STATE.tab !== "mine") { STATE.tab = "mine"; STATE.shown = 60; render(); }
+        else if (window.UTO_P) UTO_P.openOnboarding();
+      };
+      document.addEventListener("uto-profile", (e) => {
+        STATE.profile = e.detail || null;
+        STATE.tab = STATE.profile ? "mine" : STATE.tab === "mine" ? "general" : STATE.tab;
+        STATE.shown = 60; render();
+      });
+      $("parsedChips").onclick = (e) => {
+        if (e.target.id === "parsedClear") { $("q").value = ""; STATE.shown = 60; render(); }
+        if (e.target.id === "parsedSave" && STATE.smart) {
+          const p = { roles: STATE.smart.roles, exp: STATE.smart.exp, locs: STATE.smart.locs, city: STATE.smart.city || "", mode: "", updatedAt: Date.now() };
+          UTO_P.saveProfile(p); STATE.profile = p; $("q").value = "";
+          STATE.tab = "mine"; STATE.shown = 60; render();
+        }
+      };
+      $("profileBar").onclick = (e) => { if (e.target.id === "editProfileBtn" && window.UTO_P) UTO_P.openOnboarding(); };
       $("go").onclick = () => { STATE.shown = 60; render(); };
-      $("q").oninput = () => { STATE.shown = 60; render(); };
-      ["hours", "country", "mode", "category"].forEach((id) => { $(id).onchange = () => { STATE.shown = 60; render(); }; });
+      let qTimer = 0;
+      $("q").oninput = () => { clearTimeout(qTimer); qTimer = setTimeout(() => { STATE.shown = 60; render(); }, 120); };
+      ["hours", "country", "mode", "category", "sortBy"].forEach((id) => { $(id).onchange = () => { STATE.shown = 60; render(); }; });
       $("more").onclick = () => { STATE.shown += 60; render(); };
       $("refreshNowBtn").onclick = () => { STATE.etags = {}; 
       loadFeeds(); };
       $("skillBtn").onclick = () => { STATE.mySkills = !STATE.mySkills; $("skillBtn").classList.toggle("on", STATE.mySkills); STATE.shown = 60; render(); };
       $("gccBtn").onclick = () => { STATE.gcc = !STATE.gcc; $("gccBtn").classList.toggle("on", STATE.gcc); STATE.shown = 60; render(); };
       $("tabIntern").onclick = () => { STATE.tab = "intern"; STATE.shown = 60; render(); };
+      $("tabJobs").onclick = () => { STATE.tab = "jobs"; STATE.shown = 60; render(); };
+      $("tabMass").onclick = () => { STATE.tab = "mass"; STATE.shown = 60; render(); };
+      $("tabRemote").onclick = () => { STATE.tab = "remote"; STATE.shown = 60; render(); };
+      $("tabNear").onclick = () => {
+        STATE.tab = "near"; STATE.shown = 60;
+        if (STATE.near) { render(); return; }
+        render();
+        // Geolocation ONLY on this tap + browser permission. Never on load.
+        try {
+          if (!navigator.geolocation) throw new Error("no geo");
+          $("nearNote").hidden = false;
+          $("nearNote").textContent = "📍 Location dhoondh rahe hain… browser permission maangega, Allow kar do.";
+          navigator.geolocation.getCurrentPosition((pos) => {
+            try {
+              const near = window.UTO_P ? UTO_P.nearestCity(pos.coords.latitude, pos.coords.longitude) : null;
+              if (near) {
+                STATE.near = { name: near.name, state: near.state, hub: near.hub, lat: pos.coords.latitude, lon: pos.coords.longitude, distKm: Math.round(near.distKm) };
+                try { localStorage.setItem("uto_near_v1", JSON.stringify(STATE.near)); } catch (e) {}
+              }
+            } catch (e) {}
+            render();
+          }, () => {
+            const n = $("nearNote"); n.hidden = false;
+            n.textContent = "📍 Location nahi mili — koi baat nahi. Search mein apna sheher likho (jaise Lucknow, Patna, Indore), ya Meri Feed mein sheher choose kar lo.";
+          }, { timeout: 10000, maximumAge: 600000 });
+        } catch (e) {
+          const n = $("nearNote"); n.hidden = false;
+          n.textContent = "📍 Is browser mein location nahi hai — search mein apna sheher likh do, wo bhi chalega.";
+        }
+      };
       document.querySelectorAll("[data-icity]").forEach((b) => {
         b.onclick = () => {
           document.querySelectorAll("[data-icity]").forEach((x) => x.classList.toggle("on", x === b));
@@ -590,7 +898,7 @@
       $("savedBtn").onclick = () => { STATE.savedOnly = !STATE.savedOnly; $("savedBtn").classList.toggle("on", STATE.savedOnly); render(); };
 
       $("reset").onclick = () => {
-        $("q").value = ""; $("hours").value = "999999"; $("country").value = ""; $("mode").value = ""; $("category").value = "";
+        $("q").value = ""; $("hours").value = "999999"; $("country").value = ""; $("mode").value = ""; $("category").value = ""; $("sortBy").value = "auto";
         STATE.hub = ""; STATE.sourcePill = ""; STATE.aiTrack = ""; STATE.savedOnly = false; STATE.shown = 60;
         STATE.mySkills = false; STATE.gcc = false; STATE.city = ""; document.querySelectorAll("[data-icity]").forEach((b) => b.classList.toggle("on", b.dataset.icity === "")); STATE.paid = false; $("paidBtn").classList.remove("on"); $("skillBtn").classList.remove("on"); $("gccBtn").classList.remove("on");
         $("savedBtn").classList.remove("on");
@@ -631,6 +939,12 @@
       });
 
       $("list").onclick = (e) => {
+        const exp = e.target.closest("[data-expand]");
+        if (exp) {
+          const full = exp.closest(".job-main") && exp.closest(".job-main").querySelector(".skill-full");
+          if (full) { full.hidden = !full.hidden; exp.textContent = full.hidden ? exp.textContent.replace("▴", "▾") : exp.textContent.replace("▾", "▴"); }
+          return;
+        }
         const star = e.target.closest("[data-save]");
         if (star) {
           const id = star.dataset.save;
@@ -672,6 +986,19 @@
           el.textContent = "1 Live Now • 4,714 Visits";
         });
       })();
+      try { if (window.UTO_P) UTO_P.maybeShowOnboarding(); } catch (e) {}
+      // Live freshness: update only the time pills every minute, no re-render.
+      setInterval(() => {
+        try {
+          if (document.hidden || !window.UTO_P) return;
+          const nowMs = Date.now();
+          document.querySelectorAll("[data-ts]").forEach((el) => {
+            const r = UTO_P.relTime(Number(el.dataset.ts), el.dataset.posted === "1", nowMs);
+            el.textContent = "🕐 " + r.text;
+            el.className = "tag time " + r.cls;
+          });
+        } catch (e) {}
+      }, 60000);
       loadFeeds();
       // The data changes about every 5 minutes. Skip hidden tabs and catch up when the tab is opened again.
       let lastLoad = Date.now();
