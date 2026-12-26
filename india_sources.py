@@ -74,6 +74,14 @@ async def enrich(client, cfg, fetchers, names_out, args):
     todo = [n for n in names if n not in known and now - cache["miss"].get(n, 0) > 7 * 86400]
     if not todo:
         return cfg
+    # Probe only a rotating batch per run. Probing every unknown company
+    # (1,960 x 3 slugs x 5 ATS) blew the worker timeout before any job fetch.
+    # The hour-based offset cycles through the whole list over successive runs,
+    # and hits/misses are cached in discovered.json (persisted on data branch).
+    batch = max(1, int(getattr(args, "discover_batch", 100) or 100))
+    if len(todo) > batch:
+        offset = (int(now // 3600) * batch) % len(todo)
+        todo = (todo[offset:] + todo[:offset])[:batch]
     print(f"  discovery: probing {len(todo)} companies (first run is slow, results are cached)...")
 
     async def probe(name, ats, slug):

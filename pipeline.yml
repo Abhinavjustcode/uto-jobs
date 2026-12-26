@@ -1,0 +1,118 @@
+name: Unified UTO Jobs Pipeline
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-data:
+    concurrency:
+      group: jobs-writer
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Load current data from the data branch
+        run: |
+          rc=0; git ls-remote --exit-code --heads origin data >/dev/null || rc=$?
+          if [ "$rc" = 2 ]; then echo "No data branch yet, starting from main"; exit 0; fi
+          [ "$rc" = 0 ] || exit "$rc"
+          git fetch -q --depth 1 origin data
+          mkdir -p last_good
+          for f in jobs.json ai_jobs.json discovered_ledger.json pipeline_health.json last_good/jobs.json last_good/ai_jobs.json; do
+            git show "FETCH_HEAD:$f" > "$f"
+          done
+          # ATS discovery cache: without persisting it, every run re-probes
+          # ~1,960 companies and core_ats times out before fetching jobs.
+          git show "FETCH_HEAD:discovered.json" > discovered.json 2>/dev/null || echo '{"live":{},"miss":{}}' > discovered.json
+      - name: Install dependencies
+        run: pip install -q httpx requests aiohttp beautifulsoup4 python-jobspy==1.5.0
+      - name: Run Fast Pulse, AI Scraper & Atomic Merge
+        run: |
+          python3 fast_pulse.py
+          python3 ai_opportunities_scraper.py
+          python3 run_pipeline.py
+      - name: Refresh Static SEO Pages
+        continue-on-error: true
+        run: python3 generate_seo_pages.py
+      # The data branch holds a single commit that is replaced each run, so the repo does not grow.
+      # Its vercel.json turns deployments off for that branch.
+      - name: Publish data branch
+        run: |
+          git config user.name "uto-pipeline[bot]"
+          git config user.email "uto-pipeline@github.com"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/data.index"
+          git add -f jobs.json ai_jobs.json discovered_ledger.json pipeline_health.json discovered.json last_good/jobs.json last_good/ai_jobs.json
+          blob=$(echo '{"git":{"deploymentEnabled":false}}' | git hash-object -w --stdin)
+          git update-index --add --cacheinfo "100644,$blob,vercel.json"
+          commit=$(git commit-tree "$(git write-tree)" -m "data: pipeline sync $(date -u +%H:%M) [skip ci]")
+          for i in 1 2 3 4 5; do
+            git push -qf origin "$commit:refs/heads/data" && exit 0
+            sleep 10
+          done
+          exit 1
+      # Commits to main make Vercel deploy, so they are kept rare:
+      # SEO pages once a day, plus an hourly data copy only while the live Vercel page still reads main.
+      - name: Occasional commit to main
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          age() { echo $(( $(date +%s) - $(date -d "$(gh api "repos/$GITHUB_REPOSITORY/commits?path=$1&sha=main&per_page=1" --jq '.[0].commit.committer.date')" +%s) )); }
+          paths=""
+          if [ "$(age sitemap.xml)" -ge 86400 ]; then paths="sitemap.xml sitemap-pages.xml sitemap-jobs-1.xml jobs robots.txt"; fi
+          marker="aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9kYXRhLw=="
+          if page=$(curl -fsSL -m 20 https://uto-jobs.vercel.app/) && ! grep -qF "$marker" <<<"$page" && [ "$(age jobs.json)" -ge 3600 ]; then
+            paths="$paths jobs.json ai_jobs.json"
+          fi
+          [ -n "$paths" ] || exit 0
+          git add $paths
+          git diff --staged --quiet && exit 0
+          git commit -q -m "chore(site): refresh pages $(date -u +%F\ %H:%M)"
+          git stash -q --include-untracked
+          git pull -q --rebase --depth 5 origin main
+          git push -q origin HEAD:main
+      - name: IndexNow ping (Bing/Yandex, best-effort)
+        continue-on-error: true
+        run: python3 indexnow_ping.py --soft
+      - name: External Dead-Man Ping (Optional)
+        if: env.HEALTHCHECK_PING_URL != ''
+        env:
+          HEALTHCHECK_PING_URL: ${{ secrets.HEALTHCHECK_PING_URL }}
+        run: curl -fsS -m 10 --retry 3 "$HEALTHCHECK_PING_URL" >/dev/null
+
+  # GitHub's cron often does not fire, so each run starts the next one.
+  # To stop it: Actions tab > this workflow > Disable workflow.
+  next-run:
+    needs: sync-data
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: pipeline-timer
+      cancel-in-progress: true
+    permissions:
+      actions: write
+    steps:
+      - name: Wait 3 minutes
+        run: sleep 180
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%M)" -lt 8 ]; then gh workflow run company-jobs.yml --repo "$GITHUB_REPOSITORY" --ref main || true; fi
+          for i in 1 2 3 4 5; do
+            gh workflow run pipeline.yml --repo "$GITHUB_REPOSITORY" --ref main && exit 0
+            sleep 60
+          done
+          exit 1
