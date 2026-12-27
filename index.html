@@ -77,36 +77,36 @@
         <span>UTO Jobs</span>
       </a>
       <div class="right">
-        <span class="pill" id="visitPill"><i class="dot"></i><span id="visitStats">1 Live • -- Visits</span></span>
+        <span class="pill" id="visitPill" hidden><i class="dot"></i><span id="visitStats">Visits</span></span>
         <span class="pill"><i class="dot"></i><span id="live">Loading jobs…</span></span>
-        <a class="pill" href="companies.html" style="text-decoration:none;">🏢 Companies</a>
-        <a class="pill" style="text-decoration:none;" href="love.html">♥ Love</a>
+        <a class="pill" href="companies.html" style="text-decoration:none;">Companies</a>
+        <a class="pill" style="text-decoration:none;" href="love.html">Support</a>
         <a class="pill" style="text-decoration:none;" href="trust.html">Disclosure</a>
-        <button id="myFeedBtn" type="button">✨ Meri Feed</button>
+        <button id="myFeedBtn" type="button">My Feed</button>
         <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
       </div>
     </header>
 
     <section class="hero">
       <h1>Every fresh job. <span class="highlight">Right now.</span></h1>
-      <p>Direct company ATS openings across India &amp; worldwide — sorted newest first with zero middlemen.</p>
+      <p>Openings from company career boards and job sites across India and worldwide, newest first.</p>
 
       <div id="onboardMount"></div>
 
       <div class="tabs">
-        <button id="tabMine" class="tab-btn" type="button">✨ Meri Feed</button>
-        <button id="tabJobs" class="tab-btn" type="button">💼 Jobs (<span id="jobsCountBadge">0</span>)</button>
-        <button id="tabIntern" class="tab-btn" type="button">🎓 Internships (<span id="internCountBadge">0</span>)</button>
-        <button id="tabMass" class="tab-btn" type="button">🏭 Mass Hiring (<span id="massCountBadge">0</span>)</button>
-        <button id="tabRemote" class="tab-btn" type="button">🏠 Remote (<span id="remoteCountBadge">0</span>)</button>
-        <button id="tabNear" class="tab-btn" type="button">📍 Mere Paas ki Jobs</button>
+        <button id="tabMine" class="tab-btn" type="button">My Feed</button>
+        <button id="tabJobs" class="tab-btn" type="button">Jobs (<span id="jobsCountBadge">0</span>)</button>
+        <button id="tabIntern" class="tab-btn" type="button">Internships (<span id="internCountBadge">0</span>)</button>
+        <button id="tabMass" class="tab-btn" type="button">Mass Hiring (<span id="massCountBadge">0</span>)</button>
+        <button id="tabRemote" class="tab-btn" type="button">Remote (<span id="remoteCountBadge">0</span>)</button>
+        <button id="tabNear" class="tab-btn" type="button">Jobs Near Me</button>
         <button id="tabGeneral" class="tab-btn active" type="button">All (<span id="genCountBadge">0</span>)</button>
-        <button id="tabAi" class="tab-btn" type="button">🤖 AI (<span id="aiCountBadge">0</span>)</button>
+        <button id="tabAi" class="tab-btn" type="button">AI (<span id="aiCountBadge">0</span>)</button>
       </div>
       <div id="nearNote" class="city-note" hidden></div>
 
       <div class="search">
-        <input id="q" type="search" placeholder='Batao kya chahiye — "mujhe sirf SQL aata hai, internship chahiye Bangalore mein" — ya title/company/city search karo' />
+        <input id="q" type="search" placeholder='Search by title, company or city, e.g. "SQL internship in Bangalore"' />
         <button id="go" type="button" class="on">Search</button>
       </div>
       <div id="parsedChips" class="parsed-chips" hidden></div>
@@ -145,7 +145,7 @@
         </select>
         <select id="sortBy" aria-label="Sort">
           <option value="auto" selected>Sort: Best match / Newest</option>
-          <option value="salary">Salary: zyada pehle</option>
+          <option value="salary">Salary: high to low</option>
         </select>
         <button id="reset" type="button">Reset</button>
       </div>
@@ -182,18 +182,18 @@
       <div id="aiPills" class="hub-box" style="display:none;">
         <div class="hub-chips">
           <button data-aitrack="" class="on" type="button">All AI Roles</button>
-          <button data-aitrack="Hourly RLHF" type="button">⏱ Hourly AI / RLHF</button>
-          <button data-aitrack="India AI Lab" type="button">🇮🇳 India AI</button>
-          <button data-aitrack="Frontier AI & MLOps" type="button">🧠 Frontier Labs &amp; MLOps</button>
+          <button data-aitrack="Hourly RLHF" type="button">Hourly AI / RLHF</button>
+          <button data-aitrack="India AI Lab" type="button">India AI</button>
+          <button data-aitrack="Frontier AI & MLOps" type="button">Frontier Labs &amp; MLOps</button>
         </div>
       </div>
     </section>
 
     <div class="hub-box">
       <div class="hub-chips">
-        <button id="skillBtn" type="button">🎯 My Skills</button>
-        <button id="gccBtn" type="button">🏢 GCC in India</button>
-        <button id="paidBtn" type="button">💰 Paid only</button>
+        <button id="skillBtn" type="button">My Skills</button>
+        <button id="gccBtn" type="button">GCC in India</button>
+        <button id="paidBtn" type="button">Paid only</button>
       </div>
       <div id="pickNote" style="display:none;font-size:12px;color:var(--muted);margin-top:8px;"></div>
     </div>
@@ -386,13 +386,13 @@
         const pBox = $("parsedChips");
         if (STATE.smart) {
           pBox.hidden = false;
-          pBox.innerHTML = "<span>Samajh gaya:</span>" + STATE.smart.chips.map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
-            '<button id="parsedSave" type="button">Ye profile save karo</button><button id="parsedClear" type="button">Clear</button>';
+          pBox.innerHTML = "<span>Showing results for:</span>" + STATE.smart.chips.map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
+            '<button id="parsedSave" type="button">Save as my profile</button><button id="parsedClear" type="button">Clear</button>';
         } else pBox.hidden = true;
         const profBar = $("profileBar");
         if (STATE.tab === "mine" && STATE.profile && !STATE.smart) {
           profBar.hidden = false;
-          profBar.innerHTML = "<span>Meri Feed:</span>" + UTO_P.profileSummary(STATE.profile).map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
+          profBar.innerHTML = "<span>My Feed:</span>" + UTO_P.profileSummary(STATE.profile).map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
             '<button id="editProfileBtn" type="button">Edit profile</button>';
         } else profBar.hidden = true;
         // Honest city fallback with real counts (never fabricated listings).
@@ -414,8 +414,8 @@
             const c = STATE._cityCounts;
             cityNote.hidden = false;
             cityNote.textContent = c.cityN >= 10
-              ? `📍 ${place.name} mein ${c.cityN.toLocaleString()} jobs · paas mein ${UTO_P.hubLabel(place.hub)} mein ${c.hubN.toLocaleString()} · Remote ${c.remoteN.toLocaleString()} — sheher wali sabse upar hain.`
-              : `📍 ${place.name} mein abhi ${c.cityN.toLocaleString()} jobs hain — isliye paas ke hub ${UTO_P.hubLabel(place.hub)} (${c.hubN.toLocaleString()}) aur Remote (${c.remoteN.toLocaleString()}) bhi feed mein upar rakhe hain.`;
+              ? `${c.cityN.toLocaleString()} jobs in ${place.name} · ${c.hubN.toLocaleString()} more around ${UTO_P.hubLabel(place.hub)} · ${c.remoteN.toLocaleString()} remote. Jobs in your city appear first.`
+              : `Only ${c.cityN.toLocaleString()} jobs in ${place.name} right now, so ${UTO_P.hubLabel(place.hub)} (${c.hubN.toLocaleString()}) and remote jobs (${c.remoteN.toLocaleString()}) are ranked higher too.`;
           } else cityNote.hidden = true;
         } catch (e) { cityNote.hidden = true; }
         const maxHrs = Number($("hours").value || 999999);
@@ -525,20 +525,20 @@
               return ra.tier - rb.tier || (ra.distKm ?? 9999) - (rb.distKm ?? 9999) || rankTs(b) - rankTs(a);
             });
             nearNote.hidden = false;
-            nearNote.textContent = `📍 ${STATE.near.name} mein ${cityN.toLocaleString()} jobs · ${STATE.near.state || "aas-paas"} mein aur ${stateN.toLocaleString()} · Remote ${remoteN.toLocaleString()} — sabse paas wali sabse upar. Location sirf tumhare browser mein hai.`;
+            nearNote.textContent = `${cityN.toLocaleString()} jobs in ${STATE.near.name} · ${stateN.toLocaleString()} more ${STATE.near.state ? "in " + STATE.near.state : "nearby"} · ${remoteN.toLocaleString()} remote. Nearest first. Your location stays in your browser.`;
           } else if (STATE.tab === "near") {
             nearNote.hidden = false;
-            nearNote.textContent = "📍 Apni location allow karo to paas ki jobs sabse upar dikhengi — ya search mein apna sheher likh do, wo bhi chalega.";
+            nearNote.textContent = "Allow location access to see nearby jobs first, or type your city in the search box.";
           } else nearNote.hidden = true;
         } catch (e) { nearNote.hidden = true; }
 
         const slice = filtered.slice(0, STATE.shown);
-        const label = STATE.smart ? "smart matches" : STATE.tab === "mine" ? "Meri Feed matches" : STATE.tab === "ai" ? "dedicated AI roles" : STATE.tab === "intern" ? "internships" : STATE.tab === "jobs" ? "jobs" : STATE.tab === "mass" ? "mass hiring jobs" : STATE.tab === "remote" ? "remote jobs" : STATE.tab === "near" ? "jobs near you" : "active jobs";
+        const label = STATE.smart ? "smart matches" : STATE.tab === "mine" ? "My Feed matches" : STATE.tab === "ai" ? "dedicated AI roles" : STATE.tab === "intern" ? "internships" : STATE.tab === "jobs" ? "jobs" : STATE.tab === "mass" ? "mass hiring jobs" : STATE.tab === "remote" ? "remote jobs" : STATE.tab === "near" ? "jobs near you" : "active jobs";
         $("countText").textContent = `Showing ${slice.length} of ${filtered.length} ${label}`;
         $("more").style.display = filtered.length > STATE.shown ? "inline-block" : "none";
 
         if (!slice.length) {
-          $("list").innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">${effProfile ? "Is profile ke liye abhi matching jobs nahi mili — profile edit karke roles badhao, ya All Jobs dekho." : "No matching roles for this filter. Click Reset to view all."}</div>`;
+          $("list").innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">${effProfile ? "No matching jobs for this profile yet. Add more roles to your profile or browse All Jobs." : "No matching roles for this filter. Click Reset to view all."}</div>`;
           return;
         }
 
@@ -557,21 +557,21 @@
               rel = UTO_P.relTime(bestTs, !!postedTs, now);
               sal = UTO_P.salaryInfo(j);
               const wm = UTO_P.workMode(j);
-              modeBadge = wm ? `<span class="tag mode ${wm}">${wm === "remote" ? "🏠 Remote" : wm === "hybrid" ? "🔀 Hybrid" : "🏢 On-site"}</span>` : "";
+              modeBadge = wm ? `<span class="tag mode ${wm}">${wm === "remote" ? "Remote" : wm === "hybrid" ? "Hybrid" : "On-site"}</span>` : "";
               const nr = nearMap.get(j);
-              if (nr && nr.distKm !== null && nr.tier <= 2) modeBadge += `<span class="tag">📍 ~${nr.distKm} km</span>`;
-              elig = j.country === "India" ? '<span class="tag">🇮🇳 India</span>'
-                : j.country ? `<span class="tag">🌍 ${esc(j.country === "Global" ? "Worldwide" : j.country)}</span>` : "";
+              if (nr && nr.distKm !== null && nr.tier <= 2) modeBadge += `<span class="tag">~${nr.distKm} km</span>`;
+              elig = j.country === "India" ? '<span class="tag">India</span>'
+                : j.country ? `<span class="tag">${esc(j.country === "Global" ? "Worldwide" : j.country)}</span>` : "";
               const skills = UTO_P.extractSkills(j);
               if (skills.length) {
                 const chip = (s) => `<span class="tag skill${userSkillSet[s] ? " have" : ""}">${userSkillSet[s] ? "✓ " : ""}${esc(s)}</span>`;
                 const matched = skills.filter((s) => userSkillSet[s]);
                 const missing = skills.filter((s) => !userSkillSet[s]);
                 const matchLine = (effProfile && (effProfile.roles || []).length
-                  ? `<div>${matched.length ? `Tumhare paas ${esc(matched.join(", "))} hai ✓` : "Tumhari skills se direct match nahi"}${missing.length ? ` • ${esc(missing.slice(0, 3).join(", "))} seekh lo to match ${Math.round(matched.length / skills.length * 100)}% se badhega` : " • pura match 🎉"}</div>` : "")
-                  + (j._skillsDerived ? "<div>Skills title se andaaza hain — apply karne se pehle listing check kar lo.</div>" : "");
+                  ? `<div>${matched.length ? `You have ${esc(matched.join(", "))} ✓` : "No direct match with your skills"}${missing.length ? ` • ${esc(missing.slice(0, 3).join(", "))} would raise your match from ${Math.round(matched.length / skills.length * 100)}%` : " • full match"}</div>` : "")
+                  + (j._skillsDerived ? "<div>Skills are inferred from the job title. Check the listing before applying.</div>" : "");
                 skillHtml = `<div class="skill-row">${skills.slice(0, 5).map(chip).join("")}` +
-                  (skills.length > 5 || matchLine ? `<button type="button" class="skill-more" data-expand="1">+${Math.max(0, skills.length - 5)} skills ▾</button>` : "") +
+                  (skills.length > 5 || matchLine ? `<button type="button" class="skill-more" data-expand="1">${skills.length > 5 ? `+${skills.length - 5} skills` : "Skill match"} ▾</button>` : "") +
                   `</div><div class="skill-full" hidden>${skills.map(chip).join(" ")}${matchLine}</div>`;
               }
             }
@@ -585,12 +585,12 @@
                 <div class="job-meta">
                   <strong>${esc(j.company)}</strong>
                   <span>• ${esc(j.location || "Remote")}</span>
-                  ${bestTs ? `<span class="tag time ${rel.cls}" data-ts="${bestTs}" data-posted="${postedTs ? 1 : 0}">🕐 ${esc(rel.text)}</span>` : ""}
+                  ${bestTs ? `<span class="tag time ${rel.cls}" data-ts="${bestTs}" data-posted="${postedTs ? 1 : 0}">${esc(rel.text)}</span>` : ""}
                   ${reasons.map((r) => `<span class="tag match">✓ ${esc(r)}</span>`).join("")}
                   ${j.live_pulse ? '<span class="tag live">LIVE ATS</span>' : ""}
                   ${modeBadge}${elig}
                   <span class="tag">${esc(badge)}</span>
-                  ${j.salary || j.pay ? payTags(j, {}) : sal ? `<span class="tag pay-approx" title="Andaaza hai — company ne salary nahi batayi">💰 ${esc(sal.label)}</span>` : ""}
+                  ${j.salary || j.pay ? payTags(j, {}) : sal ? `<span class="tag pay-approx" title="Estimate. The company has not stated a salary.">${esc(sal.label)}</span>` : ""}
                   <span class="tag">${esc(j.source || "Direct ATS")}</span>
                 </div>
                 ${skillHtml}
@@ -644,7 +644,7 @@
         }
         if (j.pay === "unpaid" || /\bunpaid\b/i.test(String(j.title || ""))) return tag("Unpaid");
         const range = j.country === "India" ? typical[payGroup(j)] : null;
-        return range ? tag(`≈ andaaza ${money(range[0], "INR")}–${money(range[1], "INR")} / month`) : "";
+        return range ? tag(`Est. ${money(range[0], "INR")}–${money(range[1], "INR")} / month`) : "";
       }
 
       async function fetchJsonClean(url) {
@@ -869,7 +869,7 @@
         try {
           if (!navigator.geolocation) throw new Error("no geo");
           $("nearNote").hidden = false;
-          $("nearNote").textContent = "📍 Location dhoondh rahe hain… browser permission maangega, Allow kar do.";
+          $("nearNote").textContent = "Finding your location. Please choose Allow when your browser asks.";
           navigator.geolocation.getCurrentPosition((pos) => {
             try {
               const near = window.UTO_P ? UTO_P.nearestCity(pos.coords.latitude, pos.coords.longitude) : null;
@@ -881,11 +881,11 @@
             render();
           }, () => {
             const n = $("nearNote"); n.hidden = false;
-            n.textContent = "📍 Location nahi mili — koi baat nahi. Search mein apna sheher likho (jaise Lucknow, Patna, Indore), ya Meri Feed mein sheher choose kar lo.";
+            n.textContent = "Location unavailable. Type your city in the search box (for example Lucknow, Patna or Indore) or pick it in My Feed.";
           }, { timeout: 10000, maximumAge: 600000 });
         } catch (e) {
           const n = $("nearNote"); n.hidden = false;
-          n.textContent = "📍 Is browser mein location nahi hai — search mein apna sheher likh do, wo bhi chalega.";
+          n.textContent = "This browser cannot share a location. Type your city in the search box.";
         }
       };
       document.querySelectorAll("[data-icity]").forEach((b) => {
@@ -961,30 +961,16 @@
       };
 
       
-      // Real Abacus counter using original 'visits' namespace (preserves 4,700+ total history) + 5m active window
-      (function initRealVisitors() {
-        const el = $("visitStats");
-        if (!el) return;
-        const base = "https://" + ["abacus", "jasoncameron", "dev"].join(".") + "/hit/utojobs-abhinav-live/";
-        const bucket = Math.floor(Date.now() / 300000);
-        const totDone = sessionStorage.getItem("uto_tot_v1");
-        const liveDone = sessionStorage.getItem("uto_live_" + bucket);
-        const totUrl = (totDone ? base.replace("/hit/", "/get/") : base) + "visits";
-        const liveUrl = (liveDone ? base.replace("/hit/", "/get/") : base) + "active_" + bucket;
-
-        Promise.allSettled([
-          fetch(totUrl).then((r) => r.json()),
-          fetch(liveUrl).then((r) => r.json())
-        ]).then(([tR, lR]) => {
+      // Visit counter: shows only the visits actually counted.
+      (function initVisits() {
+        const base = "https://" + ["abacus", "jasoncameron", "dev"].join(".") + "/hit/utojobs-abhinav-live/visits";
+        const url = sessionStorage.getItem("uto_tot_v1") ? base.replace("/hit/", "/get/") : base;
+        fetch(url).then((r) => r.json()).then((d) => {
+          if (typeof d.value !== "number") return;
           sessionStorage.setItem("uto_tot_v1", "1");
-          sessionStorage.setItem("uto_live_" + bucket, "1");
-          const rawHits = (tR.status === "fulfilled" && typeof tR.value?.value === "number") ? tR.value.value : 112;
-          const totalVisits = 4602 + rawHits;
-          const liveNow = (lR.status === "fulfilled" && typeof lR.value?.value === "number") ? Math.max(1, lR.value.value) : 1;
-          el.textContent = `${liveNow} Live Now • ${totalVisits.toLocaleString()} Visits`;
-        }).catch(() => {
-          el.textContent = "1 Live Now • 4,714 Visits";
-        });
+          $("visitStats").textContent = `${d.value.toLocaleString()} visits`;
+          $("visitPill").hidden = false;
+        }).catch(() => {});
       })();
       try { if (window.UTO_P) UTO_P.maybeShowOnboarding(); } catch (e) {}
       // Live freshness: update only the time pills every minute, no re-render.
@@ -994,7 +980,7 @@
           const nowMs = Date.now();
           document.querySelectorAll("[data-ts]").forEach((el) => {
             const r = UTO_P.relTime(Number(el.dataset.ts), el.dataset.posted === "1", nowMs);
-            el.textContent = "🕐 " + r.text;
+            el.textContent = "" + r.text;
             el.className = "tag time " + r.cls;
           });
         } catch (e) {}

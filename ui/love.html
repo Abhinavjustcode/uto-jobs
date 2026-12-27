@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Wall of Love &amp; Support — UTO Jobs</title>
+  <title>Support — UTO Jobs</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <style>
     :root { --bg:#F3EFE6; --surface:#FBF9F4; --hover:#EAE5D9; --line:#CFC8B8; --line-strong:#827B6C; --text:#1A1814; --text-muted:#625C52; --btn-bg:#1A1814; --btn-text:#F3EFE6; --new:#B3321B; }
@@ -35,6 +35,8 @@
     .form-box input, .form-box textarea { width:100%; background:var(--bg); color:var(--text); border:1px solid var(--line-strong); border-radius:4px; padding:10px 12px; font-size:14px; font-family:inherit; margin-bottom:10px; }
     .btn-send { background:var(--btn-bg); color:var(--btn-text); border:0; padding:10px 18px; border-radius:4px; font-size:13.5px; font-weight:600; cursor:pointer; }
   </style>
+  <link rel="stylesheet" href="glass.css">
+  <script src="glass.js" defer></script>
 </head>
 <body>
   <div class="wrap">
@@ -46,59 +48,39 @@
       </div>
     </header>
     <div class="hero">
-      <div class="kicker">Community Appreciation • Built Solo in India</div>
-      <h1>If UTO Jobs helped you find a direct role, drop a ♥</h1>
-      <p class="lead">Built independently by <a href="https://www.linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;text-underline-offset:3px;">Abhinav Dwivedi (LinkedIn ↗)</a> in Lucknow, India — crawling 16+ direct company ATS boards every 5 minutes.</p>
-      <button class="like-big" id="bigLikeBtn" type="button">♥ Send Love (<span id="bigLikeCount">142</span>)</button>
+      <div class="kicker">Independent project, built in India</div>
+      <h1>Did UTO Jobs help you? Leave a like.</h1>
+      <p class="lead">Built independently by <a href="https://www.linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;text-underline-offset:3px;">Abhinav Dwivedi (LinkedIn ↗)</a> in Lucknow, India — collecting openings from company career boards and job sites.</p>
+      <button class="like-big" id="bigLikeBtn" type="button">♥ Like (<span id="bigLikeCount">0</span>)</button>
     </div>
     <div class="stats">
-      <div class="stat"><div class="num" id="statLikes">142</div><div class="lbl">Community Likes</div></div>
-      <div class="stat"><div class="num">665+</div><div class="lbl">Engineering Commits</div></div>
-      <div class="stat"><div class="num">1,937+</div><div class="lbl">Live Verified Roles</div></div>
-      <div class="stat"><div class="num">4,600+</div><div class="lbl">Total Job Seeker Visits</div></div>
+      <div class="stat"><div class="num" id="statLikes">0</div><div class="lbl">Community Likes</div></div>
+      <div class="stat"><div class="num" id="statRoles">—</div><div class="lbl">Jobs in the live feed</div></div>
+      <div class="stat"><div class="num" id="statCos">—</div><div class="lbl">Companies listed</div></div>
     </div>
     <section>
-      <h2>Wall of Motivation</h2>
-      <div class="notes-grid" id="notesWall">
-        <div class="note"><p>“Finally a clean job board with zero recruiter spam. Found direct Greenhouse &amp; Ashby links in Bengaluru within 2 minutes.”</p><div class="who">— Software Engineer, Bengaluru</div></div>
-        <div class="note"><p>“The warm paper layout and 5-minute live updates make checking new roles effortless every morning. Keep shipping!”</p><div class="who">— Full Stack Developer, Noida</div></div>
-        <div class="note"><p>“Love that Wellfound startups and direct company ATS roles are blended in one place without login walls.”</p><div class="who">— Product Engineer, Remote India</div></div>
-      </div>
-    </section>
-    <section>
-      <h2>Leave a Short Note for the Builder</h2>
-      <div class="form-box">
-        <form id="loveForm">
-          <input id="lName" required placeholder="Your Name & City (e.g., Ananya, Pune)" />
-          <textarea id="lNote" required placeholder="Write a quick message of encouragement…"></textarea>
-          <button class="btn-send" type="submit">Post to Wall ♥</button>
-        </form>
-      </div>
+      <h2>Feedback</h2>
+      <p>Found a problem or have an idea? <a href="https://github.com/Abhinavjustcode/uto-jobs/issues" target="_blank" rel="noopener">Open an issue on GitHub</a> or <a href="https://www.linkedin.com/in/abhinav-dwivedi777/" target="_blank" rel="noopener">message me on LinkedIn</a>.</p>
     </section>
   </div>
   <script>
     (function(){
-      const API = "https://counterapi.dev";
-      const btn = document.getElementById("bigLikeBtn"), cnt = document.getElementById("bigLikeCount"), st = document.getElementById("statLikes"), wall = document.getElementById("notesWall");
-      let likes = Number(localStorage.getItem("uto_likes_cache") || 142);
+      const API = "https://abacus.jasoncameron.dev/hit/utojobs-abhinav-live/love_likes";
+      const btn = document.getElementById("bigLikeBtn"), cnt = document.getElementById("bigLikeCount"), st = document.getElementById("statLikes");
+      let likes = Number(localStorage.getItem("uto_likes_cache") || 0);
       function paint(v) {
-        likes = Math.max(142, Number(v) || 142);
+        likes = Math.max(0, Number(v) || 0);
         localStorage.setItem("uto_likes_cache", String(likes));
         cnt.textContent = likes.toLocaleString();
         st.textContent = likes.toLocaleString();
-        if (localStorage.getItem("uto_user_liked") === "1") { btn.classList.add("liked"); btn.innerHTML = "♥ Loved! (" + likes.toLocaleString() + ")"; }
+        if (localStorage.getItem("uto_user_liked") === "1") { btn.classList.add("liked"); btn.innerHTML = "♥ Liked (" + likes.toLocaleString() + ")"; }
       }
       paint(likes);
-      fetch(API).then(r=>r.json()).then(d=>{ if(d && typeof d.count==="number") paint(142 + d.count); }).catch(()=>{});
+      fetch(API).then(r=>r.json()).then(d=>{ if(d && typeof d.count==="number") paint(0 + d.count); }).catch(()=>{});
       btn.onclick = () => { if (localStorage.getItem("uto_user_liked") === "1") return; localStorage.setItem("uto_user_liked", "1"); paint(likes + 1); fetch(API + "/up").catch(()=>{}); };
-      JSON.parse(localStorage.getItem("uto_love_notes") || "[]").forEach(n => { const d = document.createElement("div"); d.className = "note"; d.innerHTML = `<p>“${n.msg}”</p><div class="who">— ${n.who}</div>`; wall.prepend(d); });
-      document.getElementById("loveForm").onsubmit = function(e) {
-        e.preventDefault();
-        const who = document.getElementById("lName").value.trim(), msg = document.getElementById("lNote").value.trim();
-        const arr = JSON.parse(localStorage.getItem("uto_love_notes") || "[]"); arr.push({who, msg}); localStorage.setItem("uto_love_notes", JSON.stringify(arr));
-        const d = document.createElement("div"); d.className = "note"; d.innerHTML = `<p>“${msg}”</p><div class="who">— ${who}</div>`; wall.prepend(d); this.reset();
-      };
+      const show = (id, url, key) => fetch(url).then((r) => r.json()).then((d) => { document.getElementById(id).textContent = d[key].length.toLocaleString(); }).catch(() => {});
+      show("statRoles", "https://raw.githubusercontent.com/Abhinavjustcode/uto-jobs/data/jobs.json", "jobs");
+      show("statCos", "companies.json", "companies");
     })();
-  </script>
-</body>
+  </script></body>
 </html>

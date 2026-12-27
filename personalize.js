@@ -32,21 +32,21 @@
   ];
 
   var EXPS = [
-    { id: "intern", label: "Internship chahiye" },
+    { id: "intern", label: "Internship" },
     { id: "fresher", label: "Fresher · no experience" },
     { id: "0-2", label: "0–2 yrs experience" },
     { id: "experienced", label: "Experienced" }
   ];
 
   var LOCS = [
-    { id: "remote", label: "Remote · ghar baithe", kw: ["remote", "work from home", "wfh"] },
+    { id: "remote", label: "Remote", kw: ["remote", "work from home", "wfh"] },
     { id: "bangalore", label: "Bangalore", kw: ["bangalore", "bengaluru"] },
     { id: "delhi-ncr", label: "Delhi NCR", kw: ["delhi", "noida", "gurugram", "gurgaon", "ghaziabad", "faridabad"] },
     { id: "mumbai", label: "Mumbai", kw: ["mumbai", "navi mumbai", "thane"] },
     { id: "pune", label: "Pune", kw: ["pune"] },
     { id: "hyderabad", label: "Hyderabad", kw: ["hyderabad"] },
     { id: "chennai", label: "Chennai", kw: ["chennai"] },
-    { id: "india", label: "India · kahin bhi", kw: ["india"] }
+    { id: "india", label: "Anywhere in India", kw: ["india"] }
   ];
 
   var ROLE_BY_ID = {}, LOC_BY_ID = {}, EXP_LABEL = {};
@@ -102,8 +102,8 @@
     prepare(j);
     if (!j._ts) return "";
     var mins = Math.max(0, (now - j._ts) / 60000);
-    if (mins < 60) return "⚡ Just now";
-    if (mins < 24 * 60) return "⚡ " + Math.floor(mins / 60) + "h ago";
+    if (mins < 60) return "Just now";
+    if (mins < 24 * 60) return "" + Math.floor(mins / 60) + "h ago";
     if (mins < 48 * 60) return "Yesterday";
     return "";
   }
@@ -180,7 +180,7 @@
       var hrs = (now - j._ts) / 3600000;
       score += hrs < 1 ? 30 : hrs < 6 ? 24 : hrs < 24 ? 18 : hrs < 72 ? 10 : hrs < 168 ? 5 : 0;
       var f = freshness(j, now);
-      if (f) reasons.push(f.replace("⚡ ", ""));
+      if (f) reasons.push(f.replace("", ""));
     }
     if (j.direct_ats) score += 4;
     if ((exp === "intern" || exp === "fresher") && j.country === "India") score += 8;
@@ -306,14 +306,14 @@
     if (!ts) return { text: "", cls: "old" };
     var mins = Math.max(0, Math.floor((now - ts) / 60000));
     var core, cls;
-    if (mins < 1) { core = "abhi-abhi"; cls = "hot"; }
-    else if (mins < 60) { core = mins + " min pehle"; cls = "hot"; }
-    else if (mins < 24 * 60) { var h = Math.floor(mins / 60); core = h + (h === 1 ? " ghanta pehle" : " ghante pehle"); cls = "today"; }
-    else if (mins < 48 * 60) { core = "kal"; cls = "warm"; }
-    else if (mins < 30 * 24 * 60) { core = Math.floor(mins / 1440) + " din pehle"; cls = mins < 72 * 60 ? "warm" : "old"; }
-    else { core = Math.floor(mins / 43200) + " mahine pehle"; cls = "old"; }
+    if (mins < 1) { core = "just now"; cls = "hot"; }
+    else if (mins < 60) { core = mins + " min ago"; cls = "hot"; }
+    else if (mins < 24 * 60) { var h = Math.floor(mins / 60); core = h + (h === 1 ? " hour ago" : " hours ago"); cls = "today"; }
+    else if (mins < 48 * 60) { core = "yesterday"; cls = "warm"; }
+    else if (mins < 30 * 24 * 60) { core = Math.floor(mins / 1440) + " days ago"; cls = mins < 72 * 60 ? "warm" : "old"; }
+    else { core = Math.floor(mins / 43200) + " months ago"; cls = "old"; }
     // Honest label when we only know when UTO first saw it, not posting time.
-    return { text: isPosted ? core : "UTO par " + core + " aayi", cls: cls };
+    return { text: isPosted ? core : "Added " + core, cls: cls };
   }
 
   /* ---- approximate salary (heuristic, always labelled approx) ---- */
@@ -387,7 +387,7 @@
     return (p.roles || []).map(function (id) { return ROLE_BY_ID[id] ? ROLE_BY_ID[id].label : id; })
       .concat(p.exp ? [EXP_LABEL[p.exp]] : [])
       .concat((p.locs || []).map(function (id) { return LOC_BY_ID[id] ? LOC_BY_ID[id].label.split(" ·")[0] : id; }))
-      .concat(p.city ? ["📍 " + p.city] : [])
+      .concat(p.city ? ["" + p.city] : [])
       .concat(p.mode ? [p.mode === "remote" ? "Remote" : p.mode === "hybrid" ? "Hybrid" : "On-site"] : []);
   }
 
@@ -670,22 +670,22 @@
     cardEl.className = "onboard hub-box";
     cardEl.id = "onboardCard";
     cardEl.hidden = true;
-    cardEl.setAttribute("aria-label", "Apni feed banao");
+    cardEl.setAttribute("aria-label", "Create your feed");
     cardEl.innerHTML =
       '<div class="onboard-head"><div>' +
-      '<strong>✨ 30 second mein apni feed banao</strong>' +
-      '<div class="onboard-sub">Login nahi chahiye. Batao kya aata hai, hum newest matching jobs sabse upar rakhenge.</div></div>' +
-      '<button type="button" class="onboard-x" id="onboardClose" aria-label="Band karo">✕</button></div>' +
-      '<div class="onboard-q">1 · Kaunsi role / skill?</div><div class="hub-chips" id="onboardRoles"></div>' +
-      '<div class="onboard-q">2 · Experience kitna hai?</div><div class="hub-chips" id="onboardExp"></div>' +
+      '<strong>Create your feed in 30 seconds</strong>' +
+      '<div class="onboard-sub">No login needed. Tell us your skills and the newest matching jobs appear first.</div></div>' +
+      '<button type="button" class="onboard-x" id="onboardClose" aria-label="Close">✕</button></div>' +
+      '<div class="onboard-q">1 · Which role or skill?</div><div class="hub-chips" id="onboardRoles"></div>' +
+      '<div class="onboard-q">2 · How much experience?</div><div class="hub-chips" id="onboardExp"></div>' +
       '<div class="onboard-q">3 · Location preference? <span class="onboard-opt">(optional)</span></div><div class="hub-chips" id="onboardLocs"></div>' +
-      '<div class="onboard-q">4 · Mere sheher ki jobs <span class="onboard-opt">(apna sheher likho — chhota sheher ho to paas ke hub + remote bhi dikhayenge)</span></div>' +
+      '<div class="onboard-q">4 · Your city <span class="onboard-opt">(for smaller cities we also show the nearest hub and remote jobs)</span></div>' +
       '<input class="onboard-city" id="onboardCity" list="onboardCities" placeholder="e.g. Lucknow, Indore, Patna, Kochi…" autocomplete="off" /><datalist id="onboardCities"></datalist>' +
       '<div class="onboard-q">5 · Work mode? <span class="onboard-opt">(optional)</span></div><div class="hub-chips" id="onboardMode"></div>' +
       '<div class="onboard-actions">' +
-      '<button type="button" id="onboardSave" class="on">Meri Feed banao →</button>' +
-      '<button type="button" id="onboardLater">Baad mein</button>' +
-      '<button type="button" id="onboardReset" hidden>Profile reset karo</button>' +
+      '<button type="button" id="onboardSave" class="on">Create My Feed →</button>' +
+      '<button type="button" id="onboardLater">Not now</button>' +
+      '<button type="button" id="onboardReset" hidden>Reset profile</button>' +
       '<span class="onboard-hint" id="onboardHint"></span></div>';
     mount.appendChild(cardEl);
 
@@ -727,7 +727,7 @@
       });
       var mBox = cardEl.querySelector("#onboardMode");
       mBox.innerHTML = "";
-      [["remote", "Remote · ghar baithe"], ["hybrid", "Hybrid"], ["onsite", "On-site"]].forEach(function (m) {
+      [["remote", "Remote"], ["hybrid", "Hybrid"], ["onsite", "On-site"]].forEach(function (m) {
         chip(mBox, m[1], sel.mode === m[0], function () { sel.mode = sel.mode === m[0] ? "" : m[0]; paint(); });
       });
       cardEl.querySelector("#onboardReset").hidden = !loadProfile();
@@ -744,7 +744,7 @@
     cardEl.querySelector("#onboardSave").onclick = function () {
       sel.city = cardEl.querySelector("#onboardCity").value.trim();
       if (!sel.roles.length && !sel.exp && !sel.locs.length && !sel.city && !sel.mode) {
-        cardEl.querySelector("#onboardHint").textContent = "Kam se kam ek option choose karo 🙂";
+        cardEl.querySelector("#onboardHint").textContent = "Choose at least one option.";
         return;
       }
       var p = { roles: sel.roles.slice(), exp: sel.exp, locs: sel.locs.slice(), city: sel.city, mode: sel.mode, updatedAt: Date.now() };

@@ -60,8 +60,8 @@ if (matchMedia("(hover: hover)").matches && !matchMedia("(prefers-reduced-motion
   const el = (tag, cls, text) => { const n = document.createElement(tag); n.className = cls; if (text) n.textContent = text; return n; };
 
   const h = new Date().getHours();
-  const hello = h >= 5 && h < 12 ? "Good morning" : h >= 12 && h < 17 ? "Good afternoon" : h >= 17 && h < 22 ? "Good evening" : "Burning the midnight oil";
-  hero.prepend(el("div", "hello", `${hello} 👋`));
+  const hello = h >= 5 && h < 12 ? "Good morning" : h >= 12 && h < 17 ? "Good afternoon" : h >= 17 && h < 22 ? "Good evening" : "Welcome";
+  hero.prepend(el("div", "hello", hello));
 
   // A ticker of the newest cards in the list.
   const ticker = el("a", "ticker hub-box");
@@ -104,7 +104,7 @@ if (matchMedia("(hover: hover)").matches && !matchMedia("(prefers-reduced-motion
       if (!now || now === last) return;
       const from = last;
       last = now;
-      if (from && now > from) toast(`✨ ${now - from} new job${now - from > 1 ? "s" : ""} just arrived`);
+      if (from && now > from) toast(`${now - from} new job${now - from > 1 ? "s" : ""} just arrived`);
       if (calm || from) return;
       rolling = true;
       const start = performance.now();

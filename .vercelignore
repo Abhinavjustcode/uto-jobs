@@ -15,3 +15,10 @@
 *.py
 *.log
 *.sh
+
+/uto-jobs-live.zip
+*.pyc
+*.zip
+/index (2).html
+/glass (1).css
+/pipeline.yml
