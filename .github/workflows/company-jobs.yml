@@ -25,6 +25,7 @@ jobs:
       - name: Load the cached board list
         run: |
           if git fetch -q --depth 1 origin company-data; then
+            git show FETCH_HEAD:company_boards.json > company_boards.json || rm -f company_boards.json
             git show FETCH_HEAD:company_indeed.json > company_indeed.json || rm -f company_indeed.json
           fi
       - run: python3 company_jobs.py

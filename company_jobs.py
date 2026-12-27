@@ -206,7 +206,8 @@ def openings(item):
     try:
         rows = READERS[kind](slug) if kind in READERS else listings(kind, slug) or []
     except Exception as exc:
-        print(f"  {name} ({kind}): {type(exc).__name__}")
+        status = getattr(getattr(exc, "response", None), "status_code", "")
+        print(f"  {name} ({kind} {slug}): {type(exc).__name__} {status}")
         return []
     return [{"c": name, "t": t.strip(), "l": (loc or "").strip(), "u": url, "p": (posted or "")[:10]}
             for t, loc, url, posted in rows if t and url and (INDIA_RX.search(loc or "") or ELSEWHERE_OK.match(loc or ""))]
