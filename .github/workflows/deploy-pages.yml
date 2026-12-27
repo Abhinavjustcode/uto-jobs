@@ -40,7 +40,7 @@ jobs:
           if git fetch -q --depth 1 origin data; then
             for f in jobs.json ai_jobs.json pipeline_health.json; do git show "FETCH_HEAD:$f" > "$f"; done
           fi
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
