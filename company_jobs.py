@@ -6,7 +6,7 @@
 2. Reads all open roles from those boards into company_jobs.json.
 Companies with their own custom portal cannot be read this way; they keep only the career link.
 """
-import json, re, time
+import json, random, re, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -107,13 +107,13 @@ def workday(slug):
     base = f"https://{tenant}.{dc}.myworkdayjobs.com"
     out = []
     for offset in range(0, 100, 20):
-        for attempt in range(3):
+        for attempt in range(2):
             time.sleep(1.2)  # Workday refuses bursts, so ask slowly
             r = requests.post(f"{base}/wday/cxs/{tenant}/{site}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "India"}, headers=UA, timeout=15)
             if r.status_code != 429:
                 break
             wait = r.headers.get("Retry-After", "")
-            time.sleep(min(int(wait) if wait.isdigit() else 20 * (attempt + 1), 60))
+            time.sleep(min(int(wait) if wait.isdigit() else 15, 30))
         r.raise_for_status()
         rows = r.json().get("jobPostings", [])
         for p in rows:
@@ -195,26 +195,41 @@ def from_indeed(name, extra=""):
 
 
 def indeed_jobs(names, intern_names):
-    """Searched every six hours; the result is reused in between."""
+    """Searches for a few minutes each run, longest-unsearched first, so the whole list is covered over several runs."""
     old = json.loads(INDEED.read_text()) if INDEED.exists() else {}
-    if old.get("searched") == len(names) + len(intern_names) and old.get("checked_at", "") > (datetime.now(timezone.utc) - timedelta(hours=6)).isoformat():
-        return old["jobs"]
-    with ThreadPoolExecutor(8) as pool:
-        jobs = [j for found in pool.map(from_indeed, names) for j in found]
-        # A second, internship-only search for the large and frequently hiring companies.
-        jobs += [j for found in pool.map(lambda n: from_indeed(n, " intern"), intern_names) for j in found]
-    jobs = list({j["u"]: j for j in jobs}.values())
-    print(f"indeed: searched {len(names)} companies, {len(jobs)} openings")
-    if jobs:
-        INDEED.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "searched": len(names) + len(intern_names), "jobs": jobs}, ensure_ascii=False))
-    return jobs or old.get("jobs", [])
+    done = old.get("done", {})
+    wanted = [(n, "") for n in names] + [(n, " intern") for n in intern_names]
+    wanted.sort(key=lambda w: done.get(w[0] + w[1], ""))
+    deadline = time.time() + 8 * 60
+
+    def one(w):
+        if time.time() > deadline:
+            return None
+        return w, from_indeed(*w)
+
+    with ThreadPoolExecutor(12) as pool:
+        results = [r for r in pool.map(one, wanted) if r]
+    now = datetime.now(timezone.utc)
+    done.update({n + x: now.isoformat() for (n, x), _ in results})
+    since = str(now.date() - timedelta(days=14))
+    found = [j for _, rows in results for j in rows]
+    jobs = list({j["u"]: j for j in old.get("jobs", []) + found if not j["p"] or j["p"] >= since}.values())
+    print(f"indeed: {len(results)} of {len(wanted)} searches this run, {len(found)} found, {len(jobs)} kept")
+    INDEED.write_text(json.dumps({"done": done, "jobs": jobs}, ensure_ascii=False))
+    return jobs
 
 
 FAILED = set()
 
 
+WORKDAY_UNTIL = [0.0]
+
+
 def openings(item):
     name, (kind, slug) = item
+    if kind == "workday" and time.time() > WORKDAY_UNTIL[0]:
+        FAILED.add(name)  # not reached this run: the earlier result is kept
+        return []
     try:
         rows = READERS[kind](slug) if kind in READERS else listings(kind, slug) or []
     except Exception as exc:
@@ -246,9 +261,12 @@ def main():
     for name, board in boards.items():
         unique.setdefault((board[0], board[1].lower()), (name, board))
     slow = [v for v in unique.values() if v[1][0] == "workday"]
+    random.shuffle(slow)  # a different set gets read first each time
     with ThreadPoolExecutor(16) as pool:
         fast = pool.map(openings, [v for v in unique.values() if v[1][0] != "workday"])
-        jobs = [j for found in fast for j in found] + [j for v in slow for j in openings(v)]
+        jobs = [j for found in fast for j in found]
+    WORKDAY_UNTIL[0] = time.time() + 8 * 60
+    jobs += [j for v in slow for j in openings(v)]
     # A board that did not answer this time keeps the openings read last time.
     previous = Path("company_jobs.json")
     if previous.exists():

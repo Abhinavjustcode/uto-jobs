@@ -29,7 +29,7 @@ jobs:
             git show FETCH_HEAD:company_jobs.json > company_jobs.json || rm -f company_jobs.json
             git show FETCH_HEAD:company_indeed.json > company_indeed.json || rm -f company_indeed.json
           fi
-      - run: python3 company_jobs.py
+      - run: timeout 40m python3 -u company_jobs.py
       # One commit, replaced each time. Its vercel.json turns deployments off for the branch.
       - name: Publish
         run: |
