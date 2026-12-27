@@ -15,6 +15,9 @@ REGISTRY = Path(__file__).resolve().parent / "yc_registry.json"
 # Boards linked from the licensed GitHub lists. From these only India openings and early-career roles are kept.
 HARVESTED = Path(__file__).resolve().parent / "ats_boards.json"
 EARLY_RX = re.compile(r"\b(intern|internship|trainee|apprentice|new grad|graduate|entry[- ]level|fresher)\b", re.I)
+# Junior-engineer / data-analyst roles are also wanted; from harvested boards
+# they are kept when India-based or remote, so global senior noise stays out.
+JUNIOR_DA_RX = re.compile(r"\b(junior|jr\.?|associate software|associate engineer|data analyst|business analyst)\b", re.I)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; UTOJobs/1.0; +https://github.com/Abhinavjustcode/uto-jobs)"}
 INDIA_RX = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|pune|chennai|mumbai|gurugram|gurgaon|noida|delhi|lucknow)\b", re.I)
 # Short everyday names (Atlas, Zip, Giga, Slash...) are left out: their board address could belong to someone else.
@@ -50,6 +53,21 @@ def listings(kind, slug):
     if kind == "greenhouse":
         d = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
         return None if d is None else [(j.get("title"), (j.get("location") or {}).get("name"), j.get("absolute_url"), iso(j.get("first_published"))) for j in d.get("jobs", [])]
+    if kind == "workable":
+        d = get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true")
+        return None if d is None else [(j.get("title"),
+                                         " ".join(x for x in [(j.get("location") or {}).get("city"),
+                                                              (j.get("location") or {}).get("country")] if x),
+                                         j.get("url"), iso(j.get("published_on") or j.get("created_at")))
+                                        for j in d.get("jobs", [])]
+    if kind == "smartrecruiters":
+        d = get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100")
+        return None if d is None else [(j.get("name"),
+                                         " ".join(x for x in [(j.get("location") or {}).get("city"),
+                                                              (j.get("location") or {}).get("country")] if x),
+                                         f"https://jobs.smartrecruiters.com/{slug}/{j.get('id')}",
+                                         iso(j.get("releasedDate")))
+                                        for j in d.get("content", [])]
     d = get(f"https://api.lever.co/v0/postings/{slug}?mode=json")
     return None if not isinstance(d, list) else [(j.get("text"), (j.get("categories") or {}).get("location"), j.get("hostedUrl"), iso(j.get("createdAt"))) for j in d]
 
@@ -77,7 +95,18 @@ def probe():
 
 def crawl():
     boards = json.loads(REGISTRY.read_text())["boards"] if REGISTRY.exists() else {}
-    since = (datetime.now(timezone.utc) - timedelta(hours=72)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    # Same retention windows as run_pipeline.py: intern/early-career and
+    # junior/data-analyst roles stay 10 days, other jobs 3 days. The old
+    # flat 48h gate here threw away most board internships before the
+    # pipeline ever saw them (measured: 6 kept at 48h vs 232 at 10d/3d).
+    now = datetime.now(timezone.utc)
+    since_early = (now - timedelta(days=10)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    since_other = (now - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    def fresh(title, posted):
+        if EARLY_RX.search(title) or JUNIOR_DA_RX.search(title):
+            return posted >= since_early
+        return posted >= since_other
 
     def one(entry):
         company, (kind, slug) = entry
@@ -89,7 +118,7 @@ def crawl():
                  "country": "India" if INDIA_RX.search(loc or "") else "Global", "url": url, "posted": posted,
                  "direct_ats": True, "category": "Engineering", "remote": "remote" in (loc or "").lower(),
                  "source": "Company Careers", "sources": ["Company Careers"], "tags": ["YC list"]}
-                for t, loc, url, posted in rows if t and url and posted >= since]
+                for t, loc, url, posted in rows if t and url and posted and fresh(t, posted)]
 
     with ThreadPoolExecutor(6) as pool:
         jobs = [j for found in pool.map(one, boards.items()) for j in found]
@@ -98,9 +127,11 @@ def crawl():
     extra = [(slug.replace("-", " ").title(), (kind, slug)) for kind, slug in harvested if slug not in known]
     with ThreadPoolExecutor(24) as pool:
         for found in pool.map(one, extra):
-            jobs += [dict(j, tags=["GitHub list"]) for j in found if j["country"] == "India" or EARLY_RX.search(j["title"])]
+            jobs += [dict(j, tags=["GitHub list"]) for j in found
+                     if j["country"] == "India" or EARLY_RX.search(j["title"])
+                     or (JUNIOR_DA_RX.search(j["title"]) and j["remote"])]
     Path("jobs.json").write_text(json.dumps({"jobs": jobs}))
-    print(f"company boards: {len(jobs)} openings from the last 48h")
+    print(f"company boards: {len(jobs)} openings (intern/early 10d, other 3d)")
 
 
 if __name__ == "__main__":
