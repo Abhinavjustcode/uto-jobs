@@ -6,7 +6,7 @@
 2. Reads all open roles from those boards into company_jobs.json.
 Companies with their own custom portal cannot be read this way; they keep only the career link.
 """
-import json, re
+import json, re, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -106,8 +106,14 @@ def workday(slug):
     tenant, dc, site = slug.split("|")
     base = f"https://{tenant}.{dc}.myworkdayjobs.com"
     out = []
-    for offset in range(0, 200, 20):
-        r = requests.post(f"{base}/wday/cxs/{tenant}/{site}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "India"}, headers=UA, timeout=15)
+    for offset in range(0, 100, 20):
+        for attempt in range(3):
+            time.sleep(1.2)  # Workday refuses bursts, so ask slowly
+            r = requests.post(f"{base}/wday/cxs/{tenant}/{site}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": "India"}, headers=UA, timeout=15)
+            if r.status_code != 429:
+                break
+            wait = r.headers.get("Retry-After", "")
+            time.sleep(min(int(wait) if wait.isdigit() else 20 * (attempt + 1), 60))
         r.raise_for_status()
         rows = r.json().get("jobPostings", [])
         for p in rows:
@@ -201,6 +207,9 @@ def indeed_jobs(names):
     return jobs or old.get("jobs", [])
 
 
+FAILED = set()
+
+
 def openings(item):
     name, (kind, slug) = item
     try:
@@ -208,6 +217,7 @@ def openings(item):
     except Exception as exc:
         status = getattr(getattr(exc, "response", None), "status_code", "")
         print(f"  {name} ({kind} {slug}): {type(exc).__name__} {status}")
+        FAILED.add(name)
         return []
     return [{"c": name, "t": t.strip(), "l": (loc or "").strip(), "u": url, "p": (posted or "")[:10]}
             for t, loc, url, posted in rows if t and url and (INDIA_RX.search(loc or "") or ELSEWHERE_OK.match(loc or ""))]
@@ -232,8 +242,15 @@ def main():
     unique = {}
     for name, board in boards.items():
         unique.setdefault((board[0], board[1].lower()), (name, board))
+    slow = [v for v in unique.values() if v[1][0] == "workday"]
     with ThreadPoolExecutor(16) as pool:
-        jobs = [j for found in pool.map(openings, unique.values()) for j in found]
+        fast = pool.map(openings, [v for v in unique.values() if v[1][0] != "workday"])
+        jobs = [j for found in fast for j in found] + [j for v in slow for j in openings(v)]
+    # A board that did not answer this time keeps the openings read last time.
+    previous = Path("company_jobs.json")
+    if previous.exists():
+        recent = str(datetime.now(timezone.utc).date() - timedelta(days=30))
+        jobs += [j for j in json.loads(previous.read_text())["jobs"] if j["c"] in FAILED and "v" not in j and (not j["p"] or j["p"] >= recent)]
     covered = {j["c"] for j in jobs}
     jobs += indeed_jobs([c["name"] for c in companies if c["name"] not in covered])
     print({k: sum(1 for j in jobs if boards.get(j["c"], [""])[0] == k and "v" not in j) for k in {b[0] for b in boards.values()}})

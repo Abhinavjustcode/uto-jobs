@@ -18,7 +18,7 @@ HEALTH_FILE = ROOT / "pipeline_health.json"
 
 MIN_GENERAL_JOBS = 200
 MAX_DROP_RATIO = 0.30
-MAX_AGE_HOURS = 24
+MAX_AGE_HOURS = 72
 
 SOURCES = [
     ("fast_pulse", ["python3", "fast_pulse.py"], 45, 14),
@@ -41,6 +41,7 @@ SOURCES = [
     ("gcc_careers", ["python3", "gcc_crawler.py"], 90, 7),
     ("company_boards", ["python3", "yc_crawler.py"], 200, 7),
     ("own_careers", ["python3", "own_crawler.py"], 75, 7),
+    ("company_feed", ["python3", "company_feed.py"], 60, 7),
     ("github_lists", ["python3", "gh_lists.py"], 100, 7),
     ("salary_feeds", ["python3", "salary_feeds.py"], 75, 7),
 ]

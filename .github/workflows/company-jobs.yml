@@ -13,7 +13,7 @@ jobs:
       group: company-jobs
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,6 +26,7 @@ jobs:
         run: |
           if git fetch -q --depth 1 origin company-data; then
             git show FETCH_HEAD:company_boards.json > company_boards.json || rm -f company_boards.json
+            git show FETCH_HEAD:company_jobs.json > company_jobs.json || rm -f company_jobs.json
             git show FETCH_HEAD:company_indeed.json > company_indeed.json || rm -f company_indeed.json
           fi
       - run: python3 company_jobs.py

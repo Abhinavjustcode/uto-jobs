@@ -792,7 +792,7 @@
           for (const job of r.value) {
             const nu = normUrl(job.url);
             if (!nu || STATE.seenUrls.has(nu) || aiUrlSet.has(nu)) continue;
-            if (!(Date.now() - Date.parse(job.posted) <= 24 * 3600000)) continue;
+            if (!(Date.now() - Date.parse(job.posted) <= 72 * 3600000)) continue;
             STATE.seenUrls.add(nu);
             job.first_seen = new Date().toISOString();
             STATE.generalJobs.push(job);

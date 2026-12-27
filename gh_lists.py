@@ -32,7 +32,7 @@ def job(source, title, company, location, url, when, level=""):
 
 
 def main():
-    since = datetime.now(timezone.utc) - timedelta(hours=48)
+    since = datetime.now(timezone.utc) - timedelta(hours=72)
     jobs = []
     try:
         rows = requests.get(RAW + "SuryaHarikrishnan/2027-internship-tracker/master/data/listings.json", headers=UA, timeout=40).json()

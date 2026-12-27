@@ -77,7 +77,7 @@ def probe():
 
 def crawl():
     boards = json.loads(REGISTRY.read_text())["boards"] if REGISTRY.exists() else {}
-    since = (datetime.now(timezone.utc) - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    since = (datetime.now(timezone.utc) - timedelta(hours=72)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     def one(entry):
         company, (kind, slug) = entry
