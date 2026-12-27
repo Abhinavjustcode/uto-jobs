@@ -2011,3 +2011,58 @@ Karachi Bakery
 Niloufer Cafe
 V-Mart India
 Spencers India
+
+# Intern / junior-engineer / data-analyst focus additions (2026-12-28)
+BlackRock
+DigitalOcean
+eBay
+Eightfold AI
+KLA
+Nokia
+Ola
+OLX
+Sigmoid
+Endava
+Thoughtworks
+Lyft
+Pinterest
+Duolingo
+Instacart
+Binance
+DataCamp
+Akuna Capital
+Jump Trading
+IMC Trading
+Block
+Smartsheet
+Chime
+SoFi
+ClickUp
+Quantiphi
+ZS Associates
+Incedo
+Ugam Solutions
+Merkle
+Epsilon
+Nielsen
+Kantar
+Gartner
+Amdocs
+Autodesk
+Shopify
+Mastercard
+HSBC
+UBS
+Nomura
+Citadel
+Jane Street
+Optiver
+DRW
+Ericsson
+Micron
+Apollo 24|7
+RudderStack
+Typeface
+Exponent
+Zinc
+JioHotstar
