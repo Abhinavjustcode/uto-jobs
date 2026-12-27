@@ -32,14 +32,16 @@ def job(source, title, company, location, url, when, level=""):
 
 
 def main():
-    since = datetime.now(timezone.utc) - timedelta(hours=72)
+    # Internships stay 10 days, other jobs 3 days (same windows as run_pipeline.py).
+    since_intern = datetime.now(timezone.utc) - timedelta(days=10)
+    since = datetime.now(timezone.utc) - timedelta(days=3)
     jobs = []
     try:
         rows = requests.get(RAW + "SuryaHarikrishnan/2027-internship-tracker/master/data/listings.json", headers=UA, timeout=40).json()
         for r in rows:
             when = datetime.fromtimestamp(r.get("date_posted") or 0, timezone.utc)
             place = ", ".join(r.get("locations") or [])
-            if r.get("active") and r.get("is_visible", True) and when >= since and keep(place, False) and str(r.get("url", "")).startswith("http"):
+            if r.get("active") and r.get("is_visible", True) and when >= since_intern and keep(place, False) and str(r.get("url", "")).startswith("http"):
                 jobs.append(job("vanshb03 list", r.get("title", ""), r.get("company_name", ""), place, r["url"], when, "intern"))
     except Exception as exc:
         print("internship list:", type(exc).__name__)
