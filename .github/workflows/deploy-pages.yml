@@ -1,48 +1,21 @@
-name: Deploy Static Site to GitHub Pages
+name: Deploy Static Site to GitHub Pages (disabled)
+
+# Disabled on purpose: the real site is Cloudflare Pages (uto-jobs.pages.dev).
+# GitHub Pages was a duplicate copy and its deployments kept failing/cancelling
+# because two deploy systems (branch build + this workflow) fought over the
+# same github-pages environment on every push.
+# To bring it back, restore the push/workflow_run triggers and remove the
+# "if: false" below, and set Settings > Pages > Source to GitHub Actions.
+
 on:
-  push:
-    branches: ["main"]
-    paths:
-      - "index.html"
-      - "ui/index.html"
-      - "sw.js"
-      - "love.html"
-      - "trust.html"
-      - "jobs/**"
-      - "sitemap.xml"
-  workflow_run:
-    workflows: ["Unified UTO Jobs Pipeline"]
-    types: [completed]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: "pages"
-  cancel-in-progress: false
 
 jobs:
   deploy:
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    if: false
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - name: Add the latest data files
-        run: |
-          if git fetch -q --depth 1 origin data; then
-            for f in jobs.json ai_jobs.json pipeline_health.json; do git show "FETCH_HEAD:$f" > "$f"; done
-          fi
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - run: echo "GitHub Pages deploy is disabled. Real site: https://uto-jobs.pages.dev/"
