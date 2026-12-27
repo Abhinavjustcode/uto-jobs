@@ -1,0 +1,1469 @@
+{
+ "checked_at": "2026-12-27T00:06:03.317006+00:00",
+ "boards": {
+  "Amazon": [
+   "amazon",
+   "IND"
+  ],
+  "Cred": [
+   "lever",
+   "cred"
+  ],
+  "Intel": [
+   "workday",
+   "intel|wd1|External"
+  ],
+  "Meesho": [
+   "lever",
+   "meesho"
+  ],
+  "Razorpay": [
+   "greenhouse",
+   "razorpaysoftwareprivatelimited"
+  ],
+  "Airbnb": [
+   "greenhouse",
+   "airbnb"
+  ],
+  "Barclays": [
+   "workday",
+   "barclays|wd3|External_Career_Site_Barclays"
+  ],
+  "Citi Bank": [
+   "workday",
+   "citi|wd5|2"
+  ],
+  "Databricks": [
+   "greenhouse",
+   "databricks"
+  ],
+  "Gitlab": [
+   "greenhouse",
+   "gitlab"
+  ],
+  "Groww": [
+   "greenhouse",
+   "groww"
+  ],
+  "HackerRank": [
+   "greenhouse",
+   "hackerrank"
+  ],
+  "Paytm": [
+   "lever",
+   "paytm"
+  ],
+  "postman": [
+   "workday",
+   "postman|wd108|careers"
+  ],
+  "Stripe": [
+   "greenhouse",
+   "stripe"
+  ],
+  "Visa": [
+   "workday",
+   "visa|wd5|Visa"
+  ],
+  "Accenture": [
+   "workday",
+   "accenture|wd103|AccentureCareers"
+  ],
+  "Atlan": [
+   "ashby",
+   "atlan"
+  ],
+  "BharatX": [
+   "workable",
+   "bharatx"
+  ],
+  "Browser stack": [
+   "workday",
+   "browserstack|wd3|External"
+  ],
+  "Celigo": [
+   "greenhouse",
+   "celigo"
+  ],
+  "Cloudera": [
+   "workday",
+   "cloudera|wd5|External_Career"
+  ],
+  "CoinBase": [
+   "greenhouse",
+   "coinbase"
+  ],
+  "Crowdstrike": [
+   "workday",
+   "crowdstrike|wd5|crowdstrikecareers"
+  ],
+  "Discord": [
+   "greenhouse",
+   "discord"
+  ],
+  "Huggingface": [
+   "workable",
+   "huggingface"
+  ],
+  "Inmobi": [
+   "greenhouse",
+   "inmobi"
+  ],
+  "JP Morgan Chase": [
+   "oracle",
+   "jpmc.fa.oraclecloud.com|CX_1001"
+  ],
+  "Junglee Games": [
+   "workable",
+   "junglee-games"
+  ],
+  "Kotak Mahindra Bank": [
+   "oracle",
+   "hcbt.fa.em2.oraclecloud.com|CX"
+  ],
+  "Micron": [
+   "workday",
+   "micron|wd1|External"
+  ],
+  "Observe.ai": [
+   "greenhouse",
+   "observeai"
+  ],
+  "Open AI": [
+   "ashby",
+   "openai"
+  ],
+  "Oracle": [
+   "oracle",
+   "eeho.fa.us2.oraclecloud.com|CX_45001"
+  ],
+  "Red hat": [
+   "workday",
+   "redhat|wd5|jobs"
+  ],
+  "Rubrik": [
+   "greenhouse",
+   "rubrik"
+  ],
+  "Sabre corporation": [
+   "workday",
+   "sabre|wd1|SabreJobs"
+  ],
+  "Samsung": [
+   "workday",
+   "sec|wd3|Samsung_Careers"
+  ],
+  "Sprinklr": [
+   "workday",
+   "sprinklr|wd1|careers"
+  ],
+  "Supabase": [
+   "ashby",
+   "supabase"
+  ],
+  "Target": [
+   "workday",
+   "target|wd5|targetcareers"
+  ],
+  "Toptal": [
+   "lever",
+   "toptal"
+  ],
+  "Twilio": [
+   "greenhouse",
+   "twilio"
+  ],
+  "Upwork": [
+   "greenhouse",
+   "upwork"
+  ],
+  "Vercel": [
+   "greenhouse",
+   "vercel"
+  ],
+  "1mind": [
+   "ashby",
+   "1mind"
+  ],
+  "1Password": [
+   "ashby",
+   "1password"
+  ],
+  "Affinidi": [
+   "greenhouse",
+   "affinidi"
+  ],
+  "Aikido Security": [
+   "recruitee",
+   "aikidosecurity"
+  ],
+  "Air Asia": [
+   "workday",
+   "airasia|wd3|Careers"
+  ],
+  "Airbus": [
+   "workday",
+   "ag|wd3|Airbus"
+  ],
+  "AKASA": [
+   "ashby",
+   "akasa"
+  ],
+  "Allen Institute for AI (AI2) Internships": [
+   "greenhouse",
+   "thealleninstitute"
+  ],
+  "Alphonso": [
+   "ashby",
+   "lgads"
+  ],
+  "Anthropic": [
+   "greenhouse",
+   "anthropic"
+  ],
+  "Apna": [
+   "workable",
+   "apna"
+  ],
+  "Appcues": [
+   "ashby",
+   "Appcues"
+  ],
+  "Appen": [
+   "greenhouse",
+   "appen"
+  ],
+  "Appfolio": [
+   "ashby",
+   "appfolio"
+  ],
+  "AQR": [
+   "greenhouse",
+   "aqr"
+  ],
+  "Artisan": [
+   "ashby",
+   "artisan"
+  ],
+  "AssemblyAI": [
+   "greenhouse",
+   "assemblyai"
+  ],
+  "aster dm healthcare": [
+   "oracle",
+   "hcdt.fa.us2.oraclecloud.com|CX"
+  ],
+  "Attention": [
+   "ashby",
+   "attention"
+  ],
+  "Attio": [
+   "ashby",
+   "attio"
+  ],
+  "Awesome Motive": [
+   "workable",
+   "awesomemotive"
+  ],
+  "BAKER HUGHES": [
+   "workday",
+   "bakerhughes|wd5|BakerHughes"
+  ],
+  "Baseten": [
+   "ashby",
+   "baseten"
+  ],
+  "Bazaarvoice": [
+   "lever",
+   "bazaarvoice"
+  ],
+  "Better": [
+   "ashby",
+   "better-mortgage"
+  ],
+  "blackberry": [
+   "workday",
+   "bb|wd3|BlackBerry"
+  ],
+  "Boeing": [
+   "workday",
+   "boeing|wd1|EXTERNAL_CAREERS"
+  ],
+  "Bolna": [
+   "ashby",
+   "bolna"
+  ],
+  "Bosch Global Software Technologies": [
+   "smartrecruiters",
+   "BoschGroup"
+  ],
+  "Braintrust": [
+   "ashby",
+   "Braintrust"
+  ],
+  "Brave Software": [
+   "greenhouse",
+   "brave"
+  ],
+  "Browserbase": [
+   "greenhouse",
+   "browserbaseinc"
+  ],
+  "Buffer": [
+   "ashby",
+   "buffer"
+  ],
+  "Canonical": [
+   "greenhouse",
+   "canonical"
+  ],
+  "Capital One": [
+   "workday",
+   "capitalone|wd12|Capital_One"
+  ],
+  "Careem": [
+   "greenhouse",
+   "careem"
+  ],
+  "Cartesia": [
+   "ashby",
+   "cartesia"
+  ],
+  "Cengage Group": [
+   "workday",
+   "cengage|wd5|CengageNorthAmericaCareers"
+  ],
+  "CERN OpenLab Summer Students": [
+   "smartrecruiters",
+   "CERN"
+  ],
+  "CERN Technical Student Programme": [
+   "smartrecruiters",
+   "CERN"
+  ],
+  "Chainguard": [
+   "greenhouse",
+   "chainguard"
+  ],
+  "Checkout.com": [
+   "ashby",
+   "checkout.com"
+  ],
+  "Circle": [
+   "greenhouse",
+   "circleso"
+  ],
+  "Clay": [
+   "ashby",
+   "claylabs"
+  ],
+  "ClearGlass": [
+   "smartrecruiters",
+   "ClearGlassAnalyticsLimited"
+  ],
+  "Close": [
+   "ashby",
+   "close"
+  ],
+  "cloudflare": [
+   "greenhouse",
+   "cloudflare"
+  ],
+  "CloudSEK": [
+   "greenhouse",
+   "cloudsek"
+  ],
+  "Coder": [
+   "ashby",
+   "coder"
+  ],
+  "Cognition": [
+   "ashby",
+   "cognition"
+  ],
+  "Cohere": [
+   "ashby",
+   "cohere"
+  ],
+  "Composio": [
+   "ashby",
+   "composio"
+  ],
+  "Contra": [
+   "ashby",
+   "contra"
+  ],
+  "Conversion": [
+   "ashby",
+   "conversion"
+  ],
+  "CoreWeave": [
+   "greenhouse",
+   "coreweave"
+  ],
+  "Corti": [
+   "ashby",
+   "corti"
+  ],
+  "Coupang": [
+   "greenhouse",
+   "coupang"
+  ],
+  "Coworker.ai": [
+   "ashby",
+   "Coworker"
+  ],
+  "Cresta": [
+   "greenhouse",
+   "cresta"
+  ],
+  "CrewAI": [
+   "workable",
+   "crewai"
+  ],
+  "Customer.io": [
+   "greenhouse",
+   "customerio"
+  ],
+  "CynLr": [
+   "ashby",
+   "cynlr"
+  ],
+  "Dashlane": [
+   "greenhouse",
+   "dashlane"
+  ],
+  "Data Driven Competitions": [
+   "workable",
+   "drivendata"
+  ],
+  "Dataminr": [
+   "workday",
+   "dataminr|wd12|Dataminr"
+  ],
+  "DBS": [
+   "workday",
+   "dbs|wd3|DBS_Careers"
+  ],
+  "Decagon": [
+   "ashby",
+   "decagon"
+  ],
+  "Deepgram": [
+   "ashby",
+   "Deepgram"
+  ],
+  "Deepset": [
+   "ashby",
+   "deepsetai"
+  ],
+  "Descope": [
+   "greenhouse",
+   "descope"
+  ],
+  "Dialpad": [
+   "greenhouse",
+   "dialpad"
+  ],
+  "Directi": [
+   "lever",
+   "directi"
+  ],
+  "Docker": [
+   "ashby",
+   "docker"
+  ],
+  "doximity": [
+   "greenhouse",
+   "doximity"
+  ],
+  "DP World": [
+   "oracle",
+   "ehpv.fa.em2.oraclecloud.com|CX_1"
+  ],
+  "Druva": [
+   "greenhouse",
+   "druva"
+  ],
+  "Dust": [
+   "ashby",
+   "dust"
+  ],
+  "E2B": [
+   "ashby",
+   "e2b"
+  ],
+  "ElevenLabs": [
+   "ashby",
+   "elevenlabs"
+  ],
+  "Epic Games": [
+   "greenhouse",
+   "epicgames"
+  ],
+  "Equinix": [
+   "workday",
+   "equinix|wd1|External"
+  ],
+  "Essential AI": [
+   "ashby",
+   "essentialai"
+  ],
+  "Exa": [
+   "ashby",
+   "exa"
+  ],
+  "EXL Healthcare": [
+   "oracle",
+   "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com|CX_2"
+  ],
+  "Expedia": [
+   "workday",
+   "expedia|wd108|search"
+  ],
+  "Expedia Group": [
+   "workday",
+   "expedia|wd108|search"
+  ],
+  "F5": [
+   "workday",
+   "ffive|wd5|f5jobs"
+  ],
+  "Factory": [
+   "ashby",
+   "factory"
+  ],
+  "FamPay": [
+   "lever",
+   "fampay"
+  ],
+  "Fireworks AI": [
+   "ashby",
+   "fireworks"
+  ],
+  "Flexport": [
+   "greenhouse",
+   "flexport"
+  ],
+  "FlowX.AI": [
+   "workable",
+   "flowxai"
+  ],
+  "Genpact": [
+   "workday",
+   "genpact|wd108|External_Careers"
+  ],
+  "Ghost": [
+   "greenhouse",
+   "ghost"
+  ],
+  "Go Pro": [
+   "greenhouse",
+   "goprojobs"
+  ],
+  "GoDaddy": [
+   "greenhouse",
+   "godaddy"
+  ],
+  "Gradial": [
+   "greenhouse",
+   "gradial"
+  ],
+  "Greptile": [
+   "ashby",
+   "greptile"
+  ],
+  "Guild.ai": [
+   "ashby",
+   "guild"
+  ],
+  "Gumloop": [
+   "ashby",
+   "gumloop"
+  ],
+  "Harmonic": [
+   "ashby",
+   "harmonic-ai"
+  ],
+  "Harmonic Security": [
+   "ashby",
+   "harmonic-security-inc"
+  ],
+  "Harvey": [
+   "ashby",
+   "harvey"
+  ],
+  "Hebbia": [
+   "ashby",
+   "hebbia-ai"
+  ],
+  "HiddenLayer": [
+   "greenhouse",
+   "hiddenlayer"
+  ],
+  "Hightouch": [
+   "ashby",
+   "hightouch"
+  ],
+  "Honeywell": [
+   "oracle",
+   "ibqbjb.fa.ocs.oraclecloud.com|Honeywell"
+  ],
+  "Hotstar": [
+   "workday",
+   "jiostar|wd102|JioStar"
+  ],
+  "HyperVerge": [
+   "workable",
+   "hyperverge"
+  ],
+  "Imbue": [
+   "greenhouse",
+   "imbue"
+  ],
+  "John Hunter Matplotlib Summer Fellowship": [
+   "workday",
+   "nvidia|wd5|NVIDIAExternalCareerSite"
+  ],
+  "JP Morgan": [
+   "oracle",
+   "jpmc.fa.oraclecloud.com|CX_1001"
+  ],
+  "JPMorgan Chase & Co.": [
+   "oracle",
+   "jpmc.fa.oraclecloud.com|CX_1001"
+  ],
+  "Juniper networks": [
+   "workday",
+   "hpe|wd5|Jobsathpe"
+  ],
+  "Kaleyra": [
+   "workable",
+   "kaleyra"
+  ],
+  "Karya Inc.": [
+   "greenhouse",
+   "karya"
+  ],
+  "Labelbox": [
+   "greenhouse",
+   "labelbox"
+  ],
+  "LanceDB": [
+   "ashby",
+   "lancedb"
+  ],
+  "LangChain": [
+   "ashby",
+   "langchain"
+  ],
+  "Lightfield": [
+   "ashby",
+   "lightfield"
+  ],
+  "Lightning AI": [
+   "greenhouse",
+   "lightningai"
+  ],
+  "Linear": [
+   "ashby",
+   "linear"
+  ],
+  "LlamaIndex": [
+   "ashby",
+   "llamaindex"
+  ],
+  "Logicmonitor": [
+   "greenhouse",
+   "logicmonitor"
+  ],
+  "Lovable": [
+   "greenhouse",
+   "lovable"
+  ],
+  "Mastra": [
+   "ashby",
+   "Mastra"
+  ],
+  "Maven AGI": [
+   "ashby",
+   "maven-agi"
+  ],
+  "Mercor": [
+   "ashby",
+   "mercor"
+  ],
+  "MindTickle": [
+   "lever",
+   "mindtickle"
+  ],
+  "Mintlify": [
+   "ashby",
+   "mintlify"
+  ],
+  "MissionWired": [
+   "lever",
+   "MissionWired"
+  ],
+  "Mistral AI": [
+   "ashby",
+   "mistral.ai"
+  ],
+  "MLH Fellowship": [
+   "recruitee",
+   "careers-analytics"
+  ],
+  "Modal": [
+   "ashby",
+   "modal"
+  ],
+  "Monaco": [
+   "ashby",
+   "monaco"
+  ],
+  "n8n": [
+   "ashby",
+   "n8n"
+  ],
+  "NASDAQ": [
+   "greenhouse",
+   "nasdaq"
+  ],
+  "National instruments": [
+   "oracle",
+   "hdjq.fa.us2.oraclecloud.com|CX_1"
+  ],
+  "NCR Corporation": [
+   "workday",
+   "ncr|wd1|ext_apac"
+  ],
+  "Netcracker": [
+   "greenhouse",
+   "netcracker"
+  ],
+  "Nike": [
+   "workday",
+   "nike|wd1|nke"
+  ],
+  "Nooks": [
+   "greenhouse",
+   "nooks"
+  ],
+  "Nous Research": [
+   "ashby",
+   "nousresearch"
+  ],
+  "Ocrolus": [
+   "ashby",
+   "ocrolus"
+  ],
+  "Open Mainframe Project - Linux Foundation": [
+   "workday",
+   "broadcom|wd1|External_Career"
+  ],
+  "OpenRouter": [
+   "ashby",
+   "openrouter"
+  ],
+  "Outreach": [
+   "lever",
+   "outreach"
+  ],
+  "Owner": [
+   "ashby",
+   "owner"
+  ],
+  "Parloa": [
+   "ashby",
+   "parloa"
+  ],
+  "Phaidra": [
+   "greenhouse",
+   "phaidra"
+  ],
+  "Pinecone": [
+   "ashby",
+   "pinecone"
+  ],
+  "Poolside": [
+   "ashby",
+   "poolside"
+  ],
+  "Porter": [
+   "greenhouse",
+   "porter"
+  ],
+  "Prime Intellect": [
+   "ashby",
+   "primeintellect"
+  ],
+  "Profound": [
+   "greenhouse",
+   "gongio"
+  ],
+  "Prolific": [
+   "greenhouse",
+   "prolific"
+  ],
+  "PubMatic": [
+   "greenhouse",
+   "pubmatic"
+  ],
+  "Quantiphi": [
+   "workday",
+   "quantiphi|wd1|Careers_at_Quantiphi"
+  ],
+  "Quora": [
+   "ashby",
+   "quora"
+  ],
+  "Ramp": [
+   "greenhouse",
+   "ramp"
+  ],
+  "Reddit": [
+   "greenhouse",
+   "reddit"
+  ],
+  "Reducto": [
+   "ashby",
+   "reducto"
+  ],
+  "Regal": [
+   "lever",
+   "regal"
+  ],
+  "Replit": [
+   "ashby",
+   "replit"
+  ],
+  "Resolve AI": [
+   "ashby",
+   "ResolveAI"
+  ],
+  "RevenueCat": [
+   "ashby",
+   "revenuecat"
+  ],
+  "Rockstar Games": [
+   "greenhouse",
+   "rockstargames"
+  ],
+  "Rogo": [
+   "ashby",
+   "Rogo"
+  ],
+  "RunPod": [
+   "ashby",
+   "runpod"
+  ],
+  "Runway": [
+   "ashby",
+   "runway-ml"
+  ],
+  "Safe Superintelligence": [
+   "ashby",
+   "ssi"
+  ],
+  "Sail Research": [
+   "ashby",
+   "sail"
+  ],
+  "Samsung Semiconductor India Research": [
+   "workday",
+   "sec|wd3|Samsung_Careers"
+  ],
+  "Sanity": [
+   "ashby",
+   "sanity"
+  ],
+  "Sarvam AI": [
+   "ashby",
+   "sarvam"
+  ],
+  "Saviynt": [
+   "lever",
+   "saviynt"
+  ],
+  "Scale AI": [
+   "greenhouse",
+   "scaleai"
+  ],
+  "SearchApi": [
+   "ashby",
+   "SearchApi"
+  ],
+  "Semgrep": [
+   "ashby",
+   "semgrep"
+  ],
+  "SerpApi": [
+   "lever",
+   "bluebottlecoffee"
+  ],
+  "Shell": [
+   "workday",
+   "shell|wd3|ShellCareers"
+  ],
+  "Sierra": [
+   "ashby",
+   "Sierra"
+  ],
+  "Sigmoid": [
+   "greenhouse",
+   "sigmoid"
+  ],
+  "Silicon labs": [
+   "workday",
+   "silabs|wd1|SiliconlabsCareers"
+  ],
+  "Siro": [
+   "ashby",
+   "siro"
+  ],
+  "Slice": [
+   "smartrecruiters",
+   "slice1"
+  ],
+  "Smallest AI": [
+   "ashby",
+   "smallest"
+  ],
+  "Socket": [
+   "ashby",
+   "socket"
+  ],
+  "Sony": [
+   "workday",
+   "sonyglobal|wd1|SonyGlobalCareers"
+  ],
+  "Sorcero": [
+   "greenhouse",
+   "sorcero"
+  ],
+  "Sourcegraph": [
+   "greenhouse",
+   "sourcegraph91"
+  ],
+  "Starbridge": [
+   "ashby",
+   "starbridge"
+  ],
+  "Sumble": [
+   "workable",
+   "sumble-inc"
+  ],
+  "Sureify": [
+   "greenhouse",
+   "sureify"
+  ],
+  "Synthesia": [
+   "ashby",
+   "synthesia"
+  ],
+  "Taktile": [
+   "ashby",
+   "taktile"
+  ],
+  "Tavily": [
+   "greenhouse",
+   "tavily"
+  ],
+  "Tesseract": [
+   "greenhouse",
+   "tesseract"
+  ],
+  "ThoughtWorks": [
+   "ashby",
+   "thoughtworks"
+  ],
+  "Toggl": [
+   "ashby",
+   "toggl"
+  ],
+  "Toloka": [
+   "greenhouse",
+   "toloka"
+  ],
+  "Tower Research": [
+   "greenhouse",
+   "towerresearchcapital"
+  ],
+  "Trail of Bits": [
+   "workable",
+   "trailofbits"
+  ],
+  "Turing": [
+   "greenhouse",
+   "turing"
+  ],
+  "Turvo": [
+   "lever",
+   "turvo"
+  ],
+  "Twitter": [
+   "greenhouse",
+   "spacex"
+  ],
+  "Uniphore": [
+   "workday",
+   "uniphore|wd503|Uniphore"
+  ],
+  "Unisys": [
+   "workday",
+   "unisys|wd5|External"
+  ],
+  "Unstructured": [
+   "ashby",
+   "unstructured"
+  ],
+  "Vapi": [
+   "ashby",
+   "vapi"
+  ],
+  "Vectara": [
+   "greenhouse",
+   "vectara"
+  ],
+  "Vogo": [
+   "lever",
+   "vogo"
+  ],
+  "Weaviate": [
+   "ashby",
+   "weaviate"
+  ],
+  "Workiva": [
+   "workday",
+   "workiva|wd503|careers"
+  ],
+  "worldQuant": [
+   "greenhouse",
+   "worldquant"
+  ],
+  "Writer": [
+   "ashby",
+   "writer"
+  ],
+  "yugabyte": [
+   "greenhouse",
+   "yugabyte"
+  ],
+  "Zapier": [
+   "ashby",
+   "zapier"
+  ],
+  "Zilliz": [
+   "lever",
+   "zilliz"
+  ],
+  "Zynga": [
+   "greenhouse",
+   "zyngacareers"
+  ],
+  "OpenAI": [
+   "ashby",
+   "openai"
+  ],
+  "Kalshi": [
+   "ashby",
+   "kalshi"
+  ],
+  "Gusto": [
+   "greenhouse",
+   "gusto"
+  ],
+  "Legora": [
+   "ashby",
+   "legora"
+  ],
+  "Benchling": [
+   "ashby",
+   "benchling"
+  ],
+  "Faire": [
+   "greenhouse",
+   "faire"
+  ],
+  "Vanta": [
+   "ashby",
+   "vanta"
+  ],
+  "AfterQuery": [
+   "ashby",
+   "afterquery"
+  ],
+  "Checkr": [
+   "greenhouse",
+   "checkr"
+  ],
+  "Astranis": [
+   "greenhouse",
+   "astranis"
+  ],
+  "Angle Health": [
+   "ashby",
+   "anglehealth"
+  ],
+  "Onebrief": [
+   "ashby",
+   "onebrief"
+  ],
+  "TRM Labs": [
+   "ashby",
+   "trm-labs"
+  ],
+  "Hubble Network": [
+   "greenhouse",
+   "hubblenetwork"
+  ],
+  "Eight Sleep": [
+   "ashby",
+   "eightsleep"
+  ],
+  "May Mobility": [
+   "greenhouse",
+   "maymobility"
+  ],
+  "PostHog": [
+   "ashby",
+   "posthog"
+  ],
+  "Alpaca": [
+   "greenhouse",
+   "alpaca"
+  ],
+  "Substack": [
+   "ashby",
+   "substack"
+  ],
+  "OneChronos": [
+   "ashby",
+   "onechronos"
+  ],
+  "Firecrawl": [
+   "ashby",
+   "firecrawl"
+  ],
+  "Juicebox": [
+   "ashby",
+   "juicebox"
+  ],
+  "Candid Health": [
+   "ashby",
+   "candidhealth"
+  ],
+  "Rescale": [
+   "ashby",
+   "rescale"
+  ],
+  "Tennr": [
+   "ashby",
+   "tennr"
+  ],
+  "Infisical": [
+   "ashby",
+   "infisical"
+  ],
+  "Canary Technologies": [
+   "lever",
+   "canarytechnologies"
+  ],
+  "Encord": [
+   "ashby",
+   "encord"
+  ],
+  "Astro Mechanica": [
+   "ashby",
+   "astro-mechanica"
+  ],
+  "Ollama": [
+   "ashby",
+   "ollama"
+  ],
+  "David AI": [
+   "ashby",
+   "david-ai"
+  ],
+  "Stepful": [
+   "ashby",
+   "stepful"
+  ],
+  "Sygaldry Technologies": [
+   "ashby",
+   "sygaldry-technologies"
+  ],
+  "Solve Intelligence": [
+   "ashby",
+   "solveintelligence"
+  ],
+  "Atum Works": [
+   "ashby",
+   "atumworks"
+  ],
+  "Salesforce": [
+   "workday",
+   "salesforce|wd12|External_Career_Site"
+  ],
+  "BlackRock": [
+   "workday",
+   "blackrock|wd1|BlackRock_Professional"
+  ],
+  "State Street": [
+   "workday",
+   "statestreet|wd1|Global"
+  ],
+  "Cisco": [
+   "workday",
+   "cisco|wd5|Cisco_Careers"
+  ],
+  "Maersk": [
+   "workday",
+   "maersk|wd3|Maersk_Careers"
+  ],
+  "Warner Bros Discovery": [
+   "workday",
+   "warnerbros|wd5|global"
+  ],
+  "Unilever": [
+   "workday",
+   "unilever|wd3|Unilever_Experienced_Professionals"
+  ],
+  "Siemens Healthineers": [
+   "workday",
+   "onehealthineers|wd3|SHSJB"
+  ],
+  "Morgan Stanley": [
+   "workday",
+   "ms|wd5|External"
+  ],
+  "Fiserv": [
+   "workday",
+   "fiserv|wd5|EXT"
+  ],
+  "Globalhr": [
+   "workday",
+   "globalhr|wd5|rec_rtx_ext_gateway"
+  ],
+  "Nvidia": [
+   "workday",
+   "nvidia|wd5|NVIDIAExternalCareerSite"
+  ],
+  "Generalmotors": [
+   "workday",
+   "generalmotors|wd5|Careers_GM"
+  ],
+  "Psu": [
+   "workday",
+   "psu|wd1|PSU_Staff"
+  ],
+  "Hpe": [
+   "workday",
+   "hpe|wd5|jobsathpe"
+  ],
+  "Rbc": [
+   "workday",
+   "rbc|wd3|RBCEARLYTALENT1"
+  ],
+  "Gehc": [
+   "workday",
+   "gehc|wd5|GEHC_ExternalSite"
+  ],
+  "Marvell": [
+   "workday",
+   "marvell|wd1|MarvellCareers"
+  ],
+  "Bah": [
+   "workday",
+   "bah|wd1|bah_jobs"
+  ],
+  "Ngc": [
+   "workday",
+   "ngc|wd1|Northrop_Grumman_External_Site"
+  ],
+  "Analogdevices": [
+   "workday",
+   "analogdevices|wd1|External"
+  ],
+  "Jj": [
+   "workday",
+   "jj|wd5|JJ"
+  ],
+  "Motorolasolutions": [
+   "workday",
+   "motorolasolutions|wd5|Careers"
+  ],
+  "Leidos": [
+   "workday",
+   "leidos|wd5|External"
+  ],
+  "Ciena": [
+   "workday",
+   "ciena|wd5|Careers"
+  ],
+  "Asml": [
+   "workday",
+   "asml|wd3|asmlext1"
+  ],
+  "Globalfoundries": [
+   "workday",
+   "globalfoundries|wd1|External"
+  ],
+  "Caci": [
+   "workday",
+   "caci|wd1|external"
+  ],
+  "Td": [
+   "workday",
+   "td|wd3|TD_Bank_Careers"
+  ],
+  "Kla": [
+   "workday",
+   "kla|wd1|UR"
+  ],
+  "Roche": [
+   "workday",
+   "roche|wd3|ROG-A2O-GENE"
+  ],
+  "Bmo": [
+   "workday",
+   "bmo|wd3|Privileged"
+  ],
+  "Leonardocompany": [
+   "workday",
+   "leonardocompany|wd3|LeonardoCareerSite"
+  ],
+  "Aero": [
+   "workday",
+   "aero|wd5|external"
+  ],
+  "Nrel": [
+   "workday",
+   "nrel|wd5|NLR"
+  ],
+  "Brunswick": [
+   "workday",
+   "brunswick|wd1|search"
+  ],
+  "Utaustin": [
+   "workday",
+   "utaustin|wd1|utstudent"
+  ],
+  "Fmr": [
+   "workday",
+   "fmr|wd1|targeted"
+  ],
+  "Alliance": [
+   "workday",
+   "alliance|wd3|nissanjobs"
+  ],
+  "Sunlife": [
+   "workday",
+   "sunlife|wd3|Campus"
+  ],
+  "Aptiv": [
+   "workday",
+   "aptiv|wd5|aptiv_careers"
+  ],
+  "Avav": [
+   "workday",
+   "avav|wd1|avav"
+  ],
+  "Rb": [
+   "workday",
+   "rb|wd5|FRS"
+  ],
+  "Pg": [
+   "workday",
+   "pg|wd5|1000"
+  ],
+  "Capitalone": [
+   "workday",
+   "capitalone|wd12|Capital_One"
+  ],
+  "Philips": [
+   "workday",
+   "philips|wd3|jobs-and-careers"
+  ],
+  "Xcelenergy": [
+   "workday",
+   "xcelenergy|wd1|External"
+  ],
+  "Manulife": [
+   "workday",
+   "manulife|wd3|MFCJH_Jobs"
+  ],
+  "Amgen": [
+   "workday",
+   "amgen|wd1|careers"
+  ],
+  "Tmobile": [
+   "workday",
+   "tmobile|wd1|External"
+  ],
+  "Oshkoshcorporation": [
+   "workday",
+   "oshkoshcorporation|wd5|Oshkosh"
+  ],
+  "Amat": [
+   "workday",
+   "amat|wd1|External"
+  ],
+  "Tencent": [
+   "workday",
+   "tencent|wd1|Tencent_Careers"
+  ],
+  "Hitachi": [
+   "workday",
+   "hitachi|wd1|hitachi"
+  ],
+  "Symbotic": [
+   "workday",
+   "symbotic|wd504|Symbotic"
+  ],
+  "Draper": [
+   "workday",
+   "draper|wd5|Draper_Careers"
+  ],
+  "Ag": [
+   "workday",
+   "ag|wd3|Airbus"
+  ],
+  "Cibc": [
+   "workday",
+   "cibc|wd3|campus"
+  ],
+  "Altera": [
+   "workday",
+   "altera|wd1|altera"
+  ],
+  "Msd": [
+   "workday",
+   "msd|wd5|searchjobs"
+  ],
+  "Gdit": [
+   "workday",
+   "gdit|wd5|gdit_earlytalent"
+  ],
+  "Semtech": [
+   "workday",
+   "semtech|wd1|SemtechCareers"
+  ],
+  "Geaerospace": [
+   "workday",
+   "geaerospace|wd5|ge_externalsite"
+  ],
+  "Abb": [
+   "workday",
+   "abb|wd3|external_career_page"
+  ],
+  "Cae": [
+   "workday",
+   "cae|wd3|career"
+  ],
+  "Moog": [
+   "workday",
+   "moog|wd5|moog_external_career_site"
+  ]
+ }
+}
