@@ -11,6 +11,8 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; UTOJobs/1.0; link check)"}
 
 
 def alive(c):
+    if not c["url"]:
+        return True
     try:
         socket.getaddrinfo(urlparse(c["url"]).hostname, 443)
     except (OSError, UnicodeError, TypeError, ValueError):

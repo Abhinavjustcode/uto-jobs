@@ -181,11 +181,11 @@ def plain_name(text):
     return norm(SUFFIX_RX.sub(" ", text.lower()))
 
 
-def from_indeed(name):
+def from_indeed(name, extra=""):
     """India openings of the last two weeks that Indeed lists under exactly this company."""
     try:
         from jobspy import scrape_jobs
-        df = scrape_jobs(site_name=["indeed"], search_term=f'"{name}"', location="India", country_indeed="India", results_wanted=50, hours_old=336)
+        df = scrape_jobs(site_name=["indeed"], search_term=f'"{name}"{extra}', location="India", country_indeed="India", results_wanted=50, hours_old=336)
         want = plain_name(name)
         return [{"c": name, "t": str(r["title"]).strip(), "l": str(r.get("location") or "India"), "u": str(r["job_url"]),
                  "p": str(r.get("date_posted") or "")[:10].replace("nan", "").replace("None", ""), "v": "Indeed"}
@@ -194,16 +194,19 @@ def from_indeed(name):
         return []
 
 
-def indeed_jobs(names):
+def indeed_jobs(names, intern_names):
     """Searched every six hours; the result is reused in between."""
     old = json.loads(INDEED.read_text()) if INDEED.exists() else {}
-    if old.get("checked_at", "") > (datetime.now(timezone.utc) - timedelta(hours=6)).isoformat():
+    if old.get("searched") == len(names) + len(intern_names) and old.get("checked_at", "") > (datetime.now(timezone.utc) - timedelta(hours=6)).isoformat():
         return old["jobs"]
     with ThreadPoolExecutor(8) as pool:
         jobs = [j for found in pool.map(from_indeed, names) for j in found]
+        # A second, internship-only search for the large and frequently hiring companies.
+        jobs += [j for found in pool.map(lambda n: from_indeed(n, " intern"), intern_names) for j in found]
+    jobs = list({j["u"]: j for j in jobs}.values())
     print(f"indeed: searched {len(names)} companies, {len(jobs)} openings")
     if jobs:
-        INDEED.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "jobs": jobs}, ensure_ascii=False))
+        INDEED.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "searched": len(names) + len(intern_names), "jobs": jobs}, ensure_ascii=False))
     return jobs or old.get("jobs", [])
 
 
@@ -252,7 +255,9 @@ def main():
         recent = str(datetime.now(timezone.utc).date() - timedelta(days=30))
         jobs += [j for j in json.loads(previous.read_text())["jobs"] if j["c"] in FAILED and "v" not in j and (not j["p"] or j["p"] >= recent)]
     covered = {j["c"] for j in jobs}
-    jobs += indeed_jobs([c["name"] for c in companies if c["name"] not in covered])
+    big = [c["name"] for c in companies if {"Top recruiters", "cmusam/fortune500"} & set(c["lists"])]
+    seen = {j["u"] for j in jobs}
+    jobs += [j for j in indeed_jobs([c["name"] for c in companies if c["name"] not in covered], big) if j["u"] not in seen]
     print({k: sum(1 for j in jobs if boards.get(j["c"], [""])[0] == k and "v" not in j) for k in {b[0] for b in boards.values()}})
     jobs.sort(key=lambda j: j["p"], reverse=True)
     print(f"companies {len(companies)} | boards found {len(unique)} | companies with openings {len({j['c'] for j in jobs})} | openings {len(jobs)}")
