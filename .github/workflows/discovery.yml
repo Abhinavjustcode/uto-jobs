@@ -1,0 +1,63 @@
+name: ATS Discovery (fast probe)
+# Probes india_companies.txt companies for public ATS boards in its own
+# workflow so the jobs pipeline never waits on discovery (the old in-pipeline
+# probing of ~29,000 slug/ATS combos blew the core_ats timeout).
+# Batch 500 every 30 min, light existence checks only, ~3-4 min per run
+# measured locally (100 companies = 38s at concurrency 25).
+# Hits/misses persist in discovered.json on the data branch, which the
+# pipeline already reads. Same concurrency group as the pipeline so the
+# two never write the data branch at the same time.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobs-writer
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Load discovery cache from the data branch
+        run: |
+          git fetch -q --depth 1 origin data || true
+          git show "FETCH_HEAD:discovered.json" > discovered.json 2>/dev/null \
+            || echo '{"live":{},"miss":{}}' > discovered.json
+      - name: Install dependencies
+        run: pip install -q httpx
+      - name: Probe next batch of companies
+        run: python3 discovery_probe.py --batch 500 --concurrency 25
+      - name: Publish updated cache to the data branch
+        run: |
+          git config user.name "uto-pipeline[bot]"
+          git config user.email "uto-pipeline@github.com"
+          # Replace only discovered.json in the existing data-branch tree,
+          # keeping jobs.json and everything else exactly as published.
+          git fetch -q --depth 1 origin data
+          export GIT_INDEX_FILE="$RUNNER_TEMP/data.index"
+          git read-tree FETCH_HEAD
+          blob=$(git hash-object -w discovered.json)
+          git update-index --add --cacheinfo "100644,$blob,discovered.json"
+          commit=$(git commit-tree "$(git write-tree)" -m "data: discovery cache $(date -u +%H:%M) [skip ci]")
+          for i in 1 2 3 4 5; do
+            git push -qf origin "$commit:refs/heads/data" && exit 0
+            sleep 10
+            git fetch -q --depth 1 origin data
+            git read-tree FETCH_HEAD
+            git update-index --add --cacheinfo "100644,$blob,discovered.json"
+            commit=$(git commit-tree "$(git write-tree)" -m "data: discovery cache $(date -u +%H:%M) [skip ci]")
+          done
+          exit 1
