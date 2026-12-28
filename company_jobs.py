@@ -58,10 +58,30 @@ def fetch(url):
     return (r.url + "\n" + r.text[:600_000], r.url) if r.status_code == 200 else ("", url)
 
 
+def by_name(name):
+    """For a company with no website here: accept a board only if the board states the same company name."""
+    slug, want = norm(name), norm(name)
+    if len(slug) < 4:
+        return None
+    try:
+        r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{slug}", headers=UA, timeout=8)
+        if r.status_code == 200 and norm(r.json().get("name", "")) == want:
+            return ["greenhouse", slug]
+        r = requests.get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=1", headers=UA, timeout=8)
+        rows = r.json().get("content", []) if r.status_code == 200 else []
+        if rows and norm((rows[0].get("company") or {}).get("name", "")) == want:
+            return ["smartrecruiters", slug]
+    except (requests.RequestException, ValueError):
+        pass
+    return None
+
+
 def resolve(company):
     name, url = company["name"], company["url"]
     if name in KNOWN:
         return KNOWN[name]
+    if not url:
+        return by_name(name)
     board = find_in(url)
     if board:
         return board

@@ -2136,3 +2136,361 @@ Synchrony Financial
 Northern Trust
 The Northern Trust Company
 Sirion
+SAP Labs
+HPE
+Dell Technologies
+DXC Technology
+Tata Consultancy Services
+Deloitte USI
+India
+PwC Acceleration Center
+EY GDS
+KPMG Global Services
+Red Hat
+Kyndryl
+Apptio
+F5 Networks
+Hitachi Vantara
+Check Point Software
+Akamai Technologies
+Trellix
+Teradata
+Informatica
+Boomi
+Cloudera
+Dynatrace
+Pegasystems
+Pega
+Manhattan Associates
+Blue Yonder
+Coupa Software
+BMC Software
+OpenText
+Synopsys
+Cadence Design Systems
+Arm
+Micron Technology
+NXP Semiconductors
+Microchip Technology
+EPAM Systems
+Globant
+Slalom
+Nagarro
+Virtusa
+Hexagon R&D India
+Hexagon R&D
+Siemens Digital Industries Software
+Boeing India Engineering & Technology Centre
+Boeing
+Rolls-Royce R2 Data Labs
+GE Digital
+GE Vernova
+HERE Technologies
+Dassault Systèmes
+PTC
+MathWorks
+CNH India Technology Center
+CNH
+LogicMonitor
+New Relic
+SonarSource
+Kong
+JFrog
+BNY
+State Street
+NatWest Group
+RBS
+Barclays Global Service Centre
+Societe Generale GSC
+UBS Business Solutions
+FIS
+Fiserv
+Broadridge Financial Solutions
+Philips Innovation Campus
+Target in
+Lowe's India
+Guidewire Software
+Duck Creek Technologies
+IQVIA
+Fulcrum GT
+Zynga
+Amadeus Labs
+Sabre Corporation
+Rippling
+Gainsight
+Factspan Analytics
+EXL Analytics
+Analyttica Datalab
+C5i
+Ugam
+Kenvue
+FedEx ACC
+Evernorth
+CIBC India
+CIBC
+MUFG Global Service
+MGS
+TMUS Global Solutions
+Marriott Tech Accelerator
+Inspire Brands
+Prudential Services India
+Prudential Services
+Schneider Electric Software India
+Schneider Electric
+TE Connectivity Services
+Bottomline Technologies
+Robert Bosch
+BGSW
+Maersk Global Service Centres
+LSEG
+London Stock Exchange Group
+S&P Global
+Moody's Analytics
+Equifax India
+Equifax
+Experian India
+Experian
+NielsenIQ
+R Systems
+Nucleus Software
+Aptean
+UST
+Infogain
+Altimetrik
+Sutherland Global
+Conduent
+Teleperformance
+TP Digital
+Concentrix
+TresVista
+RocSearch
+Ericsson Global India
+Ericsson Global
+Nokia Global Services
+Comviva
+Keller Schroeder
+L&T-SuFin
+L&T Technology Services Digital
+Target Enterprise Analytics
+Levi Strauss & Co. Tech Hub
+Mondelez Digital Services
+SBO
+Swiss Re Global Business Solutions
+Swiss Re Global
+Zurich Insurance GCC
+TransUnion GCC
+Mastercard Tech Hub
+Visa Inc. India
+Visa Inc.
+Qlik
+Alteryx
+Talend
+Progress Software
+Micro Focus
+TIBCO
+Software AG
+SolarWinds
+Veritas Technologies
+NetScout
+Dun & Bradstreet
+D&B
+FactSet
+Morningstar
+MSCI
+Crisil
+ICRA Analytics
+Verisk Analytics
+SunGard
+ION Group
+Euronet Worldwide
+Alstom Digital
+Wabtec Corporation
+Cummins India Tech Center
+Cummins
+John Deere Technology Center
+John Deere
+Caterpillar
+Eaton India Innovation Center
+Eaton
+Honeywell Technology Solutions
+Collins Aerospace
+ZF India Tech Center
+Continental Technical Center
+Mahindra Logistics Tech
+Fareportal
+RateGain
+C.H. Robinson Tech Hub
+C.H. Robinson
+DP World Tech
+Veeva Systems
+Athenahealth
+Change Healthcare
+Waystar
+Episource
+Novartis Corporate Center
+AstraZeneca India GCC
+AstraZeneca
+GSK Global Capability Centre
+Ivalua
+Zycus
+Forrester Research
+Anthology
+D2L
+Cornerstone OnDemand
+UKG
+Ultimate Kronos Group
+ADP India
+ADP
+Ceridian
+Dayforce
+Cvent
+Highspot
+Seismic
+Vymo
+Ciena
+Ribbon Communications
+Mavenir
+Radisys
+Airtel Digital
+Wynk
+Viacom18
+JioCinema Tech
+Infinera
+CommScope
+Extreme Networks
+Marvell Technology
+MediaTek
+STMicroelectronics
+Infineon Technologies
+Renesas Electronics
+AtkinsRéalis
+WSP India
+WSP
+Jacobs Engineering
+Bechtel India
+Bechtel
+Arcadis Global Excellence Centre
+Saint-Gobain
+3M India Tech Center
+Roche Information Solutions
+Sanofi Global Services
+Sanofi
+Eli Lilly Capabilities India
+Eli Lilly Capabilities
+Bristol Myers Squibb
+BMS
+Johnson & Johnson Technology
+Medtronic Engineering & Innovation Center
+Stryker Global Technology Centre
+Stryker Global
+Sutherland Digital
+Trianz
+Nagarro Enterprise Services
+ValueLabs
+Innover Digital
+Neev
+QBurst
+Calsoft
+GS Lab
+Cybage Software
+InfoVision
+Sogeti
+Luxoft
+CAMS
+Computer Age Management Services
+KFin Technologies
+NPCI
+CDSL
+NSDL
+BSE
+NSE Technology
+PB Fintech
+Zeta
+Vanguard
+LPL Financial
+The Standard
+Heineken Business Services India
+Heineken Business Services
+QAD Redzone
+Billtrust
+Itineris
+Syensqo
+Costco IT
+Tech Center
+McDonald's GCC
+McDonald's
+L'Oréal GCC
+L'Oréal
+Officeworks Tech Hub
+Officeworks
+Ferguson Digital Engineering
+HCA Healthcare
+Cohere Health
+Lonza
+Deepwatch
+Sonatype
+Litmos
+Best Buy Global Tech Hub
+Best Buy Global
+Carlsberg Group GCC
+Carlsberg Group
+Liebherr
+ArcelorMittal Digital
+DAMAC Group Digital
+Western Union
+NICE
+LiveRamp
+Comscore
+Iron Mountain Tech
+Aspen Technology
+KLA Corporation
+Motorola Solutions
+Labcorp
+Cargill Business Services
+Airbus
+Scopely
+CloudSEK
+Infocusp Innovations
+Capco
+Jefferies India
+Jefferies
+Huron
+Curriculum Associates
+5C Network
+Eloelo Group
+Evora IT Solutions
+Algoleap Technologies
+nCircle Tech
+Trigent Software
+Celebal Technologies
+Polestar Solutions
+Ganit
+Manthan
+Algonomy
+Bristlecone
+Majesco
+Hexagon Capability Center
+Hexagon
+Celsior
+Pyramid Consulting
+Tavisca
+Nagarro Digital Ventures
+MResult
+Aays Analytics
+RazorpayX
+Thirdwatch
+Darwinbox Analytics
+DevRev
+KPIT Digital
+Spark
+TVS Digital
+Mahindra Digital Engine
+Tata Digital
+Reliance Jio Platforms
+Bajaj Finserv Health
+Direct
+HDFC Ergo Digital
+ICICI Lombard Tech
+IndiGo Digital
+InterGlobe Tech
+Goibibo Tech
