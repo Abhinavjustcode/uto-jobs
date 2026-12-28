@@ -2066,431 +2066,547 @@ Typeface
 Exponent
 Zinc
 JioHotstar
-Nihilent
-Cigniti Technologies
-Cigniti
-Xoriant
-Kellton
-Kellton Tech
-Kellton Tech Solutions
-Datamatics
-eInfochips
-eInfochips (An Arrow Company)
-Harman Connected Services
-HARMAN
-Harman International
-Apexon
-Hinduja Tech
-Quest Global Engineering
-L&T Technology Services Limited
-LTTS
-Infinite
-Target in India
-Walmart
-Walmart Global Tech India
-Tesco Bengaluru
-Tesco
-Tesco Technology
-JCPenney India
-JCPenney
-Levi Strauss & Co.
-Levi Strauss
-Levi's
-PepsiCo
-PepsiCo Global Business Services
-Mondelez
-Mondelez International
-Mondelēz International
-AB InBev
-AB InBev GCC India
-Anheuser-Busch InBev
-Diageo
-Diageo Business Services
-Shell
-Shell Business Operations
-Chevron
-Chevron ENGINE
-BP Business Solutions
-bp
-ExxonMobil
-ExxonMobil Global Business Center
-DHL IT Services
-DHL
-UPS
-UPS Technology Center
-Allianz Technology
-Allianz Services
-Allianz
-Swiss Re
-Zurich Insurance
-Zurich
-AXA XL
-AXA XL India
-MetLife
-MetLife Global Operations Support Center
-MetLife GOSC
-TransUnion
-TransUnion CIBIL
-Synchrony
-Synchrony Financial
-Northern Trust
-The Northern Trust Company
-Sirion
-SAP Labs
-HPE
-Dell Technologies
-DXC Technology
-Tata Consultancy Services
-Deloitte USI
-India
-PwC Acceleration Center
-EY GDS
-KPMG Global Services
-Red Hat
-Kyndryl
-Apptio
-F5 Networks
-Hitachi Vantara
-Check Point Software
-Akamai Technologies
-Trellix
-Teradata
-Informatica
-Boomi
-Cloudera
-Dynatrace
-Pegasystems
-Pega
-Manhattan Associates
-Blue Yonder
-Coupa Software
-BMC Software
-OpenText
-Synopsys
-Cadence Design Systems
-Arm
-Micron Technology
-NXP Semiconductors
-Microchip Technology
-EPAM Systems
-Globant
-Slalom
-Nagarro
-Virtusa
-Hexagon R&D India
-Hexagon R&D
-Siemens Digital Industries Software
-Boeing India Engineering & Technology Centre
-Boeing
-Rolls-Royce R2 Data Labs
-GE Digital
-GE Vernova
-HERE Technologies
-Dassault Systèmes
-PTC
-MathWorks
-CNH India Technology Center
-CNH
-LogicMonitor
-New Relic
-SonarSource
-Kong
-JFrog
-BNY
-State Street
-NatWest Group
-RBS
-Barclays Global Service Centre
-Societe Generale GSC
-UBS Business Solutions
-FIS
-Fiserv
-Broadridge Financial Solutions
-Philips Innovation Campus
-Target in
-Lowe's India
-Guidewire Software
-Duck Creek Technologies
-IQVIA
-Fulcrum GT
-Zynga
-Amadeus Labs
-Sabre Corporation
-Rippling
-Gainsight
-Factspan Analytics
-EXL Analytics
-Analyttica Datalab
-C5i
-Ugam
-Kenvue
-FedEx ACC
-Evernorth
-CIBC India
-CIBC
-MUFG Global Service
-MGS
-TMUS Global Solutions
-Marriott Tech Accelerator
-Inspire Brands
-Prudential Services India
-Prudential Services
-Schneider Electric Software India
-Schneider Electric
-TE Connectivity Services
-Bottomline Technologies
-Robert Bosch
-BGSW
-Maersk Global Service Centres
-LSEG
-London Stock Exchange Group
-S&P Global
-Moody's Analytics
-Equifax India
-Equifax
-Experian India
-Experian
-NielsenIQ
-R Systems
-Nucleus Software
-Aptean
-UST
-Infogain
-Altimetrik
-Sutherland Global
-Conduent
-Teleperformance
-TP Digital
-Concentrix
-TresVista
-RocSearch
-Ericsson Global India
-Ericsson Global
-Nokia Global Services
-Comviva
-Keller Schroeder
-L&T-SuFin
-L&T Technology Services Digital
-Target Enterprise Analytics
-Levi Strauss & Co. Tech Hub
-Mondelez Digital Services
-SBO
-Swiss Re Global Business Solutions
-Swiss Re Global
-Zurich Insurance GCC
-TransUnion GCC
-Mastercard Tech Hub
-Visa Inc. India
-Visa Inc.
-Qlik
-Alteryx
-Talend
-Progress Software
-Micro Focus
-TIBCO
-Software AG
-SolarWinds
-Veritas Technologies
-NetScout
-Dun & Bradstreet
-D&B
-FactSet
-Morningstar
-MSCI
-Crisil
-ICRA Analytics
-Verisk Analytics
-SunGard
-ION Group
-Euronet Worldwide
-Alstom Digital
-Wabtec Corporation
-Cummins India Tech Center
-Cummins
-John Deere Technology Center
-John Deere
-Caterpillar
-Eaton India Innovation Center
-Eaton
-Honeywell Technology Solutions
-Collins Aerospace
-ZF India Tech Center
-Continental Technical Center
-Mahindra Logistics Tech
-Fareportal
-RateGain
-C.H. Robinson Tech Hub
-C.H. Robinson
-DP World Tech
-Veeva Systems
-Athenahealth
-Change Healthcare
-Waystar
-Episource
-Novartis Corporate Center
-AstraZeneca India GCC
-AstraZeneca
-GSK Global Capability Centre
-Ivalua
-Zycus
-Forrester Research
-Anthology
-D2L
-Cornerstone OnDemand
-UKG
-Ultimate Kronos Group
-ADP India
-ADP
-Ceridian
-Dayforce
-Cvent
-Highspot
-Seismic
-Vymo
-Ciena
-Ribbon Communications
-Mavenir
-Radisys
-Airtel Digital
-Wynk
-Viacom18
-JioCinema Tech
-Infinera
-CommScope
-Extreme Networks
-Marvell Technology
-MediaTek
-STMicroelectronics
-Infineon Technologies
-Renesas Electronics
-AtkinsRéalis
-WSP India
-WSP
-Jacobs Engineering
-Bechtel India
-Bechtel
-Arcadis Global Excellence Centre
-Saint-Gobain
-3M India Tech Center
-Roche Information Solutions
-Sanofi Global Services
-Sanofi
-Eli Lilly Capabilities India
-Eli Lilly Capabilities
-Bristol Myers Squibb
-BMS
-Johnson & Johnson Technology
-Medtronic Engineering & Innovation Center
-Stryker Global Technology Centre
-Stryker Global
-Sutherland Digital
-Trianz
-Nagarro Enterprise Services
-ValueLabs
-Innover Digital
-Neev
-QBurst
-Calsoft
-GS Lab
-Cybage Software
-InfoVision
-Sogeti
-Luxoft
-CAMS
-Computer Age Management Services
-KFin Technologies
-NPCI
-CDSL
-NSDL
-BSE
-NSE Technology
-PB Fintech
-Zeta
-Vanguard
-LPL Financial
-The Standard
-Heineken Business Services India
-Heineken Business Services
-QAD Redzone
-Billtrust
-Itineris
-Syensqo
-Costco IT
-Tech Center
-McDonald's GCC
-McDonald's
-L'Oréal GCC
-L'Oréal
-Officeworks Tech Hub
-Officeworks
-Ferguson Digital Engineering
-HCA Healthcare
-Cohere Health
-Lonza
-Deepwatch
-Sonatype
-Litmos
-Best Buy Global Tech Hub
-Best Buy Global
-Carlsberg Group GCC
-Carlsberg Group
-Liebherr
-ArcelorMittal Digital
-DAMAC Group Digital
-Western Union
-NICE
-LiveRamp
-Comscore
-Iron Mountain Tech
-Aspen Technology
-KLA Corporation
-Motorola Solutions
-Labcorp
-Cargill Business Services
-Airbus
-Scopely
-CloudSEK
-Infocusp Innovations
-Capco
-Jefferies India
-Jefferies
-Huron
-Curriculum Associates
+Crossing Hurdles
+Mercor
+DataAnnotation
+Outlier
+Scale AI
+Labelbox
+Alignerr
+Appen
+TELUS Digital
+Innodata
+Welocalize
+OneForma
+Centific
+Surge AI
+micro1
+Invisible Technologies
+Handshake AI
+AfterQuery
+Snorkel AI
+Toloka
+Remotasks
+Hive
+Sama
+CloudFactory
+iMerit
+SuperAnnotate
+Encord
+Prolific
+RWS
+Sutherland
+Karya
+Soul AI
+Deccan AI
+Braintrust
+Lemon.io
+Third Bridge
+Guidepoint
+AlphaSights
+Capvision
+TransPerfect
+Keywords Studios
+HumanSignal
+Roboflow
+Playment
+&Me
+10 Minute School
+100ms
+100x
+10club
+1st Consult Technologies Private Ltd
+1to1help
+2070 Health
+23.4
+256 Bits Studio
+2Ballz
+314e
+360Customizer
+365Veda
+3D Foundry Tech
+3DAILY
+3R Zerowaste
+42 Cards
+42Apeironanta Technologies
+4Climate
+4DeAutomotive
+4thWheel
+50Fin
 5C Network
-Eloelo Group
-Evora IT Solutions
-Algoleap Technologies
-nCircle Tech
-Trigent Software
-Celebal Technologies
-Polestar Solutions
-Ganit
-Manthan
-Algonomy
-Bristlecone
-Majesco
-Hexagon Capability Center
-Hexagon
-Celsior
-Pyramid Consulting
-Tavisca
-Nagarro Digital Ventures
-MResult
-Aays Analytics
-RazorpayX
-Thirdwatch
-Darwinbox Analytics
-DevRev
-KPIT Digital
-Spark
-TVS Digital
-Mahindra Digital Engine
-Tata Digital
-Reliance Jio Platforms
-Bajaj Finserv Health
-Direct
-HDFC Ergo Digital
-ICICI Lombard Tech
-IndiGo Digital
-InterGlobe Tech
-Goibibo Tech
+5ire
+80 Wash
+82 East
+88 Pictures
+88academics
+91 Cycles
+A Toddler Thing
+A3 Remote Monitoring Technologies
+A3 Tech India
+A3Gate Security Solutions Pvt Ltd
+AACGF Solutions
+Aadigra
+Aadvik
+Aampe
+Aana Crop
+AANURA
+AapkaPainter
+Aarav Unmanned Systems
+Aaray Health Solutions
+Aarca Research
+Aarna Biomedical
+Aarush Eco Tech
+Aarxz
+Aas Vidyalaya
+Aasaan Will
+Aathma Pranavaayu
+Aaum Analytics
+Aavritti Technologies
+AAYAN SM INDIA PRIVATE LIMITED
+Abani Fragrances
+ABC Fitness Academy
+abCoffee
+Abda Digital Pvt Ltd
+Abee Research Labs
+Abhimony Solutions Private Limited
+Abhyaz
+Abira
+Abira Creations Private Limited
+AbleCredit
+ABLEPRO SOLUTIONS PVT. LTD.
+Absolute
+Abyom Spacetech
+Abyom SpaceTech and Defence
+Accelero
+Accelo Innovation
+Accelpro Technologies
+Accio Robotics
+AccioJob
+Accounting Baba
+Ace Blend
+Ace Micromatic
+Acenra AI
+AceVector
+Acquafront
+Actlogica
+Acubiosys
+Acuradyne Medical Systems
+Acutus AI Insights Private Limited
+Acuwin Solutions Private Limited
+Acviss Technologies
+Adagrad
+Adalat AI
+ADAM MUSHROOMS PRIVATE LIMITED
+ADAPT MOTORS
+Adiabatic Technologies
+AdilQadri
+Adjoint Technologies
+AdMAVIN
+Adonmo
+Adopt AI
+ADPList
+adpulsedigital
+Adroks IT Solutions
+AdsJinni AI
+Adsys
+Adsys MedTech
+Advanced Renewable Tandem-Photovoltaics
+Advanced Renewable Tandem-Photovoltaics India Pvt Ltd
+Advay Labs Private Limited
+Advick Agventure
+Adviserz
+Adya AI
+Adya AI Labs
+Adyaway
+Adzip Technologies Pvt Ltd
+Aeglepro
+Aemon.ai
+Aeria
+AERO2ASTRO
+Aerobos
+Aeroin SpaceTech
+Aeronero Solutions
+Aerospike
+Aerosys Aviation India
+AEROWORKS DRONE TECHNOLOGIES PRIVATE LIMITED
+Aether Biomedical
+Aethrone Aerospace
+Aexo Aerospace
+AEye SoftLabs Private Limited
+Affluence Infosystems
+Affluense AI
+Aforro
+Afresh Technology Solutions
+Aftermarkett
+Agam AgriTech LLP
+Agatsa
+Agent42 Labs
+AGG Technology
+Aggois
+Agilitas
+Aglo
+AGMOVE ROBOTICS INDIA PVT LTD
+Agnihotri Aerospace
+AGNIT Semiconductors
+Agnitech Forge
+Agrani Labs
+Agrex Technologies
+Agribridge India
+AgriCPS
+AgricTools
+Agricultural Catalyst
+Agrigator
+Agrilectric
+Agrim
+AgriPal Farm Solutions Private Limited
+AgriPilot.ai
+AGRIVITALS INNOVATION
+AGRO RANGERS
+Agro2o
+Agrograde
+Agrolense AI
+Agrosil
+Agrosperity
+Agrowsure Innovations
+Agrowtein labs
+AGRYTHM TECHNOLOGIES PRIVATE LIMITED
+AGSO Agrosoldier
+AGVS Enterprises
+AHA Taxis
+Ahammune Biosciences
+Ai Aerial Dynamics
+AI Cars
+Ai Health Highway
+AI Healthway
+AI Kavach
+AI Planet
+AI Rudder
+Aibono
+Aiborne Tech
+Aicade
+AIDAN
+AidenAI
+Aigenc.ai
+Aignosis
+Aikenist
+AIKing Solutions
+Aikyam Sports Science
+AIOTEL
+Air OK Technologies
+AIR Trading
+AIRA Edtech
+Airblack
+Airbook
+Airbotix
+Aireal Automation
+Airfi
+Airmeet
+Airolabs Technologies Pvt Ltd
+Aironc Health Technologies
+AIRTH Research
+Airtribe
+AISHWI Technologies
+AiSteth
+Ajivam Water
+Akairis Private Limited
+AkashaLabdhi
+Akin Analytics Solutions
+Akridata
+Akshayakalpa
+Aktoria Robotics
+Akumentis Healthcare
+Alaro
+Albatross Energetics
+Albuminova Biotech
+Alchemic
+Alchemyst AI
+aldaa
+Alexapath
+Alfaleus Technology
+Alfaseyera
+Algomox
+Algosurg
+Algosurg Inc
+AlgoTest
+Aliste Technologies
+Alle
+AllHome
+Allo Health
+Allround
+AllSecureX
+Alma
+AlmaBetter
+AlmaConnect
+AlmaShines
+Alpes.ai
+Alpha Nodus
+Alpino
+Alpyne Labs
+Alt Mat
+Altanostics Labs
+Altersage Innovations
+Althion Tech Innovations
+AltM
+Altor
+AlwayzON
+Amagi Media Labs
+Amaha
+Ambak
+Ambit Semiconductors
+Ambitio
+Ameliorate Biotech
+Amicco
+Ammsemi
+Amnivor Medicare
+Amore Gelato
+Amounee
+AmpereHour Energy
+Amplearth
+Amplepac
+Amplify Mart
+AMRITATTAVA NUTRITION PRIVATE LIMITED
+Amritatva
+Amrutam
+AMTO Innovations
+Amura
+Amwoodo
+Amyra Farms
+Amyscan Healthcare
+ANA PlayLabs Global Private Limited
+Anahad
+Analytics Vidhya
+Ananant Systems
+Anantvarsha Agrotechnologies LLP
+Anar
+Anatomech
+AND ENTERPRISE
+AnduraX
+Angirus
+Angirus IND
+Angoor AI
+Angrakhaa
+Animall
+Anime Devta
+Anjamma Healthcare
+AnKa SumMor
+Anko
+Anmasa
+Annie
+Anniyam
+Anniyam Payment Solutions Pvt Ltd
+Anonymous Labs
+Anscer Robotics
+Antarctica Global
+Anteelo
+AntEngage Technology
+Anthem Biosciences
+Anthyesti
+Antino
+Antino Labs
+Antinorm
+Antropi Robotics
+Ants Ceramics
+AntWalk
+Anucharith Innovations Pvt Ltd
+Anuna Labs
+Anveshan
+AnyD Materials
+Anyway.ai
+AOBA
+Aoki Mobility
+Aonami
+APAC Financial Services
+Apcegen Technologies
+ApClub
+Apeiro Energy
+Apeiron Mobility
+APGSIGHT TRANSPORTATION PRIVATE LIMITED
+APM Medichem
+Apna
+Apna Mart
+ApniBus
+Apollo.io
+Apollyon Dynamics
+AppFabs
+Appin Green
+Applied Aero Labs
+AppMySite
+Appnovation Technology Solution
+AppSentinels
+AppsForBharat
+Appspace innovation
+Apptile
+Apratima Biosolutions
+APSR TECHNOLOGIES PRIVATE LIMITED
+Aqua Exchange Agritech
+AquaAirX
+AQUAAIRX AUTONOMOUS SYSTEMS PRIVATE LIMITED
+AquaExchange
+Aquapulse
+Aquasynthesis private limited
+Araciv Technologies
+Arata
+Arboreal
+Arboreum
+ARC
+Arcab
+Archgen
+Archgen Labs
+Ardent Privacy
+Areete
+Aretto
+Argatin
+Argelee Sustainable Innovation
+Ariano Instruments
+Arintra
+Arion Business Services Private Limited
+Ariro
+Ariro Toys
+Arishti CyberTech
+Arista Vault
+Arivihan
+ArkaShine Innovations Pvt Ltd
+Arkin Labs
+Arkin Net
+ARKISION AI PRIVATE LIMITED
+Arkle Energy
+Armory
+Arnatura
+Arno AI
+Arogyam Medisoft Solution
+Aroleap
+Aroop India
+ARRCOAT
+Arrively Technologies
+Arrowhead
+Arthan
+Arthum
+Articulus
+Articulus Surgical
+Artikate Studio
+Artinci
+Artium
+Artivatic
+Artyem Care
+Aryaka
+Asatrobo
+ASBL
+Ascent City Technologies
+Ascent Health & Wellness Solutions
+Asets
+Asharika Crops Private Limited
+Ashield Technologies
+Ashva Wearable Technology
+AskNicely
+Aspecto Technologies
+Aspera
+Aspirebuzz
+ASR Infratech
+AssetPlus
+Assiduus Global
+Assystant
+AstraYAN
+Astrikos
+Astrix
+ASTRM
+ASTRM Intelligence Labs
+Astrobase
+Astrogate
+Astrome Technologies
+Astrophel Aerospace
+Astrotalk
+Asymmetric Labs
+Ati Motors
+Atlas
+Atlys
+Atmosphere Kombucha
+Atmospheric Flight Technologies
+Atomberg
+Atomicwork
+Atomstate
+AttentionTag
+Attero
+Atypical Advantage
+Aubotz Labs
+Auckam Technologies
+Auflows CardioTech
+Augle AI
+Augmented Byte
+Augr Shop
+August AI
+Aukera
+AULE SPACE TECHNOLOGIES PRIVATE LIMITED
+Aulfybn Professional max Pvt Ltd
+Auli Lifestyle
+Aumsat Technologies
+Aura Smart
+Aural Essence
+Aurassure
+AURIC
+Auroscale
+Aurva
+Aurvia
+Autobot Energy
+Autobot Industries
+Autodraft AI
+Automovill
+Autoninja
+Autoyos Private Limited
+Autter
+Auxilo
+AuxoAI
+Avammune Therapeutics
+Avanijal Agri Automation
+Avarta
+Avasar
+Avataar
+Avenues AI
+Avidia Labs
+Avimee Herbal
+Avinya Neurotech
+AvinyaSQ Technologies Private Limited
+Avishkaar
+Avni
+Avni Wellness
+Avoca AI
+Avoma
+Avris
+Avysh
+Awaaz.De
+Away AI
+Awenest
+Awiros
+Awsum
+Axai
+Axial Aero
+Axio Biosolutions
+Axom Farm Machinery
+Axten Hospitals
+Ayata Intelligence
+Ayati Devices
+Ayna
+Ayr Energy
+Ayu Devices
+Ayu Health
+Ayukriyam
+AyuRythm
+AyushPay
+AyuSynk
+Ayuvya
+Azani
+Azodha
+Azooka
+B Cell Biologics
+B Cell Biologics India Private Limited
+B:Live
+BAA BREW ENTERTAINMENT LLP
+Baansuli
+BAAS Technologies
+Baaya Design
+Baaz
+Baaz Bikes
+Babblebots.AI
+Babblebots.AI Inc
+BabyAmore
+BabyChakra
+BabyOrgano
