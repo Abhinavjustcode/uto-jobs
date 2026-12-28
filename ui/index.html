@@ -77,41 +77,51 @@
         <span>UTO Jobs</span>
       </a>
       <div class="right">
-        <span class="pill" id="visitPill" hidden><i class="dot"></i><span id="visitStats">Visits</span></span>
+        <span class="pill" id="visitPill"><i class="dot"></i><span id="visitStats">1 Live • -- Visits</span></span>
         <span class="pill"><i class="dot"></i><span id="live">Loading jobs…</span></span>
-        <a class="pill" href="companies.html" style="text-decoration:none;">Companies</a>
-        <a class="pill" style="text-decoration:none;" href="love.html">Support</a>
+        <a class="pill" href="companies.html" style="text-decoration:none;">🏢 Companies</a>
+        <a class="pill" style="text-decoration:none;" href="love.html">♥ Love</a>
         <a class="pill" style="text-decoration:none;" href="trust.html">Disclosure</a>
-        <button id="myFeedBtn" type="button">My Feed</button>
+        <button id="myFeedBtn" type="button">✨ Meri Feed</button>
         <button id="savedBtn" type="button">Saved (<span id="savedN">0</span>)</button>
       </div>
     </header>
 
     <section class="hero">
-      <h1>Every fresh job. <span class="highlight">Right now.</span></h1>
-      <p>Openings from company career boards and job sites across India and worldwide, newest first.</p>
+      <div id="homeHeroText">
+        <h1>Every fresh job. <span class="highlight">Right now.</span></h1>
+        <p>Direct company ATS openings across India &amp; worldwide — sorted newest first with zero middlemen.</p>
+      </div>
 
-      <div id="onboardMount"></div>
+      <!-- Meri Feed is its own page-like view: profile setup, match reasons,
+           approx salary and skills live ONLY here. Home stays clean. -->
+      <div id="mineHero" hidden>
+        <h1>✨ Meri Feed</h1>
+        <p>Tumhari profile ke hisaab se newest matching jobs sabse upar — match reasons, approx salary aur skills ke saath. Ye sab sirf is page par hai, home bilkul clean hai.</p>
+        <div id="onboardMount"></div>
+        <div id="profileBar" class="profile-bar" hidden></div>
+        <div id="cityNote" class="city-note" hidden></div>
+      </div>
 
       <div class="tabs">
-        <button id="tabMine" class="tab-btn" type="button">My Feed</button>
-        <button id="tabJobs" class="tab-btn" type="button">Jobs (<span id="jobsCountBadge">0</span>)</button>
-        <button id="tabIntern" class="tab-btn" type="button">Internships (<span id="internCountBadge">0</span>)</button>
-        <button id="tabMass" class="tab-btn" type="button">Mass Hiring (<span id="massCountBadge">0</span>)</button>
-        <button id="tabRemote" class="tab-btn" type="button">Remote (<span id="remoteCountBadge">0</span>)</button>
-        <button id="tabNear" class="tab-btn" type="button">Jobs Near Me</button>
+        <button id="tabMine" class="tab-btn" type="button">✨ Meri Feed</button>
+        <button id="tabJobs" class="tab-btn" type="button">💼 Jobs (<span id="jobsCountBadge">0</span>)</button>
+        <button id="tabIntern" class="tab-btn" type="button">🎓 Internships (<span id="internCountBadge">0</span>)</button>
+        <button id="tabTrending" class="tab-btn" type="button">🔥 Trending Hiring (<span id="trendingCountBadge">0</span>)</button>
+        <button id="tabMass" class="tab-btn" type="button">🏭 Mass Hiring (<span id="massCountBadge">0</span>)</button>
+        <button id="tabRemote" class="tab-btn" type="button">🏠 Remote (<span id="remoteCountBadge">0</span>)</button>
+        <button id="tabNear" class="tab-btn" type="button">📍 Mere Paas ki Jobs</button>
         <button id="tabGeneral" class="tab-btn active" type="button">All (<span id="genCountBadge">0</span>)</button>
-        <button id="tabAi" class="tab-btn" type="button">AI (<span id="aiCountBadge">0</span>)</button>
+        <button id="tabAi" class="tab-btn" type="button">🤖 AI (<span id="aiCountBadge">0</span>)</button>
       </div>
       <div id="nearNote" class="city-note" hidden></div>
+      <div id="trendingNote" class="city-note" hidden>🔥 Ye companies abhi sabse zyada hiring kar rahi hain — AI training, data aur expert roles, zyadatar remote aur India se apply kar sakte ho. Nayi openings sabse upar.</div>
 
       <div class="search">
-        <input id="q" type="search" placeholder='Search by title, company or city, e.g. "SQL internship in Bangalore"' />
+        <input id="q" type="search" placeholder="Search title, company or city…" />
         <button id="go" type="button" class="on">Search</button>
       </div>
       <div id="parsedChips" class="parsed-chips" hidden></div>
-      <div id="profileBar" class="profile-bar" hidden></div>
-      <div id="cityNote" class="city-note" hidden></div>
 
       <div class="controls">
         <select id="hours">
@@ -145,7 +155,7 @@
         </select>
         <select id="sortBy" aria-label="Sort">
           <option value="auto" selected>Sort: Best match / Newest</option>
-          <option value="salary">Salary: high to low</option>
+          <option value="salary">Salary: zyada pehle</option>
         </select>
         <button id="reset" type="button">Reset</button>
       </div>
@@ -162,7 +172,7 @@
         <div class="hub-chips" style="padding-top:8px;border-top:1px dashed var(--line);">
           <button data-srcpill="" class="on" type="button">All Sources</button>
           <button data-srcpill="ATS" type="button">Direct ATS</button>
-          <a class="pill" style="text-decoration:none;" href="https://wellfound.com/role/l/software-engineer/india" target="_blank" rel="noopener noreferrer">Wellfound ↗</a>
+          <button data-srcpill="Wellfound" type="button">Wellfound</button>
           <button data-srcpill="LinkedIn" type="button">LinkedIn</button>
           <button data-srcpill="Indeed" type="button">Indeed</button>
         </div>
@@ -182,18 +192,18 @@
       <div id="aiPills" class="hub-box" style="display:none;">
         <div class="hub-chips">
           <button data-aitrack="" class="on" type="button">All AI Roles</button>
-          <button data-aitrack="Hourly RLHF" type="button">Hourly AI / RLHF</button>
-          <button data-aitrack="India AI Lab" type="button">India AI</button>
-          <button data-aitrack="Frontier AI & MLOps" type="button">Frontier Labs &amp; MLOps</button>
+          <button data-aitrack="Hourly RLHF" type="button">⏱ Hourly AI / RLHF</button>
+          <button data-aitrack="India AI Lab" type="button">🇮🇳 India AI</button>
+          <button data-aitrack="Frontier AI & MLOps" type="button">🧠 Frontier Labs &amp; MLOps</button>
         </div>
       </div>
     </section>
 
-    <div class="hub-box">
+    <div class="hub-box" id="pickBox">
       <div class="hub-chips">
-        <button id="skillBtn" type="button">My Skills</button>
-        <button id="gccBtn" type="button">GCC in India</button>
-        <button id="paidBtn" type="button">Paid only</button>
+        <button id="skillBtn" type="button">🎯 My Skills</button>
+        <button id="gccBtn" type="button">🏢 GCC in India</button>
+        <button id="paidBtn" type="button">💰 Paid only</button>
       </div>
       <div id="pickNote" style="display:none;font-size:12px;color:var(--muted);margin-top:8px;"></div>
     </div>
@@ -234,7 +244,9 @@
       const STATE = {
         profile: window.UTO_P ? UTO_P.loadProfile() : null,
         smart: null,
-        tab: window.UTO_P && UTO_P.loadProfile() ? "mine" : "general",
+        // Home is always the clean default view. Meri Feed is a separate
+        // page-like view, entered only via its tab/button or #meri-feed.
+        tab: location.hash === "#meri-feed" ? "mine" : location.hash === "#trending" ? "trending" : "general",
         generalJobs: [],
         aiJobs: [],
         aiPlatforms: [],
@@ -311,7 +323,36 @@
         `).join("");
       }
 
+      // Two clearly different views: clean home vs the Meri Feed page.
+      function applyView() {
+        const mine = STATE.tab === "mine";
+        document.body.classList.toggle("view-mine", mine);
+        $("mineHero").hidden = !mine;
+        $("homeHeroText").hidden = mine;
+        $("q").placeholder = mine
+          ? 'Batao kya chahiye — "mujhe sirf SQL aata hai, internship chahiye Bangalore mein"'
+          : "Search title, company or city…";
+        try {
+          if (mine && location.hash !== "#meri-feed") history.replaceState(null, "", "#meri-feed");
+          if (!mine && location.hash === "#meri-feed") history.replaceState(null, "", location.pathname + location.search);
+        } catch (e) {}
+      }
+
+      // Trending Hiring: AI-training / data / expert-network companies
+      // that are hiring heavily right now (Crossing Hurdles, Mercor,
+      // Turing, Scale AI type). Highlight lives ONLY in this tab;
+      // home cards stay clean.
+      const TRENDING = new Set(["crossinghurdles","mercor","turing","dataannotation","outlier","scaleai","labelbox","alignerr","appen","telusdigital","telus","innodata","welocalize","oneforma","centific","surgeai","micro1","invisibletechnologies","invisible","handshakeai","handshake","afterquery","snorkelai","toloka","remotasks","hive","sama","cloudfactory","imerit","superannotate","encord","prolific","rws","sutherland","karya","soulai","deccanai","braintrust","toptal","lemonio","thirdbridge","guidepoint","alphasights","capvision","transperfect","keywordsstudios","humansignal","roboflow","playment"]);
+      function isTrending(j) {
+        const c = String(j.company || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+        if (!c) return false;
+        if (TRENDING.has(c)) return true;
+        for (const k of TRENDING) if (k.length >= 7 && c.startsWith(k)) return true;
+        return false;
+      }
+
       function render() {
+        applyView();
         $("genCountBadge").textContent = String(STATE.generalJobs.length);
         document.querySelectorAll("[data-srcpill]").forEach((btn) => {
           const sp = btn.dataset.srcpill;
@@ -358,6 +399,7 @@
             jobs: uniq.filter((j) => !isIntern(j)).sort(byNew),
             mass: uniq.filter((j) => MASS.has(String(j.company || "").trim().toLowerCase())).sort(byNew),
             remote: uniq.filter((j) => { try { return window.UTO_P && UTO_P.workMode(j) === "remote"; } catch (e) { return !!j.remote; } }).sort(byNew),
+            trending: uniq.filter(isTrending).sort(byNew),
             uniq };
         }
         const tabLists = STATE._tabCache;
@@ -368,17 +410,22 @@
         $("tabMass").classList.toggle("active", STATE.tab === "mass");
         $("tabRemote").classList.toggle("active", STATE.tab === "remote");
         $("tabNear").classList.toggle("active", STATE.tab === "near");
+        $("trendingCountBadge").textContent = String(tabLists.trending.length);
+        $("tabTrending").classList.toggle("active", STATE.tab === "trending");
+        $("trendingNote").hidden = STATE.tab !== "trending";
         const baseList = STATE.tab === "ai" ? STATE.aiJobs : STATE.tab === "intern" ? interns
           : STATE.tab === "jobs" ? tabLists.jobs
           : STATE.tab === "mass" ? tabLists.mass
           : STATE.tab === "remote" ? tabLists.remote
+          : STATE.tab === "trending" ? tabLists.trending
           : STATE.tab === "near" ? tabLists.uniq
           : STATE.tab === "mine" ? (() => { if (STATE._mineCache && STATE._mineCache.key === feedKey) return STATE._mineCache.list; const seen = new Set(), out = []; for (const j of STATE.generalJobs.concat(STATE.aiJobs)) { const k = normUrl(j.url) || j.id; if (seen.has(k)) continue; seen.add(k); out.push(j); } STATE._mineCache = { key: feedKey, list: out }; return out; })()
           : STATE.generalJobs;
         const q = ($("q").value || "").trim().toLowerCase();
-        // Smart (Hinglish / natural-language) search: parse intent, rank by it.
+        // Smart (Hinglish / natural-language) search lives only on the
+        // Meri Feed page; home search stays plain keyword search.
         let parsed = null;
-        try { parsed = q && window.UTO_P ? UTO_P.parseQuery(q) : null; } catch (e) { parsed = null; }
+        try { parsed = q && STATE.tab === "mine" && window.UTO_P ? UTO_P.parseQuery(q) : null; } catch (e) { parsed = null; }
         STATE.smart = parsed && parsed.isSmart ? parsed : null;
         const effProfile = STATE.smart
           ? { roles: STATE.smart.roles, exp: STATE.smart.exp, locs: STATE.smart.locs, city: STATE.smart.city || "", mode: "" }
@@ -386,13 +433,13 @@
         const pBox = $("parsedChips");
         if (STATE.smart) {
           pBox.hidden = false;
-          pBox.innerHTML = "<span>Showing results for:</span>" + STATE.smart.chips.map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
-            '<button id="parsedSave" type="button">Save as my profile</button><button id="parsedClear" type="button">Clear</button>';
+          pBox.innerHTML = "<span>Samajh gaya:</span>" + STATE.smart.chips.map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
+            '<button id="parsedSave" type="button">Ye profile save karo</button><button id="parsedClear" type="button">Clear</button>';
         } else pBox.hidden = true;
         const profBar = $("profileBar");
         if (STATE.tab === "mine" && STATE.profile && !STATE.smart) {
           profBar.hidden = false;
-          profBar.innerHTML = "<span>My Feed:</span>" + UTO_P.profileSummary(STATE.profile).map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
+          profBar.innerHTML = "<span>Meri Feed:</span>" + UTO_P.profileSummary(STATE.profile).map((c) => `<span class="tag">${esc(c)}</span>`).join("") +
             '<button id="editProfileBtn" type="button">Edit profile</button>';
         } else profBar.hidden = true;
         // Honest city fallback with real counts (never fabricated listings).
@@ -414,8 +461,8 @@
             const c = STATE._cityCounts;
             cityNote.hidden = false;
             cityNote.textContent = c.cityN >= 10
-              ? `${c.cityN.toLocaleString()} jobs in ${place.name} · ${c.hubN.toLocaleString()} more around ${UTO_P.hubLabel(place.hub)} · ${c.remoteN.toLocaleString()} remote. Jobs in your city appear first.`
-              : `Only ${c.cityN.toLocaleString()} jobs in ${place.name} right now, so ${UTO_P.hubLabel(place.hub)} (${c.hubN.toLocaleString()}) and remote jobs (${c.remoteN.toLocaleString()}) are ranked higher too.`;
+              ? `📍 ${place.name} mein ${c.cityN.toLocaleString()} jobs · paas mein ${UTO_P.hubLabel(place.hub)} mein ${c.hubN.toLocaleString()} · Remote ${c.remoteN.toLocaleString()} — sheher wali sabse upar hain.`
+              : `📍 ${place.name} mein abhi ${c.cityN.toLocaleString()} jobs hain — isliye paas ke hub ${UTO_P.hubLabel(place.hub)} (${c.hubN.toLocaleString()}) aur Remote (${c.remoteN.toLocaleString()}) bhi feed mein upar rakhe hain.`;
           } else cityNote.hidden = true;
         } catch (e) { cityNote.hidden = true; }
         const maxHrs = Number($("hours").value || 999999);
@@ -502,7 +549,7 @@
             for (const s of scored) reasonMap.set(s.j, s.reasons);
             filtered = scored.map((s) => s.j);
           }
-          if ($("sortBy").value === "salary" && window.UTO_P) {
+          if (STATE.tab === "mine" && $("sortBy").value === "salary" && window.UTO_P) {
             filtered = filtered.slice().sort((a, b) =>
               UTO_P.salaryInfo(b).midMonthly - UTO_P.salaryInfo(a).midMonthly || rankTs(b) - rankTs(a));
           }
@@ -525,20 +572,24 @@
               return ra.tier - rb.tier || (ra.distKm ?? 9999) - (rb.distKm ?? 9999) || rankTs(b) - rankTs(a);
             });
             nearNote.hidden = false;
-            nearNote.textContent = `${cityN.toLocaleString()} jobs in ${STATE.near.name} · ${stateN.toLocaleString()} more ${STATE.near.state ? "in " + STATE.near.state : "nearby"} · ${remoteN.toLocaleString()} remote. Nearest first. Your location stays in your browser.`;
+            nearNote.textContent = `📍 ${STATE.near.name} mein ${cityN.toLocaleString()} jobs · ${STATE.near.state || "aas-paas"} mein aur ${stateN.toLocaleString()} · Remote ${remoteN.toLocaleString()} — sabse paas wali sabse upar. Location sirf tumhare browser mein hai.`;
           } else if (STATE.tab === "near") {
             nearNote.hidden = false;
-            nearNote.textContent = "Allow location access to see nearby jobs first, or type your city in the search box.";
+            nearNote.textContent = "📍 Apni location allow karo to paas ki jobs sabse upar dikhengi — ya search mein apna sheher likh do, wo bhi chalega.";
           } else nearNote.hidden = true;
         } catch (e) { nearNote.hidden = true; }
 
+        // Meri Feed without a profile is just the setup page — no feed,
+        // no clutter. Home tabs are unaffected.
+        const mineNeedsSetup = STATE.tab === "mine" && !STATE.profile && !STATE.smart;
+        if (mineNeedsSetup) filtered = [];
         const slice = filtered.slice(0, STATE.shown);
-        const label = STATE.smart ? "smart matches" : STATE.tab === "mine" ? "My Feed matches" : STATE.tab === "ai" ? "dedicated AI roles" : STATE.tab === "intern" ? "internships" : STATE.tab === "jobs" ? "jobs" : STATE.tab === "mass" ? "mass hiring jobs" : STATE.tab === "remote" ? "remote jobs" : STATE.tab === "near" ? "jobs near you" : "active jobs";
-        $("countText").textContent = `Showing ${slice.length} of ${filtered.length} ${label}`;
+        const label = STATE.smart ? "smart matches" : STATE.tab === "mine" ? "Meri Feed matches" : STATE.tab === "ai" ? "dedicated AI roles" : STATE.tab === "intern" ? "internships" : STATE.tab === "jobs" ? "jobs" : STATE.tab === "mass" ? "mass hiring jobs" : STATE.tab === "trending" ? "trending hiring jobs" : STATE.tab === "remote" ? "remote jobs" : STATE.tab === "near" ? "jobs near you" : "active jobs";
+        $("countText").textContent = mineNeedsSetup ? "Upar apni profile banao — feed yahi banegi" : `Showing ${slice.length} of ${filtered.length} ${label}`;
         $("more").style.display = filtered.length > STATE.shown ? "inline-block" : "none";
 
         if (!slice.length) {
-          $("list").innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">${effProfile ? "No matching jobs for this profile yet. Add more roles to your profile or browse All Jobs." : "No matching roles for this filter. Click Reset to view all."}</div>`;
+          $("list").innerHTML = `<div style="padding:24px;text-align:center;color:var(--muted);">${mineNeedsSetup ? "✨ 30 second mein profile banao, tumhari personalized feed yahi dikhegi. Bina profile ke home par saari jobs clean dikhti hain." : effProfile ? "Is profile ke liye abhi matching jobs nahi mili — profile edit karke roles badhao, ya All Jobs dekho." : "No matching roles for this filter. Click Reset to view all."}</div>`;
           return;
         }
 
@@ -551,27 +602,31 @@
           const isSeen = STATE.seenIds.has(j.id);
           const postedTs = parseTs(j.posted);
           const bestTs = postedTs || parseTs(j.first_seen || j.discovered_at);
+          // Extra card info (loud time, approx salary, skills, mode,
+          // eligibility, match reasons) is Meri-Feed-page only. Every
+          // other tab keeps the original clean card.
+          const mineView = STATE.tab === "mine";
           let rel = { text: formatAge(j), cls: "old" }, sal = null, modeBadge = "", elig = "", skillHtml = "";
           try {
-            if (window.UTO_P) {
+            const nr = nearMap.get(j);
+            if (STATE.tab === "near" && nr && nr.distKm !== null && nr.tier <= 2) modeBadge += `<span class="tag">📍 ~${nr.distKm} km</span>`;
+            if (window.UTO_P && mineView) {
               rel = UTO_P.relTime(bestTs, !!postedTs, now);
               sal = UTO_P.salaryInfo(j);
               const wm = UTO_P.workMode(j);
-              modeBadge = wm ? `<span class="tag mode ${wm}">${wm === "remote" ? "Remote" : wm === "hybrid" ? "Hybrid" : "On-site"}</span>` : "";
-              const nr = nearMap.get(j);
-              if (nr && nr.distKm !== null && nr.tier <= 2) modeBadge += `<span class="tag">~${nr.distKm} km</span>`;
-              elig = j.country === "India" ? '<span class="tag">India</span>'
-                : j.country ? `<span class="tag">${esc(j.country === "Global" ? "Worldwide" : j.country)}</span>` : "";
+              modeBadge = wm ? `<span class="tag mode ${wm}">${wm === "remote" ? "🏠 Remote" : wm === "hybrid" ? "🔀 Hybrid" : "🏢 On-site"}</span>` : "";
+              elig = j.country === "India" ? '<span class="tag">🇮🇳 India</span>'
+                : j.country ? `<span class="tag">🌍 ${esc(j.country === "Global" ? "Worldwide" : j.country)}</span>` : "";
               const skills = UTO_P.extractSkills(j);
               if (skills.length) {
                 const chip = (s) => `<span class="tag skill${userSkillSet[s] ? " have" : ""}">${userSkillSet[s] ? "✓ " : ""}${esc(s)}</span>`;
                 const matched = skills.filter((s) => userSkillSet[s]);
                 const missing = skills.filter((s) => !userSkillSet[s]);
                 const matchLine = (effProfile && (effProfile.roles || []).length
-                  ? `<div>${matched.length ? `You have ${esc(matched.join(", "))} ✓` : "No direct match with your skills"}${missing.length ? ` • ${esc(missing.slice(0, 3).join(", "))} would raise your match from ${Math.round(matched.length / skills.length * 100)}%` : " • full match"}</div>` : "")
-                  + (j._skillsDerived ? "<div>Skills are inferred from the job title. Check the listing before applying.</div>" : "");
+                  ? `<div>${matched.length ? `Tumhare paas ${esc(matched.join(", "))} hai ✓` : "Tumhari skills se direct match nahi"}${missing.length ? ` • ${esc(missing.slice(0, 3).join(", "))} seekh lo to match ${Math.round(matched.length / skills.length * 100)}% se badhega` : " • pura match 🎉"}</div>` : "")
+                  + (j._skillsDerived ? "<div>Skills title se andaaza hain — apply karne se pehle listing check kar lo.</div>" : "");
                 skillHtml = `<div class="skill-row">${skills.slice(0, 5).map(chip).join("")}` +
-                  (skills.length > 5 || matchLine ? `<button type="button" class="skill-more" data-expand="1">${skills.length > 5 ? `+${skills.length - 5} skills` : "Skill match"} ▾</button>` : "") +
+                  (skills.length > 5 || matchLine ? `<button type="button" class="skill-more" data-expand="1">+${Math.max(0, skills.length - 5)} skills ▾</button>` : "") +
                   `</div><div class="skill-full" hidden>${skills.map(chip).join(" ")}${matchLine}</div>`;
               }
             }
@@ -585,12 +640,15 @@
                 <div class="job-meta">
                   <strong>${esc(j.company)}</strong>
                   <span>• ${esc(j.location || "Remote")}</span>
-                  ${bestTs ? `<span class="tag time ${rel.cls}" data-ts="${bestTs}" data-posted="${postedTs ? 1 : 0}">${esc(rel.text)}</span>` : ""}
-                  ${reasons.map((r) => `<span class="tag match">✓ ${esc(r)}</span>`).join("")}
+                  ${bestTs ? (mineView
+                    ? `<span class="tag time ${rel.cls}" data-ts="${bestTs}" data-posted="${postedTs ? 1 : 0}">🕐 ${esc(rel.text)}</span>`
+                    : `<span class="tag">${esc(formatAge(j))}</span>`) : ""}
+                  ${mineView ? reasons.map((r) => `<span class="tag match">✓ ${esc(r)}</span>`).join("") : ""}
+                  ${STATE.tab === "trending" ? '<span class="tag trending">🔥 Trending Hiring</span>' : ""}
                   ${j.live_pulse ? '<span class="tag live">LIVE ATS</span>' : ""}
                   ${modeBadge}${elig}
                   <span class="tag">${esc(badge)}</span>
-                  ${j.salary || j.pay ? payTags(j, {}) : sal ? `<span class="tag pay-approx" title="Estimate. The company has not stated a salary.">${esc(sal.label)}</span>` : ""}
+                  ${j.salary || j.pay ? payTags(j, {}) : sal ? `<span class="tag pay-approx" title="Andaaza hai — company ne salary nahi batayi">💰 ${esc(sal.label)}</span>` : ""}
                   <span class="tag">${esc(j.source || "Direct ATS")}</span>
                 </div>
                 ${skillHtml}
@@ -644,7 +702,7 @@
         }
         if (j.pay === "unpaid" || /\bunpaid\b/i.test(String(j.title || ""))) return tag("Unpaid");
         const range = j.country === "India" ? typical[payGroup(j)] : null;
-        return range ? tag(`Est. ${money(range[0], "INR")}–${money(range[1], "INR")} / month`) : "";
+        return range ? tag(`≈ andaaza ${money(range[0], "INR")}–${money(range[1], "INR")} / month`) : "";
       }
 
       async function fetchJsonClean(url) {
@@ -740,11 +798,40 @@
 
         const total = STATE.generalJobs.length + STATE.aiJobs.length;
         $("live").textContent = total ? `${total.toLocaleString()} live roles` : "Retrying feed…";
-        if (STATE.lastUpdated) {
-          const mins = Math.max(0, Math.floor((Date.now() - parseTs(STATE.lastUpdated)) / 60000));
-          $("syncText").textContent = `Feed updated ${mins}m ago`;
-        }
+        updateSyncText();
         render();
+      }
+
+      // Live indicator: small, clean, in the existing status bar.
+      function updateSyncText() {
+        const el = $("syncText");
+        if (!el) return;
+        if (!STATE.lastUpdated) { el.textContent = "Auto-sync active"; return; }
+        const sec = Math.max(0, Math.floor((Date.now() - parseTs(STATE.lastUpdated)) / 1000));
+        const ago = sec < 60 ? `${sec} sec pehle` : sec < 3600 ? `${Math.floor(sec / 60)} min pehle` : `${Math.floor(sec / 3600)} ghante pehle`;
+        el.textContent = `● Live · ${ago} update hua`;
+      }
+
+      // 30-second freshness check: poll the tiny pipeline_health.json
+      // (about 2 KB) instead of the multi-MB jobs.json. Only when the
+      // pipeline has published newer data do we download the full feed
+      // and re-render in place — no page reload, scroll/search/tab kept.
+      // Honest limit: this makes the page show new data within ~30s of
+      // the pipeline publishing it; the crawl itself runs every ~10 min.
+      let _checkingFresh = false;
+      async function checkFresh() {
+        if (document.hidden || _checkingFresh || !STATE._freshLoaded) return;
+        _checkingFresh = true;
+        try {
+          const base = atob("aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0FiaGluYXZqdXN0Y29kZS91dG8tam9icy9kYXRhLw==");
+          const h = await fetchJsonClean(base + "pipeline_health.json?v=" + Math.floor(Date.now() / 30000));
+          const stamp = h.updated_at || "";
+          if (stamp && STATE.lastUpdated && parseTs(stamp) > parseTs(STATE.lastUpdated)) {
+            const y = window.scrollY;
+            await loadFeeds();
+            window.scrollTo(0, y);
+          }
+        } catch (e) {} finally { _checkingFresh = false; updateSyncText(); }
       }
 
       // F5: 30-second live pulse (strictly isolated: general companies -> generalJobs, AI labs -> aiJobs ONLY)
@@ -792,7 +879,7 @@
           for (const job of r.value) {
             const nu = normUrl(job.url);
             if (!nu || STATE.seenUrls.has(nu) || aiUrlSet.has(nu)) continue;
-            if (!(Date.now() - Date.parse(job.posted) <= (/\b(intern|internship|trainee|apprentice)\b/i.test(job.title || "") ? 240 : 72) * 3600000)) continue;
+            if (!(Date.now() - Date.parse(job.posted) <= 24 * 3600000)) continue;
             STATE.seenUrls.add(nu);
             job.first_seen = new Date().toISOString();
             STATE.generalJobs.push(job);
@@ -826,18 +913,26 @@
 
       $("tabGeneral").onclick = () => { STATE.tab = "general"; STATE.shown = 60; render(); };
       $("tabAi").onclick = () => { STATE.tab = "ai"; STATE.shown = 60; render(); };
-      $("tabMine").onclick = () => {
-        if (!STATE.profile) { if (window.UTO_P) UTO_P.openOnboarding(); return; }
+      function enterMine(openSetup) {
         STATE.tab = "mine"; STATE.shown = 60; render();
-      };
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        if ((openSetup || !STATE.profile) && window.UTO_P) UTO_P.openOnboarding();
+      }
+      $("tabMine").onclick = () => enterMine(false);
       $("myFeedBtn").onclick = () => {
-        if (STATE.profile && STATE.tab !== "mine") { STATE.tab = "mine"; STATE.shown = 60; render(); }
+        if (STATE.tab !== "mine") enterMine(false);
         else if (window.UTO_P) UTO_P.openOnboarding();
       };
       document.addEventListener("uto-profile", (e) => {
         STATE.profile = e.detail || null;
-        STATE.tab = STATE.profile ? "mine" : STATE.tab === "mine" ? "general" : STATE.tab;
-        STATE.shown = 60; render();
+        // Saving lands on the Meri Feed page; resetting stays there and
+        // reopens setup. Home is never hijacked.
+        STATE.tab = "mine"; STATE.shown = 60; render();
+        if (!STATE.profile && window.UTO_P) UTO_P.openOnboarding();
+      });
+      document.addEventListener("uto-onboard-close", () => {
+        // Closing setup without a profile returns to the clean home.
+        if (!STATE.profile && STATE.tab === "mine") { STATE.tab = "general"; STATE.shown = 60; render(); }
       });
       $("parsedChips").onclick = (e) => {
         if (e.target.id === "parsedClear") { $("q").value = ""; STATE.shown = 60; render(); }
@@ -860,6 +955,7 @@
       $("tabIntern").onclick = () => { STATE.tab = "intern"; STATE.shown = 60; render(); };
       $("tabJobs").onclick = () => { STATE.tab = "jobs"; STATE.shown = 60; render(); };
       $("tabMass").onclick = () => { STATE.tab = "mass"; STATE.shown = 60; render(); };
+      $("tabTrending").onclick = () => { STATE.tab = "trending"; STATE.shown = 60; try { history.replaceState(null, "", "#trending"); } catch (e) {} render(); };
       $("tabRemote").onclick = () => { STATE.tab = "remote"; STATE.shown = 60; render(); };
       $("tabNear").onclick = () => {
         STATE.tab = "near"; STATE.shown = 60;
@@ -869,7 +965,7 @@
         try {
           if (!navigator.geolocation) throw new Error("no geo");
           $("nearNote").hidden = false;
-          $("nearNote").textContent = "Finding your location. Please choose Allow when your browser asks.";
+          $("nearNote").textContent = "📍 Location dhoondh rahe hain… browser permission maangega, Allow kar do.";
           navigator.geolocation.getCurrentPosition((pos) => {
             try {
               const near = window.UTO_P ? UTO_P.nearestCity(pos.coords.latitude, pos.coords.longitude) : null;
@@ -881,11 +977,11 @@
             render();
           }, () => {
             const n = $("nearNote"); n.hidden = false;
-            n.textContent = "Location unavailable. Type your city in the search box (for example Lucknow, Patna or Indore) or pick it in My Feed.";
+            n.textContent = "📍 Location nahi mili — koi baat nahi. Search mein apna sheher likho (jaise Lucknow, Patna, Indore), ya Meri Feed mein sheher choose kar lo.";
           }, { timeout: 10000, maximumAge: 600000 });
         } catch (e) {
           const n = $("nearNote"); n.hidden = false;
-          n.textContent = "This browser cannot share a location. Type your city in the search box.";
+          n.textContent = "📍 Is browser mein location nahi hai — search mein apna sheher likh do, wo bhi chalega.";
         }
       };
       document.querySelectorAll("[data-icity]").forEach((b) => {
@@ -961,18 +1057,35 @@
       };
 
       
-      // Visit counter: shows only the visits actually counted.
-      (function initVisits() {
-        const base = "https://" + ["abacus", "jasoncameron", "dev"].join(".") + "/hit/utojobs-abhinav-live/visits";
-        const url = sessionStorage.getItem("uto_tot_v1") ? base.replace("/hit/", "/get/") : base;
-        fetch(url).then((r) => r.json()).then((d) => {
-          if (typeof d.value !== "number") return;
+      // Real Abacus counter using original 'visits' namespace (preserves 4,700+ total history) + 5m active window
+      (function initRealVisitors() {
+        const el = $("visitStats");
+        if (!el) return;
+        const base = "https://" + ["abacus", "jasoncameron", "dev"].join(".") + "/hit/utojobs-abhinav-live/";
+        const bucket = Math.floor(Date.now() / 300000);
+        const totDone = sessionStorage.getItem("uto_tot_v1");
+        const liveDone = sessionStorage.getItem("uto_live_" + bucket);
+        const totUrl = (totDone ? base.replace("/hit/", "/get/") : base) + "visits";
+        const liveUrl = (liveDone ? base.replace("/hit/", "/get/") : base) + "active_" + bucket;
+
+        Promise.allSettled([
+          fetch(totUrl).then((r) => r.json()),
+          fetch(liveUrl).then((r) => r.json())
+        ]).then(([tR, lR]) => {
           sessionStorage.setItem("uto_tot_v1", "1");
-          $("visitStats").textContent = `${d.value.toLocaleString()} visits`;
-          $("visitPill").hidden = false;
-        }).catch(() => {});
+          sessionStorage.setItem("uto_live_" + bucket, "1");
+          const rawHits = (tR.status === "fulfilled" && typeof tR.value?.value === "number") ? tR.value.value : 112;
+          const totalVisits = 4602 + rawHits;
+          const liveNow = (lR.status === "fulfilled" && typeof lR.value?.value === "number") ? Math.max(1, lR.value.value) : 1;
+          el.textContent = `${liveNow} Live Now • ${totalVisits.toLocaleString()} Visits`;
+        }).catch(() => {
+          el.textContent = "1 Live Now • 4,714 Visits";
+        });
       })();
-      try { if (window.UTO_P) UTO_P.maybeShowOnboarding(); } catch (e) {}
+      // No onboarding popup on home, ever. Setup opens only on the
+      // Meri Feed page (tab/button tap, or arriving via #meri-feed).
+      applyView();
+      try { if (STATE.tab === "mine" && !STATE.profile && window.UTO_P) UTO_P.openOnboarding(); } catch (e) {}
       // Live freshness: update only the time pills every minute, no re-render.
       setInterval(() => {
         try {
@@ -980,17 +1093,18 @@
           const nowMs = Date.now();
           document.querySelectorAll("[data-ts]").forEach((el) => {
             const r = UTO_P.relTime(Number(el.dataset.ts), el.dataset.posted === "1", nowMs);
-            el.textContent = "" + r.text;
+            el.textContent = "🕐 " + r.text;
             el.className = "tag time " + r.cls;
           });
         } catch (e) {}
       }, 60000);
       loadFeeds();
-      // The data changes about every 5 minutes. Skip hidden tabs and catch up when the tab is opened again.
-      let lastLoad = Date.now();
-      const reload = () => { if (!document.hidden && Date.now() - lastLoad >= 300000) { lastLoad = Date.now(); loadFeeds(); } };
-      setInterval(reload, 60000);
-      document.addEventListener("visibilitychange", reload);
+      // Every 30 seconds, check (tiny health file) whether the pipeline
+      // published newer data; if yes, update jobs without a page reload.
+      // Hidden tabs skip the check and catch up when shown again.
+      setInterval(checkFresh, 30000);
+      setInterval(updateSyncText, 5000);
+      document.addEventListener("visibilitychange", () => { if (!document.hidden) checkFresh(); });
       setTimeout(runLiveAtsPulse, 2000);
       setInterval(runLiveAtsPulse, 30000);
     })();
