@@ -625,7 +625,8 @@
 "KushalVijay/250CompanyList",
 "nawabsahab16/List_OF_Companies",
 "Top recruiters",
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
 ]
 },
 {
@@ -635,7 +636,13 @@
 "Kaustubh-Natuskar/moreThanFAANGM",
 "mdrayan001/100-Companies-15LPA-India",
 "KushalVijay/250CompanyList",
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"Walmart",
+"Walmart Global Tech",
+"Walmart Global Tech India"
 ]
 },
 {
@@ -655,7 +662,12 @@
 "Kaustubh-Natuskar/moreThanFAANGM",
 "mdrayan001/100-Companies-15LPA-India",
 "KushalVijay/250CompanyList",
-"Top recruiters"
+"Top recruiters",
+"India tech list"
+],
+"aka": [
+"Zoho",
+"Zoho Corporation"
 ]
 },
 {
@@ -1056,7 +1068,8 @@
 "Kaustubh-Natuskar/moreThanFAANGM",
 "mdrayan001/100-Companies-15LPA-India",
 "Top recruiters",
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
 ]
 },
 {
@@ -1295,7 +1308,11 @@
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM",
 "KushalVijay/250CompanyList",
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"Target in India"
 ]
 },
 {
@@ -1361,7 +1378,8 @@
 "url": "https://yellow.ai/career",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM",
-"vinitshahdeo/awesome-ai-startups-hiring"
+"vinitshahdeo/awesome-ai-startups-hiring",
+"India tech list"
 ]
 },
 {
@@ -7449,7 +7467,11 @@
 "url": "https://www.shell.com/careers.html",
 "lists": [
 "Kaustubh-Natuskar/moreThanFAANGM",
-"Top recruiters"
+"Top recruiters",
+"India tech list"
+],
+"aka": [
+"Shell Business Operations"
 ]
 },
 {
@@ -9241,10 +9263,14 @@
 },
 {
 "name": "ExxonMobil",
-"url": "",
+"url": "https://www.exxonmobil.com/",
 "lists": [
 "Top recruiters",
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"ExxonMobil Global Business Center"
 ]
 },
 {
@@ -9355,9 +9381,13 @@
 },
 {
 "name": "Chevron",
-"url": "",
+"url": "https://www.chevron.com/",
 "lists": [
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"Chevron ENGINE"
 ]
 },
 {
@@ -9530,9 +9560,14 @@
 },
 {
 "name": "MetLife",
-"url": "",
+"url": "https://www.metlife.com/",
 "lists": [
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"MetLife GOSC",
+"MetLife Global Operations Support Center"
 ]
 },
 {
@@ -9551,9 +9586,13 @@
 },
 {
 "name": "PepsiCo",
-"url": "",
+"url": "https://www.pepsico.com/",
 "lists": [
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"PepsiCo Global Business Services"
 ]
 },
 {
@@ -9978,9 +10017,15 @@
 },
 {
 "name": "Mondelez International",
-"url": "",
+"url": "https://www.mondelezinternational.com/",
 "lists": [
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"Mondelez",
+"Mondelez International",
+"Mondelēz International"
 ]
 },
 {
@@ -10335,9 +10380,14 @@
 },
 {
 "name": "Synchrony Financial",
-"url": "",
+"url": "https://www.synchrony.com/",
 "lists": [
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"Synchrony",
+"Synchrony Financial"
 ]
 },
 {
@@ -10909,9 +10959,14 @@
 },
 {
 "name": "J.C. Penney",
-"url": "",
+"url": "https://www.jcpenney.com/",
 "lists": [
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"JCPenney",
+"JCPenney India"
 ]
 },
 {
@@ -12204,9 +12259,13 @@
 },
 {
 "name": "Northern Trust",
-"url": "",
+"url": "https://www.northerntrust.com/",
 "lists": [
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"The Northern Trust Company"
 ]
 },
 {
@@ -12498,9 +12557,320 @@
 },
 {
 "name": "Levi Strauss",
-"url": "",
+"url": "https://www.levistrauss.com/",
 "lists": [
-"cmusam/fortune500"
+"cmusam/fortune500",
+"India tech list"
+],
+"aka": [
+"Levi Strauss",
+"Levi Strauss & Co.",
+"Levi's"
+]
+},
+{
+"name": "Nihilent",
+"url": "https://www.nihilent.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "Cigniti Technologies",
+"url": "https://www.cigniti.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Cigniti"
+]
+},
+{
+"name": "Xoriant",
+"url": "https://www.xoriant.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "Synechron",
+"url": "https://www.synechron.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "Kellton",
+"url": "https://www.kellton.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Kellton Tech",
+"Kellton Tech Solutions"
+]
+},
+{
+"name": "Datamatics",
+"url": "https://www.datamatics.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Datamatics Global Services"
+]
+},
+{
+"name": "Sasken Technologies",
+"url": "https://www.sasken.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Sasken"
+]
+},
+{
+"name": "eInfochips",
+"url": "https://www.einfochips.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"eInfochips (An Arrow Company)"
+]
+},
+{
+"name": "Harman Connected Services",
+"url": "https://www.harman.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"HARMAN",
+"Harman International"
+]
+},
+{
+"name": "Apexon",
+"url": "https://www.apexon.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "ITC Infotech",
+"url": "https://www.itcinfotech.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "Hinduja Tech",
+"url": "https://www.hindujatech.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "QuEST Global",
+"url": "https://www.quest-global.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Quest Global Engineering"
+]
+},
+{
+"name": "L&T Technology Services",
+"url": "https://www.ltts.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"L&T Technology Services Limited",
+"LTTS"
+]
+},
+{
+"name": "Infinite Computer Solutions",
+"url": "https://www.infinite.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Infinite"
+]
+},
+{
+"name": "Tesco Bengaluru",
+"url": "https://www.tesco.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Tesco",
+"Tesco Technology"
+]
+},
+{
+"name": "AB InBev",
+"url": "https://www.ab-inbev.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"AB InBev GCC India",
+"Anheuser-Busch InBev"
+]
+},
+{
+"name": "Diageo",
+"url": "https://www.diageo.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Diageo Business Services",
+"Diageo India"
+]
+},
+{
+"name": "BP Business Solutions",
+"url": "https://www.bp.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"bp"
+]
+},
+{
+"name": "DHL IT Services",
+"url": "https://www.dhl.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"DHL"
+]
+},
+{
+"name": "UPS",
+"url": "https://www.ups.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"UPS Technology Center"
+]
+},
+{
+"name": "Allianz Technology",
+"url": "https://www.allianz.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Allianz",
+"Allianz Services"
+]
+},
+{
+"name": "Swiss Re",
+"url": "https://www.swissre.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "Zurich Insurance",
+"url": "https://www.zurich.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"Zurich"
+]
+},
+{
+"name": "AXA XL",
+"url": "https://www.axaxl.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"AXA XL India"
+]
+},
+{
+"name": "TransUnion",
+"url": "https://www.transunion.com/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"TransUnion CIBIL"
+]
+},
+{
+"name": "Kissflow",
+"url": "https://www.kissflow.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "MoEngage",
+"url": "https://www.moengage.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "CleverTap",
+"url": "https://www.clevertap.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "WebEngage",
+"url": "https://www.webengage.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "LeadSquared",
+"url": "https://www.leadsquared.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "Darwinbox",
+"url": "https://www.darwinbox.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "HighRadius",
+"url": "https://www.highradius.com/",
+"lists": [
+"India tech list"
+]
+},
+{
+"name": "Sirion",
+"url": "https://www.sirion.ai/",
+"lists": [
+"India tech list"
+],
+"aka": [
+"SirionLabs"
 ]
 }
 ]

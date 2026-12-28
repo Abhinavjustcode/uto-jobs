@@ -20,7 +20,10 @@ HERE = Path(__file__).resolve().parent
 CACHE = Path("company_boards.json")
 INDEED = Path("company_indeed.json")
 # Portals whose address is known but not visible in a career page's HTML.
-KNOWN = {"Amazon": ["amazon", "IND"], "JP Morgan": ["oracle", "jpmc.fa.oraclecloud.com|CX_1001"], "Oracle": ["oracle", "eeho.fa.us2.oraclecloud.com|CX_45001"]}
+KNOWN = {"Amazon": ["amazon", "IND"], "Walmart Global Tech": ["workday", "walmart|wd5|WalmartExternal"], "Northern Trust": ["workday", "ntrs|wd1|northerntrust"],
+         "TransUnion": ["workday", "transunion|wd5|TransUnion"], "Mastercard": ["workday", "mastercard|wd1|CorporateCareers"],
+         "Synchrony": ["workday", "synchronyfinancial|wd5|careers"], "Levi Strauss & Co.": ["workday", "levistraussandco|wd5|External"],
+         "JP Morgan": ["oracle", "jpmc.fa.oraclecloud.com|CX_1001"], "Oracle": ["oracle", "eeho.fa.us2.oraclecloud.com|CX_45001"]}
 SUFFIX_RX = re.compile(r"\b(inc|llc|ltd|limited|pvt|private|corp|corporation|co|india|technologies|technology|labs|software)\b")
 ELSEWHERE_OK = re.compile(r"^\W*(remote|fully remote|worldwide|anywhere|global|apac|asia)(\W+(remote|global|worldwide|anywhere|apac|asia))*\W*$", re.I)
 PATTERNS = [
@@ -177,6 +180,9 @@ def amazon(_):
 READERS = {"workday": workday, "smartrecruiters": smartrecruiters, "workable": workable, "recruitee": recruitee, "oracle": oracle, "amazon": amazon}
 
 
+ALIASES = {}  # company name -> other names job sites use for it
+
+
 def plain_name(text):
     return norm(SUFFIX_RX.sub(" ", text.lower()))
 
@@ -186,10 +192,10 @@ def from_indeed(name, extra=""):
     try:
         from jobspy import scrape_jobs
         df = scrape_jobs(site_name=["indeed"], search_term=f'"{name}"{extra}', location="India", country_indeed="India", results_wanted=50, hours_old=336)
-        want = plain_name(name)
+        want = {plain_name(n) for n in [name] + ALIASES.get(name, [])} - {""}
         return [{"c": name, "t": str(r["title"]).strip(), "l": str(r.get("location") or "India"), "u": str(r["job_url"]),
                  "p": str(r.get("date_posted") or "")[:10].replace("nan", "").replace("None", ""), "v": "Indeed"}
-                for r in df.to_dict("records") if want and plain_name(str(r.get("company"))) == want]
+                for r in df.to_dict("records") if plain_name(str(r.get("company"))) in want]
     except Exception:
         return []
 
@@ -243,9 +249,10 @@ def openings(item):
 
 def main():
     companies = json.loads((HERE / "companies.json").read_text())["companies"]
+    ALIASES.update({c["name"]: c["aka"] for c in companies if c.get("aka")})
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     stale = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
-    boards = cache.get("boards", {}) if cache.get("checked_at", "") > stale else {}
+    boards = cache.get("boards", {}) if cache.get("checked_at", "") > stale and cache.get("listed") == len(companies) else {}
     if not boards:
         with ThreadPoolExecutor(32) as pool:
             found = pool.map(lambda c: (c["name"], resolve(c)), companies)
@@ -255,7 +262,7 @@ def main():
             for name, b in json.loads((HERE / file).read_text()).get(key, {}).items():
                 boards.setdefault(name, b if key == "boards" else ["workday", f"{b[0]}|wd{b[1]}|{b[2]}"])
         boards.update(KNOWN)
-        CACHE.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "boards": boards}, indent=1))
+        CACHE.write_text(json.dumps({"checked_at": datetime.now(timezone.utc).isoformat(), "listed": len(companies), "boards": boards}, indent=1))
     # Two list entries can point at one board; read each board once.
     unique = {}
     for name, board in boards.items():
@@ -273,7 +280,7 @@ def main():
         recent = str(datetime.now(timezone.utc).date() - timedelta(days=30))
         jobs += [j for j in json.loads(previous.read_text())["jobs"] if j["c"] in FAILED and "v" not in j and (not j["p"] or j["p"] >= recent)]
     covered = {j["c"] for j in jobs}
-    big = [c["name"] for c in companies if {"Top recruiters", "cmusam/fortune500"} & set(c["lists"])]
+    big = [c["name"] for c in companies if {"Top recruiters", "cmusam/fortune500", "India tech list"} & set(c["lists"])]
     seen = {j["u"] for j in jobs}
     jobs += [j for j in indeed_jobs([c["name"] for c in companies if c["name"] not in covered], big) if j["u"] not in seen]
     print({k: sum(1 for j in jobs if boards.get(j["c"], [""])[0] == k and "v" not in j) for k in {b[0] for b in boards.values()}})

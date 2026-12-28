@@ -2066,3 +2066,73 @@ Typeface
 Exponent
 Zinc
 JioHotstar
+Nihilent
+Cigniti Technologies
+Cigniti
+Xoriant
+Kellton
+Kellton Tech
+Kellton Tech Solutions
+Datamatics
+eInfochips
+eInfochips (An Arrow Company)
+Harman Connected Services
+HARMAN
+Harman International
+Apexon
+Hinduja Tech
+Quest Global Engineering
+L&T Technology Services Limited
+LTTS
+Infinite
+Target in India
+Walmart
+Walmart Global Tech India
+Tesco Bengaluru
+Tesco
+Tesco Technology
+JCPenney India
+JCPenney
+Levi Strauss & Co.
+Levi Strauss
+Levi's
+PepsiCo
+PepsiCo Global Business Services
+Mondelez
+Mondelez International
+Mondelēz International
+AB InBev
+AB InBev GCC India
+Anheuser-Busch InBev
+Diageo
+Diageo Business Services
+Shell
+Shell Business Operations
+Chevron
+Chevron ENGINE
+BP Business Solutions
+bp
+ExxonMobil
+ExxonMobil Global Business Center
+DHL IT Services
+DHL
+UPS
+UPS Technology Center
+Allianz Technology
+Allianz Services
+Allianz
+Swiss Re
+Zurich Insurance
+Zurich
+AXA XL
+AXA XL India
+MetLife
+MetLife Global Operations Support Center
+MetLife GOSC
+TransUnion
+TransUnion CIBIL
+Synchrony
+Synchrony Financial
+Northern Trust
+The Northern Trust Company
+Sirion

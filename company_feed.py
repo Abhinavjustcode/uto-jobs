@@ -16,10 +16,11 @@ CATEGORIES = [("Data & AI", r"data|analyst|analytics|machine learning|\bai\b|\bm
 
 def main():
     since = str(datetime.now(timezone.utc).date() - timedelta(days=3))
+    since_intern = str(datetime.now(timezone.utc).date() - timedelta(days=10))
     rows = requests.get(URL, timeout=30).json()["jobs"]
     jobs = []
     for r in rows:
-        if not r.get("p") or r["p"] < since:
+        if not r.get("p") or r["p"] < (since_intern if re.search(r"\b(intern|internship|trainee|apprentice)\b", r["t"], re.I) else since):
             continue
         source = r.get("v") or "Company Careers"
         jobs.append({"title": r["t"], "company": r["c"], "location": r["l"] or "Remote", "url": r["u"],

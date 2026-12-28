@@ -1,6 +1,6 @@
-import re
 #!/usr/bin/env python3
 """Unified atomic pipeline: runs multi-source scrapers in isolated shards, locks first_seen, and enforces zero-wipe guards."""
+import re
 import json
 import os
 import subprocess
@@ -19,6 +19,12 @@ HEALTH_FILE = ROOT / "pipeline_health.json"
 MIN_GENERAL_JOBS = 200
 MAX_DROP_RATIO = 0.30
 MAX_AGE_HOURS = 72
+INTERN_AGE_HOURS = 240
+INTERN_RX = re.compile(r"\b(intern|internship|trainee|apprentice)\b", re.I)
+
+
+def age_limit(job: dict) -> int:
+    return INTERN_AGE_HOURS if INTERN_RX.search(str(job.get("title", ""))) else MAX_AGE_HOURS
 
 SOURCES = [
     ("fast_pulse", ["python3", "fast_pulse.py"], 45, 14),
@@ -126,7 +132,7 @@ def main():
 
     prev_jobs = read_jobs_list(JOBS_FILE)
     # Compare like with like: jobs that have simply aged out are not a "drop".
-    prev_count = sum(1 for j in prev_jobs if is_recent(j, MAX_AGE_HOURS))
+    prev_count = sum(1 for j in prev_jobs if is_recent(j, age_limit(j)))
     prev_health = json.loads(HEALTH_FILE.read_text(encoding="utf-8")) if HEALTH_FILE.exists() else {}
     prev_zero_map = {w["name"]: int(w.get("consecutive_zeros", 0)) for w in prev_health.get("workers", []) if isinstance(w, dict)}
 
@@ -199,7 +205,7 @@ def main():
         j["discovered_at"] = ledger[nu]
         j["posted"] = real_posted
 
-        if not is_recent(j, MAX_AGE_HOURS):
+        if not is_recent(j, age_limit(j)):
             continue
         merged.append(j)
 
