@@ -205,6 +205,9 @@ def main():
         j["discovered_at"] = ledger[nu]
         j["posted"] = real_posted
 
+        # Wellfound's terms do not allow collecting its listings; old copies are dropped.
+        if "wellfound.com" in str(j.get("url", "")):
+            continue
         if not is_recent(j, age_limit(j)):
             continue
         merged.append(j)
