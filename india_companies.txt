@@ -506,7 +506,6 @@ Oracle
 Oracle India
 Orowealth
 Oxyzo
-Oyo
 Paisabazaar
 Palantir
 Palantir India
@@ -768,267 +767,111 @@ Zydus Lifesciences
 Zypp
 Zypp Electric
 acceldata
-acko
-adda247
-adobe
 adyen
 agnikul
-airbnb
 airtable
 airwallex
-amagi
-anarock
 arista
 ather energy yulu bounce revolt motors tata motors mahindra maruti suzuki bajaj auto hero motocorp tvs motor eicher motors ashok leyland
 ather energy, yulu, bounce, revolt motors, tata motors, mahindra, maruti suzuki, bajaj auto, hero motocorp, tvs motor, eicher motors, ashok leyland
 atherenergy
-atlan
-atlassian
-awfis
-blackbuck
-blinkit
-bluestone
-broadcom
-browserstack
 bureau
 bureau.id
-canva
-caratlane
-cardekho
-cars24
 cashfree
-chargebee
-cisco
-classplus
-cleartax
 cleartrip
-clevertap
 cloudflare
 cohesity
 coinbase
 composio
 confluent
-cred
-crowdstrike
 cult.fit healthifyme pharmeasy 1mg practo innovaccer eka care medikabazaar netmeds qure.ai niramai sprinklr whatfix moengage clevertap webengage leadsquared yellow.ai uniphore gupshup exotel ozonetel haptik observe.ai darwinbox keka mindtickle capillary zenoti icertis
 cult.fit, healthifyme, pharmeasy, 1mg, practo, innovaccer, eka care, medikabazaar, netmeds, qure.ai, niramai, sprinklr, whatfix, moengage, clevertap, webengage, leadsquared, yellow.ai, uniphore, gupshup, exotel, ozonetel, haptik, observe.ai, darwinbox, keka, mindtickle, capillary technologies, zenoti, icertis
 curefit
-darwinbox
 databricks
-datadog
-decentro
 deel
-delhivery
 digit
-dream11
-druva
 eClerx
 elastic
 epaylater
 epifi
-eruditus
 facilio
-fareye
 fi-money
-fibe
 flipkart myntra meesho swiggy zomato zepto blinkit bigbasket dunzo ola ola electric uber rapido paytm phonepe razorpay cred groww zerodha upstox angel one paisabazaar policybazaar pine bharatpe juspay cashfree slice jupiter fi money navi kreditbee moneyview lendingkart khatabook okcredit zeta
 flipkart, myntra, meesho, swiggy, zomato, zepto, blinkit, bigbasket, dunzo, ola, ola electric, uber, rapido, paytm, phonepe, razorpay, cred, groww, zerodha, upstox, angel one, paisabazaar, policybazaar, pine labs, bharatpe, juspay, cashfree, slice, jupiter, fi money, navi, kreditbee, moneyview, lendingkart, khatabook, okcredit, zeta
-fortinet
 fractal
-freshworks
 freshworks zoho chargebee postman browserstack hasura druva inmobi glance sharechat dailyhunt pocket fm kuku fm dream11 mpl games24x7 nazara winzo
 freshworks, zoho, chargebee, postman, browserstack, hasura, druva, inmobi, glance, sharechat, dailyhunt, pocket fm, kuku fm, dream11, mpl, games24x7, nazara, winzo
-furlenco
-games24x7
 gitlab
-glance
 goSTOPS
 google microsoft amazon apple meta adobe intel qualcomm nvidia amd texas instruments cisco oracle sap ibm dell hp vmware salesforce servicenow atlassian walmart tech target goldman sachs morgan stanley jpmorgan barclays deutsche bank wells fargo citi american express mastercard visa paypal intuit autodesk cadence synopsys zscaler palo alto networks netapp nutanix broadcom western digital micron samsung sony philips ge healthcare lowes
 google, microsoft, amazon, apple, meta, adobe, intel, qualcomm, nvidia, amd, texas instruments, cisco, oracle, sap, ibm, dell, hp, vmware, salesforce, servicenow, atlassian, walmart global tech, target, goldman sachs, morgan stanley, jpmorgan, barclays, deutsche bank, wells fargo, citi, american express, mastercard, visa, paypal, intuit, autodesk, cadence, synopsys, zscaler, palo alto networks, netapp, nutanix, broadcom, western digital, micron, samsung, sony, philips, ge healthcare, lowes
 greytHR
-greythr
-groww
-gupshup
-hackerearth
-hackerrank
 hashicorp
-hasura
 hdfc bank icici bank state bank of axis bank kotak mahindra bank indusind bank yes bank idfc first bank bandhan bank federal bank bank of baroda punjab national bank canara bank union bank of idbi bank rbl bank au small finance bank bajaj finserv bajaj finance hdfc life sbi life icici prudential lic max life tata aia muthoot finance manappuram shriram finance lt finance aditya birla capital mahindra finance pnb housing crisil icra nse bse cdsl nsdl motilal oswal icici securities edelweiss jm financial 5paisa dhan smallcase
 hdfc bank, icici bank, state bank of india, axis bank, kotak mahindra bank, indusind bank, yes bank, idfc first bank, bandhan bank, federal bank, bank of baroda, punjab national bank, canara bank, union bank of india, idbi bank, rbl bank, au small finance bank, bajaj finserv, bajaj finance, hdfc life, sbi life, icici prudential, lic, max life, tata aia, muthoot finance, manappuram, shriram finance, l&t finance, aditya birla capital, mahindra finance, pnb housing, crisil, icra, nse, bse, cdsl, nsdl, motilal oswal, icici securities, edelweiss, jm financial, 5paisa, dhan, smallcase
-healthifyme
 hevodata
-highradius
 hubspot
 hubspot India
-hyperverge
 iMocha
 iThink Logistics
-icertis
 ideaForge
-ideaforge
-idfy
-increff
-indiqube
 info edge shaadi.com matrimony.com justdial makemytrip yatra easemytrip ixigo cleartrip redbus oyo treebo irctc indigo air spicejet akasa air quikr sulekha
 info edge, shaadi.com, matrimony.com, justdial, makemytrip, yatra, easemytrip, ixigo, cleartrip, redbus, oyo, treebo, irctc, indigo, air india, spicejet, akasa air, quikr, sulekha
-inmobi
-innovaccer
-interviewbit
-intuit
-ixigo
-jupiter
-juspay
-karza
 keka
-khatabook
-kissflow
 koreai
-krutrim
 kukufm
-lambdatest
 latentview
-leadsquared
 leegality
-lenskart
 lenskart nykaa mamaearth purplle boat licious freshtohome urban company housing.com nobroker magicbricks cardekho cars24 spinny droom zetwerk delhivery shiprocket ecom express xpressbees blackbuck porter udaan jumbotail ninjacart dealshare pepperfry firstcry bewakoof
 lenskart, nykaa, mamaearth, purplle, boat, licious, freshtohome, urban company, housing.com, nobroker, magicbricks, cardekho, cars24, spinny, droom, zetwerk, delhivery, shiprocket, ecom express, xpressbees, blackbuck, porter, udaan, jumbotail, ninjacart, dealshare, pepperfry, firstcry, bewakoof
-livspace
 locus
 locus.sh
 log9 Materials
-loginext
 loophealth
 mCaffeine
-makemytrip
 mckinsey bcg bain deloitte ey kpmg pwc thoughtworks nagarro publicis sapient epam globant rubrik cohesity
 mckinsey, bcg, bain, deloitte, ey, kpmg, pwc, thoughtworks, nagarro, publicis sapient, epam, globant, rubrik, cohesity
-meesho
-mindtickle
-miro
-mobikwik
-moengage
-moglix
 mongodb
 monzo
 mpl
-navi
-netapp
-niyo
-nobroker
-nvidia
-nykaa
 observeai
-ofbusiness
-okta
 olaelectric
-onecard
-onsurity
-oracle
 oyorooms
-palantir
 paloaltonetworks
-paytm
-payu
-peoplestrong
-pepperfry
-perfios
-pharmeasy
-phonepe
-physicswallah
 pinelabs
-pixxel
 plumhq
 pocketfm
-policybazaar
-porter
 portkey
-postman
-practo
-pratilipi
-qualcomm
 qureai
-rapido
-razorpay
-redbus
 reliance industries reliance jio jio platforms tata steel tata power tata consumer titan tata communications adani group adani green larsen and toubro bharti airtel vodafone idea itc hindustan unilever nestle asian paints pidilite godrej dabur marico britannia havells thermax bhel ongc indian oil bpcl hpcl gail ntpc power grid coal sail hindalco vedanta jsw ultratech grasim
 reliance industries, reliance jio, jio platforms, tata steel, tata power, tata consumer, titan, tata communications, adani group, adani green, larsen and toubro, bharti airtel, vodafone idea, itc, hindustan unilever, nestle india, asian paints, pidilite, godrej, dabur, marico, britannia, havells, thermax, bhel, ongc, indian oil, bpcl, hpcl, gail, ntpc, power grid, coal india, sail, hindalco, vedanta, jsw, ultratech, grasim
-rentomojo
 revolut
 robinhood
 rubrik
-salesforce
-sap
 sarvamai
-scaler
 scrut
-servicenow
-setu
-shadowfax
-sharechat
-shiprocket
-signzy
-sirionlabs
 skyroot
 skyroot aerospace agnikul pixxel sarvam ai krutrim gnani.ai fractal analytics mu sigma latentview tiger analytics tredence sigmoid course5 open financial
 skyroot aerospace, agnikul, pixxel, sarvam ai, krutrim, gnani.ai, fractal analytics, mu sigma, latentview, tiger analytics, tredence, sigmoid, course5, open financial
-slice
-smallcase
-snowflake
 solv
-spinny
-splunk
-sprinklr
-sprinto
 squareyards
-statiq
 stripe
 sun pharma dr reddys cipla lupin zydus biocon divis aurobindo torrent pharma serum institute bharat biotech syngene apollo hospitals fortis max healthcare manipal narayana health medanta
 sun pharma, dr reddys, cipla, lupin, zydus, biocon, divis labs, aurobindo, torrent pharma, serum institute, bharat biotech, syngene, apollo hospitals, fortis, max healthcare, manipal, narayana health, medanta
 superops
-swiggy
 tata consultancy infosys wipro hcltech tech mahindra ltimindtree mphasis persistent systems coforge cyient hexaware zensar birlasoft sonata software mastek kpit tata elxsi happiest minds newgen intellect design ramco systems nucleus software firstsource sutherland quess mindtree virtusa sasken datamatics tata cognizant capgemini accenture genpact wns exlservice conduent concentrix teleperformance
 tata consultancy services, infosys, wipro, hcltech, tech mahindra, ltimindtree, mphasis, persistent systems, coforge, cyient, hexaware, zensar, birlasoft, sonata software, mastek, kpit, tata elxsi, happiest minds, newgen, intellect design, ramco systems, nucleus software, firstsource, sutherland, quess, mindtree, virtusa, sasken, datamatics, tata technologies, cognizant, capgemini, accenture, genpact, wns, exlservice, conduent, concentrix, teleperformance
-teachmint
-tekion
-testbook
-testsigma
 tigeranalytics
-tredence
 truefoundry
-truemeds
-twilio
-uber
-udaan
-unacademy
 unacademy physicswallah vedantu upgrad byjus scaler newton school coding ninjas eruditus simplilearn great learning cuemath testbook adda247 classplus teachmint internshala unstop apna workindia
 unacademy, physicswallah, vedantu, upgrad, byjus, scaler, newton school, coding ninjas, eruditus, simplilearn, great learning, cuemath, testbook, adda247, classplus, teachmint, internshala, unstop, apna, workindia
-unicommerce
-uniphore
 upGrad
-upgrad
 urbancompany
-vmware
 vwo
-wakefit
-webengage
-whatfix
-wingify
-winzo
 wise
-workday
-xpressbees
 yellowai
-yubi
-yulu
-zaggle
-zepto
-zerodha
-zetwerk
-zoho
-zomato
 zscaler
 zuppa
-zypp
 exotel
 plivo
 cultfit
@@ -1387,7 +1230,6 @@ Sagility
 Optum
 Carelon
 Cotiviti
-
 # Regional SaaS and IT Services (added 2026-12-26)
 GUVI
 GUVI Geek Network
@@ -1553,7 +1395,6 @@ Jindal Steel and Power
 ArcelorMittal Nippon Steel India
 National Aluminium Company
 Hindustan Copper
-
 # Startups Hiring (added 2026-12-26)
 Appsmith
 ToolJet
@@ -1721,7 +1562,6 @@ Posist Technologies
 UrbanPiper
 Thrive
 Freight Tiger
-
 # Indian Tech (added 2026-12-26)
 ValueFirst Digital Media
 Karix Mobile
@@ -2011,7 +1851,6 @@ Karachi Bakery
 Niloufer Cafe
 V-Mart India
 Spencers India
-
 # Intern / junior-engineer / data-analyst focus additions (2026-12-28)
 BlackRock
 DigitalOcean
@@ -3110,3 +2949,1264 @@ CORE
 Corefactors
 Corel Lifecare
 Coreshield Technologies
+6D Technologies
+6sense
+7EDGE
+7Span
+9Series Solutions
+a0.dev
+Aalpha Information Systems
+Accenture GIFT City
+Accenture Operations
+Accrete Infosolution
+Ace Infoway
+Acespritech Solutions
+Adam
+Adani Group
+Adapts Media
+AddWeb Solution
+Adentris
+Aditya Imaging Information Technologies LLP
+Advance Intelligence (Atome)
+Aegis Softtech
+Aether Industries
+Affine
+AgentMail
+Agicent Technologies
+Agile Infoways
+Aglowid IT Solutions
+Agnost AI
+Ahmedabad University
+AI Singapore
+AI4Bharat
+ai71
+AICTE Internship Portal
+AIQU Solutions
+Airbow IT Services
+Airtel
+Ajar Online
+Akasa Air
+Alaan
+Alef Education
+Algo8
+Algorithm
+Algoscale
+AlgoUniversity
+Algoworks
+Alian Software
+AllianceTek
+Alphabin Technology
+AlphaBOLD
+AlphaGrep
+AlphaICs
+AlpsLogic IT Solutions
+Altibbi
+Amar InfoTech
+Amneal Pharmaceuticals
+Analog Devices
+Anara
+Anblicks
+Anghami
+Anglera
+Antier Solutions
+Antuit.ai
+Anupam Rasayan
+ANZ Bank
+Apollo
+Apollo Tyres
+Appinventiv
+Appknox
+Applied Materials
+Apponward Technologies
+AppSquadz Software
+Apptunix
+Appventurez
+APT Online
+AQe Digital
+Arcesium
+Archeron
+Argusoft
+Arini
+Arka Softwares
+Armia Systems
+Artie
+Artificial Societies
+Artisan
+Artoon Solutions
+Arva AI
+Arvind SmartSpaces
+Asha Health
+Assembly HOA
+Astra Tech
+Astra Tech (Botim)
+Astral Ltd
+Atrisa
+Attcontic
+Attentive.ai
+Attune
+Atul Auto
+Aubergine Solutions
+Auriga IT Consulting
+Aurigo Software
+Automat
+Autonomous Technologies Group
+Auxano Global Services
+Auxesis Infotech
+AVA Retail
+Avekshaa Technologies
+AvidClan Technologies
+Award Winners
+Awedus
+AWEIL (Advanced Weapons & Equipment India)
+Awign
+AxisTechnoLabs
+Azilen Technologies
+B.Tech
+B.Tech Minor
+Bacancy Technology
+Banco Products
+Bank of America
+Banking and Finance
+Baraka
+Bayer
+Bayt.com
+Bayut
+Bayut / dubizzle
+Bayzat
+BCG X Dubai
+Beehive
+BEL
+Berry
+Besimple AI
+BetterBasket
+Betterhalf
+Bharat Heavy Electricals Ltd. (BHEL)
+Bharti Web
+BHEL
+BI Communications
+BillClap
+BinaryFolks
+Binmile Technologies
+Biofourmis
+Bitcot
+BitOasis
+Bitsclan IT Solutions
+BitsWits
+BitwiseGlobal
+Biz4Solutions
+BiztechCS
+Blaxel
+Blink22
+Bloom Energy India
+Blume Global
+BMC Software
+BMC Software Pune
+BNY
+Bonito Designs
+Bosc Tech Labs
+Boundary
+Brainbase Labs
+BrainerHub Solutions
+Brainium Information
+BrainMobi
+Brainvire
+Brainvire (ATS)
+Branex
+BRAVA 360 Digital
+Bretton AI
+Brickanta
+Brighterway
+Bugle Technologies
+Bytes Technolab
+ByteScrum Technologies
+C-Metric Solutions
+C5i
+Cabot Solutions
+Cadence
+Cafu
+Calligo Technologies
+Candle
+Capital First Limited
+Capital Numbers
+Careem
+Caret IT Solutions
+Carmatec
+Carousell
+Carro
+Cars24 Tech
+Cartage
+Casca
+CashBook
+CDN Solutions Group
+Cedana
+CEDCOSS Technologies
+Cekura
+Centralize
+CEP
+Certopus
+Channel3
+Chapter247 Infotech
+Chetu India
+Chima
+Chirpn IT Solutions
+CIEL HR Services
+Cigniti Technologies
+CIIE.CO
+Cimpress/Vistaprint
+Circles.life
+Cisco (Bengaluru)
+Citi
+Citibank
+Citrusbug Technolabs
+City Group
+Clarion Technologies
+Clarisights
+Class of Web
+Classera
+Classic Informatics
+Clavax Technologies
+ClaySys Technologies
+Clear (ClearTax)
+Clearest Health
+ClearFeed
+Clearly AI
+Clicks Health
+Clootrack
+Cloudglue
+Clustox
+CMARIX TechnoLabs
+cmux
+Coda Payments
+Code Aegis
+Code Four
+Codeflies Technologies
+Codeplateau Technology
+CodeTrade India
+Codewale
+Codewalla
+Codewave
+Codezeros
+Codiant Software
+Cofe App
+Cognizant GIFT City
+Commedia IT Solution
+Communication Crafts
+Computing
+Computools
+Computyne
+Concept Infoway
+Concetto Labs
+Concord Biotech
+Concourse
+Conductor
+Confluxe
+Congruent Solutions
+Consultancy
+Consus
+Corgea
+Corgi Insurance
+CoRover
+Corporate Visitors
+Cosine
+Coval
+CraftedQ
+Credal.ai
+Credencys Solutions
+Creole Studios
+Crescendo Global
+Crest Data
+Crest Infosystems
+CRIS
+Crompton Greaves Global
+CSIT Park
+CSM Technologies
+CtrlS
+Cubix
+Curl Analytics
+CustomerGlu
+Cutshort Internships
+Cybage
+Cybage Software
+Cyber Help India
+Cybernetik
+Cyfuture
+Cygnet Infotech
+Cygnet One
+D. E. Shaw India
+d1g1t
+DAIICT
+Debut Infotech
+Decimal Point Analytics
+Decoda Health
+Dedalus Labs
+Defence/R&D
+Dell International Services Ltd.
+Deloitte consulting
+Deloitte USI
+DEPARTMENT OF
+Deqode
+Deriv
+Dev Information Technology
+Dev Technosys
+DevDynamics
+Devnagri
+DevRev
+Devstree IT Services
+DevTrust
+DevX
+Dex
+DHL Supply Chain India Pvt. Ltd.
+Dhruvsoft Services
+Diffuse Bio
+Digiature Technology
+Digicorp
+Digimonk Solutions
+Digital Gravity
+Digital Hub Sol
+Digital14
+DiligenceSquared
+Docsumo
+Doctor Anywhere
+DocVita
+Domu Technology Inc.
+Dot IT
+Dotsquares
+Dow Chemical International Pvt. Ltd.
+Downloadable Forms
+DRC Systems
+Dream Sports (Dream11)
+Dream3D
+Dreams Technology
+DryMerge
+Dubizzle
+Duplex Technologies
+e& (Etisalat)
+e-Zest Solutions
+E2M Solutions
+EatFit (Curefoods)
+Ecosmob
+Edelweiss Finance
+Educato
+EffectiveSoft
+EffiGov
+Efftronics Systems
+Egniol
+eInfochips
+eInfochips (Arrow)
+eInfochips (SmartRecruiters)
+Elayne
+Elecon Engineering
+Electrocom Technology
+Electrotherm
+Electroware Infotech
+Electroweb Solution
+ELGi Equipments
+Ellipsis
+Elluminati Inc
+Elluminous Technologies
+Elsner (openings)
+Elsner Technologies
+eLuminous Technologies
+Elyos AI
+Emerson Pune
+Emirates Group
+Emizen Tech
+Endive Software
+Endowus
+Enova by Veolia
+Entangl
+Entertainer
+Entrans Technologies
+Eris Lifesciences
+Escape
+Esferasoft
+eSparkBiz
+Espire Infolabs
+EthosX
+Etisalat Digital (e&)
+eVision IT Solution
+Evnek Technologies
+Evolvision Technologies
+Exact Solutions
+Exceed IT Services
+Excellent WebWorld
+Excelsoft Technologies
+EXL
+EXL Services (Inductis)
+ExpandX
+Experion Technologies
+Exxon Mobil
+Fabrik
+Famous Sparrow
+farmtheory
+FedEx ALFA
+Fetchr
+FEXLE Services
+Fi (epiFi)
+Fidelity
+Fingent
+FINNY AI
+Finoit Technologies
+Firebender
+FirstWork
+Fission Labs
+Flagright
+Floot
+Flux Auto
+Flytxt Mobile Solutions Pvt. Ltd.
+Folio3
+Fresha
+FreshersWorld
+Freshersworld (Bengaluru software)
+Freshersworld (Hyderabad software)
+Freshersworld (Pune software)
+Funding Societies
+Fusion Informatics
+G42
+Gadgeon
+GAN.AI
+Gateway Digital
+Gateway Group
+GCC Marketing
+General Assembly
+General Mills
+General Motors (Halol)
+General Motors (India Science Lab)
+GeP Solutions Pvt Ltd
+GESIA IT Association
+GetCrux
+GIDC
+GIFT City (aggregator)
+GIFT Gujarat
+Giga
+GIPCL
+Girikon
+Glance (InMobi)
+Glass Health
+Glimpse
+Glints
+GlobalVox
+Globant
+GloGlo
+GMDC
+GMM Pfaudler
+GoBOLT
+Godela
+Godrej Capital
+Goldman Sachs Eng
+GoodCore Software
+GoodWorkLabs
+Gopal Snacks
+Gosotek Technologies
+GovTech Singapore
+Grab
+Grazitti Interactive
+Grey Chain (Ahd)
+Grey Chain Design
+Groovy Web
+Groovy Web (jobs)
+Groovy Web (openings)
+Grow Therapy
+Grownited
+Groyyo
+GTU
+Gujarat Gas
+Gujarat Informatics Limited
+Gujarat Infotech Limited
+Gurukrupa Infotech
+GUSEC
+GVM Technologies
+GXS Bank
+Habilelabs
+HAL
+Haraxy Technologies
+Harbinger Group
+Harsha Engineers
+HashCodex
+Hasura (PromptQL)
+Hats Off Solutions
+HBTU Kanpur
+HData Systems
+Headout
+Health and Education
+Helix Technologies
+Help AG
+Heptagon Global Services
+Hewlett Packard (HP) (Analytics)
+Hexadecimal Software
+Hexagon IT Solutions
+Hexaview Technologies
+Hexaware GIFT City
+Hexcode Solutions
+Hexpress Technologies
+Hidden Brains
+Hidden Brains (openings)
+Hidden Brains InfoTech
+Hilabs
+Hindustan Aeronautics Ltd. (HAL)
+Hirist (Tech)
+History
+Hiteshi Infotech
+HK Infosoft
+Honda Japan
+Honeycomb Softwares
+HR Helpdesk
+HSBC Global Service Center
+Hudson River Trading
+HumanLayer
+Huspy
+Huspy (2nd contact)
+Huspy (3rd contact — CEO)
+Hyperlink InfoSystem
+Hyperspell
+iByte Infomatics
+iByteInfomatics
+IcePanel
+ICICI Direct
+iCoderz Solutions
+iCreativez Technology
+Icreon
+IDDDP
+Ideas2IT
+iFlair Web Technologies
+iFour Technolab
+IFSCA
+iHub Gujarat
+IIT Gandhinagar
+iLink Digital
+Imagine AI
+Impressico Business Solutions
+Incentius
+INCOTEC
+Incrementors
+IncubXperts
+India International Bullion Exchange
+India INX
+Indiaidea
+Indian Army
+IndiaNIC
+IndiaNIC Infotech
+Indigo Consulting
+Indus Momentus Business Solution
+Indus Net Technologies
+IndyLogix Solutions
+Inextrix
+Inexture
+Infibeam Avenues (AvenuesAI)
+Infibeam AvenuesAI
+Infinite
+Infisical
+Info Edge (Naukri)
+InfoBeans
+Information Technology
+InfyU Labs
+Inheaden
+Inkeep
+Innate
+Innofied Solutions
+Innominds
+INRIA, France
+instinctools
+Intas Pharmaceuticals
+Intelivita
+Intellectyx
+Interfere
+Intuz
+IOCL
+Ionixx Technologies
+iPredict IT Solutions
+IRCTC
+ISRO
+iSummation Technologies
+IT Path Solutions
+iTechnolabs
+iTechNotion
+ITI Limited
+Itransition
+Ittiam Systems
+iView Labs
+Jamtech Technologies
+Jash Engineering
+JDA Software Pvt. Ltd.
+John Deere India
+Josh Software
+Josh Talks
+Jyoti CNC Automation
+Kaar Tech
+Kairoleaf Analytics Pvt. Ltd
+Kalpa Labs
+Kandra Digital
+Kanerika
+Kanhasoft
+KANINI Software
+kapa.ai
+KD Infotech
+Kellton Tech
+Kelly Services India
+Kepler
+KGiSL
+Kino AI
+Kiri Industries
+Kites Senior Care
+Kitopi
+Klaar
+Kody Technolab
+KOGO AI
+Konstant Infosolutions
+Kotak
+Kramah Software
+Krazimo
+Kredivo (FinAccel)
+Krify Software
+Kriscent Techno Hub
+Krish TechnoLabs
+Krishna Web Developers
+Kshatrainfotech
+Ksolves India
+Kuchoriya TechSoft
+Kula
+Langdock
+Latent
+LatentForce
+Lazada
+Lean Technologies
+Leaping AI
+Legora
+Lehman Brothers
+Lemma
+LetsNurture
+Letstacle
+Lincoln Pharmaceuticals
+LiteLLM
+Locale.ai
+Logistic Infotech
+LTIMindtree GIFT City
+Lucent Innovation
+Lucio AI
+M-DAQ
+M.Sc-Ph.D.
+M.Sc.
+M.Tech
+Mage Legal
+Magnati
+Magneto IT Solutions
+Mahindra Comviva
+Maieutic Semiconductor
+Maitai
+Majid Al Futtaim
+Mamaearth (Honasa)
+Mamo
+ManekTech
+Manhattan Associates
+Manufact
+Manufacturing/Process
+marketfeed
+MarketRx
+Marvell India
+Mastercard Pune
+Mata Securities
+Matellio
+Mayhem Studios
+McKinsey Knowledge Center
+Media.net
+Meghmani Organics
+Melodica UAE
+Mem0
+Mentra
+Merlin AI
+Merrill Lynch
+Meticulate
+Metizsoft Solutions
+Micron Semiconductor
+Millennium
+Mind You Infotech
+Mindbowser
+Mindfire Solutions
+MindInventory
+Mindpath Technology
+MindStick Software
+MiQ
+Miracle Software Systems
+Miscellaneous
+Mobiloitte
+Model ML
+Modelytics
+Momentic
+MoneySmart
+Moon Technolabs
+MoreYeahs
+Morph
+Moss
+Moweb Technologies
+Mubadala Investment
+Multidots
+Multidots (Dotstore)
+MultiQoS
+Myelin Foundry
+MyTron Labs
+Nadcab Labs
+Nango
+Narola Infotech
+Narrative
+Nascentvision
+National Finance Olympiad
+Naukri Dehradun (IT)
+Naukri Internships
+Navin Fluorine
+NavTechno
+NCDEX
+NEC Japan
+Nectar Infotel
+NectarBits
+Neetable Technologies
+NeoSOFT Technologies
+NeST Digital
+Net Solutions
+NetFillip
+Nettechnocrats
+Network International
+Nevina Infotech
+Nexbird
+Nexgits
+Nextbrain Technologies
+Nexthoughts
+NFSU
+NICE
+Nickelfox Technologies
+Nimap Infotech
+Nimblechapps
+Nineleaps Technology
+Ninja Van
+Nirma University
+Nitor Infotech
+Nitrode
+NK Securities
+NNRIT
+Noble Web Studios
+Noon
+NOSO LABS
+NOW Money
+Nowadays
+Nozomio
+NPCI
+NPCIL
+NSE IFSC
+Nuvento
+NXP India
+NymCard
+Ocular AI
+Oddeven Infotech
+Odoo India
+OffDeal
+Okadoc
+Omnistrate
+OnDeck AI
+OneStop
+ONGC
+Onlook
+Ooak Data
+Opcito Technologies
+Openbenchmarks
+Openmart
+Opensense Labs
+Openwave Computing
+Openweb Solutions
+Openweb Solutions (Ahd)
+OpenXcell
+Opex Analytics
+Orange Health Labs
+Orbio Earth
+OrbitShift
+OrcaMinds
+Orion Innovation
+ORMAE
+Osmosis
+Osome
+Pace Wisdom
+Pair AI
+Panacea Infotech
+Parasma
+Past Announcements
+Past News
+Patni Computers Solutions Ltd.
+PatSnap
+Pattem Digital
+Payoda
+PayTabs
+PDEU
+Peerbits
+Peerbits (openings)
+Pega
+Pelica
+Pennant Technologies
+Peoplebox
+Perception System
+PerfectBit Inc.
+Ph.D.
+Phaedra Solutions
+Photon
+Pier
+Pinnacle Teleservices
+Piris Labs
+Pivot Robotics
+Pixel Tech
+PixelCrayons
+Pixerio
+Pixxelznet
+PLAN A Technology
+Plavno
+Plexe
+PMS Consultants
+Pointhound
+PointOne
+Postdoctoral Fellows
+PowerGrid
+Prabhu Studio
+Prakash Software
+Prakash Software (Ahd)
+Prakash Software (openings)
+Pramati Technologies
+Pransh Technologies
+PraRabh IT Solutions
+Presight
+PricewaterhouseCoopers
+Pricol
+Prime Infoserve
+Primo Works
+Primus Senior Living
+Prismetric Technologies
+Pristine Retail Solutions Private Limited
+Probey Services
+Procter and Gamble
+ProhostAI
+Project Positions
+Promatics India
+Prometheanz
+Prompt Softech
+Promptless
+Property Finder
+PropertyGuru
+ProSights
+Publications
+Pure Harvest
+Pyramidions
+Qashio
+QBurst
+QSS Technosoft
+Quadeye
+QualGent
+Qualitest
+QualMinds Technologies
+Quest Infosense
+Quick Heal
+QUICK LINKS
+Quickwork
+Quill Bills
+Quintype Technologies
+Quixom Technology
+Quixotic Technosoft
+Quixta
+Quokka Labs
+Quy Technology
+Quytech
+Radial Code
+Radixweb
+Radus Software
+Rahi Systems
+Rain
+Raindrop
+Rajoo Engineers
+Rajratan Global Wire
+Ranosys Technologies
+Rapidops
+RapidValue Solutions
+Rational
+Ratnamani Metals & Tubes
+Ray Business Technologies
+Raycaster
+Razer
+Razorpay GIFT City
+Reacher
+Realcode Infotech
+Reason Machines
+Reckonsys
+Reclaim Protocol
+Recur Club
+Redefine Global Pvt. Ltd.
+Reflections Info Systems
+Reflex
+Regency Health
+Rejoicehub
+Relling
+RePut.ai
+Respan
+Retell AI
+Reverie Language Technologies
+Revion
+Revyl
+Ridgeant Technologies
+Rimward
+Rippling
+Rise
+Riseup Labs
+Rishabh Software
+RiYank Technologies
+Rlogical (openings)
+Rlogical Techsoft
+Roame
+Robert Bosch Engineering and Business Solutions (RBEI)
+Rocketium
+Rollstack
+Root Info Solutions
+RootQuotient
+Rove
+RRDevs
+RSPL India
+Rubbrband
+Rumbum Software
+Ryvn
+Saankhya Labs
+Saffron Tech
+Sagarsoft
+Sai Branding
+SAIL
+SalaryBook
+Salesforce Futureforce
+SALT
+Salus
+Samaj Infotech
+Samcom Technologies
+Sanskar Technolab
+Sapient Softwares
+Sapient/Publicis Sapient
+Sapizon (openings)
+Sapizon Technologies
+Sapphire Software Solutions
+Sapphire Solutions
+Sarvttech
+Sarwa
+Satva Solutions
+Scout
+screenpipe
+Scribble Data
+Sculptor Technologies
+SculptSoft
+SDLC Corp
+Sea Group
+Sedin Technologies
+Senso
+SEO Tech Experts
+SerpentCS
+Servo7
+Setblue
+Setu Infotech
+Shaily Engineering Plastics
+Shakuro
+Shaligram Infotech
+Sharayu Group
+Shayona Infotech
+Sheorey Digital Systems
+Shiksha 'O' Anusandhan University
+Shiv Technolabs
+Shivi Web Solutions
+ShopBack
+Shopee (Sea)
+Shorey Digital Systems Pvt. Ltd.
+SID
+Siemens
+Sigma Solve
+Signature Software Lab
+Signity Solutions
+Silurian
+Silver Touch (freshers)
+Silver Touch Techlabs
+Silver Touch Technologies
+SilverWebBuzz
+SilverXis
+Simacriticals
+Simantic
+Simbie AI
+Simform
+Simple AI
+SISGAIN
+Sitefire
+Sixty13 Web Solutions
+Skcript
+Skyflow
+Sleek
+Slidely AI
+Smart Technologies
+SmartConvo
+SmartSense Consulting Solutions
+Societe General
+Societe Generale GSC
+SoftGrid Computers
+Softices
+Softnautics
+Softpro India
+Softqube
+Softude
+Softvan
+Softweb Solutions
+Soharon Infotech
+Sola
+Solace Infotech
+SolGuruz
+SoluLab
+SoluteLabs
+Solverminds
+Sourcebot
+Space-O Technologies
+Spaculus Software
+Spark Studio
+SPEC INDIA
+Spectrics Solutions
+Spenny
+Spiral Mantra
+Sportz Interactive
+Spott
+Sprih
+Spur
+Spyne
+Squareit Solution
+Squarepoint Capital
+SQUATWOLF
+Srishti Software
+SRM Tech
+Staff
+StaffAny
+Stake
+StanceBeam
+StashAway
+Statusneo
+StatusNeo (ATS)
+Stownest
+Strac
+Stridely Solutions
+String Bio
+Structured AI
+Student Projects
+Student Representatives
+Stylumia
+Subsets
+Successive Digital
+Successive Technologies
+Sudarshan Chemical
+Suffescom Solutions
+Sunarc Technologies
+SunTec Business Solutions
+Sweep
+Swvl
+Syfe
+Synergy Labs
+Synopsys
+Syntel
+Syntra
+Sypram Technology
+Systango Technologies
+Systematix Infotech
+Sysvine Technologies
+Tabby
+Taiwan Semiconductor Manufacturing Company Ltd. (TSMC)
+Talabat
+Talabat Tech
+Talent Corner HR
+Talentelgia Technologies
+Talentica
+Tamarind Bio
+Tarabut Gateway
+Tarka Labs
+Tarkashilpa
+Tarkashilpa Development
+Tata Consultancy services (TCS)
+Tata Digital
+Tata group
+Tata InfoTech Ltd.
+TatvaSoft
+Tatvic Analytics
+Tavant Technologies
+TaxGPT
+TCAAI
+TCG Digital
+Team Rhino
+Tecblic
+TechAhead
+Techasoft
+TechAvidus
+Techforce Infotech
+Techify Solutions
+Techno Exponent
+Technostacks Infotech
+Techracers
+Techtic (openings)
+Techtic Solutions
+Techuz
+Techversant
+Techwave
+Tekdi Technologies
+TekRevol
+Teksun
+Tekton Dynamics
+Telr
+Tempo
+Tennr
+Tensorfuse
+Terminal
+Tessolve Semiconductor
+Text.ai
+Thales UAE
+The Forecasting Company
+The Intech Group
+The One Technologies
+The Sunflower Lab
+Theorem
+Thesis
+Theta Technolabs
+Think Future Technologies
+Thinkitive Technologies
+Thinkwik
+Third Essential
+Third Rock Media
+Third Rock Techkno
+throxy
+Thunder Compute
+Thunes
+Tilt
+Time Table
+Tiny Script Soft Tech
+TIS India
+To The New
+Toothy AI
+Toplyne
+TOPS Infosolutions
+TOPS Technologies
+Torry Harris Integration
+ToXSL Technologies
+TraceRoot.AI
+Training
+Trank Technologies
+Transpek Industry
+TransUnion CIBIL Limited
+Trata
+Tridhya Interactive
+Tridhya Tech
+Trinesis Technologies
+Trioangle Technologies
+Troikaa Pharmaceuticals
+Trootech
+truemetrics
+Trukkin
+Trust Bank
+truthsystems
+Tsenta
+Tudip Technologies
+TVS
+Type
+Ultraviolette
+Uni Cards
+Unified Infotech
+Unity Infoway
+Unsiloed AI
+Unstop Internships
+Upsolve AI
+UXI360 InfoTech
+Vahan.ai
+Validus
+Valuebound
+ValueCoders
+ValueLabs
+Variance
+Variant
+Vasundhara Infotech
+Vasundhara Infotech (career)
+Vasundhara Infotech (openings)
+VectorShift
+Vela
+Velotio
+Vendora
+VertexPlus Technologies
+Vervelogic
+Vezeeta
+VHR Solutions
+VIGNAN University
+Vindaloo Softtech
+Vinfotech
+Virtusa
+Voltamp Transformers
+Volumetree
+Voosh
+Vrinsoft
+Waaree Energies
+Wabtec Corporation
+Wadhwani AI
+Wama Software
+Wama Technology
+Wappnet Systems
+WareIQ
+Warlock Technologies
+Watermelon Web Works
+Wayfair
+Webandcrafts
+Webbrains Technologies
+WebClues Infotech
+Webdew
+WebGuru Infosystems
+Webi7 Digital Media
+Webito Infotech
+WeblineGlobal
+WeblineIndia
+WebMob Technologies
+WebMobril Technologies
+Weboccult Technologies
+Webs Optimization
+Webskitters
+Websofy Software
+Wellfound
+Western Digital
+Whitelotus Corporation
+WhiteSnow Software
+Wifi Dabba, Inc.
+Willow
+Wipro Hyderabad
+Wipro, Wipro Analytics
+Wordware
+Workruit
+WorldQuant
+X-Byte Enterprise Solutions
+Xebia
+Xicom Technologies
+Xong Technologies
+XongoLab Technologies
+Xopple Infotech
+XPO logistics
+Yalla
+YAP
+Yarn
+Yash Technologies
+YC Work at a Startup
+YCombinator Jobs
+YouShift
+Yubdata Tech
+Yudiz Solutions
+Yugasa Software Labs
+Zappian
+Zappian (jobs)
+Zaptas Technologies
+Zealous System
+ZealousWeb
+Zealth
+Zeit AI
+Zenkins Technologies
+Zep AI
+Zetlon
+Zignuts Technolab
+Ziina
+Zoho Chennai
+Zoho Corp Pune
+Zoho GIFT City
+ZOKO
+Zuci Systems
+Zuddl
+लोग (People)
+• Log in
+• Room Booking
