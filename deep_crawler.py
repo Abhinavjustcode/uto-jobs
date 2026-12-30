@@ -31,6 +31,8 @@ import argparse
 import hashlib
 import html as html_mod
 import json
+import os
+import sys
 import re
 import threading
 import time
@@ -38,7 +40,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor, TimeoutError, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -96,7 +98,7 @@ def make_job(source, company, title, location, url, posted, remote=None, tags=No
         "title": title, "company": str(company or "Unknown").strip(),
         "location": location, "country": country, "remote": is_remote,
         "level": level, "category": None, "source": source, "url": url,
-        "posted": parse_dt(posted) or now_iso(),
+        "posted": parse_dt(posted) or "",
         "tags": [str(x) for x in (tags or []) if x][:6],
         "direct_ats": True,
     }
@@ -447,13 +449,20 @@ def main():
     f = Fetcher()
     all_jobs, done, new_total = [], 0, 0
     layer_stats = {}
-    with ThreadPoolExecutor(max_workers=args.concurrency) as pool:
+    pool = ThreadPoolExecutor(max_workers=args.concurrency)
+    if True:
         futs = {}
         for task in tasks:
             if time.time() > deadline - 5:
                 break
             futs[pool.submit(run_task, f, task)] = task
-        for fut in as_completed(futs):
+        def finished():
+            try:
+                yield from as_completed(futs, timeout=max(1, deadline - time.time()))
+            except TimeoutError:
+                return
+
+        for fut in finished():
             company, layer, target = futs[fut]
             try:
                 result = fut.result(timeout=max(1, deadline - time.time()))
@@ -492,6 +501,8 @@ def main():
             if time.time() > deadline:
                 break
 
+    pool.shutdown(wait=False, cancel_futures=True)
+
     before = len(all_jobs)
     all_jobs = brain.dedupe(all_jobs)
     # Newest first (site rule); ML scores ride along on each job for
@@ -509,6 +520,9 @@ def main():
           f"{new_total} new since last check")
     print("  by layer:", layer_stats)
     print(brain.report())
+    # Requests still in flight must not hold the process past its budget.
+    sys.stdout.flush()
+    os._exit(0)
 
 
 if __name__ == "__main__":
