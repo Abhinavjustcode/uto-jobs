@@ -50,6 +50,7 @@ SOURCES = [
     ("company_feed", ["python3", "company_feed.py"], 60, 7),
     ("github_lists", ["python3", "gh_lists.py"], 100, 7),
     ("salary_feeds", ["python3", "salary_feeds.py"], 75, 7),
+    ("deep_crawl", ["python3", "deep_crawler.py", "--budget", "110"], 140, 7),
 ]
 
 def read_jobs_list(path: Path) -> list:
@@ -89,8 +90,13 @@ def run_shard(name: str, cmd: list, timeout_sec: int, prev_zeros: int) -> dict:
     # by the worker land back in ROOT and get persisted to the data branch.
     if not (ROOT / "discovered.json").exists():
         (ROOT / "discovered.json").write_text('{"live":{},"miss":{}}', encoding="utf-8")
+    # The deep crawler keeps its memory in these two files; symlinked so it survives the run.
+    for state_file in ("crawl_state.json", "deep_state.json"):
+        if not (ROOT / state_file).exists():
+            (ROOT / state_file).write_text("{}", encoding="utf-8")
     for rf in list(ROOT.glob("*.py")) + ["india_companies.txt", "jobs_state.json",
-                                         "discovered.json", "companies.json", "ats_boards.json"]:
+                                         "discovered.json", "companies.json", "ats_boards.json",
+                                         "crawl_state.json", "deep_state.json"]:
         src = ROOT / rf if isinstance(rf, str) else rf
         dst = wdir / src.name
         if src.exists() and not dst.exists():

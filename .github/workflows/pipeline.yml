@@ -35,6 +35,9 @@ jobs:
           # ATS discovery cache: without persisting it, every run re-probes
           # ~1,960 companies and core_ats times out before fetching jobs.
           git show "FETCH_HEAD:discovered.json" > discovered.json 2>/dev/null || echo '{"live":{},"miss":{}}' > discovered.json
+          for f in crawl_state.json deep_state.json; do
+            git show "FETCH_HEAD:$f" > "$f" 2>/dev/null || echo '{}' > "$f"
+          done
       - name: Install dependencies
         run: pip install -q httpx requests aiohttp beautifulsoup4 python-jobspy==1.5.0
       - name: Run Fast Pulse, AI Scraper & Atomic Merge
@@ -53,6 +56,7 @@ jobs:
           git config user.email "uto-pipeline@github.com"
           export GIT_INDEX_FILE="$RUNNER_TEMP/data.index"
           git add -f jobs.json ai_jobs.json discovered_ledger.json pipeline_health.json discovered.json last_good/jobs.json last_good/ai_jobs.json
+          for f in crawl_state.json deep_state.json; do if [ -f "$f" ]; then git add -f "$f"; fi; done
           blob=$(echo '{"git":{"deploymentEnabled":false}}' | git hash-object -w --stdin)
           git update-index --add --cacheinfo "100644,$blob,vercel.json"
           commit=$(git commit-tree "$(git write-tree)" -m "data: pipeline sync $(date -u +%H:%M) [skip ci]")
